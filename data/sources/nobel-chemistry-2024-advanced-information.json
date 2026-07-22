@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.2.0",
+  "id": "source:nobel:chemistry-2024-advanced-information",
+  "type": "source",
+  "source_kind": "official-page",
+  "source_tier": "primary",
+  "titles": [{"language": "en", "text": "Computational Protein Design and Protein Structure Prediction"}],
+  "authors": ["The Nobel Committee for Chemistry"],
+  "published_date": {"year": 2024, "month": 10, "day": 9, "precision": "day"},
+  "url": "https://www.nobelprize.org/uploads/2024/10/advanced-chemistryprize2024.pdf",
+  "snapshot_path": "sources/nobel-pdfs/advanced-chemistryprize2024_2026-07-22.pdf",
+  "checksum": {"algorithm": "sha256", "value": "62EFA7164A5BD221320821A9C00B668F41147900CF58FDC4EAA8A473E3178D77"},
+  "retrieved_at": "2026-07-22T22:56:50+08:00",
+  "curation": {"profile": "research-ready", "priority_gaps": [], "assessed_at": "2026-07-22T22:56:50+08:00", "assessed_by": "codex"},
+  "provenance": {"created_at": "2026-07-22T22:56:50+08:00", "updated_at": null, "created_by": "codex", "imported_from": "NobelPrize.org", "importer_version": null, "source_snapshot_ids": []}
+}

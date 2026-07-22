@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.2.0",
+  "id": "contribution:computational-protein-design",
+  "type": "contribution",
+  "titles": [
+    {"language": "en", "text": "Computational protein design"},
+    {"language": "zh-CN", "text": "计算蛋白质设计"}
+  ],
+  "summaries": [
+    {
+      "language": "zh-CN",
+      "text": "David Baker 因计算蛋白质设计获得 2024 年诺贝尔化学奖的一半。该分支在本轮仅建立奖项骨架，后续再补充代表论文与发展事件。"
+    }
+  ],
+  "contribution_types": ["method"],
+  "prize_ids": ["prize:chemistry:2024"],
+  "work_ids": [],
+  "event_ids": [],
+  "institution_roles": [],
+  "topic_ids": [],
+  "claim_ids": [],
+  "verification_status": "official",
+  "source_ids": [
+    "source:nobel:david-baker-facts-2024",
+    "source:nobel:chemistry-2024-advanced-information"
+  ],
+  "curation": {
+    "profile": "core-complete",
+    "priority_gaps": [
+      {"priority": "P1", "path": "work_ids", "note": "代表论文尚未调研"},
+      {"priority": "P1", "path": "event_ids", "note": "研究发展事件尚未调研"},
+      {"priority": "P1", "path": "claim_ids", "note": "科学问题与突破机制尚未提炼"}
+    ],
+    "assessed_at": "2026-07-22T22:56:50+08:00",
+    "assessed_by": "codex"
+  },
+  "provenance": {
+    "created_at": "2026-07-22T22:56:50+08:00",
+    "updated_at": null,
+    "created_by": "codex",
+    "imported_from": "NobelPrize.org",
+    "importer_version": null,
+    "source_snapshot_ids": [
+      "source:nobel:david-baker-facts-2024",
+      "source:nobel:chemistry-2024-advanced-information"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.2.0",
+  "id": "event:alphafold2-casp14-2020",
+  "type": "event",
+  "event_kind": "confirmation",
+  "date": {"year": 2020, "month": null, "day": null, "precision": "year"},
+  "titles": [
+    {"language": "en", "text": "AlphaFold2 evaluated at CASP14"},
+    {"language": "zh-CN", "text": "AlphaFold2 在 CASP14 接受盲测评估"}
+  ],
+  "actor_ids": ["laureate:john-jumper", "laureate:demis-hassabis"],
+  "contribution_ids": ["contribution:alphafold-protein-structure-prediction"],
+  "institution_ids": ["institution:google-deepmind"],
+  "source_ids": [
+    "source:nobel:chemistry-2024-advanced-information",
+    "source:nature:alphafold2-2021"
+  ],
+  "curation": {
+    "profile": "research-ready",
+    "priority_gaps": [
+      {"priority": "P2", "path": "date", "note": "本轮仅保留年度精度，CASP14 具体阶段日期待专题核实"}
+    ],
+    "assessed_at": "2026-07-22T22:56:50+08:00",
+    "assessed_by": "codex"
+  },
+  "provenance": {
+    "created_at": "2026-07-22T22:56:50+08:00",
+    "updated_at": null,
+    "created_by": "codex",
+    "imported_from": "NobelPrize.org and Nature",
+    "importer_version": null,
+    "source_snapshot_ids": [
+      "source:nobel:chemistry-2024-advanced-information",
+      "source:nature:alphafold2-2021"
+    ]
+  }
+}

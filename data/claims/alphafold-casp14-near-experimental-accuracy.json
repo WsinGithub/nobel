@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.2.0",
+  "id": "claim:alphafold-casp14-near-experimental-accuracy",
+  "type": "claim",
+  "subject_id": "contribution:alphafold-protein-structure-prediction",
+  "claim_kind": "official-fact",
+  "statement": {
+    "language": "zh-CN",
+    "text": "AlphaFold2 在 CASP14 的盲测中，对大多数目标给出了可与实验结构相竞争的预测精度。"
+  },
+  "evidence": [
+    {
+      "source_id": "source:nature:alphafold2-2021",
+      "locator": {"section": "Abstract"}
+    },
+    {
+      "source_id": "source:nobel:chemistry-2024-advanced-information",
+      "locator": {"section": "AlphaFold2"}
+    }
+  ],
+  "verification_status": "verified",
+  "confidence": 0.99,
+  "authorship": {"created_by": "llm", "model": "GPT-5", "reviewed_by": null},
+  "tags": ["alphafold", "casp14", "blind-benchmark"],
+  "curation": {
+    "profile": "research-ready",
+    "priority_gaps": [],
+    "assessed_at": "2026-07-22T22:56:50+08:00",
+    "assessed_by": "codex"
+  },
+  "provenance": {
+    "created_at": "2026-07-22T22:56:50+08:00",
+    "updated_at": null,
+    "created_by": "codex",
+    "imported_from": "Nature and NobelPrize.org",
+    "importer_version": null,
+    "source_snapshot_ids": [
+      "source:nature:alphafold2-2021",
+      "source:nobel:chemistry-2024-advanced-information"
+    ]
+  }
+}

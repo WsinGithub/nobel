@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.2.0",
+  "id": "source:nobel:chemistry-2024-summary",
+  "type": "source",
+  "source_kind": "official-page",
+  "source_tier": "primary",
+  "titles": [{"language": "en", "text": "The Nobel Prize in Chemistry 2024"}],
+  "authors": ["Nobel Prize Outreach"],
+  "published_date": {"year": 2024, "precision": "year"},
+  "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/",
+  "snapshot_path": "sources/nobel-pages/chemistry-2024-summary_2026-07-22.html",
+  "checksum": {"algorithm": "sha256", "value": "E8CF5E6E3582B158E029D5B9353AE13A205E7F20162BC6DBB44A3FAF6E2E7988"},
+  "retrieved_at": "2026-07-22T22:56:50+08:00",
+  "curation": {"profile": "core-complete", "priority_gaps": [], "assessed_at": "2026-07-22T22:56:50+08:00", "assessed_by": "codex"},
+  "provenance": {"created_at": "2026-07-22T22:56:50+08:00", "updated_at": null, "created_by": "codex", "imported_from": "NobelPrize.org", "importer_version": null, "source_snapshot_ids": []}
+}
