@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.2.0",
+  "principle": "Complete the official backbone and scientific core before biographical enrichment.",
+  "levels": [
+    {
+      "code": "P0",
+      "name": "必需骨架",
+      "completion_profile": "core-complete",
+      "goal": "能够准确识别奖项、获奖者、官方授奖理由和被表彰的贡献。",
+      "requirements": [
+        {"entity": "prize", "path": "category, award_year, award_status, laureate_awards", "scope": "all"},
+        {"entity": "laureate", "path": "names, entity_kind, birth, external_ids", "scope": "available-official-data"},
+        {"entity": "contribution", "path": "titles, summaries, contribution_types, prize_ids", "scope": "at-least-one"},
+        {"entity": "source", "path": "source_kind, titles, url-or-snapshot, retrieved_at", "scope": "all-used-sources"}
+      ]
+    },
+    {
+      "code": "P1",
+      "name": "核心研究",
+      "completion_profile": "research-ready",
+      "goal": "能够研究科学问题、关键论文、成果发生地点、形成过程和认可延迟。",
+      "requirements": [
+        {"entity": "work", "path": "titles, publication_date, authorships, contribution_links", "scope": "key-works-only"},
+        {"entity": "contribution", "path": "work_ids, event_ids, institution_roles, claim_ids", "scope": "key-relations"},
+        {"entity": "laureate", "path": "affiliations", "scope": "award-and-contribution-period"},
+        {"entity": "event", "path": "event_kind, date, contribution_ids", "scope": "milestones-only"}
+      ]
+    },
+    {
+      "code": "P2",
+      "name": "补充细节",
+      "completion_profile": "enriched",
+      "goal": "支持完整人物史、教育网络、迁移研究和更细致的计量分析。",
+      "requirements": [
+        {"entity": "laureate", "path": "education", "scope": "highest-research-degree-first-then-full-known-history"},
+        {"entity": "laureate", "path": "citizenships", "scope": "contribution-and-award-period-first-then-full-known-history"},
+        {"entity": "laureate", "path": "affiliations", "scope": "remaining-known-history"},
+        {"entity": "laureate", "path": "education.advisor_ids, education.thesis_work_id", "scope": "when-verifiable"},
+        {"entity": "work", "path": "citation_metrics", "scope": "dated-snapshots"},
+        {"entity": "institution", "path": "external_ids, place_id", "scope": "all-linked-institutions"},
+        {"entity": "place", "path": "historical_names, validity", "scope": "when-historically-relevant"}
+      ]
+    }
+  ]
+}

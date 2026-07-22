@@ -1,0 +1,17 @@
+# Generated databases and caches
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+.cache/
+__pycache__/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+
+# Generated web and analysis output
+dist/
+analysis/generated/

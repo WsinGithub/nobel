@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nobel.local/schemas/contribution.schema.json",
+  "title": "Scientific or economic contribution",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "type",
+    "titles",
+    "contribution_types",
+    "prize_ids",
+    "work_ids",
+    "event_ids",
+    "institution_roles",
+    "topic_ids",
+    "claim_ids",
+    "verification_status",
+    "source_ids",
+    "curation",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {"$ref": "common.schema.json#/$defs/schemaVersion"},
+    "id": {"type": "string", "pattern": "^contribution:[a-z0-9][a-z0-9-]*$"},
+    "type": {"const": "contribution"},
+    "titles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "common.schema.json#/$defs/languageText"}
+    },
+    "summaries": {
+      "type": "array",
+      "items": {"$ref": "common.schema.json#/$defs/languageText"}
+    },
+    "contribution_types": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "discovery",
+          "invention",
+          "theory",
+          "method",
+          "measurement",
+          "empirical-finding",
+          "model",
+          "application",
+          "other"
+        ]
+      }
+    },
+    "prize_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "work_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "event_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "institution_roles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["institution_id", "relationship", "start_date", "end_date", "verification_status", "evidence"],
+        "properties": {
+          "institution_id": {"$ref": "common.schema.json#/$defs/entityId"},
+          "relationship": {"enum": ["work-performed-at", "primary-site", "supporting-site", "funding-institution", "other"]},
+          "start_date": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "end_date": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "verification_status": {"$ref": "common.schema.json#/$defs/verificationStatus"},
+          "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "common.schema.json#/$defs/evidence"}}
+        }
+      }
+    },
+    "topic_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "claim_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "verification_status": {"$ref": "common.schema.json#/$defs/verificationStatus"},
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "curation": {"$ref": "common.schema.json#/$defs/curation"},
+    "provenance": {"$ref": "common.schema.json#/$defs/provenance"}
+  }
+}

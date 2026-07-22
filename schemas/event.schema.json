@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nobel.local/schemas/event.schema.json",
+  "title": "Research history event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "type",
+    "event_kind",
+    "date",
+    "titles",
+    "actor_ids",
+    "contribution_ids",
+    "institution_ids",
+    "source_ids",
+    "curation",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {"$ref": "common.schema.json#/$defs/schemaVersion"},
+    "id": {"type": "string", "pattern": "^event:[a-z0-9][a-z0-9-]*$"},
+    "type": {"const": "event"},
+    "event_kind": {
+      "enum": [
+        "publication",
+        "experiment",
+        "discovery",
+        "invention",
+        "prediction",
+        "confirmation",
+        "rejection",
+        "controversy",
+        "prize-awarded",
+        "institution-joined",
+        "collaboration-started",
+        "other"
+      ]
+    },
+    "date": {"$ref": "common.schema.json#/$defs/yearDate"},
+    "titles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "common.schema.json#/$defs/languageText"}
+    },
+    "actor_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "contribution_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "institution_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "curation": {"$ref": "common.schema.json#/$defs/curation"},
+    "provenance": {"$ref": "common.schema.json#/$defs/provenance"}
+  }
+}

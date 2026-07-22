@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nobel.local/schemas/laureate.schema.json",
+  "title": "Nobel laureate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "type",
+    "entity_kind",
+    "names",
+    "external_ids",
+    "citizenships",
+    "education",
+    "affiliations",
+    "prize_ids",
+    "source_ids",
+    "curation",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {"$ref": "common.schema.json#/$defs/schemaVersion"},
+    "id": {"type": "string", "pattern": "^laureate:[a-z0-9][a-z0-9-]*$"},
+    "type": {"const": "laureate"},
+    "entity_kind": {"enum": ["person", "organization"]},
+    "names": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "common.schema.json#/$defs/languageText"}
+    },
+    "birth": {"$ref": "common.schema.json#/$defs/yearDate"},
+    "birth_place_id": {"$ref": "common.schema.json#/$defs/entityId"},
+    "death": {"$ref": "common.schema.json#/$defs/yearDate"},
+    "death_place_id": {"$ref": "common.schema.json#/$defs/entityId"},
+    "gender": {"type": ["string", "null"]},
+    "external_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "nobel": {"type": ["string", "null"]},
+        "wikidata": {"type": ["string", "null"]},
+        "orcid": {"type": ["string", "null"]},
+        "openalex": {"type": ["string", "null"]}
+      }
+    },
+    "citizenships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["country_place_id", "start_date", "end_date", "verification_status", "evidence"],
+        "properties": {
+          "country_place_id": {"$ref": "common.schema.json#/$defs/entityId"},
+          "start_date": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "end_date": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "verification_status": {"$ref": "common.schema.json#/$defs/verificationStatus"},
+          "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "common.schema.json#/$defs/evidence"}}
+        }
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["education_kind", "degree", "institution_id", "field_ids", "start_date", "end_date", "award_date", "advisor_ids", "thesis_work_id", "verification_status", "evidence"],
+        "properties": {
+          "education_kind": {"enum": ["undergraduate", "masters", "doctorate", "medical-degree", "professional", "other"]},
+          "degree": {"type": ["string", "null"]},
+          "institution_id": {"$ref": "common.schema.json#/$defs/entityId"},
+          "field_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "common.schema.json#/$defs/entityId"}},
+          "start_date": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "end_date": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "award_date": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "advisor_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "common.schema.json#/$defs/entityId"}},
+          "thesis_work_id": {"anyOf": [{"$ref": "common.schema.json#/$defs/entityId"}, {"type": "null"}]},
+          "verification_status": {"$ref": "common.schema.json#/$defs/verificationStatus"},
+          "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "common.schema.json#/$defs/evidence"}}
+        }
+      }
+    },
+    "affiliations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["institution_id", "relationship", "role", "department", "start_date", "end_date", "contribution_ids", "verification_status", "evidence"],
+        "properties": {
+          "institution_id": {"$ref": "common.schema.json#/$defs/entityId"},
+          "relationship": {"enum": ["employment", "research", "visiting", "other"]},
+          "role": {"type": ["string", "null"]},
+          "department": {"type": ["string", "null"]},
+          "start_date": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "end_date": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "contribution_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "common.schema.json#/$defs/entityId"}},
+          "verification_status": {"$ref": "common.schema.json#/$defs/verificationStatus"},
+          "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "common.schema.json#/$defs/evidence"}}
+        }
+      }
+    },
+    "prize_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "curation": {"$ref": "common.schema.json#/$defs/curation"},
+    "provenance": {"$ref": "common.schema.json#/$defs/provenance"}
+  }
+}

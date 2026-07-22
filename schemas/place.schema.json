@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nobel.local/schemas/place.schema.json",
+  "title": "Current or historical place",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "type", "place_kind", "names", "source_ids", "curation", "provenance"],
+  "properties": {
+    "schema_version": {"$ref": "common.schema.json#/$defs/schemaVersion"},
+    "id": {"type": "string", "pattern": "^place:[a-z0-9][a-z0-9-]*$"},
+    "type": {"const": "place"},
+    "place_kind": {"enum": ["city", "region", "country", "historical-state", "other"]},
+    "names": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "common.schema.json#/$defs/languageText"}
+    },
+    "historical_names": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "valid_from", "valid_to", "evidence"],
+        "properties": {
+          "name": {"$ref": "common.schema.json#/$defs/languageText"},
+          "valid_from": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "valid_to": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+          "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "common.schema.json#/$defs/evidence"}}
+        }
+      }
+    },
+    "parent_place_id": {"anyOf": [{"$ref": "common.schema.json#/$defs/entityId"}, {"type": "null"}]},
+    "country_code": {"type": ["string", "null"], "pattern": "^[A-Z]{2}$"},
+    "valid_from": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+    "valid_to": {"anyOf": [{"$ref": "common.schema.json#/$defs/yearDate"}, {"type": "null"}]},
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/entityId"}
+    },
+    "curation": {"$ref": "common.schema.json#/$defs/curation"},
+    "provenance": {"$ref": "common.schema.json#/$defs/provenance"}
+  }
+}
