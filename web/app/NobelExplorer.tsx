@@ -263,9 +263,9 @@ function Dossier({ prize }: { prize: Prize }) {
           {prize.laureates.map((laureate) => (
             <article className="laureate-card" key={laureate.id}>
               <div className="laureate-meta">
-                <span>Share {laureate.share}</span>
+                <span>奖金份额 · {laureate.share}</span>
                 {laureate.approx_award_age !== null && (
-                  <span>≈ {laureate.approx_award_age} yrs</span>
+                  <span>获奖时约 {laureate.approx_award_age} 岁</span>
                 )}
               </div>
               <h4>{laureate.name}</h4>
