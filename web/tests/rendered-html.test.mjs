@@ -33,8 +33,12 @@ test("server-renders the Nobel research atlas", async () => {
   assert.match(html, /Compare the science/);
   assert.match(html, /Lecture slide decks/);
   assert.match(html, /The Nobel Prize in Chemistry 2025/);
+  assert.match(html, /Metal–Organic Frameworks \(MOFs\)/);
+  assert.match(html, /molecular-scale rooms/);
+  assert.match(html, /概念构想/);
   assert.match(html, /奖金份额/);
   assert.doesNotMatch(html, /Share 1\/3/);
+  assert.doesNotMatch(html, /relation:independent/);
   assert.doesNotMatch(html, /archived locally|logical sources|P0 slide decks/);
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape/i);
   assert.doesNotMatch(html, /react-loading-skeleton/);

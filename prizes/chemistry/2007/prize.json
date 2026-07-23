@@ -99,5 +99,13 @@
         }
       ]
     }
-  ]
+  ],
+  "display": {
+    "label": "Surface Chemistry",
+    "one_liner": "How chemical reactions proceed on solid surfaces, from catalysts to atmospheric chemistry.",
+    "tags": [
+      "surface-science",
+      "catalysis"
+    ]
+  }
 }

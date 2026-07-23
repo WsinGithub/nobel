@@ -22,6 +22,23 @@ type Laureate = {
   approx_award_age: number | null;
   affiliations: Affiliation[];
   work: string;
+  role_tags: string[];
+  role_summary?: string | null;
+};
+
+type DisplayFigure = {
+  src: string;
+  source_id: string;
+  alt: string;
+  caption?: string | null;
+  credit: string;
+};
+
+type PrizeDisplay = {
+  label: string;
+  one_liner: string;
+  tags: string[];
+  figure?: DisplayFigure;
 };
 
 type StoryNote = {
@@ -64,6 +81,7 @@ type Prize = {
   category_label: string;
   year: number;
   title: string;
+  display: PrizeDisplay;
   statement: string;
   motivations: string[];
   laureates: Laureate[];
@@ -160,6 +178,29 @@ const countryNames: Record<string, string> = {
   US: "United States",
 };
 
+const roleTagLabels: Record<string, string> = {
+  "function:concept": "概念构想",
+  "function:theory": "理论提出",
+  "function:discovery": "关键发现",
+  "function:experiment": "实验实现",
+  "function:method": "方法发展",
+  "stage:origin": "开创阶段",
+  "stage:validation": "关键验证",
+  "stage:maturation": "成熟化",
+  "stage:application": "应用拓展",
+};
+
+function roleTagLabel(tag: string) {
+  return roleTagLabels[tag] ?? tag.split(":").at(-1)?.replaceAll("-", " ") ?? tag;
+}
+
+function topicTagLabel(tag: string) {
+  return tag
+    .split("-")
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join(" ");
+}
+
 function sourceLabel(kind: string) {
   const labels: Record<string, string> = {
     summary: "Official summary",
@@ -203,8 +244,8 @@ function PrizeCard({
         <span className="year">{prize.year}</span>
         <span>{prize.category_label}</span>
       </div>
-      <h3>{prize.motivations.join(" / ")}</h3>
-      <p>{prize.statement}</p>
+      <h3>{prize.display.label}</h3>
+      <p>{prize.display.one_liner}</p>
       <div className="card-footer">
         <span>{prize.laureates.length} laureates</span>
         {prize.slide_count > 0 ? (
@@ -241,8 +282,40 @@ function Dossier({ prize }: { prize: Prize }) {
           </span>
         </div>
         <h2 className="dossier-title">{prize.title}</h2>
-        <blockquote className="official-statement">{prize.statement}</blockquote>
       </header>
+
+      <section
+        className={`visual-abstract${
+          prize.display.figure ? " has-figure" : ""
+        }`}
+      >
+        <div className="visual-abstract-copy">
+          <span className="section-kicker">At a glance</span>
+          <h3>{prize.display.label}</h3>
+          <p>{prize.display.one_liner}</p>
+          {prize.display.tags.length > 0 && (
+            <div className="overview-tags">
+              {prize.display.tags.map((tag) => (
+                <span key={tag}>{topicTagLabel(tag)}</span>
+              ))}
+            </div>
+          )}
+        </div>
+        {prize.display.figure && (
+          <figure className="overview-figure">
+            <img
+              alt={prize.display.figure.alt}
+              src={prize.display.figure.src}
+            />
+            <figcaption>
+              {prize.display.figure.caption && (
+                <span>{prize.display.figure.caption}</span>
+              )}
+              <small>{prize.display.figure.credit}</small>
+            </figcaption>
+          </figure>
+        )}
+      </section>
 
       <section className="dossier-section">
         <div className="section-title-row">
@@ -273,7 +346,17 @@ function Dossier({ prize }: { prize: Prize }) {
                 )}
               </div>
               <h4>{laureate.name}</h4>
-              <p>
+              {laureate.role_tags.length > 0 && (
+                <div className="role-tags">
+                  {laureate.role_tags.map((tag) => (
+                    <span key={tag}>{roleTagLabel(tag)}</span>
+                  ))}
+                </div>
+              )}
+              {laureate.role_summary && (
+                <p className="role-summary">{laureate.role_summary}</p>
+              )}
+              <p className="affiliation">
                 {laureate.affiliations
                   .map(
                     (affiliation) =>
@@ -448,7 +531,7 @@ function CompareView({
               type="checkbox"
             />
             <span>
-              <strong>{prize.title}</strong>
+              <strong>{prize.display.label}</strong>
               <span>
                 {prize.laureates.length} laureates · {prize.slide_count} slides
               </span>
@@ -462,7 +545,7 @@ function CompareView({
             <tr>
               <th>Dimension</th>
               {selected.map((prize) => (
-                <th key={prize.id}>{prize.title}</th>
+                <th key={prize.id}>{prize.display.label}</th>
               ))}
             </tr>
           </thead>
@@ -708,7 +791,7 @@ function ClustersView({
                 <span>
                   {prize.year} · {prize.category_label}
                 </span>
-                <strong>{prize.motivations.join(" / ")}</strong>
+                <strong>{prize.display.label}</strong>
               </button>
             ))}
           </div>
@@ -752,6 +835,9 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
         if (!normalized) return true;
         const haystack = [
           prize.title,
+          prize.display.label,
+          prize.display.one_liner,
+          ...prize.display.tags,
           prize.statement,
           ...prize.motivations,
           ...prize.laureates.map((laureate) => laureate.name),

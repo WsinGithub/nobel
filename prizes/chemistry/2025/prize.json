@@ -27,7 +27,14 @@
       "work": {
         "official_text": "Metal–organic frameworks (MOFs) are porous materials in which metal ions and long carbon-based molecules form crystals with built-in cavities. By varying the building blocks, specific substances can be captured and stored inside the cavities. Following pioneering work by Richard Robson, around the turn of the millenium, Susumu Kitagawa and Omar Yaghi developed more flexible and stable MOFs. These are possible to use, for example, to harvest water from desert air, capture carbon dioxide, store toxic gases or catalyse chemical reactions."
       },
-      "facts_source_id": "susumu-kitagawa-facts"
+      "facts_source_id": "susumu-kitagawa-facts",
+      "role_tags": [
+        "function:experiment",
+        "function:method",
+        "stage:validation",
+        "stage:maturation"
+      ],
+      "role_summary": "Demonstrated stable gas adsorption and developed flexible MOFs."
     },
     {
       "id": "richard-robson",
@@ -47,7 +54,13 @@
       "work": {
         "official_text": "Metal–organic frameworks (MOFs) are porous materials in which metal ions and long carbon-based molecules form crystals with built-in cavities. By varying the building blocks, specific substances can be captured and stored inside the cavities. Richard Robson developed the first MOFs in 1989. Since Susumu Kitagawa and Omar Yaghi developed more flexible and stable MOFs, they have become possible to use, for example, to harvest water from desert air, capture carbon dioxide, store toxic gases or catalyse chemical reactions."
       },
-      "facts_source_id": "richard-robson-facts"
+      "facts_source_id": "richard-robson-facts",
+      "role_tags": [
+        "function:concept",
+        "function:experiment",
+        "stage:origin"
+      ],
+      "role_summary": "Proposed and demonstrated rationally designed open molecular frameworks."
     },
     {
       "id": "omar-m-yaghi",
@@ -67,7 +80,12 @@
       "work": {
         "official_text": "Metal–organic frameworks (MOFs) are porous materials in which metal ions and long carbon-based molecules form crystals with built-in cavities. By varying the building blocks, specific substances can be captured and stored inside the cavities. Following pioneering work by Richard Robson, around the turn of the millenium, Omar Yaghi and Susumu Kitagawa developed more flexible and stable MOFs. These are possible to use, for example, to harvest water from desert air, capture carbon dioxide, store toxic gases or catalyse chemical reactions."
       },
-      "facts_source_id": "omar-m-yaghi-facts"
+      "facts_source_id": "omar-m-yaghi-facts",
+      "role_tags": [
+        "function:method",
+        "stage:maturation"
+      ],
+      "role_summary": "Established stable, highly porous frameworks and systematic structural variation."
     }
   ],
   "sources": [
@@ -277,6 +295,23 @@
       ]
     }
   ],
+  "display": {
+    "label": "Metal–Organic Frameworks (MOFs)",
+    "one_liner": "Designable porous crystals that capture, store and separate molecules.",
+    "tags": [
+      "porous-materials",
+      "gas-storage",
+      "carbon-capture",
+      "catalysis"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview_2026-07-23.jpg",
+      "source_id": "popular-information",
+      "alt": "An illustrated house represents the molecular-scale rooms inside a metal–organic framework.",
+      "caption": "MOFs create molecular-scale rooms that can host selected substances.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
   "contributions": [
     {
       "title": "Development of metal–organic frameworks",

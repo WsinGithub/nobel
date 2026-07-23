@@ -42,6 +42,9 @@
     "summary": {
       "$ref": "#/$defs/summary"
     },
+    "display": {
+      "$ref": "#/$defs/display"
+    },
     "laureates": {
       "type": "array",
       "minItems": 1,
@@ -111,6 +114,61 @@
         },
         "source_id": {
           "$ref": "#/$defs/slug"
+        }
+      }
+    },
+    "display": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "one_liner"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "one_liner": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tags": {
+          "$ref": "#/$defs/tags"
+        },
+        "figure": {
+          "$ref": "#/$defs/displayFigure"
+        }
+      }
+    },
+    "displayFigure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "source_id",
+        "alt",
+        "credit"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^sources/[^\\\\]+\\.(jpg|jpeg|png|webp)$"
+        },
+        "source_id": {
+          "$ref": "#/$defs/slug"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 1
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 1
         }
       }
     },
@@ -205,6 +263,13 @@
         },
         "life": {
           "$ref": "#/$defs/officialText"
+        },
+        "role_tags": {
+          "$ref": "#/$defs/tags"
+        },
+        "role_summary": {
+          "type": "string",
+          "minLength": 1
         },
         "facts_source_id": {
           "$ref": "#/$defs/slug"

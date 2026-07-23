@@ -288,6 +288,14 @@
       ]
     }
   ],
+  "display": {
+    "label": "Macroscopic Quantum Tunnelling",
+    "one_liner": "Quantum tunnelling and quantised energy revealed in a superconducting electric circuit.",
+    "tags": [
+      "quantum-physics",
+      "superconducting-circuits"
+    ]
+  },
   "contributions": [
     {
       "title": "Macroscopic quantum tunnelling and energy quantisation in superconducting circuits",

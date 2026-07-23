@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 from collections import Counter
 from pathlib import Path
 
@@ -11,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PRIZE_ROOT = ROOT / "prizes"
 CLUSTER_PATH = ROOT / "config" / "topic-clusters.json"
 OUTPUT_PATH = ROOT / "web" / "app" / "data" / "catalog.json"
+PUBLIC_ASSET_ROOT = ROOT / "web" / "public" / "prize-assets"
 
 CATEGORY_LABELS = {
     "physics": "Physics",
@@ -33,12 +35,21 @@ def searchable_text(record: dict) -> str:
         record["title"],
         record["summary"]["statement"],
     ]
+    display = record.get("display", {})
+    values.extend(
+        [
+            display.get("label", ""),
+            display.get("one_liner", ""),
+            *display.get("tags", []),
+        ]
+    )
     for laureate in record["laureates"]:
         values.extend(
             [
                 laureate["name"],
                 laureate["motivation"],
                 laureate["work"]["official_text"],
+                laureate.get("role_summary", ""),
             ]
         )
     for contribution in record.get("contributions", []):
@@ -71,6 +82,42 @@ def source_view(source: dict) -> dict:
     }
 
 
+def display_view(record: dict) -> dict:
+    display = record.get(
+        "display",
+        {
+            "label": record["title"],
+            "one_liner": record["summary"]["statement"],
+        },
+    )
+    result = {
+        "label": display["label"],
+        "one_liner": display["one_liner"],
+        "tags": display.get("tags", []),
+    }
+    figure = display.get("figure")
+    if figure:
+        source_path = (
+            PRIZE_ROOT
+            / record["category"]
+            / str(record["year"])
+            / figure["path"]
+        )
+        public_name = (
+            f"{record['category']}-{record['year']}-{source_path.name}"
+        )
+        PUBLIC_ASSET_ROOT.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source_path, PUBLIC_ASSET_ROOT / public_name)
+        result["figure"] = {
+            "src": f"/prize-assets/{public_name}",
+            "source_id": figure["source_id"],
+            "alt": figure["alt"],
+            "caption": figure.get("caption"),
+            "credit": figure["credit"],
+        }
+    return result
+
+
 def prize_view(record: dict) -> dict:
     motivations = unique(
         laureate["motivation"] for laureate in record["laureates"]
@@ -83,6 +130,7 @@ def prize_view(record: dict) -> dict:
         "category_label": CATEGORY_LABELS[record["category"]],
         "year": record["year"],
         "title": record["title"],
+        "display": display_view(record),
         "statement": record["summary"]["statement"],
         "motivations": motivations,
         "laureates": [
@@ -100,6 +148,8 @@ def prize_view(record: dict) -> dict:
                 ),
                 "affiliations": laureate.get("affiliations_at_award", []),
                 "work": laureate["work"]["official_text"],
+                "role_tags": laureate.get("role_tags", []),
+                "role_summary": laureate.get("role_summary"),
             }
             for laureate in record["laureates"]
         ],
@@ -116,7 +166,9 @@ def prize_view(record: dict) -> dict:
 def build_clusters(records: list[dict], prize_views: list[dict]) -> list[dict]:
     taxonomy = load_json(CLUSTER_PATH)["clusters"]
     text_by_id = {record["id"]: searchable_text(record) for record in records}
-    title_by_id = {prize["id"]: prize["title"] for prize in prize_views}
+    title_by_id = {
+        prize["id"]: prize["display"]["label"] for prize in prize_views
+    }
     clusters = []
     for cluster in taxonomy:
         terms = [term.casefold() for term in cluster["terms"]]

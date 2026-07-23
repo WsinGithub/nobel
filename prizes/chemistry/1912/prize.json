@@ -104,5 +104,14 @@
         }
       ]
     }
-  ]
+  ],
+  "display": {
+    "label": "Grignard Reagents · Catalytic Hydrogenation",
+    "one_liner": "Two foundational methods for constructing and transforming organic molecules.",
+    "tags": [
+      "organic-chemistry",
+      "synthesis",
+      "catalysis"
+    ]
+  }
 }

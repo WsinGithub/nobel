@@ -72,5 +72,14 @@
         }
       ]
     }
-  ]
+  ],
+  "display": {
+    "label": "Photoelectric Effect",
+    "one_liner": "The law linking light energy to electron emission, a cornerstone of quantum physics.",
+    "tags": [
+      "quantum-physics",
+      "light",
+      "electrons"
+    ]
+  }
 }

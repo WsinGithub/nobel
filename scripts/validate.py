@@ -553,6 +553,47 @@ def validate_record(path: Path, schema: dict) -> tuple[int, int, int, int]:
             indexed_local_files.add(local_path)
             representation_count += 1
 
+    display_figure = record.get("display", {}).get("figure")
+    if display_figure:
+        figure_source_id = display_figure["source_id"]
+        if figure_source_id not in sources:
+            raise KeyError(
+                f"{expected_id} display figure source {figure_source_id} is unresolved"
+            )
+        figure_path = (prize_dir / display_figure["path"]).resolve()
+        try:
+            figure_path.relative_to(prize_dir.resolve())
+        except ValueError as error:
+            raise ValueError(
+                f"{expected_id} display figure path escapes its prize directory"
+            ) from error
+        if not figure_path.is_file():
+            raise FileNotFoundError(
+                f"{expected_id} display figure is missing "
+                f"{figure_path.relative_to(ROOT)}"
+            )
+        if figure_path in indexed_local_files:
+            raise ValueError(
+                f"{expected_id} display figure duplicates an indexed representation"
+            )
+        signature = figure_path.read_bytes()[:12]
+        suffix = figure_path.suffix.lower()
+        valid_signature = (
+            suffix in {".jpg", ".jpeg"}
+            and signature[:2] == b"\xff\xd8"
+            or suffix == ".png"
+            and signature[:8] == b"\x89PNG\r\n\x1a\n"
+            or suffix == ".webp"
+            and signature[:4] == b"RIFF"
+            and signature[8:12] == b"WEBP"
+        )
+        if not valid_signature:
+            raise ValueError(
+                f"{expected_id} display figure has an invalid image signature"
+            )
+        indexed_local_files.add(figure_path)
+        representation_count += 1
+
     summary_source_id = record["summary"]["source_id"]
     if summary_source_id not in sources:
         raise KeyError(f"{expected_id} summary source is unresolved")

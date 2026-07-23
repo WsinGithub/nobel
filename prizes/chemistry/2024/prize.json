@@ -278,6 +278,14 @@
       ]
     }
   ],
+  "display": {
+    "label": "Protein Design · Structure Prediction",
+    "one_liner": "Designing new proteins and predicting three-dimensional structure from amino-acid sequences.",
+    "tags": [
+      "protein-science",
+      "artificial-intelligence"
+    ]
+  },
   "contributions": [
     {
       "title": "Computational protein design",

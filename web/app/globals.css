@@ -526,15 +526,93 @@ summary:focus-visible {
   line-height: 1;
 }
 
-.official-statement {
-  position: relative;
-  margin: 25px 0 0;
-  border-left: 3px solid var(--oxide);
-  padding: 2px 0 2px 22px;
-  color: #303a35;
+.visual-abstract {
+  display: grid;
+  margin-top: 28px;
+  border: 1px solid var(--line);
+  background: #f8f5ed;
+}
+
+.visual-abstract.has-figure {
+  grid-template-columns: minmax(0, 0.82fr) minmax(260px, 1.18fr);
+}
+
+.visual-abstract-copy {
+  align-self: center;
+  padding: clamp(22px, 4vw, 38px);
+}
+
+.visual-abstract-copy h3 {
+  margin: 8px 0 12px;
   font-family: var(--serif);
-  font-size: 18px;
-  line-height: 1.58;
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+}
+
+.visual-abstract-copy > p {
+  margin: 0;
+  color: #414a46;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.overview-tags,
+.role-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.overview-tags {
+  margin-top: 18px;
+}
+
+.overview-tags span,
+.role-tags span {
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--ink-soft);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.overview-tags span {
+  padding: 5px 8px;
+}
+
+.overview-figure {
+  display: grid;
+  margin: 0;
+  background: var(--ink);
+}
+
+.overview-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.overview-figure figcaption {
+  align-self: end;
+  padding: 10px 13px;
+  background: var(--paper-strong);
+  color: var(--ink-soft);
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.overview-figure figcaption span,
+.overview-figure figcaption small {
+  display: block;
+}
+
+.overview-figure figcaption small {
+  margin-top: 3px;
+  font-size: 8px;
 }
 
 .dossier-section {
@@ -598,7 +676,22 @@ summary:focus-visible {
   font-weight: 600;
 }
 
-.laureate-card > p {
+.role-tags {
+  margin: 9px 0 10px;
+}
+
+.role-tags span {
+  padding: 4px 7px;
+}
+
+.laureate-card .role-summary {
+  margin: 0 0 11px;
+  color: #414a46;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.laureate-card > .affiliation {
   min-height: 38px;
   margin: 0 0 13px;
   color: var(--ink-soft);
@@ -1238,8 +1331,18 @@ summary:focus-visible {
     font-size: 36px;
   }
 
-  .official-statement {
-    font-size: 16px;
+  .visual-abstract.has-figure {
+    grid-template-columns: 1fr;
+  }
+
+  .slide-link {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .slide-action {
+    align-self: flex-end;
   }
 
   .footer {

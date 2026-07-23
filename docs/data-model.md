@@ -42,6 +42,17 @@ Summary statement 与个人 motivation 允许重复，因为它们分别保存�
 
 每条解释必须引用 `sources[]` 中的来源。
 
+## 快速理解层
+
+`display` 是可选的编辑层，用于浏览界面的短标题、一句话解释、主题标签和总览图；它不替换 `summary.statement` 或个人 motivation。`display.figure` 只是带来源、替代文本和版权署名的展示资产，不建立图片实体。公开使用官网插图时必须保存本地副本并完整显示原始署名。
+
+`laureates[].role_tags` 描述获奖者在这项获奖工作中的角色，是可选且可多选的开放标签。当前只采用两个正交命名空间：
+
+- `function:*`：贡献类型，例如概念、理论、发现、实验或方法。
+- `stage:*`：成果阶段，例如开创、验证、成熟化或应用。
+
+角色词表不写死进 JSON Schema；`role_summary` 可用一句话补足上下文。“独立发现”“共同完成”等历史关系保留在贡献叙述中，不进入角色标签。
+
 ## Sources
 
 一个逻辑来源可以有多个 `representations[]`。每个 representation 必须明确 `format`、`language` 和 `url`；有 `path` 表示已保存本地快照，没有 `path` 表示 link-only。同一逻辑来源内，`format + language` 必须唯一。

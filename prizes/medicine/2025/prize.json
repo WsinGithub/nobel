@@ -294,6 +294,15 @@
       ]
     }
   ],
+  "display": {
+    "label": "Peripheral Immune Tolerance",
+    "one_liner": "How regulatory T cells prevent the immune system from attacking the body.",
+    "tags": [
+      "immunology",
+      "regulatory-t-cells",
+      "immune-tolerance"
+    ]
+  },
   "contributions": [
     {
       "title": "Discovery of regulatory T cells",

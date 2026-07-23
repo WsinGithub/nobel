@@ -27,6 +27,19 @@
 - Preserve Nobel lecture pages and other complete research materials as P1
   snapshots when available.
 
+## Reader-facing display
+
+- Keep `display` optional and editorial; it must never replace official Summary,
+  motivation, or Work text.
+- Use a concise `display.label` and one-line explanation for browsing.
+- A display figure must point to a local source asset and retain its source,
+  alternative text, and complete copyright credit.
+- Laureate `role_tags` are optional and multi-valued. Use only the orthogonal
+  `function:*` and `stage:*` namespaces; keep collaboration or independence in
+  narrative text instead of role tags.
+- Do not expose local-archive state, P0/P1/P2, or other maintainer metadata in
+  the reader-facing Web app.
+
 ## Sources
 
 - Add a dated snapshot instead of overwriting an existing source file.

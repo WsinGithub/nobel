@@ -864,6 +864,134 @@ CASES = [
     },
 ]
 
+DISPLAY_PROFILES = {
+    "chemistry/1912": {
+        "label": "Grignard Reagents · Catalytic Hydrogenation",
+        "one_liner": (
+            "Two foundational methods for constructing and transforming "
+            "organic molecules."
+        ),
+        "tags": ["organic-chemistry", "synthesis", "catalysis"],
+    },
+    "chemistry/2007": {
+        "label": "Surface Chemistry",
+        "one_liner": (
+            "How chemical reactions proceed on solid surfaces, from catalysts "
+            "to atmospheric chemistry."
+        ),
+        "tags": ["surface-science", "catalysis"],
+    },
+    "chemistry/2024": {
+        "label": "Protein Design · Structure Prediction",
+        "one_liner": (
+            "Designing new proteins and predicting three-dimensional structure "
+            "from amino-acid sequences."
+        ),
+        "tags": ["protein-science", "artificial-intelligence"],
+    },
+    "chemistry/2025": {
+        "label": "Metal–Organic Frameworks (MOFs)",
+        "one_liner": (
+            "Designable porous crystals that capture, store and separate "
+            "molecules."
+        ),
+        "tags": ["porous-materials", "gas-storage", "carbon-capture", "catalysis"],
+        "figure": {
+            "path": "sources/popular-information-overview_2026-07-23.jpg",
+            "source_id": "popular-information",
+            "alt": (
+                "An illustrated house represents the molecular-scale rooms "
+                "inside a metal–organic framework."
+            ),
+            "caption": (
+                "MOFs create molecular-scale rooms that can host selected "
+                "substances."
+            ),
+            "credit": (
+                "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+            ),
+        },
+    },
+    "medicine/1984": {
+        "label": "Immune-System Theory · Monoclonal Antibodies",
+        "one_liner": (
+            "Conceptual models of immune regulation and a method for producing "
+            "specific antibodies."
+        ),
+        "tags": ["immunology", "antibodies", "biotechnology"],
+    },
+    "medicine/2025": {
+        "label": "Peripheral Immune Tolerance",
+        "one_liner": (
+            "How regulatory T cells prevent the immune system from attacking "
+            "the body."
+        ),
+        "tags": ["immunology", "regulatory-t-cells", "immune-tolerance"],
+    },
+    "physics/1921": {
+        "label": "Photoelectric Effect",
+        "one_liner": (
+            "The law linking light energy to electron emission, a cornerstone "
+            "of quantum physics."
+        ),
+        "tags": ["quantum-physics", "light", "electrons"],
+    },
+    "physics/2025": {
+        "label": "Macroscopic Quantum Tunnelling",
+        "one_liner": (
+            "Quantum tunnelling and quantised energy revealed in a "
+            "superconducting electric circuit."
+        ),
+        "tags": ["quantum-physics", "superconducting-circuits"],
+    },
+    "economic-sciences/2025": {
+        "label": "Innovation-Driven Economic Growth",
+        "one_liner": (
+            "How technological progress and creative destruction sustain "
+            "long-run growth."
+        ),
+        "tags": ["innovation", "technological-progress", "economic-growth"],
+    },
+}
+
+ROLE_PROFILES = {
+    "chemistry/2025": {
+        "richard-robson": {
+            "role_tags": [
+                "function:concept",
+                "function:experiment",
+                "stage:origin",
+            ],
+            "role_summary": (
+                "Proposed and demonstrated rationally designed open molecular "
+                "frameworks."
+            ),
+        },
+        "susumu-kitagawa": {
+            "role_tags": [
+                "function:experiment",
+                "function:method",
+                "stage:validation",
+                "stage:maturation",
+            ],
+            "role_summary": (
+                "Demonstrated stable gas adsorption and developed flexible "
+                "MOFs."
+            ),
+        },
+        "omar-m-yaghi": {
+            "role_tags": [
+                "function:method",
+                "stage:maturation",
+            ],
+            "role_summary": (
+                "Established stable, highly porous frameworks and systematic "
+                "structural variation."
+            ),
+        },
+    }
+}
+
 
 def clean_html(value: str) -> str:
     value = re.sub(r"<br\s*/?>", "\n", value, flags=re.IGNORECASE)
@@ -945,6 +1073,7 @@ def source_record(
 
 
 def build_case(case: dict) -> dict:
+    prize_id = f"{case['category']}/{case['year']}"
     prize_dir = PRIZE_ROOT / case["category"] / str(case["year"])
     source_dir = prize_dir / "sources"
     summary_file, summary_url = case["summary"]
@@ -989,6 +1118,9 @@ def build_case(case: dict) -> dict:
         ]
         laureate["work"] = {"official_text": facts["work"]}
         laureate["facts_source_id"] = f"{config['id']}-facts"
+        role_profile = ROLE_PROFILES.get(prize_id, {}).get(config["id"])
+        if role_profile:
+            laureate.update(role_profile)
         laureates.append(laureate)
         sources.append(
             source_record(
@@ -1010,7 +1142,7 @@ def build_case(case: dict) -> dict:
 
     result = {
         "schema": "nobel-prize/0.4",
-        "id": f"{case['category']}/{case['year']}",
+        "id": prize_id,
         "category": case["category"],
         "year": case["year"],
         "title": case["title"],
@@ -1018,6 +1150,8 @@ def build_case(case: dict) -> dict:
         "laureates": laureates,
         "sources": sources,
     }
+    if prize_id in DISPLAY_PROFILES:
+        result["display"] = DISPLAY_PROFILES[prize_id]
     if case.get("contributions"):
         result["contributions"] = case["contributions"]
     return result

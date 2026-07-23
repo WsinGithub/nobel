@@ -158,6 +158,15 @@
       ]
     }
   ],
+  "display": {
+    "label": "Immune-System Theory · Monoclonal Antibodies",
+    "one_liner": "Conceptual models of immune regulation and a method for producing specific antibodies.",
+    "tags": [
+      "immunology",
+      "antibodies",
+      "biotechnology"
+    ]
+  },
   "contributions": [
     {
       "title": "Theories of immune-system specificity and regulation",
