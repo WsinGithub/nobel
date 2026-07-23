@@ -1,38 +1,31 @@
 # 信息采集优先级
 
-字段是否必填、信息是否可信、信息是否优先，是三个不同问题：
+## P0：官方记录
 
-- JSON Schema 决定一条记录是否合法。
-- `verification_status` 表示一项内容有多可信。
-- P0/P1/P2 表示应该何时投入时间采集。
+先保存 Summary 和所有 laureate Facts 页面，并完成：
 
-## P0：必需骨架
+- 完整 Summary statement
+- 姓名与 share
+- 每位获奖者的完整 motivation
+- 出生、逝世和获奖时机构的国家级字段
+- 每位获奖者的完整 Work
 
-先建立官方事实骨架：奖项、获奖者、年份、份额、官方授奖理由、核心贡献和来源。完成后记录标为 `core-complete`。
+P0 不要求 contribution。
 
-P0 不追求完整人物传记，也不要求找到全部论文。
+## P1：科学解释
 
-## P1：核心研究
+根据该奖项实际存在的官方资料，选择 Press release、Popular information、Scientific background、Speed read 或 Presentation speech，整理：
 
-这是本项目最有研究价值的一层：关键论文、重要事件、成果完成单位、获奖时单位，以及贡献形成期相关的任职经历。完成后记录标为 `research-ready`。
+- contribution
+- scientific question
+- advance
+- significance
+- optional validation
 
-日常工作默认以达到 P1 为停止点。达到 P1 后即可进入跨案例比较，不需要等待所有细节补齐。
+来源类型与优先级不强绑定；历史奖项可以把 Presentation speech 提升为 P1。
 
-## P2：补充细节
+## P2：延伸资料
 
-包括教育背景、公民身份、完整任职史、博士导师与论文、引用次数快照和机构历史名称。P2 内部仍按“最高研究学位和关键时期身份优先，完整历史随后”的顺序处理。完成后记录标为 `enriched`。
+Nobel lecture、颁奖视频、访谈、宴会演说、图片集和完整人物经历默认 link-only，按研究需要再下载或转录。
 
-P2 应按具体研究问题补充，而不是在首次导入时穷举。
-
-## 缺失信息不是错误
-
-找不到的信息应记录在 `curation.priority_gaps`，说明缺少哪个字段、属于哪个优先级以及原因。不得为了达到完成状态而猜测。
-
-## 推荐停止规则
-
-一次案例研究按以下顺序停止：
-
-1. P0 未完成：不能进入解释阶段。
-2. P0 完成：可以开始研究贡献。
-3. P1 完成：案例已经可用于主要分析，应转向下一个案例。
-4. 只有当前问题确实需要时才补 P2。
+采集完成度由验证或分析程序动态计算，不写入 canonical `prize.json`。

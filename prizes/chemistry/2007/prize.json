@@ -1,0 +1,103 @@
+{
+  "schema": "nobel-prize/0.4",
+  "id": "chemistry/2007",
+  "category": "chemistry",
+  "year": 2007,
+  "title": "The Nobel Prize in Chemistry 2007",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2007 was awarded to Gerhard Ertl \"for his studies of chemical processes on solid surfaces\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "gerhard-ertl",
+      "name": "Gerhard Ertl",
+      "share": "1/1",
+      "motivation": "for his studies of chemical processes on solid surfaces",
+      "born": {
+        "date": "1936-10-10",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Fritz-Haber-Institut der Max-Planck-Gesellschaft",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Often, chemical reactions are speeded up by surfaces, as in the case when gaseous molecules come in contact with a metal surface. During the 1960s Gerhard Ertl developed a number of methods for studying surface chemical reactions. Among other things, he made use of techniques for producing a very pure vacuum, which had been developed within the semiconductor industry. Ertl was able to map out details of a process of great importance in the production of artificial fertilizer: the Haber-Bosch process in which nitrogen in the air is converted to ammonia via an iron catalyst."
+      },
+      "facts_source_id": "gerhard-ertl-facts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/summary/",
+          "path": "sources/summary_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "gerhard-ertl-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "gerhard-ertl"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/ertl/facts/",
+          "path": "sources/ertl-facts_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/press-release/",
+          "path": "sources/press-release_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/popular-information/",
+          "path": "sources/popular-information_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2007-1.pdf",
+          "path": "sources/advanced-information_2026-07-22.pdf"
+        }
+      ]
+    }
+  ]
+}

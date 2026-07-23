@@ -1,0 +1,76 @@
+{
+  "schema": "nobel-prize/0.4",
+  "id": "physics/1921",
+  "category": "physics",
+  "year": 1921,
+  "title": "The Nobel Prize in Physics 1921",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1921 was awarded to Albert Einstein \"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\"",
+    "source_id": "summary",
+    "notes": [
+      {
+        "text": "Albert Einstein received his Nobel Prize one year later, in 1922.",
+        "sources": [
+          "summary"
+        ]
+      }
+    ]
+  },
+  "laureates": [
+    {
+      "id": "albert-einstein",
+      "name": "Albert Einstein",
+      "share": "1/1",
+      "motivation": "for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect",
+      "born": {
+        "date": "1879-03-14",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1955-04-18",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "If metal electrodes are exposed to light, electrical sparks between them occur more readily. For this photoelectric effect to occur, the light waves must be above a certain frequency, however. According to physics theory, the light's intensity should be critical. In one of several epoch-making studies beginning in 1905, Albert Einstein explained that light consists of quanta—packets with fixed energies corresponding to certain frequencies. One such light quantum, a photon, must have a certain minimum frequency before it can liberate an electron."
+      },
+      "facts_source_id": "albert-einstein-facts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+          "path": "sources/summary_2026-07-23.html"
+        }
+      ]
+    },
+    {
+      "id": "albert-einstein-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "albert-einstein"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+          "path": "sources/einstein-facts_2026-07-23.html"
+        }
+      ]
+    }
+  ]
+}

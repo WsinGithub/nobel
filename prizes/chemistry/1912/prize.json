@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4",
+  "id": "chemistry/1912",
+  "category": "chemistry",
+  "year": 1912,
+  "title": "The Nobel Prize in Chemistry 1912",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1912 was divided equally between Victor Grignard \"for the discovery of the so-called Grignard reagent, which in recent years has greatly advanced the progress of organic chemistry\" and Paul Sabatier \"for his method of hydrogenating organic compounds in the presence of finely disintegrated metals whereby the progress of organic chemistry has been greatly advanced in recent years\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "paul-sabatier",
+      "name": "Paul Sabatier",
+      "share": "1/2",
+      "motivation": "for his method of hydrogenating organic compounds in the presence of finely disintegrated metals whereby the progress of organic chemistry has been greatly advanced in recent years",
+      "born": {
+        "date": "1854-11-05",
+        "country": "FR"
+      },
+      "died": {
+        "date": "1941-08-14",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Toulouse University",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "Nature is full of organic substances—a large and varied quantity of chemical compounds that contain the element carbon. Combining—synthesizing—organic substances by chemical means is important in both scientific and industrial contexts. Around 1897 Paul Sabatier developed a method for causing unsaturated organic substances to absorb hydrogen and form new organic compounds. The method primarily uses nickel, but also other metals, as catalysts—substances that facilitate the process without being integrated into the final product."
+      },
+      "facts_source_id": "paul-sabatier-facts"
+    },
+    {
+      "id": "victor-grignard",
+      "name": "Victor Grignard",
+      "share": "1/2",
+      "motivation": "for the discovery of the so-called Grignard reagent, which in recent years has greatly advanced the progress of organic chemistry",
+      "born": {
+        "date": "1871-05-06",
+        "country": "FR"
+      },
+      "died": {
+        "date": "1935-12-13",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Nancy University",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "Nature is full of organic substances—a large and varied quantity of chemical compounds that contain the element carbon. Combining—synthesizing—organic substances by chemical means is important in both scientific and industrial contexts. In 1900 Victor Grignard developed a method for combining more basic organic compounds into more complex ones by causing carbon atoms to be bound to one another. The method uses magnesium as a reagent - a substance that activates the process."
+      },
+      "facts_source_id": "victor-grignard-facts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1912/summary/",
+          "path": "sources/summary_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "paul-sabatier-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-sabatier"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1912/sabatier/facts/",
+          "path": "sources/sabatier-facts_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "victor-grignard-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "victor-grignard"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1912/grignard/facts/",
+          "path": "sources/grignard-facts_2026-07-22.html"
+        }
+      ]
+    }
+  ]
+}

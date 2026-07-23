@@ -1,0 +1,356 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nobel.local/schemas/v0.4/prize.schema.json",
+  "title": "Prize-centered Nobel record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "category",
+    "year",
+    "title",
+    "summary",
+    "laureates",
+    "sources"
+  ],
+  "properties": {
+    "schema": {
+      "const": "nobel-prize/0.4"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^(physics|chemistry|medicine|economic-sciences)/[0-9]{4}$"
+    },
+    "category": {
+      "enum": [
+        "physics",
+        "chemistry",
+        "medicine",
+        "economic-sciences"
+      ]
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1901,
+      "maximum": 2200
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "$ref": "#/$defs/summary"
+    },
+    "laureates": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/laureate"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "contributions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/contribution"
+      }
+    },
+    "tags": {
+      "$ref": "#/$defs/tags"
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "sourceRef": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*(#.*)?$"
+    },
+    "sourceRefs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/sourceRef"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "statement",
+        "source_id"
+      ],
+      "properties": {
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/note"
+          }
+        },
+        "source_id": {
+          "$ref": "#/$defs/slug"
+        }
+      }
+    },
+    "dateCountry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "date",
+        "country"
+      ],
+      "properties": {
+        "date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        "country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        }
+      }
+    },
+    "affiliation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "organization",
+        "country"
+      ],
+      "properties": {
+        "organization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        }
+      }
+    },
+    "officialText": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "official_text"
+      ],
+      "properties": {
+        "official_text": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "laureate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "share",
+        "motivation",
+        "work",
+        "facts_source_id"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "share": {
+          "type": "string",
+          "pattern": "^(1|1/1|[1-9][0-9]*/[1-9][0-9]*)$"
+        },
+        "motivation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "born": {
+          "$ref": "#/$defs/dateCountry"
+        },
+        "died": {
+          "$ref": "#/$defs/dateCountry"
+        },
+        "affiliations_at_award": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/affiliation"
+          }
+        },
+        "work": {
+          "$ref": "#/$defs/officialText"
+        },
+        "life": {
+          "$ref": "#/$defs/officialText"
+        },
+        "facts_source_id": {
+          "$ref": "#/$defs/slug"
+        }
+      }
+    },
+    "representation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "url"
+      ],
+      "properties": {
+        "format": {
+          "$ref": "#/$defs/slug"
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^sources/[^\\\\]+$"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "priority",
+        "representations"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "kind": {
+          "$ref": "#/$defs/slug"
+        },
+        "priority": {
+          "enum": [
+            "P0",
+            "P1",
+            "P2"
+          ]
+        },
+        "laureate_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/slug"
+          }
+        },
+        "representations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/representation"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "sources"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceRefs"
+        }
+      }
+    },
+    "story": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "question",
+        "advance",
+        "significance"
+      ],
+      "properties": {
+        "question": {
+          "$ref": "#/$defs/note"
+        },
+        "advance": {
+          "$ref": "#/$defs/note"
+        },
+        "significance": {
+          "$ref": "#/$defs/note"
+        },
+        "validation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/note"
+          }
+        }
+      }
+    },
+    "contribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "laureate_ids"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "laureate_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/slug"
+          }
+        },
+        "story": {
+          "$ref": "#/$defs/story"
+        },
+        "tags": {
+          "$ref": "#/$defs/tags"
+        }
+      }
+    }
+  }
+}

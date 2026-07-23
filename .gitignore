@@ -5,6 +5,7 @@
 *.duckdb
 .cache/
 __pycache__/
+tmp/
 
 # Local environments and secrets
 .env

@@ -1,0 +1,194 @@
+{
+  "schema": "nobel-prize/0.4",
+  "id": "chemistry/2024",
+  "category": "chemistry",
+  "year": 2024,
+  "title": "The Nobel Prize in Chemistry 2024",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2024 was divided, one half awarded to David Baker \"for computational protein design\", the other half jointly to Demis Hassabis and John Jumper \"for protein structure prediction\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "david-baker",
+      "name": "David Baker",
+      "share": "1/2",
+      "motivation": "for computational protein design",
+      "born": {
+        "date": "1962",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Washington",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids, which can be described as life’s building blocks. In 2003, David Baker succeeded in using these blocks to design a new protein that was unlike any other protein. Baker used computer-based methods, which he had developed. This created opportunities to develop an enormous diversity of new proteins. New proteins can be used in, for example, drugs, vaccines and materials and sensors."
+      },
+      "facts_source_id": "david-baker-facts"
+    },
+    {
+      "id": "demis-hassabis",
+      "name": "Demis Hassabis",
+      "share": "1/4",
+      "motivation": "for protein structure prediction",
+      "born": {
+        "date": "1976-07-27",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Google DeepMind",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids. These are linked together in long strings that fold up to make a three-dimensional structure. In 2020, Demis Hassabis and John Jumper presented an AI model called AlphaFold2. With its help, they have been able to predict the structure of virtually all known proteins. AlphaFold2 has been widely used in many areas, including research into pharmaceuticals and environmental technology."
+      },
+      "facts_source_id": "demis-hassabis-facts"
+    },
+    {
+      "id": "john-jumper",
+      "name": "John Jumper",
+      "share": "1/4",
+      "motivation": "for protein structure prediction",
+      "born": {
+        "date": "1985",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Google DeepMind",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids. These are linked together in long strings that fold up to make a three-dimensional structure. In 2020, John Jumper and Demis Hassabis presented an AI model called AlphaFold2. With its help, they have been able to predict the structure of virtually all known proteins. AlphaFold2 has been widely used in many areas, including research into pharmaceuticals and environmental technology."
+      },
+      "facts_source_id": "john-jumper-facts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/",
+          "path": "sources/chemistry-2024-summary_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "david-baker-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "david-baker"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/baker/facts/",
+          "path": "sources/david-baker-facts_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "demis-hassabis-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "demis-hassabis"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/facts/",
+          "path": "sources/demis-hassabis-facts_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "john-jumper-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-jumper"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/facts/",
+          "path": "sources/john-jumper-facts_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+          "path": "sources/press-release_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/",
+          "path": "sources/popular-information_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/10/advanced-chemistryprize2024.pdf",
+          "path": "sources/advanced-chemistryprize2024_2026-07-22.pdf"
+        }
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "title": "Computational protein design",
+      "laureate_ids": [
+        "david-baker"
+      ]
+    },
+    {
+      "title": "Protein structure prediction",
+      "laureate_ids": [
+        "demis-hassabis",
+        "john-jumper"
+      ]
+    }
+  ]
+}

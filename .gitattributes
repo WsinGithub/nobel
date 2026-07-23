@@ -1,0 +1,2 @@
+# Preserve downloaded evidence snapshots byte-for-byte.
+prizes/**/sources/** -text

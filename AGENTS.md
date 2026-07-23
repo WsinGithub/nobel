@@ -2,42 +2,39 @@
 
 ## Source of truth
 
-- Treat `sources/` as immutable evidence. Never rewrite or silently replace a source snapshot.
-- Treat validated JSON under `data/` as the canonical structured dataset.
-- Treat `wiki/`, databases, API payloads, charts, and reports as derived views unless a file explicitly marks a human-only notes section.
+- Treat every file under `prizes/<category>/<year>/sources/` as immutable evidence.
+- Treat `prizes/<category>/<year>/prize.json` as the canonical structured record.
+- Treat `wiki/`, databases, APIs, charts, coverage reports, and timelines as derived views.
 
-## Data rules
+## P0 official record
 
-- Store one entity per JSON file.
-- Validate every canonical JSON file against the matching schema in `schemas/`.
-- Use stable, language-independent IDs. Do not change an ID merely because a title, translation, or filename changes.
-- Link entities by ID instead of embedding duplicated entity records.
-- Preserve missing and uncertain information explicitly; do not guess values to satisfy a schema.
-- Keep official facts separate from interpretations. Interpretive statements belong in `claim` records.
-- Every material fact or interpretation must reference evidence through `source_id` and, when possible, a page, section, paragraph, DOI, or API record locator.
+- Preserve the Summary statement verbatim.
+- Preserve every Facts-page prize motivation, share, and Work verbatim.
+- Keep `born`, `died`, and award affiliations at country granularity only.
+- Use ISO 3166-1 alpha-2 country codes.
+- Keep organizations as strings; do not create institution or place entities yet.
+- Do not infer nationality from birthplace.
 
-## LLM-authored content
+## P1 interpretation
 
-- New LLM-authored claims default to `verification_status: provisional`.
-- Do not mark content `verified` without human review against an appropriate source.
-- Do not use an unverified AI summary as the sole evidence for another claim.
-- Preserve competing interpretations as separate claims instead of forcing a false consensus.
+- Contributions are optional and nested in `prize.json`.
+- A contribution ID is optional until another record needs to reference it.
+- Keep question, advance, significance, and optional validation separate from official Work.
+- Every interpretive note must cite one or more local source IDs.
+
+## Sources
+
+- Add a dated snapshot instead of overwriting an existing source file.
+- A source may have multiple representations, such as HTML and PDF.
+- A representation without `path` is link-only.
+- Do not create separate source-entity JSON files.
 
 ## Workflow
 
-1. Ingest an immutable source snapshot.
-2. Create or update normalized entities.
-3. Resolve entity IDs and duplicates before writing links.
-4. Validate JSON.
-5. Generate or update derived Logseq pages and analysis outputs.
-6. Record unresolved questions and provenance.
+1. Save Summary and Facts snapshots.
+2. Extract P0 without paraphrasing official text.
+3. Validate the JSON, source references, prize shares, and exact Work text.
+4. Add P1 sources and contributions only after P0 passes.
+5. Regenerate Wiki and analysis outputs from canonical prize records.
 
-## Collection priority
-
-- Follow `config/research-priorities.json`.
-- Complete P0 before interpretive research.
-- Complete P1 before spending time on P2 biographical enrichment.
-- Treat `research-ready` as the normal stopping point for a first-pass case study.
-- Record genuinely unavailable information in `curation.priority_gaps`; never invent it to raise a completion profile.
-
-Prefer small, reviewable changes. Do not perform a full-corpus import until the schemas have been tested on a representative pilot set.
+Prefer small, reviewable prize-level changes. Do not begin a full-corpus import until representative pilots continue to validate.

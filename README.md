@@ -1,34 +1,42 @@
 # nobel
 
-`nobel` 是一个面向诺贝尔自然科学奖与经济学奖的长期研究资料库。项目不仅保存获奖事实，还希望通过可追溯的案例分析，研究科学问题、方法、工具、认识论变化与认可机制。
+`nobel` 是一个面向诺贝尔自然科学奖与经济学奖的长期研究资料库。它以诺奖官网的 Summary 和 laureate Facts 为官方骨架，再逐步补充可追溯的科学贡献分析。
 
 ## 当前范围
 
 - 物理学
 - 化学
 - 生理学或医学
-- 经济学奖（单独使用 `economic-sciences` 类别代码）
+- 经济学奖（类别代码 `economic-sciences`）
 
-## 设计原则
+## 数据原则
 
-1. 原始资料不可修改。
-2. 规范化 JSON 是项目的主要机器可读数据。
-3. 官方事实与研究解释分开保存。
-4. 重要判断必须能追溯到来源。
-5. LLM 生成的判断默认是 `provisional`，不能自动升级为已验证内容。
-6. Logseq Markdown、SQLite、Web API 和可视化数据都应能从规范数据重新生成。
+1. 一个实际获奖奖项对应一个目录和一个 `prize.json`。
+2. Summary 的完整授奖陈述与 Facts 的完整 Work 属于 P0。
+3. Contribution、科学问题、突破、意义和验证属于 P1。
+4. 原始网页和 PDF 是不可修改的证据快照。
+5. 国家只使用 ISO 3166-1 alpha-2；机构暂时保留为字符串。
+6. Logseq、数据库、Web API 和可视化都是可重新生成的派生视图。
 
 ## 目录
 
 ```text
-sources/   不可修改的来源快照
-data/      一实体一文件的规范化 JSON
-schemas/   JSON Schema 与字段约定
-config/    P0/P1/P2 采集优先级
-wiki/      Logseq 兼容的阅读和研究页面
-analysis/  可重新生成的统计、网络和报告
-scripts/   导入、校验和转换工具
-docs/      数据模型与工作流程说明
+prizes/<category>/<year>/
+├── prize.json                 canonical structured data
+└── sources/                   immutable source snapshots
+
+schemas/v0.4/                 JSON Schema
+config/                       P0/P1/P2 collection policy
+scripts/                      deterministic import and validation
+wiki/                         derived Logseq-compatible pages
+analysis/                     derived databases, statistics, and reports
+docs/                         data-model documentation
 ```
 
-项目目前处于 `v0.2` 数据模型阶段，尚未开始全量导入。采集按照 P0 必需骨架、P1 核心研究、P2 补充细节推进。
+## 验证
+
+```powershell
+python scripts/validate.py
+```
+
+当前 v0.4 pilot 覆盖六个跨年代、跨结构案例：1912、2007、2024、2025 化学奖，1984 医学奖和 1921 物理奖。
