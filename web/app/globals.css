@@ -686,17 +686,17 @@ summary:focus-visible {
   text-align: left;
   transition:
     border-color 0.16s ease,
-    box-shadow 0.16s ease,
-    transform 0.16s ease;
+    box-shadow 0.16s ease;
 }
 
 .laureate-card:hover {
   border-color: var(--ink);
-  transform: translateY(-1px);
 }
 
 .laureate-card.active {
   border-color: var(--ink);
+  position: relative;
+  z-index: 1;
   box-shadow: inset 0 3px 0 var(--oxide);
 }
 
