@@ -406,11 +406,13 @@ summary:focus-visible {
   display: grid;
   max-height: 1180px;
   gap: 8px;
+  margin-top: -3px;
   overflow: auto;
-  padding-right: 4px;
+  padding: 3px 4px 0 0;
 }
 
 .prize-card {
+  position: relative;
   width: 100%;
   border: 1px solid var(--line);
   border-radius: 3px;
@@ -425,15 +427,17 @@ summary:focus-visible {
     transform 160ms ease;
 }
 
-.prize-card:hover {
-  border-color: var(--line-strong);
-  transform: translateY(-1px);
-}
-
 .prize-card.selected {
   border-color: var(--ink);
   background: var(--paper-strong);
+  z-index: 1;
   box-shadow: inset 3px 0 0 var(--oxide);
+}
+
+.prize-card:hover {
+  border-color: var(--line-strong);
+  z-index: 2;
+  transform: translateY(-2px);
 }
 
 .card-meta,
@@ -675,6 +679,7 @@ summary:focus-visible {
 }
 
 .laureate-card {
+  position: relative;
   border: 1px solid var(--line);
   background: var(--paper-strong);
   color: var(--ink);
@@ -686,18 +691,20 @@ summary:focus-visible {
   text-align: left;
   transition:
     border-color 0.16s ease,
-    box-shadow 0.16s ease;
-}
-
-.laureate-card:hover {
-  border-color: var(--ink);
+    box-shadow 0.16s ease,
+    transform 0.16s ease;
 }
 
 .laureate-card.active {
   border-color: var(--ink);
-  position: relative;
   z-index: 1;
   box-shadow: inset 0 3px 0 var(--oxide);
+}
+
+.laureate-card:hover {
+  border-color: var(--ink);
+  z-index: 2;
+  transform: translateY(-2px);
 }
 
 .contribution-kicker {
@@ -1333,8 +1340,9 @@ summary:focus-visible {
 
   .laureate-grid {
     display: flex;
+    margin-top: -3px;
     margin-right: -28px;
-    padding: 0 28px 10px 0;
+    padding: 3px 28px 10px 0;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
   }
