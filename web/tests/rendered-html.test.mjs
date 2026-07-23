@@ -29,8 +29,8 @@ test("server-renders the Nobel research atlas", async () => {
 
   const html = await response.text();
   assert.match(html, /<title>Nobel Research Atlas<\/title>/i);
-  assert.match(html, /Study the greatest science/);
-  assert.match(html, /Create what comes next/);
+  assert.match(html, /Learn from breakthroughs/);
+  assert.match(html, /Imagine beyond/);
   assert.match(html, /Lecture slide decks/);
   assert.match(html, /The Nobel Prize in Chemistry 2025/);
   assert.match(html, /Metal–Organic Frameworks \(MOFs\)/);
