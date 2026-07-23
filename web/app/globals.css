@@ -676,18 +676,37 @@ summary:focus-visible {
 
 .laureate-card {
   border: 1px solid var(--line);
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
   padding: 17px;
+  transition:
+    border-color 0.16s ease,
+    box-shadow 0.16s ease;
+}
+
+.laureate-card.active {
+  border-color: var(--ink);
+  box-shadow: inset 0 3px 0 var(--oxide);
+}
+
+.contribution-kicker {
+  color: var(--oxide);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .laureate-card h4 {
-  margin: 7px 0 5px;
+  margin: 7px 0 10px;
   font-family: var(--serif);
   font-size: 19px;
   font-weight: 600;
 }
 
 .role-tags {
-  margin: 9px 0 10px;
+  margin: 0 0 13px;
 }
 
 .role-tags span {
@@ -695,38 +714,99 @@ summary:focus-visible {
 }
 
 .laureate-card .role-summary {
-  margin: 0 0 11px;
-  color: #414a46;
-  font-size: 10px;
-  line-height: 1.5;
+  border-left: 2px solid var(--oxide);
+  margin: 0 0 13px;
+  padding-left: 10px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 13px;
+  line-height: 1.55;
 }
 
 .laureate-card > .affiliation {
-  min-height: 38px;
-  margin: 0 0 13px;
+  margin: auto 0 12px;
   color: var(--ink-soft);
   font-size: 11px;
   line-height: 1.45;
 }
 
-.work-details {
+.laureate-card .laureate-meta {
   border-top: 1px solid var(--line);
-  padding-top: 11px;
+  padding-top: 10px;
 }
 
-.work-details summary {
+.work-select {
+  border: 0;
+  background: transparent;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding: 0;
   color: var(--blue);
+  text-align: left;
   font-size: 11px;
   font-weight: 700;
 }
 
-.work-details p {
-  margin: 12px 0 0;
+.work-select[aria-pressed="true"] {
+  color: var(--oxide);
+}
+
+.work-reader {
+  border: 1px solid var(--line-strong);
+  margin-top: 12px;
+  background: #f8f5ed;
+  padding: clamp(18px, 3vw, 28px);
+}
+
+.work-reader-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.work-reader-header h4 {
+  margin: 4px 0 0;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.work-reader-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: flex-end;
+}
+
+.work-reader-tabs button {
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--paper-strong);
+  cursor: pointer;
+  padding: 5px 8px;
+  color: var(--ink-soft);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.work-reader-tabs button[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper-strong);
+}
+
+.work-reader > p {
+  max-width: 82ch;
+  margin: 0;
   color: #414a46;
   font-family: var(--serif);
-  font-size: 13px;
-  line-height: 1.62;
+  font-size: 14px;
+  line-height: 1.72;
 }
 
 .contribution-list {
@@ -1284,7 +1364,25 @@ summary:focus-visible {
   }
 
   .laureate-grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    margin-right: -28px;
+    padding: 0 28px 10px 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+
+  .laureate-card {
+    flex: 0 0 min(78vw, 320px);
+    scroll-snap-align: start;
+  }
+
+  .work-reader-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .work-reader-tabs {
+    justify-content: flex-start;
   }
 
   .story-grid {
@@ -1295,6 +1393,11 @@ summary:focus-visible {
 @media (max-width: 620px) {
   .content {
     padding: 28px 16px 54px;
+  }
+
+  .laureate-grid {
+    margin-right: -16px;
+    padding-right: 16px;
   }
 
   .topbar {

@@ -29,8 +29,8 @@ test("server-renders the Nobel research atlas", async () => {
 
   const html = await response.text();
   assert.match(html, /<title>Nobel Research Atlas<\/title>/i);
-  assert.match(html, /Read the prizes/);
-  assert.match(html, /Compare the science/);
+  assert.match(html, /Study the greatest science/);
+  assert.match(html, /Create what comes next/);
   assert.match(html, /Lecture slide decks/);
   assert.match(html, /The Nobel Prize in Chemistry 2025/);
   assert.match(html, /Metal–Organic Frameworks \(MOFs\)/);
@@ -41,7 +41,12 @@ test("server-renders the Nobel research atlas", async () => {
   assert.match(html, /催化/);
   assert.match(html, /概念构想/);
   assert.match(html, /奖金份额/);
+  assert.match(html, /Laureates · Who did what\?/);
+  assert.match(html, /Contribution at a glance/);
+  assert.match(html, /class="work-reader"/);
+  assert.match(html, /阅读官方 Work/);
   assert.doesNotMatch(html, /class="card-footer"/);
+  assert.doesNotMatch(html, /class="work-details"/);
   assert.doesNotMatch(html, /No slides confirmed/);
   assert.doesNotMatch(html, /Share 1\/3/);
   assert.doesNotMatch(html, /relation:independent/);

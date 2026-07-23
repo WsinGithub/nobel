@@ -282,6 +282,13 @@ function PrizeCard({
 }
 
 function Dossier({ prize }: { prize: Prize }) {
+  const [selectedWorkKey, setSelectedWorkKey] = useState(
+    `${prize.id}:${prize.laureates[0]?.id ?? ""}`,
+  );
+  const activeLaureate =
+    prize.laureates.find(
+      (laureate) => selectedWorkKey === `${prize.id}:${laureate.id}`,
+    ) ?? prize.laureates[0];
   const nonFactSources = prize.sources.filter(
     (source) =>
       source.kind !== "summary" &&
@@ -353,28 +360,28 @@ function Dossier({ prize }: { prize: Prize }) {
 
       <section className="dossier-section">
         <div className="section-title-row">
-          <h3>Laureates &amp; Work</h3>
-          <span>{prize.laureates.length} laureates</span>
+          <h3>Laureates · Who did what?</h3>
+          <span>贡献概览 · {prize.laureates.length} 位获奖者</span>
         </div>
         <div className="laureate-grid">
           {prize.laureates.map((laureate) => (
-            <article className="laureate-card" key={laureate.id}>
-              <div className="laureate-meta">
-                <span>奖金份额 · {laureate.share}</span>
-                {laureate.approx_award_age !== null && (
-                  <span>获奖时约 {laureate.approx_award_age} 岁</span>
-                )}
-              </div>
+            <article
+              className={`laureate-card${
+                activeLaureate?.id === laureate.id ? " active" : ""
+              }`}
+              key={laureate.id}
+            >
+              <span className="contribution-kicker">Contribution at a glance</span>
               <h4>{laureate.name}</h4>
+              <p className="role-summary">
+                {laureate.role_summary ?? laureate.motivation}
+              </p>
               {laureate.role_tags.length > 0 && (
                 <div className="role-tags">
                   {laureate.role_tags.map((tag) => (
                     <span key={tag}>{roleTagLabel(tag)}</span>
                   ))}
                 </div>
-              )}
-              {laureate.role_summary && (
-                <p className="role-summary">{laureate.role_summary}</p>
               )}
               <p className="affiliation">
                 {laureate.affiliations
@@ -388,13 +395,54 @@ function Dossier({ prize }: { prize: Prize }) {
                   )
                   .join(" · ")}
               </p>
-              <details className="work-details">
-                <summary>展开完整 Work</summary>
-                <p>{laureate.work}</p>
-              </details>
+              <div className="laureate-meta">
+                <span>奖金份额 · {laureate.share}</span>
+                {laureate.approx_award_age !== null && (
+                  <span>获奖时约 {laureate.approx_award_age} 岁</span>
+                )}
+              </div>
+              <button
+                aria-pressed={activeLaureate?.id === laureate.id}
+                className="work-select"
+                onClick={() =>
+                  setSelectedWorkKey(`${prize.id}:${laureate.id}`)
+                }
+                type="button"
+              >
+                阅读官方 Work <span aria-hidden="true">→</span>
+              </button>
             </article>
           ))}
         </div>
+        {activeLaureate && (
+          <div className="work-reader">
+            <header className="work-reader-header">
+              <div>
+                <span className="section-kicker">Official Work</span>
+                <h4>{activeLaureate.name}</h4>
+              </div>
+              <div
+                aria-label="切换获奖者的官方 Work"
+                className="work-reader-tabs"
+                role="group"
+              >
+                {prize.laureates.map((laureate) => (
+                  <button
+                    aria-pressed={activeLaureate.id === laureate.id}
+                    key={laureate.id}
+                    onClick={() =>
+                      setSelectedWorkKey(`${prize.id}:${laureate.id}`)
+                    }
+                    type="button"
+                  >
+                    {laureate.name}
+                  </button>
+                ))}
+              </div>
+            </header>
+            <p>{activeLaureate.work}</p>
+          </div>
+        )}
       </section>
 
       {prize.contributions.length > 0 && (
@@ -963,9 +1011,9 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                 A prize-centered research knowledge base
               </span>
               <h1>
-                Read the prizes.
+                Study the greatest science.
                 <br />
-                <em>Compare the science.</em>
+                <em>Create what comes next.</em>
               </h1>
               <p className="hero-intro">
                 以诺奖官网 Summary、Facts 与完整 Work
