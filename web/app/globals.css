@@ -265,7 +265,7 @@ summary:focus-visible {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(360px, 0.65fr);
+  grid-template-columns: minmax(0, 1.48fr) minmax(300px, 0.52fr);
   gap: 54px;
   align-items: end;
   border-bottom: 1px solid var(--ink);
@@ -280,6 +280,11 @@ summary:focus-visible {
   font-weight: 500;
   letter-spacing: -0.055em;
   line-height: 0.96;
+}
+
+.hero-line {
+  display: block;
+  white-space: nowrap;
 }
 
 .hero h1 em {
@@ -304,8 +309,8 @@ summary:focus-visible {
 }
 
 .stat {
-  min-height: 108px;
-  padding: 19px;
+  min-height: 94px;
+  padding: 16px;
 }
 
 .stat:nth-child(odd) {
@@ -318,16 +323,16 @@ summary:focus-visible {
 
 .stat strong {
   display: block;
-  margin-bottom: 5px;
+  margin-bottom: 4px;
   font-family: var(--serif);
-  font-size: 38px;
+  font-size: 32px;
   font-weight: 500;
   line-height: 1;
 }
 
 .stat span {
   color: var(--ink-soft);
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -1272,7 +1277,7 @@ summary:focus-visible {
   }
 
   .stat-grid {
-    max-width: 640px;
+    max-width: 520px;
   }
 
   .browse-grid {
@@ -1386,7 +1391,7 @@ summary:focus-visible {
   }
 
   .hero h1 {
-    font-size: 48px;
+    font-size: clamp(28px, 8.8vw, 48px);
   }
 
   .hero-intro {

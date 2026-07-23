@@ -989,9 +989,10 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                 A prize-centered research knowledge base
               </span>
               <h1>
-                Learn from breakthroughs.
-                <br />
-                <em>Imagine beyond.</em>
+                <span className="hero-line">Inspired by brilliance.</span>
+                <span className="hero-line">
+                  <em>Imagine beyond.</em>
+                </span>
               </h1>
               <p className="hero-intro">
                 以诺奖官网 Summary、Facts 与完整 Work
