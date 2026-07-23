@@ -1,0 +1,352 @@
+{
+  "schema": "nobel-prize/0.4",
+  "id": "economic-sciences/2025",
+  "category": "economic-sciences",
+  "year": 2025,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2025",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2025 was awarded \"for having explained innovation-driven economic growth\" with one half to Joel Mokyr \"for having identified the prerequisites for sustained growth through technological progress\" and the other half jointly to Philippe Aghion and Peter Howitt \"for the theory of sustained growth through creative destruction\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "joel-mokyr",
+      "name": "Joel Mokyr",
+      "share": "1/2",
+      "motivation": "for having identified the prerequisites for sustained growth through technological progress",
+      "born": {
+        "date": "1946-07-26",
+        "country": "NL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Northwestern University",
+          "country": "US"
+        },
+        {
+          "organization": "Eitan Berglas School of Economics, Tel Aviv University",
+          "country": "IL"
+        }
+      ],
+      "work": {
+        "official_text": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. In the 1990s Joel Mokyr used historical sources as one means to uncover the causes of this sustained growth. He demonstrated that if innovations are to succeed one another in a self-generating process, scientific explanations for why innovations work are needed. Mokyr also emphasised the importance of society being open to new ideas and allowing change."
+      },
+      "facts_source_id": "joel-mokyr-facts"
+    },
+    {
+      "id": "philippe-aghion",
+      "name": "Philippe Aghion",
+      "share": "1/4",
+      "motivation": "for the theory of sustained growth through creative destruction",
+      "born": {
+        "date": "1956-08-17",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Collège de France",
+          "country": "FR"
+        },
+        {
+          "organization": "INSEAD",
+          "country": "FR"
+        },
+        {
+          "organization": "London School of Economics and Political Science",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. Philippe Aghion and Peter Howitt studied the mechanisms behind sustained growth. In 1992, they presented a mathematical model for what is called creative destruction: when a new and better product enters the market, the companies selling the older products lose out. Creative destruction creates conflicts that must be managed in a constructive manner so that innovation will not be blocked."
+      },
+      "facts_source_id": "philippe-aghion-facts"
+    },
+    {
+      "id": "peter-howitt",
+      "name": "Peter Howitt",
+      "share": "1/4",
+      "motivation": "for the theory of sustained growth through creative destruction",
+      "born": {
+        "date": "1946-05-31",
+        "country": "CA"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Brown University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. Peter Howitt and Philippe Aghion studied the mechanisms behind sustained growth. In 1992, they presented a mathematical model for what is called creative destruction: when a new and better product enters the market, the companies selling the older products lose out. Creative destruction creates conflicts that must be managed in a constructive manner so that innovation will not be blocked."
+      },
+      "facts_source_id": "peter-howitt-facts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+          "path": "sources/summary_2026-07-23.html"
+        }
+      ]
+    },
+    {
+      "id": "joel-mokyr-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "joel-mokyr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts/",
+          "path": "sources/mokyr-facts_2026-07-23.html"
+        }
+      ]
+    },
+    {
+      "id": "philippe-aghion-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "philippe-aghion"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/facts/",
+          "path": "sources/aghion-facts_2026-07-23.html"
+        }
+      ]
+    },
+    {
+      "id": "peter-howitt-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "peter-howitt"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/facts/",
+          "path": "sources/howitt-facts_2026-07-23.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/",
+          "path": "sources/press-release_2026-07-23.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/10/press-economicsciences2025-1.pdf",
+          "path": "sources/press-release_2026-07-23.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/popular-information/",
+          "path": "sources/popular-information_2026-07-23.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/10/popular-economicsciences2025-3.pdf",
+          "path": "sources/popular-information_2026-07-23.pdf"
+        }
+      ],
+      "title": "From stagnation to sustained growth"
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-23.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/10/advanced-economicsciencesprize2025-1.pdf",
+          "path": "sources/scientific-background_2026-07-23.pdf"
+        }
+      ],
+      "title": "Scientific background to the Prize in Economic Sciences 2025"
+    },
+    {
+      "id": "joel-mokyr-nobel-lecture",
+      "title": "The Past and Future of Innovation: Can Progress be sustained?",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "joel-mokyr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/lecture/",
+          "path": "sources/mokyr-nobel-lecture-page_2026-07-23.html"
+        }
+      ]
+    },
+    {
+      "id": "joel-mokyr-lecture-slides",
+      "title": "The Past and Future of Innovation: Can Progress be sustained?",
+      "kind": "lecture-slides",
+      "priority": "P1",
+      "laureate_ids": [
+        "joel-mokyr"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2026/04/mokyr-lecture-slides.pdf",
+          "path": "sources/mokyr-lecture-slides_2026-07-23.pdf"
+        }
+      ]
+    },
+    {
+      "id": "philippe-aghion-nobel-lecture",
+      "title": "The Economics of Creative Destruction",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "philippe-aghion"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/lecture/",
+          "path": "sources/aghion-nobel-lecture-page_2026-07-23.html"
+        }
+      ]
+    },
+    {
+      "id": "philippe-aghion-lecture-slides",
+      "title": "The Economics of Creative Destruction",
+      "kind": "lecture-slides",
+      "priority": "P1",
+      "laureate_ids": [
+        "philippe-aghion"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/12/lecture-aghion.pdf",
+          "path": "sources/aghion-lecture-slides_2026-07-23.pdf"
+        }
+      ]
+    },
+    {
+      "id": "peter-howitt-nobel-lecture",
+      "title": "Creative Destruction and Economic Growth",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-howitt"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/lecture/",
+          "path": "sources/howitt-nobel-lecture-page_2026-07-23.html"
+        }
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "title": "Prerequisites for sustained growth through technological progress",
+      "laureate_ids": [
+        "joel-mokyr"
+      ],
+      "story": {
+        "question": {
+          "text": "Why did technological advances begin to generate sustained economic growth after centuries in which stagnation was the norm?",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Using historical evidence, Mokyr identified prerequisites that allowed technological knowledge and practical innovation to become a self-sustaining process.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The work explains the historical transition from episodic improvements to sustained growth and why the conditions supporting progress cannot be taken for granted.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Theory of sustained growth through creative destruction",
+      "laureate_ids": [
+        "philippe-aghion",
+        "peter-howitt"
+      ],
+      "story": {
+        "question": {
+          "text": "How can recurring innovation, together with the displacement of older technologies and firms, generate long-run economic growth?",
+          "sources": [
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Aghion and Howitt formalised creative destruction in a model where innovations replace earlier products and production methods while driving continued growth.",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Their framework makes innovation-driven growth analysable and clarifies how policy, competition and institutions can either support or obstruct continued progress.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

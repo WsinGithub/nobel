@@ -12,6 +12,83 @@ ROOT = Path(__file__).resolve().parents[1]
 PRIZE_ROOT = ROOT / "prizes"
 
 
+def stored_representation(
+    source_format: str,
+    url: str,
+    filename: str,
+    language: str = "en",
+) -> dict:
+    return {
+        "format": source_format,
+        "language": language,
+        "url": url,
+        "path": f"sources/{filename}",
+    }
+
+
+def document_source(
+    source_id: str,
+    kind: str,
+    page_url: str,
+    page_filename: str,
+    pdf_url: str,
+    pdf_filename: str,
+    title: str | None = None,
+) -> dict:
+    result = {
+        "id": source_id,
+        "kind": kind,
+        "priority": "P1",
+        "representations": [
+            stored_representation("html", page_url, page_filename),
+            stored_representation("pdf", pdf_url, pdf_filename),
+        ],
+    }
+    if title:
+        result["title"] = title
+    return result
+
+
+def lecture_sources(
+    category: str,
+    slug: str,
+    laureate_id: str,
+    title: str,
+    slides_url: str | None = None,
+    slides_filename: str | None = None,
+) -> list[dict]:
+    result = [
+        {
+            "id": f"{laureate_id}-nobel-lecture",
+            "title": title,
+            "kind": "nobel-lecture",
+            "priority": "P1",
+            "laureate_ids": [laureate_id],
+            "representations": [
+                stored_representation(
+                    "html",
+                    f"https://www.nobelprize.org/prizes/{category}/2025/{slug}/lecture/",
+                    f"{slug}-nobel-lecture-page_2026-07-23.html",
+                )
+            ],
+        }
+    ]
+    if slides_url and slides_filename:
+        result.append(
+            {
+                "id": f"{laureate_id}-lecture-slides",
+                "title": title,
+                "kind": "lecture-slides",
+                "priority": "P1",
+                "laureate_ids": [laureate_id],
+                "representations": [
+                    stored_representation("pdf", slides_url, slides_filename)
+                ],
+            }
+        )
+    return result
+
+
 CASES = [
     {
         "category": "chemistry",
@@ -222,6 +299,124 @@ CASES = [
         ],
     },
     {
+        "category": "physics",
+        "year": 2025,
+        "title": "The Nobel Prize in Physics 2025",
+        "summary": (
+            "summary_2026-07-23.html",
+            "https://www.nobelprize.org/prizes/physics/2025/summary/",
+        ),
+        "laureates": [
+            {
+                "id": "john-clarke",
+                "file": "clarke-facts_2026-07-23.html",
+                "url": "https://www.nobelprize.org/prizes/physics/2025/clarke/facts/",
+                "born": ("1942", "GB"),
+                "affiliations": [
+                    ("University of California, Berkeley", "US"),
+                ],
+            },
+            {
+                "id": "michel-devoret",
+                "file": "devoret-facts_2026-07-23.html",
+                "url": "https://www.nobelprize.org/prizes/physics/2025/devoret/facts/",
+                "born": ("1953", "FR"),
+                "affiliations": [
+                    ("Yale University", "US"),
+                    ("University of California, Santa Barbara", "US"),
+                    ("Google Quantum AI", "US"),
+                ],
+            },
+            {
+                "id": "john-martinis",
+                "file": "martinis-facts_2026-07-23.html",
+                "url": "https://www.nobelprize.org/prizes/physics/2025/martinis/facts/",
+                "born": ("1958", None),
+                "affiliations": [
+                    ("University of California, Santa Barbara", "US"),
+                    ("Qolab", "US"),
+                ],
+            },
+        ],
+        "extra_sources": [
+            document_source(
+                "press-release",
+                "press-release",
+                "https://www.nobelprize.org/prizes/physics/2025/press-release/",
+                "press-release_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/12/press-physicsprize2025-3.pdf",
+                "press-release_2026-07-23.pdf",
+            ),
+            document_source(
+                "popular-information",
+                "popular-information",
+                "https://www.nobelprize.org/prizes/physics/2025/popular-information/",
+                "popular-information_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/12/popular-physicsprize2025-4.pdf",
+                "popular-information_2026-07-23.pdf",
+                "Quantum properties on a human scale",
+            ),
+            document_source(
+                "scientific-background",
+                "scientific-background",
+                "https://www.nobelprize.org/prizes/physics/2025/advanced-information/",
+                "advanced-information-page_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/10/advanced-physicsprize2025.pdf",
+                "scientific-background_2026-07-23.pdf",
+                "Scientific background to the Nobel Prize in Physics 2025",
+            ),
+            *lecture_sources(
+                "physics",
+                "clarke",
+                "john-clarke",
+                "From SLUGs to macroscopic quantum phenomena",
+                "https://www.nobelprize.org/uploads/2025/12/lecture-clarke.pdf",
+                "clarke-lecture-slides_2026-07-23.pdf",
+            ),
+            *lecture_sources(
+                "physics",
+                "devoret",
+                "michel-devoret",
+                "From macroscopic quantum phenomena to artificial atoms",
+            ),
+            *lecture_sources(
+                "physics",
+                "martinis",
+                "john-martinis",
+                "Prehistoric Superconducting Qubits",
+                "https://www.nobelprize.org/uploads/2025/12/lecture-martinis.pdf",
+                "martinis-lecture-slides_2026-07-23.pdf",
+            ),
+        ],
+        "contributions": [
+            {
+                "title": "Macroscopic quantum tunnelling and energy quantisation in superconducting circuits",
+                "laureate_ids": [
+                    "john-clarke",
+                    "michel-devoret",
+                    "john-martinis",
+                ],
+                "story": {
+                    "question": {
+                        "text": "Can a system large enough to be held in the hand exhibit quantum tunnelling and discrete energy levels?",
+                        "sources": ["popular-information"],
+                    },
+                    "advance": {
+                        "text": "The laureates built and measured a superconducting electrical circuit that displayed macroscopic quantum tunnelling and quantised energy absorption and emission.",
+                        "sources": [
+                            "popular-information",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": "The experiments demonstrated quantum mechanics at a macroscopic circuit scale and created opportunities for quantum computing, sensing and cryptography.",
+                        "sources": ["press-release", "popular-information"],
+                    },
+                },
+            }
+        ],
+    },
+    {
         "category": "chemistry",
         "year": 2025,
         "title": "The Nobel Prize in Chemistry 2025",
@@ -253,14 +448,81 @@ CASES = [
             },
         ],
         "extra_sources": [
-            (
+            document_source(
                 "press-release",
                 "press-release",
-                "P1",
-                "html",
                 "https://www.nobelprize.org/prizes/chemistry/2025/press-release/",
                 "press-release_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/10/press-chemistryprize2025.pdf",
+                "press-release_2026-07-23.pdf",
+            ),
+            document_source(
+                "popular-information",
+                "popular-information",
+                "https://www.nobelprize.org/prizes/chemistry/2025/popular-information/",
+                "popular-information_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/11/popular-chemistryprize2025-2.pdf",
+                "popular-information_2026-07-23.pdf",
+                "They have created new rooms for chemistry",
+            ),
+            document_source(
+                "scientific-background",
+                "scientific-background",
+                "https://www.nobelprize.org/prizes/chemistry/2025/advanced-information/",
+                "advanced-information-page_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/10/advanced-chemistryprize2025-1.pdf",
+                "scientific-background_2026-07-23.pdf",
+                "Metal–organic frameworks",
+            ),
+            *lecture_sources(
+                "chemistry",
+                "kitagawa",
+                "susumu-kitagawa",
+                "The Usefulness of the Useless — How MOFs Transformed the Concept of Porous Matter",
+            ),
+            *lecture_sources(
+                "chemistry",
+                "robson",
+                "richard-robson",
+                "Design and Construction of Targeted Extended Structures using Pre-Organized Building Blocks",
+                "https://www.nobelprize.org/uploads/2025/12/lecture-robson.pdf",
+                "robson-lecture-slides_2026-07-23.pdf",
+            ),
+            *lecture_sources(
+                "chemistry",
+                "yaghi",
+                "omar-m-yaghi",
+                "Metal-Organic Frameworks – From Molecules to Society",
+                "https://www.nobelprize.org/uploads/2025/12/lecture-yaghi.pdf",
+                "yaghi-lecture-slides_2026-07-23.pdf",
             )
+        ],
+        "contributions": [
+            {
+                "title": "Development of metal–organic frameworks",
+                "laureate_ids": [
+                    "susumu-kitagawa",
+                    "richard-robson",
+                    "omar-m-yaghi",
+                ],
+                "story": {
+                    "question": {
+                        "text": "Can molecular building blocks be linked into designed, stable architectures with large and tunable internal cavities?",
+                        "sources": ["popular-information"],
+                    },
+                    "advance": {
+                        "text": "Robson pioneered open framework structures, while Kitagawa and Yaghi developed flexible and stable metal–organic frameworks whose properties can be tuned through their building blocks.",
+                        "sources": [
+                            "popular-information",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": "MOFs enable selective capture, storage, separation and catalysis, with applications including water harvesting, carbon dioxide capture and hydrogen storage.",
+                        "sources": ["press-release", "popular-information"],
+                    },
+                },
+            }
         ],
     },
     {
@@ -317,6 +579,278 @@ CASES = [
             {
                 "title": "Principle for producing monoclonal antibodies",
                 "laureate_ids": ["georges-kohler", "cesar-milstein"],
+            },
+        ],
+    },
+    {
+        "category": "medicine",
+        "year": 2025,
+        "title": "The Nobel Prize in Physiology or Medicine 2025",
+        "summary": (
+            "summary_2026-07-23.html",
+            "https://www.nobelprize.org/prizes/medicine/2025/summary/",
+        ),
+        "laureates": [
+            {
+                "id": "mary-brunkow",
+                "file": "brunkow-facts_2026-07-23.html",
+                "url": "https://www.nobelprize.org/prizes/medicine/2025/brunkow/facts/",
+                "born": ("1961-04-23", "US"),
+                "affiliations": [
+                    ("Institute for Systems Biology", "US"),
+                ],
+            },
+            {
+                "id": "fred-ramsdell",
+                "file": "ramsdell-facts_2026-07-23.html",
+                "url": "https://www.nobelprize.org/prizes/medicine/2025/ramsdell/facts/",
+                "born": ("1960-12-04", "US"),
+                "affiliations": [
+                    ("Sonoma Biotherapeutics", "US"),
+                ],
+            },
+            {
+                "id": "shimon-sakaguchi",
+                "file": "sakaguchi-facts_2026-07-23.html",
+                "url": "https://www.nobelprize.org/prizes/medicine/2025/sakaguchi/facts/",
+                "born": ("1951-01-19", "JP"),
+                "affiliations": [
+                    ("The University of Osaka", "JP"),
+                ],
+            },
+        ],
+        "extra_sources": [
+            document_source(
+                "press-release",
+                "press-release",
+                "https://www.nobelprize.org/prizes/medicine/2025/press-release/",
+                "press-release_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/10/press-medicineprize2025.pdf",
+                "press-release_2026-07-23.pdf",
+            ),
+            document_source(
+                "popular-information",
+                "popular-information",
+                "https://www.nobelprize.org/prizes/medicine/2025/popular-information/",
+                "popular-information_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/10/popular-medicineprize2025-2.pdf",
+                "popular-information_2026-07-23.pdf",
+                "They understood how the immune system is kept in check",
+            ),
+            document_source(
+                "scientific-background",
+                "scientific-background",
+                "https://www.nobelprize.org/prizes/medicine/2025/advanced-information/",
+                "advanced-information-page_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/12/advanced-medicineprize2025-2.pdf",
+                "scientific-background_2026-07-23.pdf",
+                "Immune tolerance: The identification of regulatory T cells and FOXP3",
+            ),
+            *lecture_sources(
+                "medicine",
+                "brunkow",
+                "mary-brunkow",
+                "FoxP3/Scurfin: A Key Driver of Peripheral Immune Tolerance",
+                "https://www.nobelprize.org/uploads/2026/04/brunkow-lecture-slides.pdf",
+                "brunkow-lecture-slides_2026-07-23.pdf",
+            ),
+            *lecture_sources(
+                "medicine",
+                "ramsdell",
+                "fred-ramsdell",
+                "From the Manhattan Project to Autoimmune therapy",
+                "https://www.nobelprize.org/uploads/2026/04/ramsdell-lecture-slides.pdf",
+                "ramsdell-lecture-slides_2026-07-23.pdf",
+            ),
+            *lecture_sources(
+                "medicine",
+                "sakaguchi",
+                "shimon-sakaguchi",
+                "Regulatory T cells for Immune Tolerance: Discovery and Clinical Prospects",
+                "https://www.nobelprize.org/uploads/2026/05/sakaguchi-lecture-slides.pdf",
+                "sakaguchi-lecture-slides_2026-07-23.pdf",
+            ),
+        ],
+        "contributions": [
+            {
+                "title": "Discovery of regulatory T cells",
+                "laureate_ids": ["shimon-sakaguchi"],
+                "story": {
+                    "question": {
+                        "text": "What prevents self-reactive immune cells that escape elimination in the thymus from attacking the body?",
+                        "sources": ["popular-information"],
+                    },
+                    "advance": {
+                        "text": "Sakaguchi identified a distinct class of regulatory T cells that restrains harmful immune reactions outside the thymus.",
+                        "sources": [
+                            "popular-information",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": "The discovery established peripheral immune tolerance as a fundamental control system and opened a new field of immunology.",
+                        "sources": ["press-release", "popular-information"],
+                    },
+                },
+            },
+            {
+                "title": "Identification of FOXP3 as a key regulator of immune tolerance",
+                "laureate_ids": ["mary-brunkow", "fred-ramsdell"],
+                "story": {
+                    "question": {
+                        "text": "Which genetic mechanism gives regulatory T cells their identity and immune-suppressing function?",
+                        "sources": ["popular-information"],
+                    },
+                    "advance": {
+                        "text": "Brunkow and Ramsdell traced the scurfy mouse disorder to mutations in Foxp3, linking this transcription factor to regulatory T-cell function and human autoimmune disease.",
+                        "sources": [
+                            "popular-information",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": "The result connected a molecular mechanism to peripheral tolerance and supports therapeutic strategies for autoimmunity, cancer and transplantation.",
+                        "sources": ["press-release", "popular-information"],
+                    },
+                },
+            },
+        ],
+    },
+    {
+        "category": "economic-sciences",
+        "year": 2025,
+        "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2025",
+        "summary": (
+            "summary_2026-07-23.html",
+            "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+        ),
+        "laureates": [
+            {
+                "id": "joel-mokyr",
+                "file": "mokyr-facts_2026-07-23.html",
+                "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts/",
+                "born": ("1946-07-26", "NL"),
+                "affiliations": [
+                    ("Northwestern University", "US"),
+                    (
+                        "Eitan Berglas School of Economics, Tel Aviv University",
+                        "IL",
+                    ),
+                ],
+            },
+            {
+                "id": "philippe-aghion",
+                "file": "aghion-facts_2026-07-23.html",
+                "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/facts/",
+                "born": ("1956-08-17", "FR"),
+                "affiliations": [
+                    ("Collège de France", "FR"),
+                    ("INSEAD", "FR"),
+                    ("London School of Economics and Political Science", "GB"),
+                ],
+            },
+            {
+                "id": "peter-howitt",
+                "file": "howitt-facts_2026-07-23.html",
+                "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/facts/",
+                "born": ("1946-05-31", "CA"),
+                "affiliations": [
+                    ("Brown University", "US"),
+                ],
+            },
+        ],
+        "extra_sources": [
+            document_source(
+                "press-release",
+                "press-release",
+                "https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/",
+                "press-release_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/10/press-economicsciences2025-1.pdf",
+                "press-release_2026-07-23.pdf",
+            ),
+            document_source(
+                "popular-information",
+                "popular-information",
+                "https://www.nobelprize.org/prizes/economic-sciences/2025/popular-information/",
+                "popular-information_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/10/popular-economicsciences2025-3.pdf",
+                "popular-information_2026-07-23.pdf",
+                "From stagnation to sustained growth",
+            ),
+            document_source(
+                "scientific-background",
+                "scientific-background",
+                "https://www.nobelprize.org/prizes/economic-sciences/2025/advanced-information/",
+                "advanced-information-page_2026-07-23.html",
+                "https://www.nobelprize.org/uploads/2025/10/advanced-economicsciencesprize2025-1.pdf",
+                "scientific-background_2026-07-23.pdf",
+                "Scientific background to the Prize in Economic Sciences 2025",
+            ),
+            *lecture_sources(
+                "economic-sciences",
+                "mokyr",
+                "joel-mokyr",
+                "The Past and Future of Innovation: Can Progress be sustained?",
+                "https://www.nobelprize.org/uploads/2026/04/mokyr-lecture-slides.pdf",
+                "mokyr-lecture-slides_2026-07-23.pdf",
+            ),
+            *lecture_sources(
+                "economic-sciences",
+                "aghion",
+                "philippe-aghion",
+                "The Economics of Creative Destruction",
+                "https://www.nobelprize.org/uploads/2025/12/lecture-aghion.pdf",
+                "aghion-lecture-slides_2026-07-23.pdf",
+            ),
+            *lecture_sources(
+                "economic-sciences",
+                "howitt",
+                "peter-howitt",
+                "Creative Destruction and Economic Growth",
+            ),
+        ],
+        "contributions": [
+            {
+                "title": "Prerequisites for sustained growth through technological progress",
+                "laureate_ids": ["joel-mokyr"],
+                "story": {
+                    "question": {
+                        "text": "Why did technological advances begin to generate sustained economic growth after centuries in which stagnation was the norm?",
+                        "sources": ["press-release", "popular-information"],
+                    },
+                    "advance": {
+                        "text": "Using historical evidence, Mokyr identified prerequisites that allowed technological knowledge and practical innovation to become a self-sustaining process.",
+                        "sources": [
+                            "press-release",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": "The work explains the historical transition from episodic improvements to sustained growth and why the conditions supporting progress cannot be taken for granted.",
+                        "sources": ["press-release", "popular-information"],
+                    },
+                },
+            },
+            {
+                "title": "Theory of sustained growth through creative destruction",
+                "laureate_ids": ["philippe-aghion", "peter-howitt"],
+                "story": {
+                    "question": {
+                        "text": "How can recurring innovation, together with the displacement of older technologies and firms, generate long-run economic growth?",
+                        "sources": ["popular-information"],
+                    },
+                    "advance": {
+                        "text": "Aghion and Howitt formalised creative destruction in a model where innovations replace earlier products and production methods while driving continued growth.",
+                        "sources": [
+                            "popular-information",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": "Their framework makes innovation-driven growth analysable and clarifies how policy, competition and institutions can either support or obstruct continued progress.",
+                        "sources": ["press-release", "popular-information"],
+                    },
+                },
             },
         ],
     },
@@ -457,15 +991,15 @@ def build_case(case: dict) -> dict:
     laureates = []
     for config in case["laureates"]:
         facts = extract_facts(source_dir / config["file"])
+        born = {"date": config["born"][0]}
+        if len(config["born"]) > 1 and config["born"][1]:
+            born["country"] = config["born"][1]
         laureate = {
             "id": config["id"],
             "name": facts["name"],
             "share": facts["share"],
             "motivation": facts["motivation"],
-            "born": {
-                "date": config["born"][0],
-                "country": config["born"][1],
-            },
+            "born": born,
         }
         if config.get("died"):
             laureate["died"] = {

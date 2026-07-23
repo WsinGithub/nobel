@@ -22,6 +22,8 @@ prizes/<category>/<year>/
 
 Summary statement 与个人 motivation 允许重复，因为它们分别保存奖项级和人物级的官方表达。
 
+若 Facts 只提供出生年份而不提供地点（例如 John M. Martinis），保存 `born.date` 并省略 `born.country`；不得从国籍或其他传记资料推断。
+
 ## P1：科学解释
 
 `contributions[]` 是可选的分析层。最小 contribution 只需要自然语言标题和获奖者引用；只有发生交叉引用时才增加机械 ID。

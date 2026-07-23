@@ -118,8 +118,7 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "date",
-        "country"
+        "date"
       ],
       "properties": {
         "date": {

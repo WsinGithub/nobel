@@ -59,6 +59,18 @@ def extract_fact(path: Path, pattern: str, label: str) -> str:
     return clean_html(match.group(1))
 
 
+def extract_lecture_title(path: Path) -> str:
+    source = path.read_text(encoding="utf-8")
+    match = re.search(
+        r'<h2 class="wp-block-heading">(.*?)</h2>',
+        source,
+        re.IGNORECASE | re.DOTALL,
+    )
+    if not match:
+        raise ValueError(f"lecture title not found in {path.relative_to(ROOT)}")
+    return clean_html(match.group(1))
+
+
 def source_id(reference: str) -> str:
     return reference.split("#", 1)[0]
 
@@ -120,9 +132,8 @@ def validate_shape(record: dict, path: Path) -> None:
         )
     for key in ("born", "died"):
         for laureate in record["laureates"]:
-            if key in laureate and not re.fullmatch(
-                r"[A-Z]{2}", laureate[key]["country"]
-            ):
+            country = laureate.get(key, {}).get("country")
+            if country is not None and not re.fullmatch(r"[A-Z]{2}", country):
                 raise ValueError(f"{laureate['id']}.{key}.country is not ISO alpha-2")
     for laureate in record["laureates"]:
         for affiliation in laureate.get("affiliations_at_award", []):
@@ -208,6 +219,31 @@ def validate_record(path: Path) -> tuple[int, int, int]:
     if total_share != 1:
         raise ValueError(f"{expected_id} laureate shares sum to {total_share}, not 1")
 
+    lecture_titles: dict[str, str] = {}
+    for source in record["sources"]:
+        if source["kind"] != "nobel-lecture":
+            continue
+        if not source.get("title"):
+            raise ValueError(f"{expected_id} lecture {source['id']} has no title")
+        lecture_path = local_representation(prize_dir, source, "html")
+        if extract_lecture_title(lecture_path) != source["title"]:
+            raise ValueError(
+                f"{expected_id} lecture {source['id']} title differs from snapshot"
+            )
+        for laureate_id in source.get("laureate_ids", []):
+            lecture_titles[laureate_id] = source["title"]
+    for source in record["sources"]:
+        if source["kind"] != "lecture-slides":
+            continue
+        if not source.get("title"):
+            raise ValueError(f"{expected_id} slides {source['id']} have no title")
+        for laureate_id in source.get("laureate_ids", []):
+            if lecture_titles.get(laureate_id) != source["title"]:
+                raise ValueError(
+                    f"{expected_id} slides {source['id']} do not match the "
+                    "laureate lecture title"
+                )
+
     contribution_ids = [
         contribution["id"]
         for contribution in record.get("contributions", [])
@@ -278,7 +314,8 @@ def main() -> None:
         f"Validated {len(records)} v0.4 prizes, {laureates} laureates, "
         f"{contributions} optional contributions, and {local_files} local source "
         "representations; Summary, motivation, share, and complete Work match "
-        "their official snapshots."
+        "their official snapshots; lecture titles and local source inventory "
+        "also match."
     )
 
 

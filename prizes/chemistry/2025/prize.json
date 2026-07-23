@@ -142,8 +142,171 @@
           "language": "en",
           "url": "https://www.nobelprize.org/prizes/chemistry/2025/press-release/",
           "path": "sources/press-release_2026-07-23.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/10/press-chemistryprize2025.pdf",
+          "path": "sources/press-release_2026-07-23.pdf"
         }
       ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2025/popular-information/",
+          "path": "sources/popular-information_2026-07-23.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/11/popular-chemistryprize2025-2.pdf",
+          "path": "sources/popular-information_2026-07-23.pdf"
+        }
+      ],
+      "title": "They have created new rooms for chemistry"
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2025/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-23.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/10/advanced-chemistryprize2025-1.pdf",
+          "path": "sources/scientific-background_2026-07-23.pdf"
+        }
+      ],
+      "title": "Metal–organic frameworks"
+    },
+    {
+      "id": "susumu-kitagawa-nobel-lecture",
+      "title": "The Usefulness of the Useless — How MOFs Transformed the Concept of Porous Matter",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "susumu-kitagawa"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2025/kitagawa/lecture/",
+          "path": "sources/kitagawa-nobel-lecture-page_2026-07-23.html"
+        }
+      ]
+    },
+    {
+      "id": "richard-robson-nobel-lecture",
+      "title": "Design and Construction of Targeted Extended Structures using Pre-Organized Building Blocks",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-robson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2025/robson/lecture/",
+          "path": "sources/robson-nobel-lecture-page_2026-07-23.html"
+        }
+      ]
+    },
+    {
+      "id": "richard-robson-lecture-slides",
+      "title": "Design and Construction of Targeted Extended Structures using Pre-Organized Building Blocks",
+      "kind": "lecture-slides",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-robson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/12/lecture-robson.pdf",
+          "path": "sources/robson-lecture-slides_2026-07-23.pdf"
+        }
+      ]
+    },
+    {
+      "id": "omar-m-yaghi-nobel-lecture",
+      "title": "Metal-Organic Frameworks – From Molecules to Society",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "omar-m-yaghi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2025/yaghi/lecture/",
+          "path": "sources/yaghi-nobel-lecture-page_2026-07-23.html"
+        }
+      ]
+    },
+    {
+      "id": "omar-m-yaghi-lecture-slides",
+      "title": "Metal-Organic Frameworks – From Molecules to Society",
+      "kind": "lecture-slides",
+      "priority": "P1",
+      "laureate_ids": [
+        "omar-m-yaghi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/12/lecture-yaghi.pdf",
+          "path": "sources/yaghi-lecture-slides_2026-07-23.pdf"
+        }
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "title": "Development of metal–organic frameworks",
+      "laureate_ids": [
+        "susumu-kitagawa",
+        "richard-robson",
+        "omar-m-yaghi"
+      ],
+      "story": {
+        "question": {
+          "text": "Can molecular building blocks be linked into designed, stable architectures with large and tunable internal cavities?",
+          "sources": [
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Robson pioneered open framework structures, while Kitagawa and Yaghi developed flexible and stable metal–organic frameworks whose properties can be tuned through their building blocks.",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "MOFs enable selective capture, storage, separation and catalysis, with applications including water harvesting, carbon dioxide capture and hydrogen storage.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
     }
   ]
 }
