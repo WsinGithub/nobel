@@ -189,12 +189,23 @@
           "language": "en",
           "url": "https://www.nobelprize.org/prizes/chemistry/2024/baker/lecture/",
           "path": "sources/baker-nobel-lecture-page_2026-07-23.html"
-        },
+        }
+      ]
+    },
+    {
+      "id": "david-baker-lecture-slides",
+      "title": "De Novo Protein Design",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "david-baker"
+      ],
+      "representations": [
         {
           "format": "pdf",
           "language": "en",
           "url": "https://www.nobelprize.org/uploads/2024/12/baker-lecture.pdf",
-          "path": "sources/baker-nobel-lecture_2026-07-23.pdf"
+          "path": "sources/baker-lecture-slides_2026-07-23.pdf"
         }
       ]
     },
@@ -212,12 +223,23 @@
           "language": "en",
           "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/lecture/",
           "path": "sources/hassabis-nobel-lecture-page_2026-07-23.html"
-        },
+        }
+      ]
+    },
+    {
+      "id": "demis-hassabis-lecture-slides",
+      "title": "Accelerating scientific discovery with AI",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "demis-hassabis"
+      ],
+      "representations": [
         {
           "format": "pdf",
           "language": "en",
           "url": "https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf",
-          "path": "sources/hassabis-nobel-lecture_2026-07-23.pdf"
+          "path": "sources/hassabis-lecture-slides_2026-07-23.pdf"
         }
       ]
     },
@@ -235,12 +257,23 @@
           "language": "en",
           "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/lecture/",
           "path": "sources/jumper-nobel-lecture-page_2026-07-23.html"
-        },
+        }
+      ]
+    },
+    {
+      "id": "john-jumper-lecture-slides",
+      "title": "Building chemical and biological intuition into protein structure prediction",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-jumper"
+      ],
+      "representations": [
         {
           "format": "pdf",
           "language": "en",
           "url": "https://www.nobelprize.org/uploads/2024/12/jumper-lecture.pdf",
-          "path": "sources/jumper-nobel-lecture_2026-07-23.pdf"
+          "path": "sources/jumper-lecture-slides_2026-07-23.pdf"
         }
       ]
     }

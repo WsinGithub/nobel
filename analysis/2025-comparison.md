@@ -36,6 +36,11 @@ Every laureate has an official lecture page, but a separately downloadable
 slide deck is not available for every lecture. Absence of a slide PDF is not
 filled by inference.
 
+Lecture slides are availability-based P0 assets. Nine 2025 slide decks are
+preserved locally. No separate slide PDF was confirmed for Michel H. Devoret,
+Susumu Kitagawa or Peter Howitt in the captured official lecture pages, so no
+placeholder slide source is created for them.
+
 ## Canonical records
 
 - [Physics 2025](../prizes/physics/2025/prize.json)

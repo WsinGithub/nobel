@@ -51,6 +51,7 @@ def document_source(
 
 def lecture_sources(
     category: str,
+    year: int,
     slug: str,
     laureate_id: str,
     title: str,
@@ -67,7 +68,7 @@ def lecture_sources(
             "representations": [
                 stored_representation(
                     "html",
-                    f"https://www.nobelprize.org/prizes/{category}/2025/{slug}/lecture/",
+                    f"https://www.nobelprize.org/prizes/{category}/{year}/{slug}/lecture/",
                     f"{slug}-nobel-lecture-page_2026-07-23.html",
                 )
             ],
@@ -79,7 +80,7 @@ def lecture_sources(
                 "id": f"{laureate_id}-lecture-slides",
                 "title": title,
                 "kind": "lecture-slides",
-                "priority": "P1",
+                "priority": "P0",
                 "laureate_ids": [laureate_id],
                 "representations": [
                     stored_representation("pdf", slides_url, slides_filename)
@@ -223,69 +224,33 @@ CASES = [
                 "https://www.nobelprize.org/uploads/2024/10/advanced-chemistryprize2024.pdf",
                 "advanced-chemistryprize2024_2026-07-22.pdf",
             ),
-            {
-                "id": "david-baker-nobel-lecture",
-                "title": "De Novo Protein Design",
-                "kind": "nobel-lecture",
-                "priority": "P1",
-                "laureate_ids": ["david-baker"],
-                "representations": [
-                    {
-                        "format": "html",
-                        "language": "en",
-                        "url": "https://www.nobelprize.org/prizes/chemistry/2024/baker/lecture/",
-                        "path": "sources/baker-nobel-lecture-page_2026-07-23.html",
-                    },
-                    {
-                        "format": "pdf",
-                        "language": "en",
-                        "url": "https://www.nobelprize.org/uploads/2024/12/baker-lecture.pdf",
-                        "path": "sources/baker-nobel-lecture_2026-07-23.pdf",
-                    },
-                ],
-            },
-            {
-                "id": "demis-hassabis-nobel-lecture",
-                "title": "Accelerating scientific discovery with AI",
-                "kind": "nobel-lecture",
-                "priority": "P1",
-                "laureate_ids": ["demis-hassabis"],
-                "representations": [
-                    {
-                        "format": "html",
-                        "language": "en",
-                        "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/lecture/",
-                        "path": "sources/hassabis-nobel-lecture-page_2026-07-23.html",
-                    },
-                    {
-                        "format": "pdf",
-                        "language": "en",
-                        "url": "https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf",
-                        "path": "sources/hassabis-nobel-lecture_2026-07-23.pdf",
-                    },
-                ],
-            },
-            {
-                "id": "john-jumper-nobel-lecture",
-                "title": "Building chemical and biological intuition into protein structure prediction",
-                "kind": "nobel-lecture",
-                "priority": "P1",
-                "laureate_ids": ["john-jumper"],
-                "representations": [
-                    {
-                        "format": "html",
-                        "language": "en",
-                        "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/lecture/",
-                        "path": "sources/jumper-nobel-lecture-page_2026-07-23.html",
-                    },
-                    {
-                        "format": "pdf",
-                        "language": "en",
-                        "url": "https://www.nobelprize.org/uploads/2024/12/jumper-lecture.pdf",
-                        "path": "sources/jumper-nobel-lecture_2026-07-23.pdf",
-                    },
-                ],
-            },
+            *lecture_sources(
+                "chemistry",
+                2024,
+                "baker",
+                "david-baker",
+                "De Novo Protein Design",
+                "https://www.nobelprize.org/uploads/2024/12/baker-lecture.pdf",
+                "baker-lecture-slides_2026-07-23.pdf",
+            ),
+            *lecture_sources(
+                "chemistry",
+                2024,
+                "hassabis",
+                "demis-hassabis",
+                "Accelerating scientific discovery with AI",
+                "https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf",
+                "hassabis-lecture-slides_2026-07-23.pdf",
+            ),
+            *lecture_sources(
+                "chemistry",
+                2024,
+                "jumper",
+                "john-jumper",
+                "Building chemical and biological intuition into protein structure prediction",
+                "https://www.nobelprize.org/uploads/2024/12/jumper-lecture.pdf",
+                "jumper-lecture-slides_2026-07-23.pdf",
+            ),
         ],
         "contributions": [
             {
@@ -367,6 +332,7 @@ CASES = [
             ),
             *lecture_sources(
                 "physics",
+                2025,
                 "clarke",
                 "john-clarke",
                 "From SLUGs to macroscopic quantum phenomena",
@@ -375,12 +341,14 @@ CASES = [
             ),
             *lecture_sources(
                 "physics",
+                2025,
                 "devoret",
                 "michel-devoret",
                 "From macroscopic quantum phenomena to artificial atoms",
             ),
             *lecture_sources(
                 "physics",
+                2025,
                 "martinis",
                 "john-martinis",
                 "Prehistoric Superconducting Qubits",
@@ -476,12 +444,14 @@ CASES = [
             ),
             *lecture_sources(
                 "chemistry",
+                2025,
                 "kitagawa",
                 "susumu-kitagawa",
                 "The Usefulness of the Useless — How MOFs Transformed the Concept of Porous Matter",
             ),
             *lecture_sources(
                 "chemistry",
+                2025,
                 "robson",
                 "richard-robson",
                 "Design and Construction of Targeted Extended Structures using Pre-Organized Building Blocks",
@@ -490,6 +460,7 @@ CASES = [
             ),
             *lecture_sources(
                 "chemistry",
+                2025,
                 "yaghi",
                 "omar-m-yaghi",
                 "Metal-Organic Frameworks – From Molecules to Society",
@@ -648,6 +619,7 @@ CASES = [
             ),
             *lecture_sources(
                 "medicine",
+                2025,
                 "brunkow",
                 "mary-brunkow",
                 "FoxP3/Scurfin: A Key Driver of Peripheral Immune Tolerance",
@@ -656,6 +628,7 @@ CASES = [
             ),
             *lecture_sources(
                 "medicine",
+                2025,
                 "ramsdell",
                 "fred-ramsdell",
                 "From the Manhattan Project to Autoimmune therapy",
@@ -664,6 +637,7 @@ CASES = [
             ),
             *lecture_sources(
                 "medicine",
+                2025,
                 "sakaguchi",
                 "shimon-sakaguchi",
                 "Regulatory T cells for Immune Tolerance: Discovery and Clinical Prospects",
@@ -788,6 +762,7 @@ CASES = [
             ),
             *lecture_sources(
                 "economic-sciences",
+                2025,
                 "mokyr",
                 "joel-mokyr",
                 "The Past and Future of Innovation: Can Progress be sustained?",
@@ -796,6 +771,7 @@ CASES = [
             ),
             *lecture_sources(
                 "economic-sciences",
+                2025,
                 "aghion",
                 "philippe-aghion",
                 "The Economics of Creative Destruction",
@@ -804,6 +780,7 @@ CASES = [
             ),
             *lecture_sources(
                 "economic-sciences",
+                2025,
                 "howitt",
                 "peter-howitt",
                 "Creative Destruction and Economic Growth",

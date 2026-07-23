@@ -224,7 +224,7 @@
       "id": "joel-mokyr-lecture-slides",
       "title": "The Past and Future of Innovation: Can Progress be sustained?",
       "kind": "lecture-slides",
-      "priority": "P1",
+      "priority": "P0",
       "laureate_ids": [
         "joel-mokyr"
       ],
@@ -258,7 +258,7 @@
       "id": "philippe-aghion-lecture-slides",
       "title": "The Economics of Creative Destruction",
       "kind": "lecture-slides",
-      "priority": "P1",
+      "priority": "P0",
       "laureate_ids": [
         "philippe-aghion"
       ],

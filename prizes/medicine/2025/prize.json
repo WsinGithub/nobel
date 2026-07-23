@@ -212,7 +212,7 @@
       "id": "mary-brunkow-lecture-slides",
       "title": "FoxP3/Scurfin: A Key Driver of Peripheral Immune Tolerance",
       "kind": "lecture-slides",
-      "priority": "P1",
+      "priority": "P0",
       "laureate_ids": [
         "mary-brunkow"
       ],
@@ -246,7 +246,7 @@
       "id": "fred-ramsdell-lecture-slides",
       "title": "From the Manhattan Project to Autoimmune therapy",
       "kind": "lecture-slides",
-      "priority": "P1",
+      "priority": "P0",
       "laureate_ids": [
         "fred-ramsdell"
       ],
@@ -280,7 +280,7 @@
       "id": "shimon-sakaguchi-lecture-slides",
       "title": "Regulatory T cells for Immune Tolerance: Discovery and Clinical Prospects",
       "kind": "lecture-slides",
-      "priority": "P1",
+      "priority": "P0",
       "laureate_ids": [
         "shimon-sakaguchi"
       ],

@@ -223,7 +223,7 @@
       "id": "john-clarke-lecture-slides",
       "title": "From SLUGs to macroscopic quantum phenomena",
       "kind": "lecture-slides",
-      "priority": "P1",
+      "priority": "P0",
       "laureate_ids": [
         "john-clarke"
       ],
@@ -274,7 +274,7 @@
       "id": "john-martinis-lecture-slides",
       "title": "Prehistoric Superconducting Qubits",
       "kind": "lecture-slides",
-      "priority": "P1",
+      "priority": "P0",
       "laureate_ids": [
         "john-martinis"
       ],
