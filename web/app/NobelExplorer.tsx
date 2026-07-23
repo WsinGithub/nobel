@@ -208,7 +208,10 @@ function PrizeCard({
       <div className="card-footer">
         <span>{prize.laureates.length} laureates</span>
         {prize.slide_count > 0 ? (
-          <span className="p0-chip">P0 · {prize.slide_count} slides</span>
+          <span className="p0-chip">
+            {prize.slide_count} lecture slide
+            {prize.slide_count === 1 ? "" : "s"}
+          </span>
         ) : (
           <span>No slides confirmed</span>
         )}
@@ -233,7 +236,8 @@ function Dossier({ prize }: { prize: Prize }) {
             {prize.category_label} · {prize.year}
           </span>
           <span className="p0-chip">
-            {prize.slide_count} P0 slide{prize.slide_count === 1 ? "" : "s"}
+            {prize.slide_count} lecture slide
+            {prize.slide_count === 1 ? "" : "s"}
           </span>
         </div>
         <h2 className="dossier-title">{prize.title}</h2>
@@ -243,7 +247,7 @@ function Dossier({ prize }: { prize: Prize }) {
       <section className="dossier-section">
         <div className="section-title-row">
           <h3>Prize motivation</h3>
-          <span>Official wording · P0</span>
+          <span>Official wording</span>
         </div>
         <div className="motivation-list">
           {prize.motivations.map((motivation) => (
@@ -294,7 +298,7 @@ function Dossier({ prize }: { prize: Prize }) {
         <section className="dossier-section">
           <div className="section-title-row">
             <h3>Scientific contribution</h3>
-            <span>Interpretive layer · P1</span>
+            <span>Research synthesis</span>
           </div>
           <div className="contribution-list">
             {prize.contributions.map((contribution) => (
@@ -329,7 +333,7 @@ function Dossier({ prize }: { prize: Prize }) {
       <section className="dossier-section">
         <div className="section-title-row">
           <h3>Lecture slides</h3>
-          <span>Availability-based P0 assets</span>
+          <span>Official lecture materials</span>
         </div>
         {prize.slides.length > 0 ? (
           <div className="slides-list">
@@ -341,20 +345,17 @@ function Dossier({ prize }: { prize: Prize }) {
                 rel="noreferrer"
                 target="_blank"
               >
-                <div>
+                <div className="slide-copy">
                   <strong>{slide.title}</strong>
-                  <span>
-                    {laureateNames(prize, slide.laureate_ids)} · archived locally
-                  </span>
+                  <span>{laureateNames(prize, slide.laureate_ids)}</span>
                 </div>
-                <span>PDF ↗</span>
+                <span className="slide-action">查看 PDF ↗</span>
               </a>
             ))}
           </div>
         ) : (
           <div className="empty-state">
-            No separate official slide deck has been confirmed. No placeholder
-            was created.
+            No separate official lecture slides are currently available.
           </div>
         )}
       </section>
@@ -362,7 +363,7 @@ function Dossier({ prize }: { prize: Prize }) {
       <section className="dossier-section">
         <div className="section-title-row">
           <h3>Research sources</h3>
-          <span>{prize.sources.length} logical sources</span>
+          <span>{prize.sources.length} references</span>
         </div>
         <div className="source-list">
           {nonFactSources.map((source) => (
@@ -386,9 +387,7 @@ function Dossier({ prize }: { prize: Prize }) {
                   </span>
                 </div>
               </div>
-              <span className={`priority-chip priority-${source.priority}`}>
-                {source.priority}
-              </span>
+              <span className="source-action">Open ↗</span>
             </a>
           ))}
         </div>
@@ -435,7 +434,7 @@ function CompareView({
           <span className="section-kicker">Comparison workspace</span>
           <h2>跨年份、跨学科比较</h2>
         </div>
-        <p>选择 1–4 个奖项。所有便利字段均由 canonical records 派生。</p>
+        <p>选择 1–4 个奖项，对照研究主题、获奖者、资料和相关领域。</p>
       </div>
       <div className="compare-picker">
         {catalog.prizes.map((prize) => (
@@ -492,7 +491,7 @@ function CompareView({
                     ? prize.contributions
                         .map((contribution) => contribution.title)
                         .join(" · ")
-                    : "P1 analysis pending"}
+                    : "Analysis in progress"}
                 </td>
               ))}
             </tr>
@@ -505,7 +504,7 @@ function CompareView({
               ))}
             </tr>
             <tr>
-              <th>P0 slides</th>
+              <th>Lecture slides</th>
               {selected.map((prize) => (
                 <td key={prize.id}>
                   {prize.slide_count
@@ -515,12 +514,11 @@ function CompareView({
               ))}
             </tr>
             <tr>
-              <th>Source coverage</th>
+              <th>Research materials</th>
               {selected.map((prize) => (
                 <td key={prize.id}>
-                  P0 {prize.source_counts.P0 ?? 0} · P1{" "}
-                  {prize.source_counts.P1 ?? 0} · P2{" "}
-                  {prize.source_counts.P2 ?? 0}
+                  {prize.sources.length} references · {prize.slide_count} slide
+                  {prize.slide_count === 1 ? "" : "s"}
                 </td>
               ))}
             </tr>
@@ -585,7 +583,7 @@ function InsightsView({ catalog }: { catalog: Catalog }) {
     <>
       <div className="view-heading">
         <div>
-          <span className="section-kicker">Derived analytics</span>
+          <span className="section-kicker">Dataset insights</span>
           <h2>从事实记录生成统计</h2>
         </div>
         <p>
@@ -716,7 +714,7 @@ function ClustersView({
           </div>
         ) : (
           <div className="empty-state">
-            词表已准备，但当前九个 pilot 中尚无 canonical 文本匹配。录入相关奖项后会自动出现。
+            词表已准备，但当前九个试点奖项中尚无文本匹配。录入相关奖项后会自动出现。
           </div>
         )}
       </section>
@@ -838,9 +836,9 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
         </nav>
 
         <p className="rail-note">
-          <strong>{catalog.stats.p0_slides} P0 slide decks</strong>
+          <strong>{catalog.stats.p0_slides} lecture slide decks</strong>
           <br />
-          Summary、Facts 与官网可得的 lecture slides 构成当前最高优先级资料层。
+          收录官网 Summary、Facts、完整 Work 与可获取的 lecture slides。
         </p>
       </aside>
 
@@ -849,7 +847,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
           <div className="breadcrumb">
             nobel / <strong>{view}</strong>
           </div>
-          <div className="snapshot-badge">Canonical data validated</div>
+          <div className="snapshot-badge">Official sources indexed</div>
         </header>
 
         <div className="content">
@@ -883,7 +881,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
               </div>
               <div className="stat">
                 <strong>{catalog.stats.p0_slides}</strong>
-                <span>P0 slide decks</span>
+                <span>Lecture slide decks</span>
               </div>
             </div>
           </section>
@@ -909,7 +907,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                   <h2>按奖项浏览完整资料</h2>
                 </div>
                 <p>
-                  文件树仍是唯一 canonical 分类；这里的筛选和排序都是可重新生成的视图。
+                  文件树仍是资料的主要组织方式；这里的筛选和排序只是便于浏览的视图。
                 </p>
               </div>
               <div className="filter-bar">
@@ -987,10 +985,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
           )}
 
           <footer className="footer">
-            <span>
-              Derived from {catalog.generated_from}. Canonical records remain
-              untouched.
-            </span>
+            <span>Based on official Nobel Prize materials.</span>
             <span>
               Pilot coverage {catalog.stats.year_min}–{catalog.stats.year_max} ·
               Not a complete historical ranking

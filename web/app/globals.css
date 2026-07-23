@@ -485,7 +485,6 @@ summary:focus-visible {
 }
 
 .p0-chip,
-.priority-chip,
 .cluster-kind {
   display: inline-flex;
   align-items: center;
@@ -701,13 +700,33 @@ summary:focus-visible {
 }
 
 .slide-link strong {
+  display: block;
   font-family: var(--serif);
   font-size: 17px;
   font-weight: 500;
+  line-height: 1.28;
 }
 
-.slide-link span {
+.slide-copy {
+  min-width: 0;
+}
+
+.slide-copy span {
+  display: block;
+  margin-top: 7px;
   color: #cbd2cd;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.slide-action,
+.source-action {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.slide-action {
+  color: var(--paper-strong);
   font-size: 10px;
 }
 
@@ -724,23 +743,9 @@ summary:focus-visible {
   font-weight: 600;
 }
 
-.priority-chip {
-  padding: 4px 6px;
-}
-
-.priority-P0 {
-  background: var(--oxide-soft);
-  color: #762b1d;
-}
-
-.priority-P1 {
-  background: var(--blue-soft);
-  color: #184d5e;
-}
-
-.priority-P2 {
-  background: #e8e6df;
-  color: #5f625e;
+.source-action {
+  color: var(--ink-soft);
+  font-size: 10px;
 }
 
 .compare-picker {
