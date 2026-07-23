@@ -365,25 +365,31 @@ function Dossier({ prize }: { prize: Prize }) {
         </div>
         <div className="laureate-grid">
           {prize.laureates.map((laureate) => (
-            <article
+            <button
+              aria-label={`阅读 ${laureate.name} 的官方 Work`}
+              aria-pressed={activeLaureate?.id === laureate.id}
               className={`laureate-card${
                 activeLaureate?.id === laureate.id ? " active" : ""
               }`}
               key={laureate.id}
+              onClick={() =>
+                setSelectedWorkKey(`${prize.id}:${laureate.id}`)
+              }
+              type="button"
             >
               <span className="contribution-kicker">Contribution at a glance</span>
-              <h4>{laureate.name}</h4>
-              <p className="role-summary">
+              <span className="laureate-name">{laureate.name}</span>
+              <span className="role-summary">
                 {laureate.role_summary ?? laureate.motivation}
-              </p>
+              </span>
               {laureate.role_tags.length > 0 && (
-                <div className="role-tags">
+                <span className="role-tags">
                   {laureate.role_tags.map((tag) => (
                     <span key={tag}>{roleTagLabel(tag)}</span>
                   ))}
-                </div>
+                </span>
               )}
-              <p className="affiliation">
+              <span className="affiliation">
                 {laureate.affiliations
                   .map(
                     (affiliation) =>
@@ -394,24 +400,14 @@ function Dossier({ prize }: { prize: Prize }) {
                       }`,
                   )
                   .join(" · ")}
-              </p>
-              <div className="laureate-meta">
+              </span>
+              <span className="laureate-meta">
                 <span>奖金份额 · {laureate.share}</span>
                 {laureate.approx_award_age !== null && (
                   <span>获奖时约 {laureate.approx_award_age} 岁</span>
                 )}
-              </div>
-              <button
-                aria-pressed={activeLaureate?.id === laureate.id}
-                className="work-select"
-                onClick={() =>
-                  setSelectedWorkKey(`${prize.id}:${laureate.id}`)
-                }
-                type="button"
-              >
-                阅读官方 Work <span aria-hidden="true">→</span>
-              </button>
-            </article>
+              </span>
+            </button>
           ))}
         </div>
         {activeLaureate && (
@@ -420,24 +416,6 @@ function Dossier({ prize }: { prize: Prize }) {
               <div>
                 <span className="section-kicker">Official Work</span>
                 <h4>{activeLaureate.name}</h4>
-              </div>
-              <div
-                aria-label="切换获奖者的官方 Work"
-                className="work-reader-tabs"
-                role="group"
-              >
-                {prize.laureates.map((laureate) => (
-                  <button
-                    aria-pressed={activeLaureate.id === laureate.id}
-                    key={laureate.id}
-                    onClick={() =>
-                      setSelectedWorkKey(`${prize.id}:${laureate.id}`)
-                    }
-                    type="button"
-                  >
-                    {laureate.name}
-                  </button>
-                ))}
               </div>
             </header>
             <p>{activeLaureate.work}</p>

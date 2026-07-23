@@ -44,9 +44,12 @@ test("server-renders the Nobel research atlas", async () => {
   assert.match(html, /Laureates · Who did what\?/);
   assert.match(html, /Contribution at a glance/);
   assert.match(html, /class="work-reader"/);
-  assert.match(html, /阅读官方 Work/);
+  assert.match(html, /aria-label="阅读 Susumu Kitagawa 的官方 Work"/);
   assert.doesNotMatch(html, /class="card-footer"/);
   assert.doesNotMatch(html, /class="work-details"/);
+  assert.doesNotMatch(html, /class="work-select"/);
+  assert.doesNotMatch(html, /class="work-reader-tabs"/);
+  assert.doesNotMatch(html, />阅读官方 Work</);
   assert.doesNotMatch(html, /No slides confirmed/);
   assert.doesNotMatch(html, /Share 1\/3/);
   assert.doesNotMatch(html, /relation:independent/);
