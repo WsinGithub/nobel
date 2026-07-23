@@ -21,13 +21,16 @@
 - A contribution ID is optional until another record needs to reference it.
 - Keep question, advance, significance, and optional validation separate from official Work.
 - Every interpretive note must cite one or more local source IDs.
+- Preserve Nobel lecture HTML/PDF and lecture slides as P1 snapshots when available.
 
 ## Sources
 
 - Add a dated snapshot instead of overwriting an existing source file.
 - A source may have multiple representations, such as HTML and PDF.
+- Keep lecture text and lecture slides as separate sources because they contain different intellectual content.
 - A representation without `path` is link-only.
 - Do not create separate source-entity JSON files.
+- Keep negative or incomplete historical coverage checks in `analysis/`, not canonical prize records.
 
 ## Workflow
 

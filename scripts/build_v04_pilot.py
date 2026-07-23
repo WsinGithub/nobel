@@ -146,6 +146,69 @@ CASES = [
                 "https://www.nobelprize.org/uploads/2024/10/advanced-chemistryprize2024.pdf",
                 "advanced-chemistryprize2024_2026-07-22.pdf",
             ),
+            {
+                "id": "david-baker-nobel-lecture",
+                "title": "De Novo Protein Design",
+                "kind": "nobel-lecture",
+                "priority": "P1",
+                "laureate_ids": ["david-baker"],
+                "representations": [
+                    {
+                        "format": "html",
+                        "language": "en",
+                        "url": "https://www.nobelprize.org/prizes/chemistry/2024/baker/lecture/",
+                        "path": "sources/baker-nobel-lecture-page_2026-07-23.html",
+                    },
+                    {
+                        "format": "pdf",
+                        "language": "en",
+                        "url": "https://www.nobelprize.org/uploads/2024/12/baker-lecture.pdf",
+                        "path": "sources/baker-nobel-lecture_2026-07-23.pdf",
+                    },
+                ],
+            },
+            {
+                "id": "demis-hassabis-nobel-lecture",
+                "title": "Accelerating scientific discovery with AI",
+                "kind": "nobel-lecture",
+                "priority": "P1",
+                "laureate_ids": ["demis-hassabis"],
+                "representations": [
+                    {
+                        "format": "html",
+                        "language": "en",
+                        "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/lecture/",
+                        "path": "sources/hassabis-nobel-lecture-page_2026-07-23.html",
+                    },
+                    {
+                        "format": "pdf",
+                        "language": "en",
+                        "url": "https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf",
+                        "path": "sources/hassabis-nobel-lecture_2026-07-23.pdf",
+                    },
+                ],
+            },
+            {
+                "id": "john-jumper-nobel-lecture",
+                "title": "Building chemical and biological intuition into protein structure prediction",
+                "kind": "nobel-lecture",
+                "priority": "P1",
+                "laureate_ids": ["john-jumper"],
+                "representations": [
+                    {
+                        "format": "html",
+                        "language": "en",
+                        "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/lecture/",
+                        "path": "sources/jumper-nobel-lecture-page_2026-07-23.html",
+                    },
+                    {
+                        "format": "pdf",
+                        "language": "en",
+                        "url": "https://www.nobelprize.org/uploads/2024/12/jumper-lecture.pdf",
+                        "path": "sources/jumper-nobel-lecture_2026-07-23.pdf",
+                    },
+                ],
+            },
         ],
         "contributions": [
             {
@@ -429,7 +492,10 @@ def build_case(case: dict) -> dict:
         )
 
     for values in case["extra_sources"]:
-        sources.append(source_record(*values))
+        if isinstance(values, dict):
+            sources.append(values)
+        else:
+            sources.append(source_record(*values))
 
     result = {
         "schema": "nobel-prize/0.4",

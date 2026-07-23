@@ -151,6 +151,13 @@ def validate_record(path: Path) -> tuple[int, int, int]:
     if len(laureate_ids) != len(set(laureate_ids)):
         raise ValueError(f"{expected_id} has duplicate laureate ids")
     known_laureates = set(laureate_ids)
+    for source in record["sources"]:
+        unknown = set(source.get("laureate_ids", [])) - known_laureates
+        if unknown:
+            raise KeyError(
+                f"{expected_id} source {source['id']} has unknown laureates: "
+                f"{sorted(unknown)}"
+            )
 
     summary_source_id = record["summary"]["source_id"]
     if summary_source_id not in sources:

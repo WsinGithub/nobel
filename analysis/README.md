@@ -1,3 +1,7 @@
 # analysis
 
 这里保存可重新生成的统计表、关系网络、时间线和专题报告。分析结果应记录生成时间、输入版本和方法，不能反向充当规范数据的无来源证据。
+
+## 当前研究清单
+
+- [pre-2004-source-checklist.md](pre-2004-source-checklist.md)：Nobel Lecture、Lecture Slides 与其他高价值官网资料的历史覆盖下限、2003 年核查结果和 1901–2002 回溯队列。

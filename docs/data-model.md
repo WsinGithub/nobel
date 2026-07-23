@@ -41,6 +41,10 @@ Summary statement 与个人 motivation 允许重复，因为它们分别保存�
 
 来源 `kind` 使用开放字符串，以容纳不同时代的 `press-release`、`speed-read`、`presentation-speech` 等栏目。
 
+Nobel lecture 的网页正文和同内容 PDF 可以作为一个 `nobel-lecture` 来源的不同 representations；官方演讲标题可写入可选的 `source.title`。Lecture slides 是不同的内容形态，应另建一个 `lecture-slides` 来源；即使两者都是 PDF，也不要合并。二者都可通过 `laureate_ids` 关联获奖者，无需增加 lecture 实体。
+
+历史覆盖核查（例如“2003 年是否存在 slides”）属于 `analysis/` 中的派生清单。只有实际确认存在的资料才进入该奖项的 `sources[]`。
+
 ## Derived views
 
 组织实体、地点实体、年度未颁奖索引、timeline、comparison profile、SQLite 和 Logseq 页面均在确有需求时从 canonical records 派生。
