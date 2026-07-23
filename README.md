@@ -30,8 +30,22 @@ config/                       P0/P1/P2 collection policy
 scripts/                      deterministic import and validation
 wiki/                         derived Logseq-compatible pages
 analysis/                     derived databases, statistics, and reports
+web/                          derived interactive Wiki
 docs/                         data-model documentation
 ```
+
+## Web Wiki
+
+```powershell
+python scripts/build_web_data.py
+cd web
+npm install
+npm run dev
+```
+
+Web app 当前提供奖项浏览、横向比较、机构/国家排行、近似获奖年龄排行，以及
+基于 `config/topic-clusters.json` 受控词表的主题和实验方法聚类。未来的
+SQLite/PostgreSQL 查询层仍从 canonical JSON 重建，不取代原始数据。
 
 ## 验证
 

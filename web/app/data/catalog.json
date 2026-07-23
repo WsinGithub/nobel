@@ -1,0 +1,2893 @@
+{
+  "generated_from": "prizes/<category>/<year>/prize.json",
+  "methodology": {
+    "institution_count": "Counts laureate–award affiliations. A laureate with multiple award-time affiliations contributes once to each institution.",
+    "country_count": "Counts countries of award-time affiliations, not nationality or birthplace.",
+    "age": "Approximate age uses prize year minus birth year.",
+    "clusters": "Controlled vocabulary terms are matched against canonical Summary, Facts Work, motivations, and contribution text."
+  },
+  "stats": {
+    "prizes": 9,
+    "laureates": 22,
+    "sources": 77,
+    "p0_slides": 12,
+    "year_min": 1912,
+    "year_max": 2025
+  },
+  "categories": [
+    {
+      "id": "physics",
+      "label": "Physics"
+    },
+    {
+      "id": "chemistry",
+      "label": "Chemistry"
+    },
+    {
+      "id": "medicine",
+      "label": "Physiology or Medicine"
+    },
+    {
+      "id": "economic-sciences",
+      "label": "Economic Sciences"
+    }
+  ],
+  "prizes": [
+    {
+      "id": "chemistry/2025",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2025,
+      "title": "The Nobel Prize in Chemistry 2025",
+      "statement": "The Nobel Prize in Chemistry 2025 was awarded jointly to Susumu Kitagawa, Richard Robson and Omar M. Yaghi \"for the development of metal–organic frameworks\"",
+      "motivations": [
+        "for the development of metal–organic frameworks"
+      ],
+      "laureates": [
+        {
+          "id": "susumu-kitagawa",
+          "name": "Susumu Kitagawa",
+          "share": "1/3",
+          "motivation": "for the development of metal–organic frameworks",
+          "born": {
+            "date": "1951-07-04",
+            "country": "JP"
+          },
+          "died": null,
+          "approx_award_age": 74,
+          "affiliations": [
+            {
+              "organization": "Kyoto University",
+              "country": "JP"
+            }
+          ],
+          "work": "Metal–organic frameworks (MOFs) are porous materials in which metal ions and long carbon-based molecules form crystals with built-in cavities. By varying the building blocks, specific substances can be captured and stored inside the cavities. Following pioneering work by Richard Robson, around the turn of the millenium, Susumu Kitagawa and Omar Yaghi developed more flexible and stable MOFs. These are possible to use, for example, to harvest water from desert air, capture carbon dioxide, store toxic gases or catalyse chemical reactions."
+        },
+        {
+          "id": "richard-robson",
+          "name": "Richard Robson",
+          "share": "1/3",
+          "motivation": "for the development of metal–organic frameworks",
+          "born": {
+            "date": "1937-06-04",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 88,
+          "affiliations": [
+            {
+              "organization": "University of Melbourne",
+              "country": "AU"
+            }
+          ],
+          "work": "Metal–organic frameworks (MOFs) are porous materials in which metal ions and long carbon-based molecules form crystals with built-in cavities. By varying the building blocks, specific substances can be captured and stored inside the cavities. Richard Robson developed the first MOFs in 1989. Since Susumu Kitagawa and Omar Yaghi developed more flexible and stable MOFs, they have become possible to use, for example, to harvest water from desert air, capture carbon dioxide, store toxic gases or catalyse chemical reactions."
+        },
+        {
+          "id": "omar-m-yaghi",
+          "name": "Omar M. Yaghi",
+          "share": "1/3",
+          "motivation": "for the development of metal–organic frameworks",
+          "born": {
+            "date": "1965-02-09",
+            "country": "JO"
+          },
+          "died": null,
+          "approx_award_age": 60,
+          "affiliations": [
+            {
+              "organization": "University of California, Berkeley",
+              "country": "US"
+            }
+          ],
+          "work": "Metal–organic frameworks (MOFs) are porous materials in which metal ions and long carbon-based molecules form crystals with built-in cavities. By varying the building blocks, specific substances can be captured and stored inside the cavities. Following pioneering work by Richard Robson, around the turn of the millenium, Omar Yaghi and Susumu Kitagawa developed more flexible and stable MOFs. These are possible to use, for example, to harvest water from desert air, capture carbon dioxide, store toxic gases or catalyse chemical reactions."
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Development of metal–organic frameworks",
+          "laureate_ids": [
+            "susumu-kitagawa",
+            "richard-robson",
+            "omar-m-yaghi"
+          ],
+          "story": {
+            "question": {
+              "text": "Can molecular building blocks be linked into designed, stable architectures with large and tunable internal cavities?",
+              "sources": [
+                "popular-information"
+              ]
+            },
+            "advance": {
+              "text": "Robson pioneered open framework structures, while Kitagawa and Yaghi developed flexible and stable metal–organic frameworks whose properties can be tuned through their building blocks.",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "MOFs enable selective capture, storage, separation and catalysis, with applications including water harvesting, carbon dioxide capture and hydrogen storage.",
+              "sources": [
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "priority": "P0",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/summary/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "susumu-kitagawa-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "susumu-kitagawa"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/kitagawa/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "richard-robson-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "richard-robson"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/robson/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "omar-m-yaghi-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "omar-m-yaghi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/yaghi/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/press-release/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/10/press-chemistryprize2025.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "They have created new rooms for chemistry",
+          "kind": "popular-information",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/popular-information/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/11/popular-chemistryprize2025-2.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Metal–organic frameworks",
+          "kind": "scientific-background",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/advanced-information/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/10/advanced-chemistryprize2025-1.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "susumu-kitagawa-nobel-lecture",
+          "title": "The Usefulness of the Useless — How MOFs Transformed the Concept of Porous Matter",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "susumu-kitagawa"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/kitagawa/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "richard-robson-nobel-lecture",
+          "title": "Design and Construction of Targeted Extended Structures using Pre-Organized Building Blocks",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "richard-robson"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/robson/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "richard-robson-lecture-slides",
+          "title": "Design and Construction of Targeted Extended Structures using Pre-Organized Building Blocks",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "richard-robson"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-robson.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "omar-m-yaghi-nobel-lecture",
+          "title": "Metal-Organic Frameworks – From Molecules to Society",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "omar-m-yaghi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/yaghi/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "omar-m-yaghi-lecture-slides",
+          "title": "Metal-Organic Frameworks – From Molecules to Society",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "omar-m-yaghi"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-yaghi.pdf",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "slide_count": 2,
+      "slides": [
+        {
+          "id": "richard-robson-lecture-slides",
+          "title": "Design and Construction of Targeted Extended Structures using Pre-Organized Building Blocks",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "richard-robson"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-robson.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "omar-m-yaghi-lecture-slides",
+          "title": "Metal-Organic Frameworks – From Molecules to Society",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "omar-m-yaghi"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-yaghi.pdf",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "source_counts": {
+        "P0": 6,
+        "P1": 6
+      }
+    },
+    {
+      "id": "economic-sciences/2025",
+      "category": "economic-sciences",
+      "category_label": "Economic Sciences",
+      "year": 2025,
+      "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2025",
+      "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2025 was awarded \"for having explained innovation-driven economic growth\" with one half to Joel Mokyr \"for having identified the prerequisites for sustained growth through technological progress\" and the other half jointly to Philippe Aghion and Peter Howitt \"for the theory of sustained growth through creative destruction\"",
+      "motivations": [
+        "for having identified the prerequisites for sustained growth through technological progress",
+        "for the theory of sustained growth through creative destruction"
+      ],
+      "laureates": [
+        {
+          "id": "joel-mokyr",
+          "name": "Joel Mokyr",
+          "share": "1/2",
+          "motivation": "for having identified the prerequisites for sustained growth through technological progress",
+          "born": {
+            "date": "1946-07-26",
+            "country": "NL"
+          },
+          "died": null,
+          "approx_award_age": 79,
+          "affiliations": [
+            {
+              "organization": "Northwestern University",
+              "country": "US"
+            },
+            {
+              "organization": "Eitan Berglas School of Economics, Tel Aviv University",
+              "country": "IL"
+            }
+          ],
+          "work": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. In the 1990s Joel Mokyr used historical sources as one means to uncover the causes of this sustained growth. He demonstrated that if innovations are to succeed one another in a self-generating process, scientific explanations for why innovations work are needed. Mokyr also emphasised the importance of society being open to new ideas and allowing change."
+        },
+        {
+          "id": "philippe-aghion",
+          "name": "Philippe Aghion",
+          "share": "1/4",
+          "motivation": "for the theory of sustained growth through creative destruction",
+          "born": {
+            "date": "1956-08-17",
+            "country": "FR"
+          },
+          "died": null,
+          "approx_award_age": 69,
+          "affiliations": [
+            {
+              "organization": "Collège de France",
+              "country": "FR"
+            },
+            {
+              "organization": "INSEAD",
+              "country": "FR"
+            },
+            {
+              "organization": "London School of Economics and Political Science",
+              "country": "GB"
+            }
+          ],
+          "work": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. Philippe Aghion and Peter Howitt studied the mechanisms behind sustained growth. In 1992, they presented a mathematical model for what is called creative destruction: when a new and better product enters the market, the companies selling the older products lose out. Creative destruction creates conflicts that must be managed in a constructive manner so that innovation will not be blocked."
+        },
+        {
+          "id": "peter-howitt",
+          "name": "Peter Howitt",
+          "share": "1/4",
+          "motivation": "for the theory of sustained growth through creative destruction",
+          "born": {
+            "date": "1946-05-31",
+            "country": "CA"
+          },
+          "died": null,
+          "approx_award_age": 79,
+          "affiliations": [
+            {
+              "organization": "Brown University",
+              "country": "US"
+            }
+          ],
+          "work": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. Peter Howitt and Philippe Aghion studied the mechanisms behind sustained growth. In 1992, they presented a mathematical model for what is called creative destruction: when a new and better product enters the market, the companies selling the older products lose out. Creative destruction creates conflicts that must be managed in a constructive manner so that innovation will not be blocked."
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Prerequisites for sustained growth through technological progress",
+          "laureate_ids": [
+            "joel-mokyr"
+          ],
+          "story": {
+            "question": {
+              "text": "Why did technological advances begin to generate sustained economic growth after centuries in which stagnation was the norm?",
+              "sources": [
+                "press-release",
+                "popular-information"
+              ]
+            },
+            "advance": {
+              "text": "Using historical evidence, Mokyr identified prerequisites that allowed technological knowledge and practical innovation to become a self-sustaining process.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "The work explains the historical transition from episodic improvements to sustained growth and why the conditions supporting progress cannot be taken for granted.",
+              "sources": [
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Theory of sustained growth through creative destruction",
+          "laureate_ids": [
+            "philippe-aghion",
+            "peter-howitt"
+          ],
+          "story": {
+            "question": {
+              "text": "How can recurring innovation, together with the displacement of older technologies and firms, generate long-run economic growth?",
+              "sources": [
+                "popular-information"
+              ]
+            },
+            "advance": {
+              "text": "Aghion and Howitt formalised creative destruction in a model where innovations replace earlier products and production methods while driving continued growth.",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Their framework makes innovation-driven growth analysable and clarifies how policy, competition and institutions can either support or obstruct continued progress.",
+              "sources": [
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "priority": "P0",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "joel-mokyr-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "joel-mokyr"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "philippe-aghion-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "philippe-aghion"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "peter-howitt-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "peter-howitt"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/10/press-economicsciences2025-1.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "From stagnation to sustained growth",
+          "kind": "popular-information",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/popular-information/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/10/popular-economicsciences2025-3.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Scientific background to the Prize in Economic Sciences 2025",
+          "kind": "scientific-background",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/advanced-information/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/10/advanced-economicsciencesprize2025-1.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "joel-mokyr-nobel-lecture",
+          "title": "The Past and Future of Innovation: Can Progress be sustained?",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "joel-mokyr"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "joel-mokyr-lecture-slides",
+          "title": "The Past and Future of Innovation: Can Progress be sustained?",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "joel-mokyr"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2026/04/mokyr-lecture-slides.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "philippe-aghion-nobel-lecture",
+          "title": "The Economics of Creative Destruction",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "philippe-aghion"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "philippe-aghion-lecture-slides",
+          "title": "The Economics of Creative Destruction",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "philippe-aghion"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-aghion.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "peter-howitt-nobel-lecture",
+          "title": "Creative Destruction and Economic Growth",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "peter-howitt"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/lecture/",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "slide_count": 2,
+      "slides": [
+        {
+          "id": "joel-mokyr-lecture-slides",
+          "title": "The Past and Future of Innovation: Can Progress be sustained?",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "joel-mokyr"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2026/04/mokyr-lecture-slides.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "philippe-aghion-lecture-slides",
+          "title": "The Economics of Creative Destruction",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "philippe-aghion"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-aghion.pdf",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "source_counts": {
+        "P0": 6,
+        "P1": 6
+      }
+    },
+    {
+      "id": "medicine/2025",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 2025,
+      "title": "The Nobel Prize in Physiology or Medicine 2025",
+      "statement": "The Nobel Prize in Physiology or Medicine 2025 was awarded jointly to Mary E. Brunkow, Frederick J. Ramsdell and Shimon Sakaguchi \"for their discoveries concerning peripheral immune tolerance\"",
+      "motivations": [
+        "for their discoveries concerning peripheral immune tolerance"
+      ],
+      "laureates": [
+        {
+          "id": "mary-brunkow",
+          "name": "Mary E. Brunkow",
+          "share": "1/3",
+          "motivation": "for their discoveries concerning peripheral immune tolerance",
+          "born": {
+            "date": "1961-04-23",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 64,
+          "affiliations": [
+            {
+              "organization": "Institute for Systems Biology",
+              "country": "US"
+            }
+          ],
+          "work": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. Following Mary Brunkow and Fred Ramsdell’s discovery, six years later, that mutations in a gene cause autoimmune diseases, Sakaguchi was able to show that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations."
+        },
+        {
+          "id": "fred-ramsdell",
+          "name": "Frederick J. Ramsdell",
+          "share": "1/3",
+          "motivation": "for their discoveries concerning peripheral immune tolerance",
+          "born": {
+            "date": "1960-12-04",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 65,
+          "affiliations": [
+            {
+              "organization": "Sonoma Biotherapeutics",
+              "country": "US"
+            }
+          ],
+          "work": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. In 2001, Fred Ramsdell and Mary Brunkow found that mutations in a gene cause autoimmune diseases. Two years later Sakaguchi showed that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations."
+        },
+        {
+          "id": "shimon-sakaguchi",
+          "name": "Shimon Sakaguchi",
+          "share": "1/3",
+          "motivation": "for their discoveries concerning peripheral immune tolerance",
+          "born": {
+            "date": "1951-01-19",
+            "country": "JP"
+          },
+          "died": null,
+          "approx_award_age": 74,
+          "affiliations": [
+            {
+              "organization": "The University of Osaka",
+              "country": "JP"
+            }
+          ],
+          "work": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. Following Mary Brunkow and Fred Ramsdell’s discovery, six years later, that mutations in a gene cause autoimmune diseases, Sakaguchi was able to show that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations."
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Discovery of regulatory T cells",
+          "laureate_ids": [
+            "shimon-sakaguchi"
+          ],
+          "story": {
+            "question": {
+              "text": "What prevents self-reactive immune cells that escape elimination in the thymus from attacking the body?",
+              "sources": [
+                "popular-information"
+              ]
+            },
+            "advance": {
+              "text": "Sakaguchi identified a distinct class of regulatory T cells that restrains harmful immune reactions outside the thymus.",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "The discovery established peripheral immune tolerance as a fundamental control system and opened a new field of immunology.",
+              "sources": [
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Identification of FOXP3 as a key regulator of immune tolerance",
+          "laureate_ids": [
+            "mary-brunkow",
+            "fred-ramsdell"
+          ],
+          "story": {
+            "question": {
+              "text": "Which genetic mechanism gives regulatory T cells their identity and immune-suppressing function?",
+              "sources": [
+                "popular-information"
+              ]
+            },
+            "advance": {
+              "text": "Brunkow and Ramsdell traced the scurfy mouse disorder to mutations in Foxp3, linking this transcription factor to regulatory T-cell function and human autoimmune disease.",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "The result connected a molecular mechanism to peripheral tolerance and supports therapeutic strategies for autoimmunity, cancer and transplantation.",
+              "sources": [
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "priority": "P0",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/summary/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "mary-brunkow-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "mary-brunkow"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/brunkow/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "fred-ramsdell-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "fred-ramsdell"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/ramsdell/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "shimon-sakaguchi-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "shimon-sakaguchi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/sakaguchi/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/press-release/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/10/press-medicineprize2025.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "They understood how the immune system is kept in check",
+          "kind": "popular-information",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/popular-information/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/10/popular-medicineprize2025-2.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Immune tolerance: The identification of regulatory T cells and FOXP3",
+          "kind": "scientific-background",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/advanced-information/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/advanced-medicineprize2025-2.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "mary-brunkow-nobel-lecture",
+          "title": "FoxP3/Scurfin: A Key Driver of Peripheral Immune Tolerance",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "mary-brunkow"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/brunkow/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "mary-brunkow-lecture-slides",
+          "title": "FoxP3/Scurfin: A Key Driver of Peripheral Immune Tolerance",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "mary-brunkow"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2026/04/brunkow-lecture-slides.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "fred-ramsdell-nobel-lecture",
+          "title": "From the Manhattan Project to Autoimmune therapy",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "fred-ramsdell"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/ramsdell/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "fred-ramsdell-lecture-slides",
+          "title": "From the Manhattan Project to Autoimmune therapy",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "fred-ramsdell"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2026/04/ramsdell-lecture-slides.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "shimon-sakaguchi-nobel-lecture",
+          "title": "Regulatory T cells for Immune Tolerance: Discovery and Clinical Prospects",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "shimon-sakaguchi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/sakaguchi/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "shimon-sakaguchi-lecture-slides",
+          "title": "Regulatory T cells for Immune Tolerance: Discovery and Clinical Prospects",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "shimon-sakaguchi"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2026/05/sakaguchi-lecture-slides.pdf",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "mary-brunkow-lecture-slides",
+          "title": "FoxP3/Scurfin: A Key Driver of Peripheral Immune Tolerance",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "mary-brunkow"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2026/04/brunkow-lecture-slides.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "fred-ramsdell-lecture-slides",
+          "title": "From the Manhattan Project to Autoimmune therapy",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "fred-ramsdell"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2026/04/ramsdell-lecture-slides.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "shimon-sakaguchi-lecture-slides",
+          "title": "Regulatory T cells for Immune Tolerance: Discovery and Clinical Prospects",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "shimon-sakaguchi"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2026/05/sakaguchi-lecture-slides.pdf",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "source_counts": {
+        "P0": 7,
+        "P1": 6
+      }
+    },
+    {
+      "id": "physics/2025",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 2025,
+      "title": "The Nobel Prize in Physics 2025",
+      "statement": "The Nobel Prize in Physics 2025 was awarded jointly to John Clarke, Michel H. Devoret and John M. Martinis \"for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit\"",
+      "motivations": [
+        "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit"
+      ],
+      "laureates": [
+        {
+          "id": "john-clarke",
+          "name": "John Clarke",
+          "share": "1/3",
+          "motivation": "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit",
+          "born": {
+            "date": "1942",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 83,
+          "affiliations": [
+            {
+              "organization": "University of California, Berkeley",
+              "country": "US"
+            }
+          ],
+          "work": "In quantum mechanics, particles can move straight through a barrier, in a process called tunnelling. Quantum mechanical behaviour is mainly exhibited at extremely microscopic scales. However, in 1984 and 1985, John Clarke, Michel H. Devoret and John M. Martinis demonstrated quantum mechanical properties on a macroscopic scale. In an electrical circuit built from superconductors – which conduct current without any resistance – tunnelling through an insulating layer occurred because the charged particles behaved as a single particle."
+        },
+        {
+          "id": "michel-devoret",
+          "name": "Michel H. Devoret",
+          "share": "1/3",
+          "motivation": "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit",
+          "born": {
+            "date": "1953",
+            "country": "FR"
+          },
+          "died": null,
+          "approx_award_age": 72,
+          "affiliations": [
+            {
+              "organization": "Yale University",
+              "country": "US"
+            },
+            {
+              "organization": "University of California, Santa Barbara",
+              "country": "US"
+            },
+            {
+              "organization": "Google Quantum AI",
+              "country": "US"
+            }
+          ],
+          "work": "In quantum mechanics, particles can move straight through a barrier, in a process called tunnelling. Quantum mechanical behaviour is mainly exhibited at extremely microscopic scales. However, in 1984 and 1985, Michel H. Devoret, John Clarke and John M. Martinis demonstrated quantum mechanical properties on a macroscopic scale. In an electrical circuit built from superconductors – which conduct current without any resistance – tunnelling through an insulating layer occurred because the charged particles behaved as a single particle."
+        },
+        {
+          "id": "john-martinis",
+          "name": "John M. Martinis",
+          "share": "1/3",
+          "motivation": "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit",
+          "born": {
+            "date": "1958"
+          },
+          "died": null,
+          "approx_award_age": 67,
+          "affiliations": [
+            {
+              "organization": "University of California, Santa Barbara",
+              "country": "US"
+            },
+            {
+              "organization": "Qolab",
+              "country": "US"
+            }
+          ],
+          "work": "In quantum mechanics, particles can move straight through a barrier, in a process called tunnelling. Quantum mechanical behaviour is mainly exhibited at extremely microscopic scales. However, in 1984 and 1985, John M. Martinis, Michel H. Devoret and John Clarke demonstrated quantum mechanical properties on a macroscopic scale. In an electrical circuit built from superconductors – which conduct current without any resistance – tunnelling through an insulating layer occurred because the charged particles behaved as a single particle."
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Macroscopic quantum tunnelling and energy quantisation in superconducting circuits",
+          "laureate_ids": [
+            "john-clarke",
+            "michel-devoret",
+            "john-martinis"
+          ],
+          "story": {
+            "question": {
+              "text": "Can a system large enough to be held in the hand exhibit quantum tunnelling and discrete energy levels?",
+              "sources": [
+                "popular-information"
+              ]
+            },
+            "advance": {
+              "text": "The laureates built and measured a superconducting electrical circuit that displayed macroscopic quantum tunnelling and quantised energy absorption and emission.",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "The experiments demonstrated quantum mechanics at a macroscopic circuit scale and created opportunities for quantum computing, sensing and cryptography.",
+              "sources": [
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "priority": "P0",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2025/summary/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-clarke-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "john-clarke"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2025/clarke/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "michel-devoret-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "michel-devoret"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2025/devoret/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-martinis-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "john-martinis"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2025/martinis/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2025/press-release/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/press-physicsprize2025-3.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Quantum properties on a human scale",
+          "kind": "popular-information",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2025/popular-information/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/popular-physicsprize2025-4.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Scientific background to the Nobel Prize in Physics 2025",
+          "kind": "scientific-background",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2025/advanced-information/",
+              "archived": true
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/10/advanced-physicsprize2025.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-clarke-nobel-lecture",
+          "title": "From SLUGs to macroscopic quantum phenomena",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "john-clarke"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2025/clarke/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-clarke-lecture-slides",
+          "title": "From SLUGs to macroscopic quantum phenomena",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "john-clarke"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-clarke.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "michel-devoret-nobel-lecture",
+          "title": "From macroscopic quantum phenomena to artificial atoms",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "michel-devoret"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2025/devoret/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-martinis-nobel-lecture",
+          "title": "Prehistoric Superconducting Qubits",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "john-martinis"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2025/martinis/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-martinis-lecture-slides",
+          "title": "Prehistoric Superconducting Qubits",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "john-martinis"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-martinis.pdf",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "slide_count": 2,
+      "slides": [
+        {
+          "id": "john-clarke-lecture-slides",
+          "title": "From SLUGs to macroscopic quantum phenomena",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "john-clarke"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-clarke.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-martinis-lecture-slides",
+          "title": "Prehistoric Superconducting Qubits",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "john-martinis"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-martinis.pdf",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "source_counts": {
+        "P0": 6,
+        "P1": 6
+      }
+    },
+    {
+      "id": "chemistry/2024",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2024,
+      "title": "The Nobel Prize in Chemistry 2024",
+      "statement": "The Nobel Prize in Chemistry 2024 was divided, one half awarded to David Baker \"for computational protein design\", the other half jointly to Demis Hassabis and John Jumper \"for protein structure prediction\"",
+      "motivations": [
+        "for computational protein design",
+        "for protein structure prediction"
+      ],
+      "laureates": [
+        {
+          "id": "david-baker",
+          "name": "David Baker",
+          "share": "1/2",
+          "motivation": "for computational protein design",
+          "born": {
+            "date": "1962",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 62,
+          "affiliations": [
+            {
+              "organization": "University of Washington",
+              "country": "US"
+            },
+            {
+              "organization": "Howard Hughes Medical Institute",
+              "country": "US"
+            }
+          ],
+          "work": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids, which can be described as life’s building blocks. In 2003, David Baker succeeded in using these blocks to design a new protein that was unlike any other protein. Baker used computer-based methods, which he had developed. This created opportunities to develop an enormous diversity of new proteins. New proteins can be used in, for example, drugs, vaccines and materials and sensors."
+        },
+        {
+          "id": "demis-hassabis",
+          "name": "Demis Hassabis",
+          "share": "1/4",
+          "motivation": "for protein structure prediction",
+          "born": {
+            "date": "1976-07-27",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 48,
+          "affiliations": [
+            {
+              "organization": "Google DeepMind",
+              "country": "GB"
+            }
+          ],
+          "work": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids. These are linked together in long strings that fold up to make a three-dimensional structure. In 2020, Demis Hassabis and John Jumper presented an AI model called AlphaFold2. With its help, they have been able to predict the structure of virtually all known proteins. AlphaFold2 has been widely used in many areas, including research into pharmaceuticals and environmental technology."
+        },
+        {
+          "id": "john-jumper",
+          "name": "John Jumper",
+          "share": "1/4",
+          "motivation": "for protein structure prediction",
+          "born": {
+            "date": "1985",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 39,
+          "affiliations": [
+            {
+              "organization": "Google DeepMind",
+              "country": "GB"
+            }
+          ],
+          "work": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids. These are linked together in long strings that fold up to make a three-dimensional structure. In 2020, John Jumper and Demis Hassabis presented an AI model called AlphaFold2. With its help, they have been able to predict the structure of virtually all known proteins. AlphaFold2 has been widely used in many areas, including research into pharmaceuticals and environmental technology."
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Computational protein design",
+          "laureate_ids": [
+            "david-baker"
+          ]
+        },
+        {
+          "title": "Protein structure prediction",
+          "laureate_ids": [
+            "demis-hassabis",
+            "john-jumper"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "priority": "P0",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "david-baker-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "david-baker"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/baker/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "demis-hassabis-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "demis-hassabis"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-jumper-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "john-jumper"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": null,
+          "kind": "popular-information",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": null,
+          "kind": "scientific-background",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/10/advanced-chemistryprize2024.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "david-baker-nobel-lecture",
+          "title": "De Novo Protein Design",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "david-baker"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/baker/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "david-baker-lecture-slides",
+          "title": "De Novo Protein Design",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "david-baker"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/12/baker-lecture.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "demis-hassabis-nobel-lecture",
+          "title": "Accelerating scientific discovery with AI",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "demis-hassabis"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "demis-hassabis-lecture-slides",
+          "title": "Accelerating scientific discovery with AI",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "demis-hassabis"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-jumper-nobel-lecture",
+          "title": "Building chemical and biological intuition into protein structure prediction",
+          "kind": "nobel-lecture",
+          "priority": "P1",
+          "laureate_ids": [
+            "john-jumper"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/lecture/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-jumper-lecture-slides",
+          "title": "Building chemical and biological intuition into protein structure prediction",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "john-jumper"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/12/jumper-lecture.pdf",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "david-baker-lecture-slides",
+          "title": "De Novo Protein Design",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "david-baker"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/12/baker-lecture.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "demis-hassabis-lecture-slides",
+          "title": "Accelerating scientific discovery with AI",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "demis-hassabis"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "john-jumper-lecture-slides",
+          "title": "Building chemical and biological intuition into protein structure prediction",
+          "kind": "lecture-slides",
+          "priority": "P0",
+          "laureate_ids": [
+            "john-jumper"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/12/jumper-lecture.pdf",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "source_counts": {
+        "P0": 7,
+        "P1": 6
+      }
+    },
+    {
+      "id": "chemistry/2007",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2007,
+      "title": "The Nobel Prize in Chemistry 2007",
+      "statement": "The Nobel Prize in Chemistry 2007 was awarded to Gerhard Ertl \"for his studies of chemical processes on solid surfaces\"",
+      "motivations": [
+        "for his studies of chemical processes on solid surfaces"
+      ],
+      "laureates": [
+        {
+          "id": "gerhard-ertl",
+          "name": "Gerhard Ertl",
+          "share": "1/1",
+          "motivation": "for his studies of chemical processes on solid surfaces",
+          "born": {
+            "date": "1936-10-10",
+            "country": "DE"
+          },
+          "died": null,
+          "approx_award_age": 71,
+          "affiliations": [
+            {
+              "organization": "Fritz-Haber-Institut der Max-Planck-Gesellschaft",
+              "country": "DE"
+            }
+          ],
+          "work": "Often, chemical reactions are speeded up by surfaces, as in the case when gaseous molecules come in contact with a metal surface. During the 1960s Gerhard Ertl developed a number of methods for studying surface chemical reactions. Among other things, he made use of techniques for producing a very pure vacuum, which had been developed within the semiconductor industry. Ertl was able to map out details of a process of great importance in the production of artificial fertilizer: the Haber-Bosch process in which nitrogen in the air is converted to ammonia via an iron catalyst."
+        }
+      ],
+      "contributions": [],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "priority": "P0",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2007/summary/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "gerhard-ertl-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "gerhard-ertl"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2007/ertl/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2007/press-release/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": null,
+          "kind": "popular-information",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2007/popular-information/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": null,
+          "kind": "scientific-background",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2007-1.pdf",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": [],
+      "source_counts": {
+        "P0": 2,
+        "P1": 3
+      }
+    },
+    {
+      "id": "medicine/1984",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 1984,
+      "title": "The Nobel Prize in Physiology or Medicine 1984",
+      "statement": "The Nobel Prize in Physiology or Medicine 1984 was awarded jointly to Niels K. Jerne, Georges J.F. Köhler and César Milstein \"for theories concerning the specificity in development and control of the immune system and the discovery of the principle for production of monoclonal antibodies\"",
+      "motivations": [
+        "for theories concerning the specificity in development and control of the immune system and the discovery of the principle for production of monoclonal antibodies"
+      ],
+      "laureates": [
+        {
+          "id": "niels-jerne",
+          "name": "Niels K. Jerne",
+          "share": "1/3",
+          "motivation": "for theories concerning the specificity in development and control of the immune system and the discovery of the principle for production of monoclonal antibodies",
+          "born": {
+            "date": "1911-12-23",
+            "country": "GB"
+          },
+          "died": {
+            "date": "1994-10-07",
+            "country": "FR"
+          },
+          "approx_award_age": 73,
+          "affiliations": [
+            {
+              "organization": "Basel Institute for Immunology",
+              "country": "CH"
+            }
+          ],
+          "work": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. In 1955 Niels Jerne asserted that all kinds of antibodies already have developed during the fetus stage and that the immune system functions through selection. In 1971 he asserted that lymphocytes teach themselves to recognize the body’s own substances in the thymus gland. His 1974 network theory is based on the idea that antibodies not only attach themselves to an antigen, but also can become attached to other antibodies. An immunological reaction arises when an antigen disturbs the system’s equilibrium."
+        },
+        {
+          "id": "georges-kohler",
+          "name": "Georges J.F. Köhler",
+          "share": "1/3",
+          "motivation": "for theories concerning the specificity in development and control of the immune system and the discovery of the principle for production of monoclonal antibodies",
+          "born": {
+            "date": "1946-04-17",
+            "country": "DE"
+          },
+          "died": {
+            "date": "1995-03-01",
+            "country": "DE"
+          },
+          "approx_award_age": 38,
+          "affiliations": [
+            {
+              "organization": "Basel Institute for Immunology",
+              "country": "CH"
+            }
+          ],
+          "work": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. We have millions of different antibodies, but each cell can produce only one kind of antibody. Sometimes a cell that forms a certain kind of antibody grows abnormally and a tumor is formed. In 1975 George Köhler and Cesar Milstein developed a method for combining such tumor cells with cells that are immune to a certain antigen so that antibodies of the same type—monoclonal antibodies—can be produced."
+        },
+        {
+          "id": "cesar-milstein",
+          "name": "César Milstein",
+          "share": "1/3",
+          "motivation": "for theories concerning the specificity in development and control of the immune system and the discovery of the principle for production of monoclonal antibodies",
+          "born": {
+            "date": "1927-10-08",
+            "country": "AR"
+          },
+          "died": {
+            "date": "2002-03-24",
+            "country": "GB"
+          },
+          "approx_award_age": 57,
+          "affiliations": [
+            {
+              "organization": "MRC Laboratory of Molecular Biology",
+              "country": "GB"
+            }
+          ],
+          "work": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. We have millions of different antibodies, but each cell can produce only one kind of antibody. Sometimes a cell that forms a certain kind of antibody grows abnormally and a tumor is formed. In 1975 Cesar Milstein and George Köhler developed a method for combining such tumor cells with cells that are immune to a certain antigen so that antibodies of the same type—monoclonal antibodies—can be produced."
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Theories of immune-system specificity and regulation",
+          "laureate_ids": [
+            "niels-jerne"
+          ]
+        },
+        {
+          "title": "Principle for producing monoclonal antibodies",
+          "laureate_ids": [
+            "georges-kohler",
+            "cesar-milstein"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "priority": "P0",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/1984/summary/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "niels-jerne-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "niels-jerne"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/1984/jerne/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "georges-kohler-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "georges-kohler"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/1984/kohler/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "cesar-milstein-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "cesar-milstein"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/1984/milstein/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/1984/press-release/",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": [],
+      "source_counts": {
+        "P0": 4,
+        "P1": 1
+      }
+    },
+    {
+      "id": "physics/1921",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 1921,
+      "title": "The Nobel Prize in Physics 1921",
+      "statement": "The Nobel Prize in Physics 1921 was awarded to Albert Einstein \"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\"",
+      "motivations": [
+        "for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect"
+      ],
+      "laureates": [
+        {
+          "id": "albert-einstein",
+          "name": "Albert Einstein",
+          "share": "1/1",
+          "motivation": "for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect",
+          "born": {
+            "date": "1879-03-14",
+            "country": "DE"
+          },
+          "died": {
+            "date": "1955-04-18",
+            "country": "US"
+          },
+          "approx_award_age": 42,
+          "affiliations": [
+            {
+              "organization": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik",
+              "country": "DE"
+            }
+          ],
+          "work": "If metal electrodes are exposed to light, electrical sparks between them occur more readily. For this photoelectric effect to occur, the light waves must be above a certain frequency, however. According to physics theory, the light's intensity should be critical. In one of several epoch-making studies beginning in 1905, Albert Einstein explained that light consists of quanta—packets with fixed energies corresponding to certain frequencies. One such light quantum, a photon, must have a certain minimum frequency before it can liberate an electron."
+        }
+      ],
+      "contributions": [],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "priority": "P0",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "albert-einstein-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "albert-einstein"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": [],
+      "source_counts": {
+        "P0": 2
+      }
+    },
+    {
+      "id": "chemistry/1912",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 1912,
+      "title": "The Nobel Prize in Chemistry 1912",
+      "statement": "The Nobel Prize in Chemistry 1912 was divided equally between Victor Grignard \"for the discovery of the so-called Grignard reagent, which in recent years has greatly advanced the progress of organic chemistry\" and Paul Sabatier \"for his method of hydrogenating organic compounds in the presence of finely disintegrated metals whereby the progress of organic chemistry has been greatly advanced in recent years\"",
+      "motivations": [
+        "for his method of hydrogenating organic compounds in the presence of finely disintegrated metals whereby the progress of organic chemistry has been greatly advanced in recent years",
+        "for the discovery of the so-called Grignard reagent, which in recent years has greatly advanced the progress of organic chemistry"
+      ],
+      "laureates": [
+        {
+          "id": "paul-sabatier",
+          "name": "Paul Sabatier",
+          "share": "1/2",
+          "motivation": "for his method of hydrogenating organic compounds in the presence of finely disintegrated metals whereby the progress of organic chemistry has been greatly advanced in recent years",
+          "born": {
+            "date": "1854-11-05",
+            "country": "FR"
+          },
+          "died": {
+            "date": "1941-08-14",
+            "country": "FR"
+          },
+          "approx_award_age": 58,
+          "affiliations": [
+            {
+              "organization": "Toulouse University",
+              "country": "FR"
+            }
+          ],
+          "work": "Nature is full of organic substances—a large and varied quantity of chemical compounds that contain the element carbon. Combining—synthesizing—organic substances by chemical means is important in both scientific and industrial contexts. Around 1897 Paul Sabatier developed a method for causing unsaturated organic substances to absorb hydrogen and form new organic compounds. The method primarily uses nickel, but also other metals, as catalysts—substances that facilitate the process without being integrated into the final product."
+        },
+        {
+          "id": "victor-grignard",
+          "name": "Victor Grignard",
+          "share": "1/2",
+          "motivation": "for the discovery of the so-called Grignard reagent, which in recent years has greatly advanced the progress of organic chemistry",
+          "born": {
+            "date": "1871-05-06",
+            "country": "FR"
+          },
+          "died": {
+            "date": "1935-12-13",
+            "country": "FR"
+          },
+          "approx_award_age": 41,
+          "affiliations": [
+            {
+              "organization": "Nancy University",
+              "country": "FR"
+            }
+          ],
+          "work": "Nature is full of organic substances—a large and varied quantity of chemical compounds that contain the element carbon. Combining—synthesizing—organic substances by chemical means is important in both scientific and industrial contexts. In 1900 Victor Grignard developed a method for combining more basic organic compounds into more complex ones by causing carbon atoms to be bound to one another. The method uses magnesium as a reagent - a substance that activates the process."
+        }
+      ],
+      "contributions": [],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "priority": "P0",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/1912/summary/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "paul-sabatier-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "paul-sabatier"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/1912/sabatier/facts/",
+              "archived": true
+            }
+          ]
+        },
+        {
+          "id": "victor-grignard-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "priority": "P0",
+          "laureate_ids": [
+            "victor-grignard"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/1912/grignard/facts/",
+              "archived": true
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": [],
+      "source_counts": {
+        "P0": 3
+      }
+    }
+  ],
+  "rankings": {
+    "institutions": [
+      {
+        "name": "Basel Institute for Immunology",
+        "laureate_affiliations": 2,
+        "prize_count": 1
+      },
+      {
+        "name": "Google DeepMind",
+        "laureate_affiliations": 2,
+        "prize_count": 1
+      },
+      {
+        "name": "University of California, Berkeley",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "name": "University of California, Santa Barbara",
+        "laureate_affiliations": 2,
+        "prize_count": 1
+      },
+      {
+        "name": "Brown University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Collège de France",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Eitan Berglas School of Economics, Tel Aviv University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Fritz-Haber-Institut der Max-Planck-Gesellschaft",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Google Quantum AI",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Howard Hughes Medical Institute",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "INSEAD",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Institute for Systems Biology",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Kyoto University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "London School of Economics and Political Science",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "MRC Laboratory of Molecular Biology",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Nancy University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Northwestern University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Qolab",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Sonoma Biotherapeutics",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "The University of Osaka",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Toulouse University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University of Melbourne",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University of Washington",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Yale University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      }
+    ],
+    "countries": [
+      {
+        "code": "US",
+        "laureate_affiliations": 9,
+        "prize_count": 5
+      },
+      {
+        "code": "GB",
+        "laureate_affiliations": 4,
+        "prize_count": 3
+      },
+      {
+        "code": "FR",
+        "laureate_affiliations": 3,
+        "prize_count": 2
+      },
+      {
+        "code": "CH",
+        "laureate_affiliations": 2,
+        "prize_count": 1
+      },
+      {
+        "code": "DE",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "code": "JP",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "code": "AU",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "code": "IL",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      }
+    ],
+    "youngest": [
+      {
+        "prize_id": "medicine/1984",
+        "category": "Physiology or Medicine",
+        "year": 1984,
+        "laureate": "Georges J.F. Köhler",
+        "age": 38
+      },
+      {
+        "prize_id": "chemistry/2024",
+        "category": "Chemistry",
+        "year": 2024,
+        "laureate": "John Jumper",
+        "age": 39
+      },
+      {
+        "prize_id": "chemistry/1912",
+        "category": "Chemistry",
+        "year": 1912,
+        "laureate": "Victor Grignard",
+        "age": 41
+      },
+      {
+        "prize_id": "physics/1921",
+        "category": "Physics",
+        "year": 1921,
+        "laureate": "Albert Einstein",
+        "age": 42
+      },
+      {
+        "prize_id": "chemistry/2024",
+        "category": "Chemistry",
+        "year": 2024,
+        "laureate": "Demis Hassabis",
+        "age": 48
+      },
+      {
+        "prize_id": "medicine/1984",
+        "category": "Physiology or Medicine",
+        "year": 1984,
+        "laureate": "César Milstein",
+        "age": 57
+      },
+      {
+        "prize_id": "chemistry/1912",
+        "category": "Chemistry",
+        "year": 1912,
+        "laureate": "Paul Sabatier",
+        "age": 58
+      },
+      {
+        "prize_id": "chemistry/2025",
+        "category": "Chemistry",
+        "year": 2025,
+        "laureate": "Omar M. Yaghi",
+        "age": 60
+      }
+    ],
+    "oldest": [
+      {
+        "prize_id": "chemistry/2025",
+        "category": "Chemistry",
+        "year": 2025,
+        "laureate": "Richard Robson",
+        "age": 88
+      },
+      {
+        "prize_id": "physics/2025",
+        "category": "Physics",
+        "year": 2025,
+        "laureate": "John Clarke",
+        "age": 83
+      },
+      {
+        "prize_id": "economic-sciences/2025",
+        "category": "Economic Sciences",
+        "year": 2025,
+        "laureate": "Peter Howitt",
+        "age": 79
+      },
+      {
+        "prize_id": "economic-sciences/2025",
+        "category": "Economic Sciences",
+        "year": 2025,
+        "laureate": "Joel Mokyr",
+        "age": 79
+      },
+      {
+        "prize_id": "chemistry/2025",
+        "category": "Chemistry",
+        "year": 2025,
+        "laureate": "Susumu Kitagawa",
+        "age": 74
+      },
+      {
+        "prize_id": "medicine/2025",
+        "category": "Physiology or Medicine",
+        "year": 2025,
+        "laureate": "Shimon Sakaguchi",
+        "age": 74
+      },
+      {
+        "prize_id": "medicine/1984",
+        "category": "Physiology or Medicine",
+        "year": 1984,
+        "laureate": "Niels K. Jerne",
+        "age": 73
+      },
+      {
+        "prize_id": "physics/2025",
+        "category": "Physics",
+        "year": 2025,
+        "laureate": "Michel H. Devoret",
+        "age": 72
+      }
+    ],
+    "age_method": "Approximate age = prize year − birth year."
+  },
+  "clusters": [
+    {
+      "id": "catalysis",
+      "label": "Catalysis",
+      "kind": "field",
+      "description": "Catalysts, catalytic reactions, and the molecular understanding of reaction surfaces.",
+      "prize_ids": [
+        "chemistry/1912",
+        "chemistry/2007",
+        "chemistry/2025"
+      ],
+      "prize_count": 3,
+      "prize_titles": [
+        "The Nobel Prize in Chemistry 1912",
+        "The Nobel Prize in Chemistry 2007",
+        "The Nobel Prize in Chemistry 2025"
+      ],
+      "children": []
+    },
+    {
+      "id": "surface-science",
+      "label": "Surface science",
+      "kind": "field",
+      "description": "Chemical and physical processes occurring at solid surfaces.",
+      "prize_ids": [
+        "chemistry/2007"
+      ],
+      "prize_count": 1,
+      "prize_titles": [
+        "The Nobel Prize in Chemistry 2007"
+      ],
+      "children": []
+    },
+    {
+      "id": "protein-science",
+      "label": "Protein science",
+      "kind": "field",
+      "description": "Protein structure, design, prediction, and biological function.",
+      "prize_ids": [
+        "chemistry/2024"
+      ],
+      "prize_count": 1,
+      "prize_titles": [
+        "The Nobel Prize in Chemistry 2024"
+      ],
+      "children": []
+    },
+    {
+      "id": "artificial-intelligence",
+      "label": "Artificial intelligence",
+      "kind": "approach",
+      "description": "Machine learning and artificial intelligence as engines of scientific discovery.",
+      "prize_ids": [
+        "chemistry/2024"
+      ],
+      "prize_count": 1,
+      "prize_titles": [
+        "The Nobel Prize in Chemistry 2024"
+      ],
+      "children": []
+    },
+    {
+      "id": "immunology",
+      "label": "Immunology",
+      "kind": "field",
+      "description": "Immune regulation, antibodies, lymphocytes, and immune tolerance.",
+      "prize_ids": [
+        "medicine/1984",
+        "medicine/2025"
+      ],
+      "prize_count": 2,
+      "prize_titles": [
+        "The Nobel Prize in Physiology or Medicine 1984",
+        "The Nobel Prize in Physiology or Medicine 2025"
+      ],
+      "children": []
+    },
+    {
+      "id": "quantum-physics",
+      "label": "Quantum physics",
+      "kind": "field",
+      "description": "Quantum phenomena, quantisation, tunnelling, and light–matter interactions.",
+      "prize_ids": [
+        "physics/1921",
+        "physics/2025"
+      ],
+      "prize_count": 2,
+      "prize_titles": [
+        "The Nobel Prize in Physics 1921",
+        "The Nobel Prize in Physics 2025"
+      ],
+      "children": []
+    },
+    {
+      "id": "porous-materials",
+      "label": "Porous materials",
+      "kind": "material-family",
+      "description": "Designed porous structures, including metal–organic frameworks.",
+      "prize_ids": [
+        "chemistry/2025"
+      ],
+      "prize_count": 1,
+      "prize_titles": [
+        "The Nobel Prize in Chemistry 2025"
+      ],
+      "children": []
+    },
+    {
+      "id": "innovation-growth",
+      "label": "Innovation & growth",
+      "kind": "economic-question",
+      "description": "Technological progress, creative destruction, and sustained economic growth.",
+      "prize_ids": [
+        "economic-sciences/2025"
+      ],
+      "prize_count": 1,
+      "prize_titles": [
+        "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2025"
+      ],
+      "children": []
+    },
+    {
+      "id": "microscopy",
+      "label": "Microscopy",
+      "kind": "method-family",
+      "description": "A method family prepared for clustering microscopy-related prizes.",
+      "prize_ids": [],
+      "prize_count": 0,
+      "prize_titles": [],
+      "children": [
+        {
+          "id": "stm",
+          "label": "STM",
+          "aliases": [
+            "scanning tunnelling microscopy",
+            "scanning tunneling microscopy",
+            "scanning tunnelling microscope",
+            "scanning tunneling microscope"
+          ],
+          "prize_ids": [],
+          "prize_count": 0
+        },
+        {
+          "id": "tem",
+          "label": "TEM",
+          "aliases": [
+            "transmission electron microscopy",
+            "transmission electron microscope"
+          ],
+          "prize_ids": [],
+          "prize_count": 0
+        },
+        {
+          "id": "sem",
+          "label": "SEM",
+          "aliases": [
+            "scanning electron microscopy",
+            "scanning electron microscope"
+          ],
+          "prize_ids": [],
+          "prize_count": 0
+        }
+      ]
+    }
+  ]
+}

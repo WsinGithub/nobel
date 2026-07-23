@@ -6,7 +6,7 @@
 - Treat `prizes/<category>/<year>/prize.json` as the canonical structured record.
 - Treat `wiki/`, databases, APIs, charts, coverage reports, and timelines as derived views.
 
-## P0 official record
+## P0 official record and assets
 
 - Preserve the Summary statement verbatim.
 - Preserve every Facts-page prize motivation, share, and Work verbatim.
@@ -14,6 +14,9 @@
 - Use ISO 3166-1 alpha-2 country codes.
 - Keep organizations as strings; do not create institution or place entities yet.
 - Do not infer nationality from birthplace.
+- Preserve every officially available Nobel lecture slide deck as a local P0 PDF.
+- Treat slides as availability-based P0: do not create placeholders when the
+  official site does not provide a deck.
 
 ## P1 interpretation
 
@@ -21,13 +24,16 @@
 - A contribution ID is optional until another record needs to reference it.
 - Keep question, advance, significance, and optional validation separate from official Work.
 - Every interpretive note must cite one or more local source IDs.
-- Preserve Nobel lecture HTML/PDF and lecture slides as P1 snapshots when available.
+- Preserve Nobel lecture pages and other complete research materials as P1
+  snapshots when available.
 
 ## Sources
 
 - Add a dated snapshot instead of overwriting an existing source file.
 - A source may have multiple representations, such as HTML and PDF.
 - Keep lecture text and lecture slides as separate sources because they contain different intellectual content.
+- A canonical `lecture-slides` source must contain a local PDF snapshot; pending
+  or missing decks belong in `analysis/`.
 - A representation without `path` is link-only.
 - Do not create separate source-entity JSON files.
 - Keep negative or incomplete historical coverage checks in `analysis/`, not canonical prize records.

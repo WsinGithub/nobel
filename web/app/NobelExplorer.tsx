@@ -1,0 +1,1003 @@
+"use client";
+
+import { useMemo, useState } from "react";
+
+type LifeEvent = {
+  date: string;
+  country?: string;
+};
+
+type Affiliation = {
+  organization: string;
+  country?: string;
+};
+
+type Laureate = {
+  id: string;
+  name: string;
+  share: string;
+  motivation: string;
+  born?: LifeEvent;
+  died?: LifeEvent;
+  approx_award_age: number | null;
+  affiliations: Affiliation[];
+  work: string;
+};
+
+type StoryNote = {
+  text: string;
+  sources: string[];
+};
+
+type Contribution = {
+  id?: string;
+  title: string;
+  laureate_ids: string[];
+  story?: {
+    question: StoryNote;
+    advance: StoryNote;
+    significance: StoryNote;
+    validation?: StoryNote[];
+  };
+  tags?: string[];
+};
+
+type Representation = {
+  format: string;
+  language: string;
+  url: string;
+  archived: boolean;
+};
+
+type Source = {
+  id: string;
+  title: string | null;
+  kind: string;
+  priority: "P0" | "P1" | "P2";
+  laureate_ids: string[];
+  representations: Representation[];
+};
+
+type Prize = {
+  id: string;
+  category: string;
+  category_label: string;
+  year: number;
+  title: string;
+  statement: string;
+  motivations: string[];
+  laureates: Laureate[];
+  contributions: Contribution[];
+  sources: Source[];
+  slide_count: number;
+  slides: Source[];
+  source_counts: Record<string, number>;
+};
+
+type Ranking = {
+  name?: string;
+  code?: string;
+  laureate_affiliations: number;
+  prize_count: number;
+};
+
+type AgeRank = {
+  prize_id: string;
+  category: string;
+  year: number;
+  laureate: string;
+  age: number;
+};
+
+type ClusterChild = {
+  id: string;
+  label: string;
+  aliases: string[];
+  prize_ids: string[];
+  prize_count: number;
+};
+
+type Cluster = {
+  id: string;
+  label: string;
+  kind: string;
+  description: string;
+  prize_ids: string[];
+  prize_count: number;
+  prize_titles: string[];
+  children: ClusterChild[];
+};
+
+export type Catalog = {
+  generated_from: string;
+  methodology: {
+    institution_count: string;
+    country_count: string;
+    age: string;
+    clusters: string;
+  };
+  stats: {
+    prizes: number;
+    laureates: number;
+    sources: number;
+    p0_slides: number;
+    year_min: number;
+    year_max: number;
+  };
+  categories: { id: string; label: string }[];
+  prizes: Prize[];
+  rankings: {
+    institutions: Ranking[];
+    countries: Ranking[];
+    youngest: AgeRank[];
+    oldest: AgeRank[];
+    age_method: string;
+  };
+  clusters: Cluster[];
+};
+
+type View = "browse" | "compare" | "insights" | "clusters";
+
+const viewLabels: { id: View; label: string; index: string }[] = [
+  { id: "browse", label: "浏览奖项", index: "01" },
+  { id: "compare", label: "横向比较", index: "02" },
+  { id: "insights", label: "统计洞察", index: "03" },
+  { id: "clusters", label: "主题聚类", index: "04" },
+];
+
+const countryNames: Record<string, string> = {
+  AR: "Argentina",
+  AU: "Australia",
+  CA: "Canada",
+  CH: "Switzerland",
+  DE: "Germany",
+  FR: "France",
+  GB: "United Kingdom",
+  IL: "Israel",
+  JP: "Japan",
+  JO: "Jordan",
+  NL: "Netherlands",
+  US: "United States",
+};
+
+function sourceLabel(kind: string) {
+  const labels: Record<string, string> = {
+    summary: "Official summary",
+    "laureate-facts": "Laureate facts",
+    "press-release": "Press release",
+    "popular-information": "Popular information",
+    "scientific-background": "Scientific background",
+    "nobel-lecture": "Nobel lecture",
+    "lecture-slides": "Lecture slides",
+  };
+  return labels[kind] ?? kind.replaceAll("-", " ");
+}
+
+function firstOfficialUrl(source: Source) {
+  return source.representations[0]?.url ?? "#";
+}
+
+function laureateNames(prize: Prize, ids: string[]) {
+  return ids
+    .map((id) => prize.laureates.find((laureate) => laureate.id === id)?.name)
+    .filter(Boolean)
+    .join(" · ");
+}
+
+function PrizeCard({
+  prize,
+  selected,
+  onSelect,
+}: {
+  prize: Prize;
+  selected: boolean;
+  onSelect: () => void;
+}) {
+  return (
+    <button
+      className={`prize-card${selected ? " selected" : ""}`}
+      onClick={onSelect}
+      type="button"
+    >
+      <div className="card-meta">
+        <span className="year">{prize.year}</span>
+        <span>{prize.category_label}</span>
+      </div>
+      <h3>{prize.motivations.join(" / ")}</h3>
+      <p>{prize.statement}</p>
+      <div className="card-footer">
+        <span>{prize.laureates.length} laureates</span>
+        {prize.slide_count > 0 ? (
+          <span className="p0-chip">P0 · {prize.slide_count} slides</span>
+        ) : (
+          <span>No slides confirmed</span>
+        )}
+      </div>
+    </button>
+  );
+}
+
+function Dossier({ prize }: { prize: Prize }) {
+  const nonFactSources = prize.sources.filter(
+    (source) =>
+      source.kind !== "summary" &&
+      source.kind !== "laureate-facts" &&
+      source.kind !== "lecture-slides",
+  );
+
+  return (
+    <article className="dossier" id="dossier">
+      <header className="dossier-header">
+        <div className="dossier-meta">
+          <span>
+            {prize.category_label} · {prize.year}
+          </span>
+          <span className="p0-chip">
+            {prize.slide_count} P0 slide{prize.slide_count === 1 ? "" : "s"}
+          </span>
+        </div>
+        <h2 className="dossier-title">{prize.title}</h2>
+        <blockquote className="official-statement">{prize.statement}</blockquote>
+      </header>
+
+      <section className="dossier-section">
+        <div className="section-title-row">
+          <h3>Prize motivation</h3>
+          <span>Official wording · P0</span>
+        </div>
+        <div className="motivation-list">
+          {prize.motivations.map((motivation) => (
+            <div className="motivation" key={motivation}>
+              “{motivation}”
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="dossier-section">
+        <div className="section-title-row">
+          <h3>Laureates &amp; Work</h3>
+          <span>{prize.laureates.length} laureates</span>
+        </div>
+        <div className="laureate-grid">
+          {prize.laureates.map((laureate) => (
+            <article className="laureate-card" key={laureate.id}>
+              <div className="laureate-meta">
+                <span>Share {laureate.share}</span>
+                {laureate.approx_award_age !== null && (
+                  <span>≈ {laureate.approx_award_age} yrs</span>
+                )}
+              </div>
+              <h4>{laureate.name}</h4>
+              <p>
+                {laureate.affiliations
+                  .map(
+                    (affiliation) =>
+                      `${affiliation.organization}${
+                        affiliation.country
+                          ? `, ${countryNames[affiliation.country] ?? affiliation.country}`
+                          : ""
+                      }`,
+                  )
+                  .join(" · ")}
+              </p>
+              <details className="work-details">
+                <summary>展开完整 Work</summary>
+                <p>{laureate.work}</p>
+              </details>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {prize.contributions.length > 0 && (
+        <section className="dossier-section">
+          <div className="section-title-row">
+            <h3>Scientific contribution</h3>
+            <span>Interpretive layer · P1</span>
+          </div>
+          <div className="contribution-list">
+            {prize.contributions.map((contribution) => (
+              <article className="contribution-card" key={contribution.title}>
+                <h4>{contribution.title}</h4>
+                <span>
+                  {laureateNames(prize, contribution.laureate_ids) ||
+                    "Shared contribution"}
+                </span>
+                {contribution.story && (
+                  <div className="story-grid">
+                    <div className="story-block">
+                      <span>Question</span>
+                      <p>{contribution.story.question.text}</p>
+                    </div>
+                    <div className="story-block">
+                      <span>Advance</span>
+                      <p>{contribution.story.advance.text}</p>
+                    </div>
+                    <div className="story-block">
+                      <span>Significance</span>
+                      <p>{contribution.story.significance.text}</p>
+                    </div>
+                  </div>
+                )}
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="dossier-section">
+        <div className="section-title-row">
+          <h3>Lecture slides</h3>
+          <span>Availability-based P0 assets</span>
+        </div>
+        {prize.slides.length > 0 ? (
+          <div className="slides-list">
+            {prize.slides.map((slide) => (
+              <a
+                className="slide-link"
+                href={firstOfficialUrl(slide)}
+                key={slide.id}
+                rel="noreferrer"
+                target="_blank"
+              >
+                <div>
+                  <strong>{slide.title}</strong>
+                  <span>
+                    {laureateNames(prize, slide.laureate_ids)} · archived locally
+                  </span>
+                </div>
+                <span>PDF ↗</span>
+              </a>
+            ))}
+          </div>
+        ) : (
+          <div className="empty-state">
+            No separate official slide deck has been confirmed. No placeholder
+            was created.
+          </div>
+        )}
+      </section>
+
+      <section className="dossier-section">
+        <div className="section-title-row">
+          <h3>Research sources</h3>
+          <span>{prize.sources.length} logical sources</span>
+        </div>
+        <div className="source-list">
+          {nonFactSources.map((source) => (
+            <a
+              className="source-link"
+              href={firstOfficialUrl(source)}
+              key={source.id}
+              rel="noreferrer"
+              target="_blank"
+            >
+              <div>
+                <strong>{source.title ?? sourceLabel(source.kind)}</strong>
+                <div className="source-meta">
+                  <span>{sourceLabel(source.kind)}</span>
+                  <span>
+                    {source.representations
+                      .map((representation) =>
+                        representation.format.toUpperCase(),
+                      )
+                      .join(" · ")}
+                  </span>
+                </div>
+              </div>
+              <span className={`priority-chip priority-${source.priority}`}>
+                {source.priority}
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+    </article>
+  );
+}
+
+function CompareView({
+  catalog,
+  compareIds,
+  setCompareIds,
+}: {
+  catalog: Catalog;
+  compareIds: string[];
+  setCompareIds: (ids: string[]) => void;
+}) {
+  const selected = compareIds
+    .map((id) => catalog.prizes.find((prize) => prize.id === id))
+    .filter((prize): prize is Prize => Boolean(prize));
+
+  const toggle = (id: string) => {
+    if (compareIds.includes(id)) {
+      if (compareIds.length > 1) {
+        setCompareIds(compareIds.filter((item) => item !== id));
+      }
+      return;
+    }
+    if (compareIds.length < 4) {
+      setCompareIds([...compareIds, id]);
+    }
+  };
+
+  const clustersFor = (id: string) =>
+    catalog.clusters
+      .filter((cluster) => cluster.prize_ids.includes(id))
+      .map((cluster) => cluster.label)
+      .join(" · ");
+
+  return (
+    <>
+      <div className="view-heading">
+        <div>
+          <span className="section-kicker">Comparison workspace</span>
+          <h2>跨年份、跨学科比较</h2>
+        </div>
+        <p>选择 1–4 个奖项。所有便利字段均由 canonical records 派生。</p>
+      </div>
+      <div className="compare-picker">
+        {catalog.prizes.map((prize) => (
+          <label className="compare-option" key={prize.id}>
+            <input
+              checked={compareIds.includes(prize.id)}
+              disabled={
+                !compareIds.includes(prize.id) && compareIds.length >= 4
+              }
+              onChange={() => toggle(prize.id)}
+              type="checkbox"
+            />
+            <span>
+              <strong>{prize.title}</strong>
+              <span>
+                {prize.laureates.length} laureates · {prize.slide_count} slides
+              </span>
+            </span>
+          </label>
+        ))}
+      </div>
+      <div className="comparison-wrap">
+        <table className="comparison-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              {selected.map((prize) => (
+                <th key={prize.id}>{prize.title}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Official focus</th>
+              {selected.map((prize) => (
+                <td key={prize.id}>{prize.motivations.join(" / ")}</td>
+              ))}
+            </tr>
+            <tr>
+              <th>Laureates</th>
+              {selected.map((prize) => (
+                <td key={prize.id}>
+                  {prize.laureates
+                    .map((laureate) => laureate.name)
+                    .join(" · ")}
+                </td>
+              ))}
+            </tr>
+            <tr>
+              <th>Contributions</th>
+              {selected.map((prize) => (
+                <td key={prize.id}>
+                  {prize.contributions.length
+                    ? prize.contributions
+                        .map((contribution) => contribution.title)
+                        .join(" · ")
+                    : "P1 analysis pending"}
+                </td>
+              ))}
+            </tr>
+            <tr>
+              <th>Topic clusters</th>
+              {selected.map((prize) => (
+                <td key={prize.id}>
+                  {clustersFor(prize.id) || "No current match"}
+                </td>
+              ))}
+            </tr>
+            <tr>
+              <th>P0 slides</th>
+              {selected.map((prize) => (
+                <td key={prize.id}>
+                  {prize.slide_count
+                    ? prize.slides.map((slide) => slide.title).join(" · ")
+                    : "No separate deck confirmed"}
+                </td>
+              ))}
+            </tr>
+            <tr>
+              <th>Source coverage</th>
+              {selected.map((prize) => (
+                <td key={prize.id}>
+                  P0 {prize.source_counts.P0 ?? 0} · P1{" "}
+                  {prize.source_counts.P1 ?? 0} · P2{" "}
+                  {prize.source_counts.P2 ?? 0}
+                </td>
+              ))}
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </>
+  );
+}
+
+function RankingList({
+  items,
+  name,
+}: {
+  items: Ranking[];
+  name: (item: Ranking) => string;
+}) {
+  const max = Math.max(
+    1,
+    ...items.slice(0, 8).map((item) => item.laureate_affiliations),
+  );
+  return (
+    <div className="ranking-list">
+      {items.slice(0, 8).map((item) => (
+        <div className="ranking-row" key={name(item)}>
+          <strong title={name(item)}>{name(item)}</strong>
+          <div className="rank-bar" aria-hidden="true">
+            <span
+              style={{
+                width: `${(item.laureate_affiliations / max) * 100}%`,
+              }}
+            />
+          </div>
+          <b>{item.laureate_affiliations}</b>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function AgeList({ items }: { items: AgeRank[] }) {
+  return (
+    <div>
+      {items.slice(0, 6).map((item) => (
+        <div className="age-row" key={`${item.prize_id}-${item.laureate}`}>
+          <strong>
+            {item.laureate}
+            <small>
+              {" "}
+              · {item.category} {item.year}
+            </small>
+          </strong>
+          <span>≈{item.age}</span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function InsightsView({ catalog }: { catalog: Catalog }) {
+  return (
+    <>
+      <div className="view-heading">
+        <div>
+          <span className="section-kicker">Derived analytics</span>
+          <h2>从事实记录生成统计</h2>
+        </div>
+        <p>
+          当前只有九个试点奖项，排行榜用于验证口径，不代表完整诺奖历史。
+        </p>
+      </div>
+      <div className="insight-grid">
+        <article className="insight-card">
+          <span className="section-kicker">Institutions</span>
+          <h3>获奖时机构</h3>
+          <p className="insight-note">
+            统计 laureate–award affiliation；多重单位分别计数。
+          </p>
+          <RankingList
+            items={catalog.rankings.institutions}
+            name={(item) => item.name ?? ""}
+          />
+        </article>
+        <article className="insight-card">
+          <span className="section-kicker">Countries</span>
+          <h3>获奖时机构国家</h3>
+          <p className="insight-note">
+            不是国籍，也不是出生国家；仅使用官网获奖时单位。
+          </p>
+          <RankingList
+            items={catalog.rankings.countries}
+            name={(item) => countryNames[item.code ?? ""] ?? item.code ?? ""}
+          />
+        </article>
+        <article className="insight-card wide">
+          <span className="section-kicker">Age at award</span>
+          <h3>最年轻与最年长</h3>
+          <p className="insight-note">
+            {catalog.rankings.age_method} 暂不宣称精确到授奖日。
+          </p>
+          <div className="age-columns">
+            <div>
+              <h4>Youngest in pilot</h4>
+              <AgeList items={catalog.rankings.youngest} />
+            </div>
+            <div>
+              <h4>Oldest in pilot</h4>
+              <AgeList items={catalog.rankings.oldest} />
+            </div>
+          </div>
+        </article>
+      </div>
+    </>
+  );
+}
+
+function ClustersView({
+  catalog,
+  selectedCluster,
+  setSelectedCluster,
+  openPrize,
+}: {
+  catalog: Catalog;
+  selectedCluster: string;
+  setSelectedCluster: (id: string) => void;
+  openPrize: (id: string) => void;
+}) {
+  const cluster =
+    catalog.clusters.find((item) => item.id === selectedCluster) ??
+    catalog.clusters[0];
+  const prizes = cluster.prize_ids
+    .map((id) => catalog.prizes.find((prize) => prize.id === id))
+    .filter((prize): prize is Prize => Boolean(prize));
+
+  return (
+    <>
+      <div className="view-heading">
+        <div>
+          <span className="section-kicker">Controlled vocabulary</span>
+          <h2>主题与技术聚类</h2>
+        </div>
+        <p>
+          当前采用可审查的词表匹配；未来可替换为人工标注、embedding
+          或聚类模型。
+        </p>
+      </div>
+      <div className="cluster-grid">
+        {catalog.clusters.map((item) => (
+          <button
+            className={`cluster-card${
+              item.id === cluster.id ? " active" : ""
+            }${item.prize_count === 0 ? " empty" : ""}`}
+            key={item.id}
+            onClick={() => setSelectedCluster(item.id)}
+            type="button"
+          >
+            <span className="cluster-kind">{item.kind}</span>
+            <h3>{item.label}</h3>
+            <p>{item.description}</p>
+            {item.children.length > 0 && (
+              <div className="child-tags">
+                {item.children.map((child) => (
+                  <span key={child.id}>
+                    {child.label} · {child.prize_count}
+                  </span>
+                ))}
+              </div>
+            )}
+            <div className="cluster-footer">
+              <span>{item.prize_count} matched prizes</span>
+              <span>{item.prize_count ? "Explore →" : "Vocabulary ready"}</span>
+            </div>
+          </button>
+        ))}
+      </div>
+      <section className="cluster-results">
+        <h3>{cluster.label}</h3>
+        {prizes.length > 0 ? (
+          <div className="cluster-prizes">
+            {prizes.map((prize) => (
+              <button
+                className="cluster-prize"
+                key={prize.id}
+                onClick={() => openPrize(prize.id)}
+                type="button"
+              >
+                <span>
+                  {prize.year} · {prize.category_label}
+                </span>
+                <strong>{prize.motivations.join(" / ")}</strong>
+              </button>
+            ))}
+          </div>
+        ) : (
+          <div className="empty-state">
+            词表已准备，但当前九个 pilot 中尚无 canonical 文本匹配。录入相关奖项后会自动出现。
+          </div>
+        )}
+      </section>
+    </>
+  );
+}
+
+export function NobelExplorer({ catalog }: { catalog: Catalog }) {
+  const [view, setView] = useState<View>("browse");
+  const [query, setQuery] = useState("");
+  const [category, setCategory] = useState("all");
+  const [sort, setSort] = useState("newest");
+  const [selectedId, setSelectedId] = useState(
+    catalog.prizes.find((prize) => prize.id === "chemistry/2025")?.id ??
+      catalog.prizes[0].id,
+  );
+  const [compareIds, setCompareIds] = useState(
+    ["chemistry/2025", "medicine/2025", "physics/2025"].filter((id) =>
+      catalog.prizes.some((prize) => prize.id === id),
+    ),
+  );
+  const [selectedCluster, setSelectedCluster] = useState(
+    catalog.clusters.find((cluster) => cluster.prize_count > 0)?.id ??
+      catalog.clusters[0].id,
+  );
+
+  const filteredPrizes = useMemo(() => {
+    const normalized = query.trim().toLowerCase();
+    return catalog.prizes
+      .filter(
+        (prize) =>
+          category === "all" || prize.category === category,
+      )
+      .filter((prize) => {
+        if (!normalized) return true;
+        const haystack = [
+          prize.title,
+          prize.statement,
+          ...prize.motivations,
+          ...prize.laureates.map((laureate) => laureate.name),
+          ...prize.contributions.map((contribution) => contribution.title),
+        ]
+          .join(" ")
+          .toLowerCase();
+        return haystack.includes(normalized);
+      })
+      .sort((a, b) =>
+        sort === "newest" ? b.year - a.year : a.year - b.year,
+      );
+  }, [catalog.prizes, category, query, sort]);
+
+  const selectedPrize =
+    catalog.prizes.find((prize) => prize.id === selectedId) ??
+    filteredPrizes[0] ??
+    catalog.prizes[0];
+
+  const changeCategory = (id: string) => {
+    setCategory(id);
+    setView("browse");
+  };
+
+  const openPrize = (id: string) => {
+    setSelectedId(id);
+    setCategory("all");
+    setQuery("");
+    setView("browse");
+    requestAnimationFrame(() =>
+      document.getElementById("dossier")?.scrollIntoView({ block: "start" }),
+    );
+  };
+
+  return (
+    <div className="app-shell">
+      <aside className="side-rail">
+        <div className="brand-mark">
+          <div className="brand-medal">N</div>
+          <div className="brand-copy">
+            <strong>Nobel Atlas</strong>
+            <span>Research Wiki</span>
+          </div>
+        </div>
+
+        <span className="rail-label">Workspace</span>
+        <nav className="rail-nav" aria-label="Primary navigation">
+          {viewLabels.map((item) => (
+            <button
+              className={`rail-button${view === item.id ? " active" : ""}`}
+              key={item.id}
+              onClick={() => setView(item.id)}
+              type="button"
+            >
+              <span>{item.label}</span>
+              <small>{item.index}</small>
+            </button>
+          ))}
+        </nav>
+
+        <span className="rail-label">Disciplines</span>
+        <nav className="category-nav" aria-label="Prize categories">
+          <button
+            className={`category-button${category === "all" ? " active" : ""}`}
+            onClick={() => changeCategory("all")}
+            type="button"
+          >
+            All disciplines
+          </button>
+          {catalog.categories.map((item) => (
+            <button
+              className={`category-button${
+                category === item.id ? " active" : ""
+              }`}
+              key={item.id}
+              onClick={() => changeCategory(item.id)}
+              type="button"
+            >
+              {item.label}
+            </button>
+          ))}
+        </nav>
+
+        <p className="rail-note">
+          <strong>{catalog.stats.p0_slides} P0 slide decks</strong>
+          <br />
+          Summary、Facts 与官网可得的 lecture slides 构成当前最高优先级资料层。
+        </p>
+      </aside>
+
+      <main className="main-canvas">
+        <header className="topbar">
+          <div className="breadcrumb">
+            nobel / <strong>{view}</strong>
+          </div>
+          <div className="snapshot-badge">Canonical data validated</div>
+        </header>
+
+        <div className="content">
+          <section className="hero">
+            <div>
+              <span className="eyebrow">
+                A prize-centered research knowledge base
+              </span>
+              <h1>
+                Read the prizes.
+                <br />
+                <em>Compare the science.</em>
+              </h1>
+              <p className="hero-intro">
+                以诺奖官网 Summary、Facts 与完整 Work
+                为骨架，连接科学问题、关键突破、一手资料与可比较的研究维度。
+              </p>
+            </div>
+            <div className="stat-grid" aria-label="Dataset summary">
+              <div className="stat">
+                <strong>{catalog.stats.prizes}</strong>
+                <span>Pilot prizes</span>
+              </div>
+              <div className="stat">
+                <strong>{catalog.stats.laureates}</strong>
+                <span>Laureates</span>
+              </div>
+              <div className="stat">
+                <strong>{catalog.stats.sources}</strong>
+                <span>Logical sources</span>
+              </div>
+              <div className="stat">
+                <strong>{catalog.stats.p0_slides}</strong>
+                <span>P0 slide decks</span>
+              </div>
+            </div>
+          </section>
+
+          <nav className="mobile-tabs" aria-label="Mobile navigation">
+            {viewLabels.map((item) => (
+              <button
+                className={view === item.id ? "active" : ""}
+                key={item.id}
+                onClick={() => setView(item.id)}
+                type="button"
+              >
+                {item.label}
+              </button>
+            ))}
+          </nav>
+
+          {view === "browse" && (
+            <>
+              <div className="view-heading">
+                <div>
+                  <span className="section-kicker">Prize dossier</span>
+                  <h2>按奖项浏览完整资料</h2>
+                </div>
+                <p>
+                  文件树仍是唯一 canonical 分类；这里的筛选和排序都是可重新生成的视图。
+                </p>
+              </div>
+              <div className="filter-bar">
+                <label className="field">
+                  <input
+                    aria-label="Search prizes"
+                    onChange={(event) => setQuery(event.target.value)}
+                    placeholder="搜索授奖理由、获奖者、贡献…"
+                    type="search"
+                    value={query}
+                  />
+                </label>
+                <label className="field">
+                  <select
+                    aria-label="Filter by category"
+                    onChange={(event) => setCategory(event.target.value)}
+                    value={category}
+                  >
+                    <option value="all">All disciplines</option>
+                    {catalog.categories.map((item) => (
+                      <option key={item.id} value={item.id}>
+                        {item.label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label className="field">
+                  <select
+                    aria-label="Sort prizes"
+                    onChange={(event) => setSort(event.target.value)}
+                    value={sort}
+                  >
+                    <option value="newest">Newest first</option>
+                    <option value="oldest">Oldest first</option>
+                  </select>
+                </label>
+              </div>
+              <div className="browse-grid">
+                <div className="prize-list">
+                  {filteredPrizes.length > 0 ? (
+                    filteredPrizes.map((prize) => (
+                      <PrizeCard
+                        key={prize.id}
+                        onSelect={() => setSelectedId(prize.id)}
+                        prize={prize}
+                        selected={selectedPrize.id === prize.id}
+                      />
+                    ))
+                  ) : (
+                    <div className="empty-state">没有匹配的试点奖项。</div>
+                  )}
+                </div>
+                <Dossier prize={selectedPrize} />
+              </div>
+            </>
+          )}
+
+          {view === "compare" && (
+            <CompareView
+              catalog={catalog}
+              compareIds={compareIds}
+              setCompareIds={setCompareIds}
+            />
+          )}
+
+          {view === "insights" && <InsightsView catalog={catalog} />}
+
+          {view === "clusters" && (
+            <ClustersView
+              catalog={catalog}
+              openPrize={openPrize}
+              selectedCluster={selectedCluster}
+              setSelectedCluster={setSelectedCluster}
+            />
+          )}
+
+          <footer className="footer">
+            <span>
+              Derived from {catalog.generated_from}. Canonical records remain
+              untouched.
+            </span>
+            <span>
+              Pilot coverage {catalog.stats.year_min}–{catalog.stats.year_max} ·
+              Not a complete historical ranking
+            </span>
+          </footer>
+        </div>
+      </main>
+    </div>
+  );
+}

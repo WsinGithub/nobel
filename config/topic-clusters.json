@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "clusters": [
+    {
+      "id": "catalysis",
+      "label": "Catalysis",
+      "kind": "field",
+      "description": "Catalysts, catalytic reactions, and the molecular understanding of reaction surfaces.",
+      "terms": [
+        "catalyst",
+        "catalysis",
+        "catalytic"
+      ]
+    },
+    {
+      "id": "surface-science",
+      "label": "Surface science",
+      "kind": "field",
+      "description": "Chemical and physical processes occurring at solid surfaces.",
+      "terms": [
+        "surface chemistry",
+        "solid surfaces",
+        "surface processes"
+      ]
+    },
+    {
+      "id": "protein-science",
+      "label": "Protein science",
+      "kind": "field",
+      "description": "Protein structure, design, prediction, and biological function.",
+      "terms": [
+        "protein",
+        "alphafold"
+      ]
+    },
+    {
+      "id": "artificial-intelligence",
+      "label": "Artificial intelligence",
+      "kind": "approach",
+      "description": "Machine learning and artificial intelligence as engines of scientific discovery.",
+      "terms": [
+        "artificial intelligence",
+        "machine learning",
+        "alphafold",
+        "neural network"
+      ]
+    },
+    {
+      "id": "immunology",
+      "label": "Immunology",
+      "kind": "field",
+      "description": "Immune regulation, antibodies, lymphocytes, and immune tolerance.",
+      "terms": [
+        "immune",
+        "immunological",
+        "antibod",
+        "lymphocyte",
+        "t cell",
+        "foxp3"
+      ]
+    },
+    {
+      "id": "quantum-physics",
+      "label": "Quantum physics",
+      "kind": "field",
+      "description": "Quantum phenomena, quantisation, tunnelling, and light–matter interactions.",
+      "terms": [
+        "quantum",
+        "photoelectric"
+      ]
+    },
+    {
+      "id": "porous-materials",
+      "label": "Porous materials",
+      "kind": "material-family",
+      "description": "Designed porous structures, including metal–organic frameworks.",
+      "terms": [
+        "metal–organic framework",
+        "metal-organic framework",
+        "porous material",
+        "built-in cavities"
+      ]
+    },
+    {
+      "id": "innovation-growth",
+      "label": "Innovation & growth",
+      "kind": "economic-question",
+      "description": "Technological progress, creative destruction, and sustained economic growth.",
+      "terms": [
+        "innovation",
+        "creative destruction",
+        "technological progress",
+        "sustained growth"
+      ]
+    },
+    {
+      "id": "microscopy",
+      "label": "Microscopy",
+      "kind": "method-family",
+      "description": "A method family prepared for clustering microscopy-related prizes.",
+      "terms": [
+        "microscopy",
+        "microscope"
+      ],
+      "children": [
+        {
+          "id": "stm",
+          "label": "STM",
+          "aliases": [
+            "scanning tunnelling microscopy",
+            "scanning tunneling microscopy",
+            "scanning tunnelling microscope",
+            "scanning tunneling microscope"
+          ]
+        },
+        {
+          "id": "tem",
+          "label": "TEM",
+          "aliases": [
+            "transmission electron microscopy",
+            "transmission electron microscope"
+          ]
+        },
+        {
+          "id": "sem",
+          "label": "SEM",
+          "aliases": [
+            "scanning electron microscopy",
+            "scanning electron microscope"
+          ]
+        }
+      ]
+    }
+  ]
+}

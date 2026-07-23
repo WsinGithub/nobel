@@ -2,10 +2,12 @@
 
 ```powershell
 python scripts/build_v04_pilot.py
+python scripts/build_web_data.py
 python scripts/validate.py
 ```
 
 - `build_v04_pilot.py` 从不可修改的 NobelPrize.org 快照确定性生成九份 v0.4 pilot records。
+- `build_web_data.py` 从 canonical JSON 和主题词表生成 Web Wiki 使用的只读 catalog、排行和聚类视图。
 - `validate.py` 无第三方依赖地执行仓库使用的 JSON Schema Draft 2020-12 子集，并检查目录与 ID、份额合计、source 引用、优先级边界和本地文件签名。
 - 对 P0，它会把完整姓名、出生、逝世、获奖时机构、motivation、share 和完整 Work 逐项与 Facts 快照核对；对 lecture，它会核对页面标题以及 page/slides 的一对一关系。
 
