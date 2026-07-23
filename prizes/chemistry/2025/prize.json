@@ -299,9 +299,8 @@
     "label": "Metal–Organic Frameworks (MOFs)",
     "one_liner": "Designable porous crystals that capture, store and separate molecules.",
     "tags": [
+      "materials-science",
       "porous-materials",
-      "gas-storage",
-      "carbon-capture",
       "catalysis"
     ],
     "figure": {

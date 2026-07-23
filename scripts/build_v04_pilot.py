@@ -895,7 +895,7 @@ DISPLAY_PROFILES = {
             "Designable porous crystals that capture, store and separate "
             "molecules."
         ),
-        "tags": ["porous-materials", "gas-storage", "carbon-capture", "catalysis"],
+        "tags": ["materials-science", "porous-materials", "catalysis"],
         "figure": {
             "path": "sources/popular-information-overview_2026-07-23.jpg",
             "source_id": "popular-information",

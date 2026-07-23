@@ -35,8 +35,14 @@ test("server-renders the Nobel research atlas", async () => {
   assert.match(html, /The Nobel Prize in Chemistry 2025/);
   assert.match(html, /Metal–Organic Frameworks \(MOFs\)/);
   assert.match(html, /molecular-scale rooms/);
+  assert.match(html, /class="card-tags"/);
+  assert.match(html, /材料科学/);
+  assert.match(html, /多孔材料/);
+  assert.match(html, /催化/);
   assert.match(html, /概念构想/);
   assert.match(html, /奖金份额/);
+  assert.doesNotMatch(html, /class="card-footer"/);
+  assert.doesNotMatch(html, /No slides confirmed/);
   assert.doesNotMatch(html, /Share 1\/3/);
   assert.doesNotMatch(html, /relation:independent/);
   assert.doesNotMatch(html, /archived locally|logical sources|P0 slide decks/);

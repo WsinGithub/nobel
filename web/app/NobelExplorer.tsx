@@ -194,11 +194,37 @@ function roleTagLabel(tag: string) {
   return roleTagLabels[tag] ?? tag.split(":").at(-1)?.replaceAll("-", " ") ?? tag;
 }
 
+const topicTagLabels: Record<string, string> = {
+  "organic-chemistry": "有机化学",
+  synthesis: "合成方法",
+  catalysis: "催化",
+  "surface-science": "表面科学",
+  "protein-science": "蛋白质科学",
+  "artificial-intelligence": "人工智能",
+  "materials-science": "材料科学",
+  "porous-materials": "多孔材料",
+  immunology: "免疫学",
+  antibodies: "抗体",
+  biotechnology: "生物技术",
+  "regulatory-t-cells": "调节性 T 细胞",
+  "immune-tolerance": "免疫耐受",
+  "quantum-physics": "量子物理",
+  light: "光",
+  electrons: "电子",
+  "superconducting-circuits": "超导电路",
+  innovation: "创新",
+  "technological-progress": "技术进步",
+  "economic-growth": "经济增长",
+};
+
 function topicTagLabel(tag: string) {
-  return tag
-    .split("-")
-    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
-    .join(" ");
+  return (
+    topicTagLabels[tag] ??
+    tag
+      .split("-")
+      .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+      .join(" ")
+  );
 }
 
 function sourceLabel(kind: string) {
@@ -246,16 +272,10 @@ function PrizeCard({
       </div>
       <h3>{prize.display.label}</h3>
       <p>{prize.display.one_liner}</p>
-      <div className="card-footer">
-        <span>{prize.laureates.length} laureates</span>
-        {prize.slide_count > 0 ? (
-          <span className="p0-chip">
-            {prize.slide_count} lecture slide
-            {prize.slide_count === 1 ? "" : "s"}
-          </span>
-        ) : (
-          <span>No slides confirmed</span>
-        )}
+      <div className="card-tags" aria-label="奖项主题">
+        {prize.display.tags.slice(0, 3).map((tag) => (
+          <span key={tag}>{topicTagLabel(tag)}</span>
+        ))}
       </div>
     </button>
   );
