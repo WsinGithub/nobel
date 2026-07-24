@@ -1,0 +1,224 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2023",
+  "category": "economic-sciences",
+  "year": 2023,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2023",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2023 was awarded to Claudia Goldin \"for having advanced our understanding of women’s labour market outcomes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "claudia-goldin",
+      "name": "Claudia Goldin",
+      "share": "1/1",
+      "motivation": "for having advanced our understanding of women’s labour market outcomes",
+      "born": {
+        "date": "1946-05-14",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Women are vastly underrepresented in the global labour market and, when they work, they earn less than men. Claudia Goldin has demonstrated how and why gender differences in earnings and employment rates have changed over time in the United States. The participation of married women decreased with the transition from an agrarian to an industrial society in the 19th century, but increased with the growth of the service sector in the 20th century. Goldin explained this pattern as the result of structural change and evolving social norms regarding women’s responsibilities for home and family."
+      },
+      "facts_source_id": "claudia-goldin-facts",
+      "role": {
+        "summary": "Combined historical reconstruction and economic analysis to explain how structural change, social norms and parenthood shaped women’s employment and earnings.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "claudia-goldin-facts",
+          "popular-information",
+          "scientific-background",
+          "claudia-goldin-nobel-lecture",
+          "claudia-goldin-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/summary/",
+          "path": "sources/summary_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "claudia-goldin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "claudia-goldin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/goldin/facts/",
+          "path": "sources/goldin-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/press-release/",
+          "path": "sources/press-release_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/10/press-economicsciencesprize2023.pdf",
+          "path": "sources/press-release_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "She uncovered key drivers of gender differences in the labour market",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/popular-information/",
+          "path": "sources/popular-information_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/10/popular-economicsciencesprize2023.pdf",
+          "path": "sources/popular-information_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "History helps us understand gender differences in the labour market",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/10/advanced-economicsciencesprize2023.pdf",
+          "path": "sources/scientific-background_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "claudia-goldin-nobel-lecture",
+      "title": "An Evolving Economic Force",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "claudia-goldin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/goldin/lecture/",
+          "path": "sources/goldin-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "claudia-goldin-lecture-slides",
+      "title": "An Evolving Economic Force",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "claudia-goldin"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/12/goldin-lecture-slides.pdf",
+          "path": "sources/goldin-lecture-slides_2026-07-24.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Women’s Labour-Market Outcomes",
+    "one_liner": "Historical evidence explaining how structural change, social norms and parenthood shaped women’s employment and earnings.",
+    "tags": [
+      "labour-economics",
+      "gender",
+      "economic-history"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/overview-women-labour-market_2026-07-24.jpg",
+      "source_id": "popular-information",
+      "alt": "A U-shaped historical curve shows married women’s employment falling during industrialisation and rising with the service economy, education and changing expectations.",
+      "caption": "Women’s labour-force participation followed a U-shaped path as economies and social expectations changed.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Historical explanation of women’s labour-market outcomes",
+      "laureate_ids": [
+        "claudia-goldin"
+      ],
+      "story": {
+        "question": {
+          "text": "Why have women’s employment and earnings changed so differently across stages of economic development, and why do gender gaps persist?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Goldin reconstructed two centuries of United States data and showed that married women’s employment followed a U-shaped path shaped by structural transformation, social norms, education and expectations.",
+          "sources": [
+            "claudia-goldin-facts",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Her work established the historical forces behind women’s labour supply and showed that parenthood now accounts for much of the remaining earnings gap.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

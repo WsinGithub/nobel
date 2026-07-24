@@ -22,11 +22,15 @@ COUNTRY_CODES = {
     "Canada": "CA",
     "France": "FR",
     "Germany": "DE",
+    "Hungary": "HU",
     "Israel": "IL",
     "Japan": "JP",
     "Jordan": "JO",
+    "Russia": "RU",
+    "Sweden": "SE",
     "Switzerland": "CH",
     "the Netherlands": "NL",
+    "Tunisia": "TN",
     "Turkey": "TR",
     "United Kingdom": "GB",
     "USA": "US",
@@ -285,6 +289,10 @@ def parse_life_event(path: Path, css_class: str, label: str) -> dict | None:
     result = {"date": parse_official_date(parts[0], label, path)}
     if len(parts) > 1:
         country_name = parts[-1]
+        if "(now " in country_name and country_name.endswith(")"):
+            country_name = country_name.rsplit("(now ", 1)[1][:-1]
+        else:
+            country_name = country_name.rstrip(")")
         if country_name not in COUNTRY_CODES:
             raise ValueError(
                 f"unmapped country {country_name!r} in {path.relative_to(ROOT)}"

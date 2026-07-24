@@ -28,7 +28,8 @@ glance. Treat page order as a useful heuristic, never as an automatic verdict.
    multi-branch prize, reject a figure depicting only one branch when a broader
    official image exists.
 6. Save the selected file as a dated immutable snapshot under the prize's
-   `sources/` directory and inspect it visually.
+   `sources/` directory, use an extension matching its actual binary signature
+   rather than trusting the URL suffix, and inspect it visually.
 
 Prefer an embedded editorial figure over an Open Graph preview. An unnumbered
 cover illustration may be better than Figure 1.

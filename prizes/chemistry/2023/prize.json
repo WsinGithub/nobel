@@ -1,0 +1,372 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2023",
+  "category": "chemistry",
+  "year": 2023,
+  "title": "The Nobel Prize in Chemistry 2023",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2023 was awarded to Moungi G. Bawendi, Louis E. Brus and Aleksey Yekimov \"for the discovery and synthesis of quantum dots\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "moungi-g-bawendi",
+      "name": "Moungi G. Bawendi",
+      "share": "1/3",
+      "motivation": "for the discovery and synthesis of quantum dots",
+      "born": {
+        "date": "1961",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "When grains of matter become very small – when they shrink to nano-dimensions – quantum phenomena arise. Such particles are called quantum dots. In 1993, Moungi Bawendi managed to produce almost perfect quantum dots of specified sizes and with smooth surfaces which was necessary for them to be used in applications. As the method was easy to use it became revolutionary. Quantum dots are used in electronics, including computer and television screens as well as LED lamps. They can also be used to map biological tissue."
+      },
+      "facts_source_id": "moungi-g-bawendi-facts",
+      "role": {
+        "summary": "Developed a reproducible synthesis for nearly perfect, size-controlled quantum dots, enabling broad applications.",
+        "tags": [
+          "engineering"
+        ],
+        "sources": [
+          "moungi-g-bawendi-facts",
+          "popular-information",
+          "scientific-background",
+          "moungi-g-bawendi-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "louis-e-brus",
+      "name": "Louis E. Brus",
+      "share": "1/3",
+      "motivation": "for the discovery and synthesis of quantum dots",
+      "born": {
+        "date": "1943",
+        "country": "US"
+      },
+      "died": {
+        "date": "2026-01-11",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Columbia University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "When grains of matter become very small – when they shrink to nano-dimensions – quantum phenomena arise. Such particles are called quantum dots. In 1983, Louis Brus proved that size-dependent quantum effects were present in particles floating freely in a fluid. Smaller particles absorbed light that shifted towards blue compared to larger particles. Quantum dots are used in electronics, including computer and television screens as well as LED lamps. They can also be used to map biological tissue."
+      },
+      "facts_source_id": "louis-e-brus-facts",
+      "role": {
+        "summary": "Demonstrated size-dependent quantum effects in freely suspended particles and connected particle size to optical properties.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "louis-e-brus-facts",
+          "popular-information",
+          "scientific-background",
+          "louis-e-brus-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "aleksey-yekimov",
+      "name": "Aleksey Yekimov",
+      "share": "1/3",
+      "motivation": "for the discovery and synthesis of quantum dots",
+      "born": {
+        "date": "1945",
+        "country": "RU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Nanocrystals Technology Inc.",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "When grains of matter become very small – when they shrink to nano-dimensions – quantum phenomena arise. Such particles are called quantum dots. In 1981, Aleksey Yekimov succeeded in creating size-dependent quantum effects in coloured glass. The colour came from nanoparticles of copper chloride and Yekimov demonstrated that the particle size affected the colour of the glass via quantum effects. Quantum dots are used in electronics, including computer and television screens as well as LED lamps. They can also be used to map biological tissue."
+      },
+      "facts_source_id": "aleksey-yekimov-facts",
+      "role": {
+        "summary": "Created size-dependent quantum effects in coloured glass, revealing quantum confinement in nanocrystals.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "aleksey-yekimov-facts",
+          "popular-information",
+          "scientific-background",
+          "aleksey-yekimov-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2023/summary/",
+          "path": "sources/summary_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "moungi-g-bawendi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "moungi-g-bawendi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2023/bawendi/facts/",
+          "path": "sources/bawendi-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "louis-e-brus-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "louis-e-brus"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2023/brus/facts/",
+          "path": "sources/brus-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "aleksey-yekimov-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "aleksey-yekimov"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2023/yekimov/facts/",
+          "path": "sources/yekimov-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2023/press-release/",
+          "path": "sources/press-release_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/11/press-chemistryprize2023-1.pdf",
+          "path": "sources/press-release_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Quantum dots add colour to nanotechnology",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2023/popular-information/",
+          "path": "sources/popular-information_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/12/popular-chemistryprize2023-3.pdf",
+          "path": "sources/popular-information_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The discovery and synthesis of quantum dots",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2023/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/10/advanced-chemistryprize2023-3.pdf",
+          "path": "sources/scientific-background_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "moungi-g-bawendi-nobel-lecture",
+      "title": "A Synthesis Born of Necessity Unlocks a Nano-World of Wonders",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "moungi-g-bawendi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2023/bawendi/lecture/",
+          "path": "sources/bawendi-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "louis-e-brus-nobel-lecture",
+      "title": "Chemical Quantum Dots",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "louis-e-brus"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2023/brus/lecture/",
+          "path": "sources/brus-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "aleksey-yekimov-nobel-lecture",
+      "title": "Spatial confinement of electronic & vibronic excitations in QDs",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "aleksey-yekimov"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2023/yekimov/lecture/",
+          "path": "sources/yekimov-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Quantum Dots",
+    "one_liner": "Size-tunable semiconductor nanocrystals whose colour and properties are governed by quantum confinement.",
+    "tags": [
+      "quantum-dots",
+      "nanoscience",
+      "materials-science"
+    ],
+    "sources": [
+      "summary",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/overview-quantum-dots_2026-07-24.png",
+      "source_id": "popular-information",
+      "alt": "Quantum dots of different sizes emit different colours, illustrated as glowing coloured particles.",
+      "caption": "Quantum dots create different colours depending on particle size.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Discovery of size-dependent quantum effects in nanocrystals",
+      "laureate_ids": [
+        "louis-e-brus",
+        "aleksey-yekimov"
+      ],
+      "story": {
+        "question": {
+          "text": "Do sufficiently small particles acquire optical properties governed by quantum confinement rather than bulk-material behaviour?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Yekimov produced size-dependent quantum effects in coloured glass, while Brus demonstrated the same size dependence in particles freely suspended in a liquid.",
+          "sources": [
+            "louis-e-brus-facts",
+            "aleksey-yekimov-facts",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Their work established quantum dots as a new class of material whose colour and other properties can be tuned through particle size.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Reproducible synthesis of high-quality quantum dots",
+      "laureate_ids": [
+        "moungi-g-bawendi"
+      ],
+      "story": {
+        "question": {
+          "text": "Can quantum dots be produced with sufficiently controlled size and surface quality for reproducible research and practical use?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Bawendi developed a simple method for producing nearly perfect quantum dots of specified sizes with smooth surfaces.",
+          "sources": [
+            "moungi-g-bawendi-facts",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Reliable synthesis enabled quantum dots to move into displays, lighting, biological imaging and other applications.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

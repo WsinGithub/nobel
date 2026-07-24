@@ -1,0 +1,345 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2023",
+  "category": "physics",
+  "year": 2023,
+  "title": "The Nobel Prize in Physics 2023",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2023 was awarded to Pierre Agostini, Ferenc Krausz and Anne L’Huillier \"for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "pierre-agostini",
+      "name": "Pierre Agostini",
+      "share": "1/3",
+      "motivation": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter",
+      "born": {
+        "date": "1941-07-23",
+        "country": "TN"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "The Ohio State University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Electronic motions initiate processes that create and maintain life, and are behind the exchange of energy between light and matter. These are arguably the most important motions for human life, evolving in hundreds of attoseconds. Attosecond pulses allow us to capture them inside atoms, molecules and solids. In 2001, Pierre Agostini succeeded in producing and investigating a series of consecutive light pulses, in which each pulse lasted just 250 attoseconds. Potential applications of attosecond pulses include in electronics and medical diagnostics."
+      },
+      "facts_source_id": "pierre-agostini-facts",
+      "role": {
+        "summary": "Produced and characterised a train of 250-attosecond light pulses, establishing a practical route to attosecond measurement.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "pierre-agostini-facts",
+          "popular-information",
+          "scientific-background",
+          "pierre-agostini-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "ferenc-krausz",
+      "name": "Ferenc Krausz",
+      "share": "1/3",
+      "motivation": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter",
+      "born": {
+        "date": "1962-05-17",
+        "country": "HU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Max Planck Institute of Quantum Optics",
+          "country": "DE"
+        },
+        {
+          "organization": "Ludwig-Maximilians-Universität München",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Electronic motions initiate processes that create and maintain life, and are behind the exchange of energy between light and matter. These are arguably the most important motions for human life, evolving in hundreds of attoseconds. Attosecond pulses allow us to capture them inside atoms, molecules and solids. At the turn of the millennium, Ferenc Krausz and his team – in a series of experiments – generated and measured light pulses shorter than one femtosecond, controlled and measured the electric field oscillations of visible light, and used these tools for real-time observation of fundamental electron phenomena, predicted in the last century. These capabilities will be – among others – instrumental in advancing electronics and medical diagnostics."
+      },
+      "facts_source_id": "ferenc-krausz-facts",
+      "role": {
+        "summary": "Generated and measured sub-femtosecond pulses and used them for real-time observation of fundamental electron dynamics.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ferenc-krausz-facts",
+          "popular-information",
+          "scientific-background",
+          "ferenc-krausz-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "anne-lhuillier",
+      "name": "Anne L’Huillier",
+      "share": "1/3",
+      "motivation": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter",
+      "born": {
+        "date": "1958-08-16",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Lund University",
+          "country": "SE"
+        }
+      ],
+      "work": {
+        "official_text": "Electronic motions initiate processes that create and maintain life, and are behind the exchange of energy between light and matter. These are arguably the most important motions for human life, evolving in hundreds of attoseconds. Attosecond pulses allow us to capture them inside atoms, molecules and solids. In 1987, Anne L’Huillier discovered that many different overtones of light arose when she transmitted infrared laser light through a noble gas. She continued to explore this phenomenon, laying the ground for subsequent breakthroughs in producing attosecond pulses."
+      },
+      "facts_source_id": "anne-lhuillier-facts",
+      "role": {
+        "summary": "Discovered high-order harmonics generated when intense infrared laser light passes through a gas, laying the foundation for attosecond pulse production.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "anne-lhuillier-facts",
+          "popular-information",
+          "scientific-background",
+          "anne-lhuillier-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2023/summary/",
+          "path": "sources/summary_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "pierre-agostini-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "pierre-agostini"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2023/agostini/facts/",
+          "path": "sources/agostini-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "ferenc-krausz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ferenc-krausz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2023/krausz/facts/",
+          "path": "sources/krausz-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "anne-lhuillier-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "anne-lhuillier"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2023/lhuillier/facts/",
+          "path": "sources/lhuillier-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/",
+          "path": "sources/press-release_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/11/press-physicsprize2023-1.pdf",
+          "path": "sources/press-release_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Electrons in pulses of light",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2023/popular-information/",
+          "path": "sources/popular-information_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/11/popular-physicsprize2023-1.pdf",
+          "path": "sources/popular-information_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Attosecond Physics",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2023/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/10/advanced-physicsprize2023-2.pdf",
+          "path": "sources/scientific-background_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pierre-agostini-nobel-lecture",
+      "title": "The Genesis of an Attosecond Pulse Train",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "pierre-agostini"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2023/agostini/lecture/",
+          "path": "sources/agostini-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "ferenc-krausz-nobel-lecture",
+      "title": "Attosecond physics: exploring sub-atomic motions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ferenc-krausz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2023/krausz/lecture/",
+          "path": "sources/krausz-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "anne-lhuillier-nobel-lecture",
+      "title": "The route to attosecond pulses Attosecond Pulse Train",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "anne-lhuillier"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2023/lhuillier/lecture/",
+          "path": "sources/lhuillier-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Attosecond Light Pulses",
+    "one_liner": "Ultrashort light pulses that make electron motion observable on its natural time scale.",
+    "tags": [
+      "attosecond-science",
+      "ultrafast-optics",
+      "electron-dynamics"
+    ],
+    "sources": [
+      "summary",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/overview-attosecond-pulses_2026-07-24.jpg",
+      "source_id": "popular-information",
+      "alt": "Two electrons meet in a stylised illustration representing electron motion observed with attosecond light pulses.",
+      "caption": "Attosecond pulses provide a time scale short enough to follow electron dynamics.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Experimental methods for generating attosecond light pulses",
+      "laureate_ids": [
+        "pierre-agostini",
+        "ferenc-krausz",
+        "anne-lhuillier"
+      ],
+      "story": {
+        "question": {
+          "text": "How can electron motion inside atoms, molecules and solids be observed when it unfolds in only hundreds of attoseconds?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "L’Huillier uncovered the high-harmonic process that supplies attosecond frequencies; Agostini produced and measured pulse trains; Krausz generated sub-femtosecond pulses and applied them to real-time electron dynamics.",
+          "sources": [
+            "pierre-agostini-facts",
+            "ferenc-krausz-facts",
+            "anne-lhuillier-facts",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Attosecond pulses opened a direct experimental window onto electron dynamics and created new possibilities in electronics, chemistry and medical diagnostics.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

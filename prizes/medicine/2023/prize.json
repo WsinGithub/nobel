@@ -1,0 +1,276 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2023",
+  "category": "medicine",
+  "year": 2023,
+  "title": "The Nobel Prize in Physiology or Medicine 2023",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2023 was awarded jointly to Katalin Karikó and Drew Weissman \"for their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "katalin-kariko",
+      "name": "Katalin Karikó",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19",
+      "born": {
+        "date": "1955-01-17",
+        "country": "HU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Szeged University",
+          "country": "HU"
+        },
+        {
+          "organization": "University of Pennsylvania",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "A vaccine prevents diseases by stimulating the body's immune system to develop a defense against the infectious agent. One type of vaccine uses mRNA, which transfers genetic information from DNA to stimulate protein production. In 2005 Katalin Karikó and Drew Weissman discovered that certain modifications of the building blocks of RNA prevented unwanted inflammatory reactions and increased the production of desired proteins. The discovery laid the foundation for effective mRNA vaccines against COVID-19 during the pandemic that began in early 2020."
+      },
+      "facts_source_id": "katalin-kariko-facts",
+      "role": {
+        "summary": "Co-discovered that nucleoside base modifications make therapeutic mRNA less inflammatory and more productive.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "katalin-kariko-facts",
+          "press-release",
+          "scientific-background",
+          "katalin-kariko-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "drew-weissman",
+      "name": "Drew Weissman",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19",
+      "born": {
+        "date": "1959-09-07",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Penn Institute for RNA Innovations, University of Pennsylvania",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "A vaccine prevents diseases by stimulating the body's immune system to develop a defense against the infectious agent. One type of vaccine uses mRNA, which transfers genetic information from DNA to stimulate protein production. In 2005, Drew Weissman and Katalin Karikó discovered that certain modifications of the building blocks of RNA prevented unwanted inflammatory reactions and increased the production of desired proteins. The discovery laid the foundation for effective mRNA vaccines against COVID-19 during the pandemic that began in early 2020."
+      },
+      "facts_source_id": "drew-weissman-facts",
+      "role": {
+        "summary": "Co-established how modified nucleosides suppress innate inflammatory responses and increase protein production from mRNA.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "drew-weissman-facts",
+          "press-release",
+          "scientific-background",
+          "drew-weissman-nobel-lecture",
+          "drew-weissman-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/summary/",
+          "path": "sources/summary_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "katalin-kariko-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "katalin-kariko"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/kariko/facts/",
+          "path": "sources/kariko-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "drew-weissman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "drew-weissman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/weissman/facts/",
+          "path": "sources/weissman-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release/",
+          "path": "sources/press-release_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/10/press-medicineprize2023-3.pdf",
+          "path": "sources/press-release_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The discovery of nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/10/advanced-medicinprize2023-3.pdf",
+          "path": "sources/scientific-background_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "katalin-kariko-nobel-lecture",
+      "title": "Developing mRNA for therapy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "katalin-kariko"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/kariko/lecture/",
+          "path": "sources/kariko-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "drew-weissman-nobel-lecture",
+      "title": "Nucleoside Modified mRNA-LNP Therapeutics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "drew-weissman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/weissman/lecture/",
+          "path": "sources/weissman-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "drew-weissman-lecture-slides",
+      "title": "Nucleoside Modified mRNA-LNP Therapeutics",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "drew-weissman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2023/12/weissman-lecture-slides.pdf",
+          "path": "sources/weissman-lecture-slides_2026-07-24.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Nucleoside-Modified mRNA Vaccines",
+    "one_liner": "RNA base modifications that suppress unwanted inflammation and enable efficient protein production in vaccines.",
+    "tags": [
+      "mrna",
+      "vaccines",
+      "immunology"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/overview-modified-mrna_2026-07-24.webp",
+      "source_id": "press-release",
+      "alt": "Comparison of unmodified mRNA, which triggers inflammation, with pseudouridine-modified mRNA, which avoids the inflammatory response and increases protein production.",
+      "caption": "Nucleoside base modification suppresses unwanted inflammation while increasing protein production from mRNA.",
+      "credit": "© The Nobel Committee for Physiology or Medicine. Illustration: Mattias Karlén"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Nucleoside base modifications for effective mRNA vaccines",
+      "laureate_ids": [
+        "katalin-kariko",
+        "drew-weissman"
+      ],
+      "story": {
+        "question": {
+          "text": "How can externally delivered mRNA avoid harmful innate immune activation while producing enough protein to function as a vaccine or therapy?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Karikó and Weissman discovered that modifying nucleoside bases in mRNA prevents unwanted inflammatory reactions and increases production of the encoded protein.",
+          "sources": [
+            "katalin-kariko-facts",
+            "drew-weissman-facts",
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The discovery removed a central obstacle to clinical mRNA and enabled the rapid development of effective vaccines against COVID-19.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}
