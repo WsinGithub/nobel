@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nobel Publish"
+  short_description: "Validate, package, and publish the Nobel Atlas"
+  default_prompt: "Use $nobel-publish to publish the current Nobel Research Atlas safely."

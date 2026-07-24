@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import filecmp
 import json
 import shutil
 from collections import Counter
@@ -107,7 +108,12 @@ def display_view(record: dict) -> dict:
             f"{record['category']}-{record['year']}-{source_path.name}"
         )
         PUBLIC_ASSET_ROOT.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(source_path, PUBLIC_ASSET_ROOT / public_name)
+        public_path = PUBLIC_ASSET_ROOT / public_name
+        if (
+            not public_path.exists()
+            or not filecmp.cmp(source_path, public_path, shallow=False)
+        ):
+            shutil.copyfile(source_path, public_path)
         result["figure"] = {
             "src": f"/prize-assets/{public_name}",
             "source_id": figure["source_id"],
@@ -313,10 +319,12 @@ def main() -> None:
         "clusters": build_clusters(records, prizes),
     }
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT_PATH.write_text(
-        json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    output = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
+    if (
+        not OUTPUT_PATH.exists()
+        or OUTPUT_PATH.read_text(encoding="utf-8") != output
+    ):
+        OUTPUT_PATH.write_text(output, encoding="utf-8")
     print(
         f"Wrote {OUTPUT_PATH.relative_to(ROOT)} with "
         f"{len(prizes)} prizes and {len(catalog['clusters'])} clusters."

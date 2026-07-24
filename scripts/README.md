@@ -6,6 +6,24 @@ python scripts/build_web_data.py
 python scripts/validate.py
 ```
 
+## Unified local workflow
+
+Run from the repository root:
+
+```powershell
+.\scripts\nobel.ps1 data
+.\scripts\nobel.ps1 check
+.\scripts\nobel.ps1 prepare
+```
+
+- `data` regenerates the Web catalog and reader-facing prize assets.
+- `check` validates canonical records, regenerates derived data, builds once,
+  and tests the rendered HTML.
+- `prepare` also writes the reusable Sites archive to
+  `artifacts/nobel-site-prepared.tar.gz`.
+
+The script deliberately does not stage, commit, push, or deploy changes.
+
 - `build_v04_pilot.py` 从不可修改的 NobelPrize.org 快照确定性生成九份 v0.4 pilot records。
 - `build_web_data.py` 从 canonical JSON 和主题词表生成 Web Wiki 使用的只读 catalog、排行和聚类视图。
 - `validate.py` 无第三方依赖地执行仓库使用的 JSON Schema Draft 2020-12 子集，并检查目录与 ID、份额合计、source 引用、优先级边界和本地文件签名。

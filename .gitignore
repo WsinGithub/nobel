@@ -16,3 +16,4 @@ tmp/
 # Generated web and analysis output
 dist/
 analysis/generated/
+artifacts/
