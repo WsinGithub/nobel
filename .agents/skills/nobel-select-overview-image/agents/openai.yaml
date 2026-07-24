@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nobel Overview Image"
+  short_description: "Choose official overview images for this Nobel repo"
+  default_prompt: "Use $nobel-select-overview-image to select and preserve the overview image for a Nobel prize in this repository."
