@@ -362,7 +362,10 @@ function Dossier({ prize }: { prize: Prize }) {
           <h3>Laureates · Who did what?</h3>
           <span>贡献概览 · {prize.laureates.length} 位获奖者</span>
         </div>
-        <div className="laureate-grid">
+        <div
+          className="laureate-grid"
+          data-count={Math.min(prize.laureates.length, 3)}
+        >
           {prize.laureates.map((laureate) => (
             <button
               aria-label={`阅读 ${laureate.name} 的官方 Work`}

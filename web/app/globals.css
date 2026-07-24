@@ -774,6 +774,14 @@ summary:focus-visible {
   gap: 10px;
 }
 
+.laureate-grid[data-count="1"] {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.laureate-grid[data-count="2"] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .laureate-card {
   position: relative;
   border: 1px solid var(--line);
@@ -1441,6 +1449,20 @@ summary:focus-visible {
     scroll-snap-align: start;
   }
 
+  .laureate-grid[data-count="1"],
+  .laureate-grid[data-count="2"] {
+    display: grid;
+    margin-right: 0;
+    padding-right: 0;
+    overflow-x: visible;
+    scroll-snap-type: none;
+  }
+
+  .laureate-grid[data-count="1"] .laureate-card,
+  .laureate-grid[data-count="2"] .laureate-card {
+    flex-basis: auto;
+  }
+
   .work-reader-header {
     align-items: flex-start;
     flex-direction: column;
@@ -1459,6 +1481,16 @@ summary:focus-visible {
   .laureate-grid {
     margin-right: -16px;
     padding-right: 16px;
+  }
+
+  .laureate-grid[data-count="1"],
+  .laureate-grid[data-count="2"] {
+    margin-right: 0;
+    padding-right: 0;
+  }
+
+  .laureate-grid[data-count="2"] {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .topbar {
