@@ -27,7 +27,20 @@
       "work": {
         "official_text": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. Following Mary Brunkow and Fred Ramsdell’s discovery, six years later, that mutations in a gene cause autoimmune diseases, Sakaguchi was able to show that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations."
       },
-      "facts_source_id": "mary-brunkow-facts"
+      "facts_source_id": "mary-brunkow-facts",
+      "role": {
+        "summary": "Co-identified Foxp3 in scurfy mice and helped prove that its mutation causes autoimmune disease.",
+        "tags": [
+          "function:discovery",
+          "function:experiment",
+          "stage:validation"
+        ],
+        "sources": [
+          "mary-brunkow-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
     },
     {
       "id": "fred-ramsdell",
@@ -47,7 +60,20 @@
       "work": {
         "official_text": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. In 2001, Fred Ramsdell and Mary Brunkow found that mutations in a gene cause autoimmune diseases. Two years later Sakaguchi showed that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations."
       },
-      "facts_source_id": "fred-ramsdell-facts"
+      "facts_source_id": "fred-ramsdell-facts",
+      "role": {
+        "summary": "Co-identified Foxp3 and linked its mutations in mice and humans to severe autoimmune disease.",
+        "tags": [
+          "function:discovery",
+          "function:experiment",
+          "stage:validation"
+        ],
+        "sources": [
+          "fred-ramsdell-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
     },
     {
       "id": "shimon-sakaguchi",
@@ -67,7 +93,22 @@
       "work": {
         "official_text": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. Following Mary Brunkow and Fred Ramsdell’s discovery, six years later, that mutations in a gene cause autoimmune diseases, Sakaguchi was able to show that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations."
       },
-      "facts_source_id": "shimon-sakaguchi-facts"
+      "facts_source_id": "shimon-sakaguchi-facts",
+      "role": {
+        "summary": "Discovered regulatory T cells and showed that Foxp3 controls their development.",
+        "tags": [
+          "function:concept",
+          "function:discovery",
+          "function:experiment",
+          "stage:origin",
+          "stage:validation"
+        ],
+        "sources": [
+          "shimon-sakaguchi-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
     }
   ],
   "sources": [
@@ -306,7 +347,14 @@
       "summary",
       "popular-information",
       "scientific-background"
-    ]
+    ],
+    "figure": {
+      "path": "sources/popular-information-regulatory-t-cells_2026-07-24.jpg",
+      "source_id": "popular-information",
+      "alt": "Regulatory T cells intervene to calm a self-reactive T cell before it damages the body's own tissue.",
+      "caption": "Regulatory T cells calm self-reactive T cells, preventing autoimmune damage.",
+      "credit": "© The Nobel Committee for Physiology or Medicine. Illustration: Mattias Karlén"
+    }
   },
   "contributions": [
     {

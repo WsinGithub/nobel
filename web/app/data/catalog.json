@@ -445,7 +445,14 @@
           "innovation",
           "technological-progress",
           "economic-growth"
-        ]
+        ],
+        "figure": {
+          "src": "/prize-assets/economic-sciences-2025-popular-information-creative-destruction_2026-07-24.jpg",
+          "source_id": "popular-information",
+          "alt": "People carry successive innovation blocks upward while older blocks and participants are displaced.",
+          "caption": "Successive innovations create growth while displacing older products and firms.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
       },
       "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2025 was awarded \"for having explained innovation-driven economic growth\" with one half to Joel Mokyr \"for having identified the prerequisites for sustained growth through technological progress\" and the other half jointly to Philippe Aghion and Peter Howitt \"for the theory of sustained growth through creative destruction\"",
       "motivations": [
@@ -475,7 +482,14 @@
             }
           ],
           "work": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. In the 1990s Joel Mokyr used historical sources as one means to uncover the causes of this sustained growth. He demonstrated that if innovations are to succeed one another in a self-generating process, scientific explanations for why innovations work are needed. Mokyr also emphasised the importance of society being open to new ideas and allowing change.",
-          "role": null
+          "role": {
+            "summary": "Used economic history to identify the knowledge and social conditions that make technological growth self-sustaining.",
+            "tags": [
+              "function:concept",
+              "function:theory",
+              "stage:origin"
+            ]
+          }
         },
         {
           "id": "philippe-aghion",
@@ -503,7 +517,14 @@
             }
           ],
           "work": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. Philippe Aghion and Peter Howitt studied the mechanisms behind sustained growth. In 1992, they presented a mathematical model for what is called creative destruction: when a new and better product enters the market, the companies selling the older products lose out. Creative destruction creates conflicts that must be managed in a constructive manner so that innovation will not be blocked.",
-          "role": null
+          "role": {
+            "summary": "Jointly built a general-equilibrium model linking creative destruction, firm-level innovation and long-run growth.",
+            "tags": [
+              "function:theory",
+              "function:model",
+              "stage:origin"
+            ]
+          }
         },
         {
           "id": "peter-howitt",
@@ -523,7 +544,14 @@
             }
           ],
           "work": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. Peter Howitt and Philippe Aghion studied the mechanisms behind sustained growth. In 1992, they presented a mathematical model for what is called creative destruction: when a new and better product enters the market, the companies selling the older products lose out. Creative destruction creates conflicts that must be managed in a constructive manner so that innovation will not be blocked.",
-          "role": null
+          "role": {
+            "summary": "Jointly built a general-equilibrium model linking creative destruction, firm-level innovation and long-run growth.",
+            "tags": [
+              "function:theory",
+              "function:model",
+              "stage:origin"
+            ]
+          }
         }
       ],
       "contributions": [
@@ -857,7 +885,14 @@
           "immunology",
           "regulatory-t-cells",
           "immune-tolerance"
-        ]
+        ],
+        "figure": {
+          "src": "/prize-assets/medicine-2025-popular-information-regulatory-t-cells_2026-07-24.jpg",
+          "source_id": "popular-information",
+          "alt": "Regulatory T cells intervene to calm a self-reactive T cell before it damages the body's own tissue.",
+          "caption": "Regulatory T cells calm self-reactive T cells, preventing autoimmune damage.",
+          "credit": "© The Nobel Committee for Physiology or Medicine. Illustration: Mattias Karlén"
+        }
       },
       "statement": "The Nobel Prize in Physiology or Medicine 2025 was awarded jointly to Mary E. Brunkow, Frederick J. Ramsdell and Shimon Sakaguchi \"for their discoveries concerning peripheral immune tolerance\"",
       "motivations": [
@@ -882,7 +917,14 @@
             }
           ],
           "work": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. Following Mary Brunkow and Fred Ramsdell’s discovery, six years later, that mutations in a gene cause autoimmune diseases, Sakaguchi was able to show that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations.",
-          "role": null
+          "role": {
+            "summary": "Co-identified Foxp3 in scurfy mice and helped prove that its mutation causes autoimmune disease.",
+            "tags": [
+              "function:discovery",
+              "function:experiment",
+              "stage:validation"
+            ]
+          }
         },
         {
           "id": "fred-ramsdell",
@@ -902,7 +944,14 @@
             }
           ],
           "work": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. In 2001, Fred Ramsdell and Mary Brunkow found that mutations in a gene cause autoimmune diseases. Two years later Sakaguchi showed that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations.",
-          "role": null
+          "role": {
+            "summary": "Co-identified Foxp3 and linked its mutations in mice and humans to severe autoimmune disease.",
+            "tags": [
+              "function:discovery",
+              "function:experiment",
+              "stage:validation"
+            ]
+          }
         },
         {
           "id": "shimon-sakaguchi",
@@ -922,7 +971,16 @@
             }
           ],
           "work": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. Following Mary Brunkow and Fred Ramsdell’s discovery, six years later, that mutations in a gene cause autoimmune diseases, Sakaguchi was able to show that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations.",
-          "role": null
+          "role": {
+            "summary": "Discovered regulatory T cells and showed that Foxp3 controls their development.",
+            "tags": [
+              "function:concept",
+              "function:discovery",
+              "function:experiment",
+              "stage:origin",
+              "stage:validation"
+            ]
+          }
         }
       ],
       "contributions": [
@@ -1288,7 +1346,14 @@
         "tags": [
           "quantum-physics",
           "superconducting-circuits"
-        ]
+        ],
+        "figure": {
+          "src": "/prize-assets/physics-2025-popular-information-superconducting-circuit_2026-07-24.jpg",
+          "source_id": "popular-information",
+          "alt": "A cutaway drawing of the shielded apparatus and silicon chip used to measure a superconducting Josephson junction.",
+          "caption": "A centimetre-scale superconducting circuit made collective quantum behaviour directly measurable.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
       },
       "statement": "The Nobel Prize in Physics 2025 was awarded jointly to John Clarke, Michel H. Devoret and John M. Martinis \"for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit\"",
       "motivations": [
@@ -1313,7 +1378,15 @@
             }
           ],
           "work": "In quantum mechanics, particles can move straight through a barrier, in a process called tunnelling. Quantum mechanical behaviour is mainly exhibited at extremely microscopic scales. However, in 1984 and 1985, John Clarke, Michel H. Devoret and John M. Martinis demonstrated quantum mechanical properties on a macroscopic scale. In an electrical circuit built from superconductors – which conduct current without any resistance – tunnelling through an insulating layer occurred because the charged particles behaved as a single particle.",
-          "role": null
+          "role": {
+            "summary": "Led the Berkeley superconducting-circuit program that established macroscopic quantum behaviour.",
+            "tags": [
+              "function:experiment",
+              "function:method",
+              "stage:origin",
+              "stage:validation"
+            ]
+          }
         },
         {
           "id": "michel-devoret",
@@ -1341,7 +1414,14 @@
             }
           ],
           "work": "In quantum mechanics, particles can move straight through a barrier, in a process called tunnelling. Quantum mechanical behaviour is mainly exhibited at extremely microscopic scales. However, in 1984 and 1985, Michel H. Devoret, John Clarke and John M. Martinis demonstrated quantum mechanical properties on a macroscopic scale. In an electrical circuit built from superconductors – which conduct current without any resistance – tunnelling through an insulating layer occurred because the charged particles behaved as a single particle.",
-          "role": null
+          "role": {
+            "summary": "Co-developed the low-noise Josephson-junction experiments that exposed macroscopic quantum effects.",
+            "tags": [
+              "function:experiment",
+              "function:method",
+              "stage:validation"
+            ]
+          }
         },
         {
           "id": "john-martinis",
@@ -1364,7 +1444,15 @@
             }
           ],
           "work": "In quantum mechanics, particles can move straight through a barrier, in a process called tunnelling. Quantum mechanical behaviour is mainly exhibited at extremely microscopic scales. However, in 1984 and 1985, John M. Martinis, Michel H. Devoret and John Clarke demonstrated quantum mechanical properties on a macroscopic scale. In an electrical circuit built from superconductors – which conduct current without any resistance – tunnelling through an insulating layer occurred because the charged particles behaved as a single particle.",
-          "role": null
+          "role": {
+            "summary": "Co-executed the decisive circuit measurements and later extended quantised circuits toward superconducting qubits.",
+            "tags": [
+              "function:experiment",
+              "function:method",
+              "stage:validation",
+              "stage:application"
+            ]
+          }
         }
       ],
       "contributions": [

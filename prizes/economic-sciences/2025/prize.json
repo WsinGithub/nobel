@@ -31,7 +31,20 @@
       "work": {
         "official_text": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. In the 1990s Joel Mokyr used historical sources as one means to uncover the causes of this sustained growth. He demonstrated that if innovations are to succeed one another in a self-generating process, scientific explanations for why innovations work are needed. Mokyr also emphasised the importance of society being open to new ideas and allowing change."
       },
-      "facts_source_id": "joel-mokyr-facts"
+      "facts_source_id": "joel-mokyr-facts",
+      "role": {
+        "summary": "Used economic history to identify the knowledge and social conditions that make technological growth self-sustaining.",
+        "tags": [
+          "function:concept",
+          "function:theory",
+          "stage:origin"
+        ],
+        "sources": [
+          "joel-mokyr-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
     },
     {
       "id": "philippe-aghion",
@@ -59,7 +72,20 @@
       "work": {
         "official_text": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. Philippe Aghion and Peter Howitt studied the mechanisms behind sustained growth. In 1992, they presented a mathematical model for what is called creative destruction: when a new and better product enters the market, the companies selling the older products lose out. Creative destruction creates conflicts that must be managed in a constructive manner so that innovation will not be blocked."
       },
-      "facts_source_id": "philippe-aghion-facts"
+      "facts_source_id": "philippe-aghion-facts",
+      "role": {
+        "summary": "Jointly built a general-equilibrium model linking creative destruction, firm-level innovation and long-run growth.",
+        "tags": [
+          "function:theory",
+          "function:model",
+          "stage:origin"
+        ],
+        "sources": [
+          "philippe-aghion-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
     },
     {
       "id": "peter-howitt",
@@ -79,7 +105,20 @@
       "work": {
         "official_text": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. Peter Howitt and Philippe Aghion studied the mechanisms behind sustained growth. In 1992, they presented a mathematical model for what is called creative destruction: when a new and better product enters the market, the companies selling the older products lose out. Creative destruction creates conflicts that must be managed in a constructive manner so that innovation will not be blocked."
       },
-      "facts_source_id": "peter-howitt-facts"
+      "facts_source_id": "peter-howitt-facts",
+      "role": {
+        "summary": "Jointly built a general-equilibrium model linking creative destruction, firm-level innovation and long-run growth.",
+        "tags": [
+          "function:theory",
+          "function:model",
+          "stage:origin"
+        ],
+        "sources": [
+          "peter-howitt-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
     }
   ],
   "sources": [
@@ -301,7 +340,14 @@
       "summary",
       "popular-information",
       "scientific-background"
-    ]
+    ],
+    "figure": {
+      "path": "sources/popular-information-creative-destruction_2026-07-24.jpg",
+      "source_id": "popular-information",
+      "alt": "People carry successive innovation blocks upward while older blocks and participants are displaced.",
+      "caption": "Successive innovations create growth while displacing older products and firms.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
   },
   "contributions": [
     {

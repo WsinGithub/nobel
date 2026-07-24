@@ -941,6 +941,25 @@ DISPLAY_PROFILES = {
         ),
         "tags": ["immunology", "regulatory-t-cells", "immune-tolerance"],
         "sources": ["summary", "popular-information", "scientific-background"],
+        "figure": {
+            "path": (
+                "sources/popular-information-regulatory-t-cells_"
+                "2026-07-24.jpg"
+            ),
+            "source_id": "popular-information",
+            "alt": (
+                "Regulatory T cells intervene to calm a self-reactive T cell "
+                "before it damages the body's own tissue."
+            ),
+            "caption": (
+                "Regulatory T cells calm self-reactive T cells, preventing "
+                "autoimmune damage."
+            ),
+            "credit": (
+                "© The Nobel Committee for Physiology or Medicine. "
+                "Illustration: Mattias Karlén"
+            ),
+        },
     },
     "physics/1921": {
         "label": "Photoelectric Effect",
@@ -959,6 +978,24 @@ DISPLAY_PROFILES = {
         ),
         "tags": ["quantum-physics", "superconducting-circuits"],
         "sources": ["summary", "popular-information", "scientific-background"],
+        "figure": {
+            "path": (
+                "sources/popular-information-superconducting-circuit_"
+                "2026-07-24.jpg"
+            ),
+            "source_id": "popular-information",
+            "alt": (
+                "A cutaway drawing of the shielded apparatus and silicon chip "
+                "used to measure a superconducting Josephson junction."
+            ),
+            "caption": (
+                "A centimetre-scale superconducting circuit made collective "
+                "quantum behaviour directly measurable."
+            ),
+            "credit": (
+                "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+            ),
+        },
     },
     "economic-sciences/2025": {
         "label": "Innovation-Driven Economic Growth",
@@ -968,6 +1005,24 @@ DISPLAY_PROFILES = {
         ),
         "tags": ["innovation", "technological-progress", "economic-growth"],
         "sources": ["summary", "popular-information", "scientific-background"],
+        "figure": {
+            "path": (
+                "sources/popular-information-creative-destruction_"
+                "2026-07-24.jpg"
+            ),
+            "source_id": "popular-information",
+            "alt": (
+                "People carry successive innovation blocks upward while older "
+                "blocks and participants are displaced."
+            ),
+            "caption": (
+                "Successive innovations create growth while displacing older "
+                "products and firms."
+            ),
+            "credit": (
+                "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+            ),
+        },
     },
 }
 
@@ -1021,7 +1076,166 @@ ROLE_PROFILES = {
                 "scientific-background",
             ],
         },
-    }
+    },
+    "medicine/2025": {
+        "mary-brunkow": {
+            "summary": (
+                "Co-identified Foxp3 in scurfy mice and helped prove that its "
+                "mutation causes autoimmune disease."
+            ),
+            "tags": [
+                "function:discovery",
+                "function:experiment",
+                "stage:validation",
+            ],
+            "sources": [
+                "mary-brunkow-facts",
+                "popular-information",
+                "scientific-background",
+            ],
+        },
+        "fred-ramsdell": {
+            "summary": (
+                "Co-identified Foxp3 and linked its mutations in mice and "
+                "humans to severe autoimmune disease."
+            ),
+            "tags": [
+                "function:discovery",
+                "function:experiment",
+                "stage:validation",
+            ],
+            "sources": [
+                "fred-ramsdell-facts",
+                "popular-information",
+                "scientific-background",
+            ],
+        },
+        "shimon-sakaguchi": {
+            "summary": (
+                "Discovered regulatory T cells and showed that Foxp3 controls "
+                "their development."
+            ),
+            "tags": [
+                "function:concept",
+                "function:discovery",
+                "function:experiment",
+                "stage:origin",
+                "stage:validation",
+            ],
+            "sources": [
+                "shimon-sakaguchi-facts",
+                "popular-information",
+                "scientific-background",
+            ],
+        },
+    },
+    "physics/2025": {
+        "john-clarke": {
+            "summary": (
+                "Led the Berkeley superconducting-circuit program that "
+                "established macroscopic quantum behaviour."
+            ),
+            "tags": [
+                "function:experiment",
+                "function:method",
+                "stage:origin",
+                "stage:validation",
+            ],
+            "sources": [
+                "john-clarke-facts",
+                "popular-information",
+                "scientific-background",
+                "john-clarke-nobel-lecture",
+                "john-clarke-lecture-slides",
+            ],
+        },
+        "michel-devoret": {
+            "summary": (
+                "Co-developed the low-noise Josephson-junction experiments "
+                "that exposed macroscopic quantum effects."
+            ),
+            "tags": [
+                "function:experiment",
+                "function:method",
+                "stage:validation",
+            ],
+            "sources": [
+                "michel-devoret-facts",
+                "popular-information",
+                "scientific-background",
+                "michel-devoret-nobel-lecture",
+            ],
+        },
+        "john-martinis": {
+            "summary": (
+                "Co-executed the decisive circuit measurements and later "
+                "extended quantised circuits toward superconducting qubits."
+            ),
+            "tags": [
+                "function:experiment",
+                "function:method",
+                "stage:validation",
+                "stage:application",
+            ],
+            "sources": [
+                "john-martinis-facts",
+                "popular-information",
+                "scientific-background",
+                "john-martinis-nobel-lecture",
+                "john-martinis-lecture-slides",
+            ],
+        },
+    },
+    "economic-sciences/2025": {
+        "joel-mokyr": {
+            "summary": (
+                "Used economic history to identify the knowledge and social "
+                "conditions that make technological growth self-sustaining."
+            ),
+            "tags": [
+                "function:concept",
+                "function:theory",
+                "stage:origin",
+            ],
+            "sources": [
+                "joel-mokyr-facts",
+                "popular-information",
+                "scientific-background",
+            ],
+        },
+        "philippe-aghion": {
+            "summary": (
+                "Jointly built a general-equilibrium model linking creative "
+                "destruction, firm-level innovation and long-run growth."
+            ),
+            "tags": [
+                "function:theory",
+                "function:model",
+                "stage:origin",
+            ],
+            "sources": [
+                "philippe-aghion-facts",
+                "popular-information",
+                "scientific-background",
+            ],
+        },
+        "peter-howitt": {
+            "summary": (
+                "Jointly built a general-equilibrium model linking creative "
+                "destruction, firm-level innovation and long-run growth."
+            ),
+            "tags": [
+                "function:theory",
+                "function:model",
+                "stage:origin",
+            ],
+            "sources": [
+                "peter-howitt-facts",
+                "popular-information",
+                "scientific-background",
+            ],
+        },
+    },
 }
 
 
