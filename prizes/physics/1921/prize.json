@@ -39,7 +39,17 @@
       "work": {
         "official_text": "If metal electrodes are exposed to light, electrical sparks between them occur more readily. For this photoelectric effect to occur, the light waves must be above a certain frequency, however. According to physics theory, the light's intensity should be critical. In one of several epoch-making studies beginning in 1905, Albert Einstein explained that light consists of quanta—packets with fixed energies corresponding to certain frequencies. One such light quantum, a photon, must have a certain minimum frequency before it can liberate an electron."
       },
-      "facts_source_id": "albert-einstein-facts"
+      "facts_source_id": "albert-einstein-facts",
+      "role": {
+        "summary": "Explained the photoelectric effect with quantised light and formulated its frequency–energy law.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "summary",
+          "albert-einstein-facts"
+        ]
+      }
     }
   ],
   "sources": [

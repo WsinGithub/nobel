@@ -31,7 +31,17 @@
       "work": {
         "official_text": "Nature is full of organic substances—a large and varied quantity of chemical compounds that contain the element carbon. Combining—synthesizing—organic substances by chemical means is important in both scientific and industrial contexts. Around 1897 Paul Sabatier developed a method for causing unsaturated organic substances to absorb hydrogen and form new organic compounds. The method primarily uses nickel, but also other metals, as catalysts—substances that facilitate the process without being integrated into the final product."
       },
-      "facts_source_id": "paul-sabatier-facts"
+      "facts_source_id": "paul-sabatier-facts",
+      "role": {
+        "summary": "Developed metal-catalysed hydrogenation into a general method for transforming organic compounds.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "paul-sabatier-facts"
+        ]
+      }
     },
     {
       "id": "victor-grignard",
@@ -55,7 +65,17 @@
       "work": {
         "official_text": "Nature is full of organic substances—a large and varied quantity of chemical compounds that contain the element carbon. Combining—synthesizing—organic substances by chemical means is important in both scientific and industrial contexts. In 1900 Victor Grignard developed a method for combining more basic organic compounds into more complex ones by causing carbon atoms to be bound to one another. The method uses magnesium as a reagent - a substance that activates the process."
       },
-      "facts_source_id": "victor-grignard-facts"
+      "facts_source_id": "victor-grignard-facts",
+      "role": {
+        "summary": "Discovered the Grignard reagent and developed it into a general method for forming carbon–carbon bonds.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "victor-grignard-facts"
+        ]
+      }
     }
   ],
   "sources": [

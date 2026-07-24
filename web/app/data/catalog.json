@@ -3278,7 +3278,13 @@
             }
           ],
           "work": "Often, chemical reactions are speeded up by surfaces, as in the case when gaseous molecules come in contact with a metal surface. During the 1960s Gerhard Ertl developed a number of methods for studying surface chemical reactions. Among other things, he made use of techniques for producing a very pure vacuum, which had been developed within the semiconductor industry. Ertl was able to map out details of a process of great importance in the production of artificial fertilizer: the Haber-Bosch process in which nitrogen in the air is converted to ammonia via an iron catalyst.",
-          "role": null
+          "role": {
+            "summary": "Developed precise surface-science methods and used them to map catalytic reactions at the molecular level.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
         }
       ],
       "contributions": [],
@@ -3409,7 +3415,12 @@
             }
           ],
           "work": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. In 1955 Niels Jerne asserted that all kinds of antibodies already have developed during the fetus stage and that the immune system functions through selection. In 1971 he asserted that lymphocytes teach themselves to recognize the body’s own substances in the thymus gland. His 1974 network theory is based on the idea that antibodies not only attach themselves to an antigen, but also can become attached to other antibodies. An immunological reaction arises when an antigen disturbs the system’s equilibrium.",
-          "role": null
+          "role": {
+            "summary": "Formulated selection, self-recognition and network theories explaining immune-system specificity and control.",
+            "tags": [
+              "conceptual"
+            ]
+          }
         },
         {
           "id": "georges-kohler",
@@ -3432,7 +3443,13 @@
             }
           ],
           "work": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. We have millions of different antibodies, but each cell can produce only one kind of antibody. Sometimes a cell that forms a certain kind of antibody grows abnormally and a tumor is formed. In 1975 George Köhler and Cesar Milstein developed a method for combining such tumor cells with cells that are immune to a certain antigen so that antibodies of the same type—monoclonal antibodies—can be produced.",
-          "role": null
+          "role": {
+            "summary": "Co-developed a cell-fusion method for reproducibly producing monoclonal antibodies.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
         },
         {
           "id": "cesar-milstein",
@@ -3455,7 +3472,13 @@
             }
           ],
           "work": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. We have millions of different antibodies, but each cell can produce only one kind of antibody. Sometimes a cell that forms a certain kind of antibody grows abnormally and a tumor is formed. In 1975 Cesar Milstein and George Köhler developed a method for combining such tumor cells with cells that are immune to a certain antigen so that antibodies of the same type—monoclonal antibodies—can be produced.",
-          "role": null
+          "role": {
+            "summary": "Co-developed a cell-fusion method for reproducibly producing monoclonal antibodies.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
         }
       ],
       "contributions": [
@@ -3604,7 +3627,12 @@
             }
           ],
           "work": "If metal electrodes are exposed to light, electrical sparks between them occur more readily. For this photoelectric effect to occur, the light waves must be above a certain frequency, however. According to physics theory, the light's intensity should be critical. In one of several epoch-making studies beginning in 1905, Albert Einstein explained that light consists of quanta—packets with fixed energies corresponding to certain frequencies. One such light quantum, a photon, must have a certain minimum frequency before it can liberate an electron.",
-          "role": null
+          "role": {
+            "summary": "Explained the photoelectric effect with quantised light and formulated its frequency–energy law.",
+            "tags": [
+              "conceptual"
+            ]
+          }
         }
       ],
       "contributions": [],
@@ -3690,7 +3718,13 @@
             }
           ],
           "work": "Nature is full of organic substances—a large and varied quantity of chemical compounds that contain the element carbon. Combining—synthesizing—organic substances by chemical means is important in both scientific and industrial contexts. Around 1897 Paul Sabatier developed a method for causing unsaturated organic substances to absorb hydrogen and form new organic compounds. The method primarily uses nickel, but also other metals, as catalysts—substances that facilitate the process without being integrated into the final product.",
-          "role": null
+          "role": {
+            "summary": "Developed metal-catalysed hydrogenation into a general method for transforming organic compounds.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
         },
         {
           "id": "victor-grignard",
@@ -3713,7 +3747,13 @@
             }
           ],
           "work": "Nature is full of organic substances—a large and varied quantity of chemical compounds that contain the element carbon. Combining—synthesizing—organic substances by chemical means is important in both scientific and industrial contexts. In 1900 Victor Grignard developed a method for combining more basic organic compounds into more complex ones by causing carbon atoms to be bound to one another. The method uses magnesium as a reagent - a substance that activates the process.",
-          "role": null
+          "role": {
+            "summary": "Discovered the Grignard reagent and developed it into a general method for forming carbon–carbon bonds.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
         }
       ],
       "contributions": [],

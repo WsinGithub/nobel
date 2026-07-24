@@ -1691,6 +1691,109 @@ DISPLAY_PROFILES = {
 }
 
 ROLE_PROFILES = {
+    "chemistry/1912": {
+        "paul-sabatier": {
+            "summary": (
+                "Developed metal-catalysed hydrogenation into a general method "
+                "for transforming organic compounds."
+            ),
+            "tags": [
+                "empirical",
+                "engineering",
+            ],
+            "sources": [
+                "paul-sabatier-facts",
+            ],
+        },
+        "victor-grignard": {
+            "summary": (
+                "Discovered the Grignard reagent and developed it into a "
+                "general method for forming carbon–carbon bonds."
+            ),
+            "tags": [
+                "empirical",
+                "engineering",
+            ],
+            "sources": [
+                "victor-grignard-facts",
+            ],
+        },
+    },
+    "physics/1921": {
+        "albert-einstein": {
+            "summary": (
+                "Explained the photoelectric effect with quantised light and "
+                "formulated its frequency–energy law."
+            ),
+            "tags": [
+                "conceptual",
+            ],
+            "sources": [
+                "summary",
+                "albert-einstein-facts",
+            ],
+        },
+    },
+    "medicine/1984": {
+        "niels-jerne": {
+            "summary": (
+                "Formulated selection, self-recognition and network theories "
+                "explaining immune-system specificity and control."
+            ),
+            "tags": [
+                "conceptual",
+            ],
+            "sources": [
+                "niels-jerne-facts",
+                "press-release",
+            ],
+        },
+        "georges-kohler": {
+            "summary": (
+                "Co-developed a cell-fusion method for reproducibly producing "
+                "monoclonal antibodies."
+            ),
+            "tags": [
+                "empirical",
+                "engineering",
+            ],
+            "sources": [
+                "georges-kohler-facts",
+                "press-release",
+            ],
+        },
+        "cesar-milstein": {
+            "summary": (
+                "Co-developed a cell-fusion method for reproducibly producing "
+                "monoclonal antibodies."
+            ),
+            "tags": [
+                "empirical",
+                "engineering",
+            ],
+            "sources": [
+                "cesar-milstein-facts",
+                "press-release",
+            ],
+        },
+    },
+    "chemistry/2007": {
+        "gerhard-ertl": {
+            "summary": (
+                "Developed precise surface-science methods and used them to "
+                "map catalytic reactions at the molecular level."
+            ),
+            "tags": [
+                "empirical",
+                "engineering",
+            ],
+            "sources": [
+                "gerhard-ertl-facts",
+                "popular-information",
+                "scientific-background",
+            ],
+        },
+    },
     "chemistry/2024": {
         "david-baker": {
             "summary": (

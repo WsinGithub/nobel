@@ -31,7 +31,17 @@
       "work": {
         "official_text": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. In 1955 Niels Jerne asserted that all kinds of antibodies already have developed during the fetus stage and that the immune system functions through selection. In 1971 he asserted that lymphocytes teach themselves to recognize the body’s own substances in the thymus gland. His 1974 network theory is based on the idea that antibodies not only attach themselves to an antigen, but also can become attached to other antibodies. An immunological reaction arises when an antigen disturbs the system’s equilibrium."
       },
-      "facts_source_id": "niels-jerne-facts"
+      "facts_source_id": "niels-jerne-facts",
+      "role": {
+        "summary": "Formulated selection, self-recognition and network theories explaining immune-system specificity and control.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "niels-jerne-facts",
+          "press-release"
+        ]
+      }
     },
     {
       "id": "georges-kohler",
@@ -55,7 +65,18 @@
       "work": {
         "official_text": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. We have millions of different antibodies, but each cell can produce only one kind of antibody. Sometimes a cell that forms a certain kind of antibody grows abnormally and a tumor is formed. In 1975 George Köhler and Cesar Milstein developed a method for combining such tumor cells with cells that are immune to a certain antigen so that antibodies of the same type—monoclonal antibodies—can be produced."
       },
-      "facts_source_id": "georges-kohler-facts"
+      "facts_source_id": "georges-kohler-facts",
+      "role": {
+        "summary": "Co-developed a cell-fusion method for reproducibly producing monoclonal antibodies.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "georges-kohler-facts",
+          "press-release"
+        ]
+      }
     },
     {
       "id": "cesar-milstein",
@@ -79,7 +100,18 @@
       "work": {
         "official_text": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. We have millions of different antibodies, but each cell can produce only one kind of antibody. Sometimes a cell that forms a certain kind of antibody grows abnormally and a tumor is formed. In 1975 Cesar Milstein and George Köhler developed a method for combining such tumor cells with cells that are immune to a certain antigen so that antibodies of the same type—monoclonal antibodies—can be produced."
       },
-      "facts_source_id": "cesar-milstein-facts"
+      "facts_source_id": "cesar-milstein-facts",
+      "role": {
+        "summary": "Co-developed a cell-fusion method for reproducibly producing monoclonal antibodies.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "cesar-milstein-facts",
+          "press-release"
+        ]
+      }
     }
   ],
   "sources": [

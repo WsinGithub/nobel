@@ -27,7 +27,19 @@
       "work": {
         "official_text": "Often, chemical reactions are speeded up by surfaces, as in the case when gaseous molecules come in contact with a metal surface. During the 1960s Gerhard Ertl developed a number of methods for studying surface chemical reactions. Among other things, he made use of techniques for producing a very pure vacuum, which had been developed within the semiconductor industry. Ertl was able to map out details of a process of great importance in the production of artificial fertilizer: the Haber-Bosch process in which nitrogen in the air is converted to ammonia via an iron catalyst."
       },
-      "facts_source_id": "gerhard-ertl-facts"
+      "facts_source_id": "gerhard-ertl-facts",
+      "role": {
+        "summary": "Developed precise surface-science methods and used them to map catalytic reactions at the molecular level.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "gerhard-ertl-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
     }
   ],
   "sources": [
