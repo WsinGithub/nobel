@@ -9,10 +9,10 @@ description: Preview, validate and package, or publish the Nobel Research Atlas 
 
 Honor an explicit mode without asking again. Otherwise ask the user to choose:
 
-1. **Local preview** — start or reuse hot reload; no Git, archive, or Sites.
-2. **Prepare only** — validate, build, test, and create a production archive;
+1. **Local preview** - start or reuse hot reload; no Git, archive, or Sites.
+2. **Prepare only** - validate, build, test, and create a production archive;
    no Git push or Sites deployment.
-3. **Production publish** — commit and push the exact validated source, then
+3. **Production publish** - commit and push the exact validated source, then
    save and deploy that version with Sites.
 
 Use local preview as the recommended choice when the intent is ambiguous.
@@ -40,29 +40,58 @@ Run exactly:
 Return the printed archive path. Do not stage, commit, push, save a Sites
 version, or deploy.
 
+On Windows inside the Codex workspace sandbox, Vite may require the existing
+narrow approval for this exact `prepare` command so it can create its
+timestamped config file under `web/node_modules/.vite-temp`. Request or reuse
+only that command-scoped approval before running it. A user running the command
+in a normal terminal does not need this Codex sandbox approval.
+
 ## Production publish
 
-1. Run `.\scripts\nobel.cmd check`.
+1. Run the production preflight:
+
+   `.\scripts\nobel.cmd prepare`
+
+   Treat this command as authoritative for validation, generated data, lint,
+   build, tests, and the deployment archive. Do not run `check` first or repeat
+   `prepare` when its relevant inputs are unchanged.
 2. Inspect Git status and the relevant diff. Stage only intended canonical,
    generated, code, and documentation changes.
 3. Commit and push the requested branch to its normal remote.
-4. Confirm the worktree is clean and record the pushed `HEAD` SHA.
-5. Run `.\scripts\nobel.cmd prepare`. If it changes tracked files, stop:
-   inspect, commit, push, and prepare again so the archive corresponds to the
-   pushed clean commit.
+4. Confirm no uncommitted change affects the prepared source, and record the
+   pushed `HEAD` SHA. Preserve unrelated user changes.
+5. If source, generated files, or dependencies changed after `prepare`, run it
+   once more after resolving those changes. Creating the commit alone does not
+   invalidate an archive built from the same file contents.
 6. Read `web/.openai/hosting.json` and reuse its exact opaque `project_id`.
-7. Follow the repository-applicable Sites building and hosting skills. Push the
-   exact source state, save a version with the recorded commit SHA, and upload
-   the existing `artifacts/nobel-site-prepared.tar.gz`.
+7. Follow the repository-applicable Sites building and hosting skills. The
+   repository command remains the sole build and package entry point; Sites
+   handles pushing the exact source state, saving a version with the recorded
+   commit SHA, and deploying the existing
+   `artifacts/nobel-site-prepared.tar.gz`, subject to the connector schema.
 8. Deploy only that saved version. Poll a non-terminal deployment until it
    succeeds or fails, then return the confirmed production URL.
 
 The user's explicit production-publish request authorizes the production
-deployment. Keep credentials out of files, remotes, command output, and Git
-configuration.
+deployment, but not a separate change to site access controls. Keep credentials
+out of files, remotes, command output, and Git configuration.
+
+## Deterministic recovery rules
+
+- Never stop the local preview merely to build or publish. Vite uses unique
+  temporary config files, so preview and production build may coexist.
+- Never scan for or kill unrelated Node processes.
+- Never recursively delete `web/node_modules/.vite-temp`. Vite owns its
+  timestamped files; deleting the directory can create Windows `EPERM` races.
+- If `prepare` fails after using its normal command-scoped execution mode,
+  preserve the original failing stage and error. Do not improvise cache
+  deletion, broader permission elevation, or an unchanged retry. After fixing
+  the identified cause or changing relevant inputs, run `prepare` once again.
+- If another script workflow owns the build lock, report `BUSY` and stop after
+  the script's bounded wait. Do not wait indefinitely.
 
 ## Reuse completed work
 
-Reuse a successful check or prepared archive only when no relevant source,
-generated file, dependency, or commit changed afterward. Do not duplicate
-builds, screenshots, or packaging without a reason.
+Reuse a successful prepared archive when no relevant source, generated file,
+dependency, or commit changed afterward. Do not duplicate builds, screenshots,
+or packaging without a reason.

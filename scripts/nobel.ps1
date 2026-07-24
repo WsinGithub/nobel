@@ -20,6 +20,17 @@ $defaultArchive = Join-Path $artifactRoot "nobel-site-prepared.tar.gz"
 $localStateRoot = Join-Path $repoRoot "tmp/local-dev"
 $localStatePath = Join-Path $localStateRoot "state.json"
 $localUrl = "http://localhost:3000/"
+$repoHasher = [Security.Cryptography.SHA256]::Create()
+try {
+    $repoHashBytes = $repoHasher.ComputeHash(
+        [Text.Encoding]::UTF8.GetBytes($repoRoot.ToLowerInvariant())
+    )
+}
+finally {
+    $repoHasher.Dispose()
+}
+$repoHash = ([BitConverter]::ToString($repoHashBytes)).Replace("-", "").Substring(0, 16)
+$buildMutexName = "Local\NobelResearchAtlas-$repoHash"
 $stopwatch = [Diagnostics.Stopwatch]::StartNew()
 
 function Invoke-Checked {
@@ -51,6 +62,54 @@ function Invoke-Checked {
         $stepTimer.Stop()
     }
     Write-Host ("[Nobel] OK {0} ({1:N1}s)" -f $Label, $stepTimer.Elapsed.TotalSeconds)
+}
+
+function Invoke-WithBuildLock {
+    param(
+        [Parameter(Mandatory = $true)]
+        [string]$CommandName,
+
+        [Parameter(Mandatory = $true)]
+        [scriptblock]$Action,
+
+        [int]$TimeoutSeconds = 5
+    )
+
+    $createdNew = $false
+    $mutex = [Threading.Mutex]::new($false, $buildMutexName, [ref]$createdNew)
+    $acquired = $false
+
+    try {
+        try {
+            $acquired = $mutex.WaitOne(0)
+        }
+        catch [Threading.AbandonedMutexException] {
+            $acquired = $true
+        }
+
+        if (-not $acquired) {
+            Write-Host "[Nobel] WAITING command=$CommandName; another write/build workflow is running"
+            try {
+                $acquired = $mutex.WaitOne([TimeSpan]::FromSeconds($TimeoutSeconds))
+            }
+            catch [Threading.AbandonedMutexException] {
+                $acquired = $true
+            }
+        }
+
+        if (-not $acquired) {
+            Write-Host "[Nobel] BUSY command=$CommandName; another write/build workflow is still running"
+            throw "Another Nobel write/build workflow is still running after $TimeoutSeconds seconds. Stop or wait for that command; do not delete Vite temporary files."
+        }
+
+        & $Action
+    }
+    finally {
+        if ($acquired) {
+            $mutex.ReleaseMutex()
+        }
+        $mutex.Dispose()
+    }
 }
 
 function Resolve-Python {
@@ -190,7 +249,9 @@ function Build-And-Test-Web {
 }
 
 function Start-WebDev {
-    Build-WebData
+    Invoke-WithBuildLock "dev-data" {
+        Build-WebData
+    }
 
     $node = Resolve-Node
     $vinext = Join-Path $webRoot "node_modules/vinext/dist/cli.js"
@@ -346,6 +407,16 @@ function New-DeploymentArchive {
     $destinationFull = [IO.Path]::GetFullPath($Destination)
     $destinationDirectory = Split-Path -Parent $destinationFull
     New-Item -ItemType Directory -Force -Path $destinationDirectory | Out-Null
+    $destinationTemp = Join-Path $destinationDirectory (
+        ([IO.Path]::GetFileName($destinationFull)) +
+        ".tmp-" +
+        [Guid]::NewGuid().ToString("N")
+    )
+    $destinationBackup = Join-Path $destinationDirectory (
+        ([IO.Path]::GetFileName($destinationFull)) +
+        ".bak-" +
+        [Guid]::NewGuid().ToString("N")
+    )
 
     $tempRoot = [IO.Path]::GetFullPath([IO.Path]::GetTempPath())
     $stage = Join-Path $tempRoot ("nobel-site-" + [Guid]::NewGuid().ToString("N"))
@@ -373,18 +444,15 @@ function New-DeploymentArchive {
             Copy-Item -LiteralPath $drizzle -Destination (Join-Path $stageMetadata "drizzle") -Recurse
         }
 
-        if (Test-Path -LiteralPath $destinationFull -PathType Leaf) {
-            Remove-Item -LiteralPath $destinationFull
-        }
         Invoke-Checked "Package deployment archive" $tar @(
             "-C",
             $stageFull,
             "-czf",
-            $destinationFull,
+            $destinationTemp,
             "dist"
         ) $repoRoot
 
-        $entries = & $tar "-tzf" $destinationFull
+        $entries = & $tar "-tzf" $destinationTemp
         if ($LASTEXITCODE -ne 0) {
             throw "Unable to verify deployment archive."
         }
@@ -394,8 +462,36 @@ function New-DeploymentArchive {
         if ($entries -notcontains "dist/.openai/hosting.json") {
             throw "Deployment archive is missing dist/.openai/hosting.json."
         }
+
+        if (Test-Path -LiteralPath $destinationFull -PathType Leaf) {
+            [IO.File]::Replace(
+                $destinationTemp,
+                $destinationFull,
+                $destinationBackup,
+                $true
+            )
+        }
+        else {
+            [IO.File]::Move($destinationTemp, $destinationFull)
+        }
     }
     finally {
+        if (Test-Path -LiteralPath $destinationTemp -PathType Leaf) {
+            try {
+                Remove-Item -LiteralPath $destinationTemp -Force -ErrorAction Stop
+            }
+            catch {
+                Write-Warning "Unable to remove temporary deployment archive: $destinationTemp"
+            }
+        }
+        if (Test-Path -LiteralPath $destinationBackup -PathType Leaf) {
+            try {
+                Remove-Item -LiteralPath $destinationBackup -Force -ErrorAction Stop
+            }
+            catch {
+                Write-Warning "Unable to remove deployment archive backup: $destinationBackup"
+            }
+        }
         if (
             (Test-Path -LiteralPath $stageFull -PathType Container) -and
             $stageFull.StartsWith($tempRoot, [StringComparison]::OrdinalIgnoreCase) -and
@@ -404,14 +500,19 @@ function New-DeploymentArchive {
                 [StringComparison]::Ordinal
             )
         ) {
-            Remove-Item -LiteralPath $stageFull -Recurse -Force
+            try {
+                Remove-Item -LiteralPath $stageFull -Recurse -Force -ErrorAction Stop
+            }
+            catch {
+                Write-Warning "Unable to remove deployment staging directory: $stageFull"
+            }
         }
     }
 
     return $destinationFull
 }
 
-try {
+function Invoke-NobelCommand {
     switch ($Command) {
         "dev" {
             Start-WebDev
@@ -460,6 +561,18 @@ try {
             $preparedArchive = New-DeploymentArchive $archive
             Write-Host "[Nobel] Archive: $preparedArchive"
         }
+    }
+}
+
+try {
+    $serializedCommands = @("local-start", "data", "check", "prepare")
+    if ($serializedCommands -contains $Command) {
+        Invoke-WithBuildLock $Command {
+            Invoke-NobelCommand
+        }
+    }
+    else {
+        Invoke-NobelCommand
     }
 
     $stopwatch.Stop()

@@ -45,6 +45,17 @@ changes.
 The `.cmd` entry point bypasses the restrictive PowerShell execution policy for
 this repository script; no machine-wide policy change is required.
 
+Commands that write generated data, `dist`, or the deployment archive use a
+bounded repository lock. A concurrent command waits for up to five seconds,
+then reports `BUSY` and exits if the lock remains occupied, instead of running
+two production builds against the same output. `prepare` is the single
+production preflight command; do not run `check` immediately before it.
+
+Do not stop the local preview or delete `web/node_modules/.vite-temp` for a
+production build. Vite owns its timestamped temporary files, and recursive
+cleanup can cause Windows `EPERM` races. A prepared archive is written to a
+temporary sibling and replaces the prior archive only after verification.
+
 - `build_web_data.py` 从 canonical JSON 和主题词表生成 Web Wiki 使用的只读 catalog、排行和聚类视图。
 - `report_coverage.py` 输出奖项级 display、人物角色、总览图、贡献和 lecture 覆盖矩阵。
 - `validate.py` 无第三方依赖地执行仓库使用的 JSON Schema Draft 2020-12 子集，并检查目录与 ID、份额合计、source 引用、优先级边界和本地文件签名。
