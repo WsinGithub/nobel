@@ -54,10 +54,11 @@ SQLite/PostgreSQL 查询层仍从 canonical JSON 重建，不取代原始数据�
 新增或完善奖项时，主流程固定为：
 
 ```text
-$nobel-curate-prize → audit → check
+$nobel-curate-prize → curate-report → edit → audit
 ```
 
 `prize.json` 直接作为唯一 canonical record；仓库不保留会批量重写现有奖项的整库生成器。
+`check` 是发布/交付前或代码、schema、构建管线变化后的完整门禁，不在每次内容小改后重复运行。
 
 当前 v0.4.1 pilot 覆盖十六个跨年代、跨结构案例：1912、2007、2023、2024、2025 化学奖；1984、2023、2024、2025 医学奖；1921、2023、2024、2025 物理奖；以及 2023、2024、2025 经济学奖。验证器会同时执行 JSON Schema、跨引用检查、角色标签词表检查和官网快照一致性检查。
 

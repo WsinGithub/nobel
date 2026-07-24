@@ -5,57 +5,59 @@ description: Select, verify, preserve, and wire a reader-facing overview image w
 
 # Nobel Overview Image
 
-Choose an official image that communicates the whole awarded breakthrough at a
-glance. Treat page order as a useful heuristic, never as an automatic verdict.
+The script handles source discovery, responsive-image deduplication, manifests,
+safe download, and the canonical edit. The model makes only the semantic and
+editorial choice.
 
-## Find candidates
-
-1. Start with the saved Popular information HTML. If it has no suitable
-   editorial figure, inspect saved Press release, Scientific background, and
-   Presentation speech materials in that order.
-2. Enumerate HTML candidates from the repository root:
-
-   `.\scripts\nobel.cmd overview-images <saved-html-path>`
-
-3. Reject logos, portraits, navigation graphics, video thumbnails,
-   promotional cards, tracking pixels, and responsive duplicates.
-4. Inspect the first meaningful editorial image. Accept it only when it:
-   - represents the whole prize rather than one laureate or late-stage detail;
-   - remains intelligible in the shared overview-media canvas;
-   - complements `display.label` and `display.one_liner`;
-   - has an official URL and complete copyright credit.
-5. If it fails, choose the earliest later candidate that passes. For a
-   multi-branch prize, reject a figure depicting only one branch when a broader
-   official image exists.
-6. Save the selected file as a dated immutable snapshot under the prize's
-   `sources/` directory, use an extension matching its actual binary signature
-   rather than trusting the URL suffix, and inspect it visually.
-
-Prefer an embedded editorial figure over an Open Graph preview. An unnumbered
-cover illustration may be better than Figure 1.
-
-## Update the canonical record
-
-Edit the prize's canonical `prize.json` directly. Set `display.figure` with:
-
-- `path`;
-- the parent logical `source_id`;
-- descriptive `alt`;
-- a compact reader-facing `caption`;
-- complete official `credit`.
-
-Do not add the active display file as a duplicate source representation.
-Preserve a displaced official image in `sources/`; retain or add a logical
-`kind: figure` record only when it belongs in the canonical source inventory.
-Do not run the legacy full-corpus builder as a routine image update.
-
-## Validate
+## Review candidates
 
 Run:
 
-1. `.\scripts\nobel.cmd audit`
-2. `.\scripts\nobel.cmd check`
+`.\scripts\nobel.cmd overview-images <category/year>`
 
-Keep archive state, filesystem paths, source priority, and other maintenance
-metadata out of the reader-facing page. Do not publish unless the user requests
-it separately.
+The command searches saved canonical HTML in this order: Popular information,
+Press release, Scientific background, then Presentation speech. It writes an
+ignored manifest and contact sheet under `tmp/overview-images/` and prints only
+reviewable candidates.
+
+Inspect the contact sheet. Page order is a heuristic, not a verdict. Prefer the
+earliest official editorial image that:
+
+- explains the whole prize rather than one laureate or a late-stage detail;
+- remains legible in the shared overview canvas;
+- complements the label and one-liner;
+- has an adequate caption and complete official credit.
+
+Reject portraits, logos, navigation/promotional graphics, video thumbnails,
+and single-branch images when a broader official image exists.
+
+## Apply the reviewed choice
+
+Create an ignored decision JSON:
+
+```json
+{
+  "prize_id": "physics/2025",
+  "candidate_id": "image-...",
+  "alt": "Descriptive accessibility text.",
+  "caption": "Compact reader-facing explanation.",
+  "credit": "Official credit when the manifest lacks it."
+}
+```
+
+Then run:
+
+`.\scripts\nobel.cmd overview-image-apply <decision.json>`
+
+The command verifies manifest/source hashes, accepts only official Nobel HTTPS
+URLs, validates a JPEG/PNG/WebP binary signature, writes a dated
+non-overwriting snapshot, and atomically adds `display.figure`.
+
+Automatic apply is intentionally limited to a prize without an existing
+figure. Replacements require a manual, reviewed canonical edit so the displaced
+official file is preserved and its source treatment is decided in the same
+change.
+
+Visually inspect the result, then run `audit`. Leave the full `check` for the
+next release/handoff unless code or schema also changed. Do not publish unless
+requested separately.

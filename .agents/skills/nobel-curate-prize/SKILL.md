@@ -5,95 +5,51 @@ description: Research, add, repair, or enrich one Nobel prize dossier in the nob
 
 # Nobel Curate Prize
 
-Curate one prize from official evidence while keeping `prize.json` canonical,
-source snapshots immutable, and reader-facing synthesis separate from exact
-official text.
+Curate one prize at a time. `prize.json` is canonical; saved official files are
+immutable evidence; generated Web data is derived.
 
-## Establish the record
+## Extract P0 first
 
-1. Read `AGENTS.md`, `schemas/v0.4.1/prize.schema.json`, and
-   `docs/research-priorities.md`.
-2. Inspect `git status`, then work only in `prizes/<category>/<year>/` and
-   expected derived outputs. Preserve unrelated user changes.
-3. Inspect the target directory before downloading or editing anything. If an
-   audited `prize.json` already exists, enrich it in place and review a
-   target-scoped diff; never regenerate or replace it wholesale.
-4. Use NobelPrize.org as the authoritative source. Preserve each first
-   downloaded file as a dated, immutable snapshot under the prize's `sources/`
-   directory. Never overwrite an existing snapshot. If the same official page
-   has changed, stop and record the versioning issue in `analysis/` instead of
-   creating an ambiguous second representation.
-5. Model one logical source with multiple representations when HTML and PDF
-   carry the same material. Do not create an entity for every file.
+After saving the official Summary and every laureate Facts page locally, run:
 
-## Complete P0 first
+`.\scripts\nobel.cmd curate-report <category/year>`
 
-Preserve the following official wording without paraphrasing:
+The deterministic report extracts exact P0, checks that the Summary's complete
+laureate list has matching local Facts snapshots, and compares the proposal
+with an existing canonical record. Use the proposal directly instead of asking
+an LLM to rediscover or transcribe those fields. Let the LLM normalize only
+genuinely ambiguous structure, such as separating an institution name from the
+location text embedded in an affiliation line.
 
-- the complete Summary statement;
-- every laureate's name, share, and motivation;
-- every laureate Facts page's complete Work text;
-- birth, death, and award-time affiliation country only when the official
-  page states them;
-- official lecture-slide PDFs when available.
+## Research and enrich
 
-Treat lecture slides as availability-based P0: save them when the official site
-provides them, but do not create placeholders or fail an older prize when none
-exist. Associate each slide source with its laureate through `laureate_ids`.
-Every slide source must have a matching `nobel-lecture` HTML source for the same
-laureate, and both sources must use the official lecture title.
+- Use NobelPrize.org as the authoritative source.
+- Save each newly acquired official file under the prize's `sources/` folder
+  with a snapshot date. Never overwrite or delete an earlier snapshot.
+- Keep HTML/PDF variants of the same material under one logical source.
+- Copy exact Summary/Facts wording and relationships from the target report;
+  do not paraphrase P0.
+- Preserve official lecture-slide files when they exist. Do not invent
+  placeholders when they do not.
+- Add P1 only after P0: compact display label/one-liner/tags, distinct laureate
+  role summaries, and useful comparison contributions with source references.
+- Use contribution modes `conceptual`, `empirical`, and `engineering` as
+  non-exclusive descriptors.
+- Invoke `$nobel-select-overview-image` for the reader-facing overview figure.
 
-Run `.\scripts\nobel.cmd audit` after P0 and before adding P1 synthesis.
+Read the schema or research-priority documentation only when the target report
+does not settle an unfamiliar field. Edit only the intended prize plus
+deterministic derived outputs; preserve unrelated user changes.
 
-## Add P1 synthesis
+## Finish
 
-Only after P0 is complete:
+Run `.\scripts\nobel.cmd audit` after the target edit. This is the normal
+fast curation gate.
 
-1. Write a concise noun-phrase `display.label`, a one-sentence
-   `display.one_liner`, and a small set of useful topic tags.
-2. Summarize each laureate's distinct contribution in `role.summary`.
-3. Tag contribution mode with one or more of:
-   - `conceptual` for concepts, theory, mechanisms, or models;
-   - `empirical` for experiments, observations, measurement, or causal
-     evidence;
-   - `engineering` for control, precision, stability, scale, or reusable
-     implementation.
-4. Add only the contribution stories that materially improve comparison. Keep
-   `question`, `advance`, and `significance` compact.
-5. Attach block-level source references to every synthesized display, role,
-   and contribution claim.
-6. Invoke `$nobel-select-overview-image` when selecting or replacing the
-   reader-facing overview figure.
+Run `.\scripts\nobel.cmd check` once before a release/handoff, or when code,
+schema, or the derived-data pipeline changed. Do not repeat the full Web build
+after every content-only edit.
 
-Role tags are multi-value and descriptive, not an exclusive taxonomy. Do not
-force a fixed maximum when the official evidence supports multiple modes.
-
-## Edit the canonical record
-
-Edit `prize.json` directly. Never rebuild or replace other audited prize
-records while curating one prize.
-
-Keep URLs, local paths, and source priority inside the canonical/source layer.
-Keep negative availability checks and acquisition notes in `analysis/`, not in
-`prize.json`. Do not expose either kind of maintenance metadata as
-reader-facing prose.
-
-## Validate and hand off
-
-Run from the repository root:
-
-1. `.\scripts\nobel.cmd audit`
-2. `.\scripts\nobel.cmd check`
-
-Fix failures before handoff. Report:
-
-- which official snapshots were added;
-- which P0 text was preserved exactly;
-- which P1 fields were synthesized and from what evidence;
-- which official assets were unavailable.
-
-Review the final target-scoped diff. Confirm that no pre-existing snapshot was
-replaced and that only the intended prize plus deterministic derived outputs
-changed.
-
-Do not commit, push, or publish unless the user requests it separately.
+Review the target diff and confirm that no earlier snapshot was replaced.
+Report added evidence, exact P0 coverage, synthesized P1 fields, and genuinely
+unavailable official assets. Do not commit, push, or publish unless requested.

@@ -1,7 +1,19 @@
 [CmdletBinding()]
 param(
     [Parameter(Position = 0)]
-    [ValidateSet("dev", "local-start", "local-status", "local-stop", "data", "audit", "overview-images", "check", "prepare")]
+    [ValidateSet(
+        "dev",
+        "local-start",
+        "local-status",
+        "local-stop",
+        "data",
+        "audit",
+        "curate-report",
+        "overview-images",
+        "overview-image-apply",
+        "check",
+        "prepare"
+    )]
     [string]$Command = "check",
 
     [Parameter(Position = 1)]
@@ -32,6 +44,7 @@ finally {
 $repoHash = ([BitConverter]::ToString($repoHashBytes)).Replace("-", "").Substring(0, 16)
 $buildMutexName = "Local\NobelResearchAtlas-$repoHash"
 $stopwatch = [Diagnostics.Stopwatch]::StartNew()
+$suppressSuccessMessage = $false
 
 function Invoke-Checked {
     param(
@@ -137,6 +150,41 @@ function Resolve-Python {
     throw "Python was not found on PATH."
 }
 
+function Invoke-PythonTool {
+    param(
+        [Parameter(Mandatory = $true)]
+        [string]$Label,
+
+        [Parameter(Mandatory = $true)]
+        [string]$ScriptPath,
+
+        [string[]]$Arguments = @(),
+
+        [switch]$RawOutput
+    )
+
+    $python = Resolve-Python
+    $pythonArgs = @("-B", $ScriptPath) + @($Arguments)
+    if ([IO.Path]::GetFileNameWithoutExtension($python) -eq "py") {
+        $pythonArgs = @("-3") + $pythonArgs
+    }
+    if (-not $RawOutput) {
+        Invoke-Checked $Label $python $pythonArgs $repoRoot
+        return
+    }
+
+    Push-Location $repoRoot
+    try {
+        & $python @pythonArgs
+        if ($LASTEXITCODE -ne 0) {
+            throw "$Label failed with exit code $LASTEXITCODE."
+        }
+    }
+    finally {
+        Pop-Location
+    }
+}
+
 function Resolve-Executable {
     param([Parameter(Mandatory = $true)][string]$Name)
 
@@ -168,55 +216,74 @@ function Resolve-Node {
 }
 
 function Build-WebData {
-    $python = Resolve-Python
-    $pythonArgs = @("scripts/build_web_data.py")
-    if ([IO.Path]::GetFileNameWithoutExtension($python) -eq "py") {
-        $pythonArgs = @("-3") + $pythonArgs
-    }
-    Invoke-Checked "Generate catalog and prize assets" $python $pythonArgs $repoRoot
+    Invoke-PythonTool `
+        "Generate catalog and prize assets" `
+        "scripts/build_web_data.py"
 }
 
 function Validate-Data {
-    $python = Resolve-Python
-    $pythonArgs = @("scripts/validate.py")
-    if ([IO.Path]::GetFileNameWithoutExtension($python) -eq "py") {
-        $pythonArgs = @("-3") + $pythonArgs
-    }
-    Invoke-Checked "Validate canonical prize data" $python $pythonArgs $repoRoot
+    Invoke-PythonTool "Validate canonical prize data" "scripts/validate.py"
 }
 
 function Show-CorpusCoverage {
-    $python = Resolve-Python
-    $pythonArgs = @("scripts/report_coverage.py")
-    if ([IO.Path]::GetFileNameWithoutExtension($python) -eq "py") {
-        $pythonArgs = @("-3") + $pythonArgs
+    Invoke-PythonTool `
+        "Report canonical corpus coverage" `
+        "scripts/report_coverage.py"
+}
+
+function Show-CurateReport {
+    if (-not $InputPath) {
+        throw "curate-report requires a prize id such as physics/2025."
     }
-    Invoke-Checked "Report canonical corpus coverage" $python $pythonArgs $repoRoot
+    $script:suppressSuccessMessage = $true
+    Invoke-PythonTool `
+        "Build target curation report" `
+        "scripts/curate_report.py" `
+        @($InputPath) `
+        -RawOutput
 }
 
 function Show-OverviewImages {
     if (-not $InputPath) {
-        throw "overview-images requires a saved official HTML snapshot path."
-    }
-    $candidatePath = if ([IO.Path]::IsPathRooted($InputPath)) {
-        [IO.Path]::GetFullPath($InputPath)
-    }
-    else {
-        [IO.Path]::GetFullPath((Join-Path $repoRoot $InputPath))
-    }
-    if (-not (Test-Path -LiteralPath $candidatePath -PathType Leaf)) {
-        throw "Official HTML snapshot not found: $candidatePath"
+        throw "overview-images requires a prize id or saved official HTML path."
     }
 
-    $python = Resolve-Python
-    $pythonArgs = @(
-        ".agents/skills/nobel-select-overview-image/scripts/list_popular_images.py",
-        $candidatePath
-    )
-    if ([IO.Path]::GetFileNameWithoutExtension($python) -eq "py") {
-        $pythonArgs = @("-3") + $pythonArgs
+    $script:suppressSuccessMessage = $true
+    Invoke-PythonTool `
+        "List official page figure candidates" `
+        ".agents/skills/nobel-select-overview-image/scripts/list_popular_images.py" `
+        @($InputPath) `
+        -RawOutput
+}
+
+function Apply-OverviewImage {
+    if (-not $InputPath) {
+        throw "overview-image-apply requires a decision JSON path."
     }
-    Invoke-Checked "List official page figure candidates" $python $pythonArgs $repoRoot
+    $script:suppressSuccessMessage = $true
+    Invoke-PythonTool `
+        "Apply selected overview image" `
+        ".agents/skills/nobel-select-overview-image/scripts/apply_overview_image.py" `
+        @($InputPath) `
+        -RawOutput
+}
+
+function Test-WorkflowScripts {
+    Invoke-PythonTool `
+        "Test repository workflow helpers" `
+        "-m" `
+        @("unittest", "discover", "-s", "scripts/tests", "-p", "test_*.py")
+    Invoke-PythonTool `
+        "Test overview-image helpers" `
+        "-m" `
+        @(
+            "unittest",
+            "discover",
+            "-s",
+            ".agents/skills/nobel-select-overview-image/tests",
+            "-p",
+            "test_*.py"
+        )
 }
 
 function Build-And-Test-Web {
@@ -307,12 +374,12 @@ function Show-LocalStatus {
 }
 
 function Start-LocalWeb {
+    Build-WebData
+
     if (Test-LocalWeb) {
         Write-Host "[Nobel] REUSED url=$localUrl"
         return
     }
-
-    Build-WebData
 
     $node = Resolve-Node
     $vinext = Join-Path $webRoot "node_modules/vinext/dist/cli.js"
@@ -396,11 +463,20 @@ function New-DeploymentArchive {
 
     $serverEntry = Join-Path $webRoot "dist/server/index.js"
     $hostingConfig = Join-Path $webRoot ".openai/hosting.json"
+    $builtHostingConfig = Join-Path $webRoot "dist/.openai/hosting.json"
     if (-not (Test-Path -LiteralPath $serverEntry -PathType Leaf)) {
         throw "Missing web/dist/server/index.js. Run the build first."
     }
     if (-not (Test-Path -LiteralPath $hostingConfig -PathType Leaf)) {
         throw "Missing web/.openai/hosting.json."
+    }
+    if (-not (Test-Path -LiteralPath $builtHostingConfig -PathType Leaf)) {
+        throw "Missing web/dist/.openai/hosting.json. The build did not package Sites metadata."
+    }
+    $sourceHostingHash = (Get-FileHash -LiteralPath $hostingConfig -Algorithm SHA256).Hash
+    $builtHostingHash = (Get-FileHash -LiteralPath $builtHostingConfig -Algorithm SHA256).Hash
+    if ($sourceHostingHash -ne $builtHostingHash) {
+        throw "Built Sites hosting metadata differs from web/.openai/hosting.json."
     }
 
     $tar = Resolve-Executable "tar"
@@ -432,17 +508,8 @@ function New-DeploymentArchive {
     }
 
     try {
-        $stageDist = Join-Path $stageFull "dist"
-        $stageMetadata = Join-Path $stageDist ".openai"
         New-Item -ItemType Directory -Force -Path $stageFull | Out-Null
         Copy-Item -LiteralPath (Join-Path $webRoot "dist") -Destination $stageFull -Recurse
-        New-Item -ItemType Directory -Force -Path $stageMetadata | Out-Null
-        Copy-Item -LiteralPath $hostingConfig -Destination $stageMetadata
-
-        $drizzle = Join-Path $webRoot "drizzle"
-        if (Test-Path -LiteralPath $drizzle -PathType Container) {
-            Copy-Item -LiteralPath $drizzle -Destination (Join-Path $stageMetadata "drizzle") -Recurse
-        }
 
         Invoke-Checked "Package deployment archive" $tar @(
             "-C",
@@ -461,6 +528,14 @@ function New-DeploymentArchive {
         }
         if ($entries -notcontains "dist/.openai/hosting.json") {
             throw "Deployment archive is missing dist/.openai/hosting.json."
+        }
+        $nestedDrizzle = @(
+            $entries | Where-Object {
+                $_ -like "dist/.openai/drizzle/drizzle/*"
+            }
+        )
+        if ($nestedDrizzle.Count -gt 0) {
+            throw "Deployment archive contains duplicate nested Drizzle metadata."
         }
 
         if (Test-Path -LiteralPath $destinationFull -PathType Leaf) {
@@ -533,16 +608,24 @@ function Invoke-NobelCommand {
             Validate-Data
             Show-CorpusCoverage
         }
+        "curate-report" {
+            Show-CurateReport
+        }
         "overview-images" {
             Show-OverviewImages
         }
+        "overview-image-apply" {
+            Apply-OverviewImage
+        }
         "check" {
             Validate-Data
+            Test-WorkflowScripts
             Build-WebData
             Build-And-Test-Web
         }
         "prepare" {
             Validate-Data
+            Test-WorkflowScripts
             Build-WebData
             Build-And-Test-Web
             $archive = if ($ArchivePath) {
@@ -565,7 +648,14 @@ function Invoke-NobelCommand {
 }
 
 try {
-    $serializedCommands = @("local-start", "data", "check", "prepare")
+    $serializedCommands = @(
+        "local-start",
+        "data",
+        "overview-images",
+        "overview-image-apply",
+        "check",
+        "prepare"
+    )
     if ($serializedCommands -contains $Command) {
         Invoke-WithBuildLock $Command {
             Invoke-NobelCommand
@@ -576,7 +666,9 @@ try {
     }
 
     $stopwatch.Stop()
-    Write-Host ("[Nobel] SUCCESS command={0} elapsed={1:N1}s" -f $Command, $stopwatch.Elapsed.TotalSeconds)
+    if (-not $suppressSuccessMessage) {
+        Write-Host ("[Nobel] SUCCESS command={0} elapsed={1:N1}s" -f $Command, $stopwatch.Elapsed.TotalSeconds)
+    }
 }
 catch {
     $stopwatch.Stop()
