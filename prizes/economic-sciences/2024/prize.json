@@ -31,10 +31,8 @@
       "role": {
         "summary": "Co-developed empirical evidence linking institutions to prosperity and theories explaining institutional persistence and change.",
         "tags": [
-          "function:discovery",
-          "function:theory",
-          "function:model",
-          "stage:origin"
+          "conceptual",
+          "empirical"
         ],
         "sources": [
           "daron-acemoglu-facts",
@@ -67,9 +65,7 @@
       "role": {
         "summary": "Co-developed the historical empirical strategy showing how colonial institutions caused persistent prosperity gaps.",
         "tags": [
-          "function:discovery",
-          "function:method",
-          "stage:validation"
+          "empirical"
         ],
         "sources": [
           "simon-henry-roberts-johnson-facts",
@@ -101,10 +97,8 @@
       "role": {
         "summary": "Co-developed evidence and models explaining why inclusive or extractive institutions persist and change.",
         "tags": [
-          "function:discovery",
-          "function:theory",
-          "function:model",
-          "stage:origin"
+          "conceptual",
+          "empirical"
         ],
         "sources": [
           "james-a-robinson-facts",

@@ -1,65 +1,24 @@
 {
-  "schema": "nobel-role-tags/1",
+  "schema": "nobel-role-tags/2",
   "dimensions": [
     {
-      "id": "function",
-      "description": "The intellectual or practical function of the laureate's contribution.",
+      "id": "mode",
+      "description": "The primary mode of the laureate's contribution. Tags are flat and may be combined when the contribution genuinely spans modes.",
       "tags": [
         {
-          "id": "function:concept",
-          "label": "Concept",
-          "description": "Introduced a framing idea, architecture or conceptual possibility."
+          "id": "conceptual",
+          "label": "Conceptual · Theoretical",
+          "description": "Proposed a concept, mechanism, theoretical framework, or mathematical or computational model."
         },
         {
-          "id": "function:theory",
-          "label": "Theory",
-          "description": "Formulated a theoretical explanation or formal framework."
+          "id": "empirical",
+          "label": "Experimental · Empirical",
+          "description": "Discovered and established a key fact through experiment, observation, measurement, or causal identification."
         },
         {
-          "id": "function:discovery",
-          "label": "Discovery",
-          "description": "Identified a phenomenon, mechanism, object or relationship."
-        },
-        {
-          "id": "function:experiment",
-          "label": "Experiment",
-          "description": "Produced decisive experimental evidence or realization."
-        },
-        {
-          "id": "function:method",
-          "label": "Method",
-          "description": "Developed a reusable technique, process or research method."
-        },
-        {
-          "id": "function:model",
-          "label": "Model",
-          "description": "Built a computational, mathematical or explanatory model."
-        }
-      ]
-    },
-    {
-      "id": "stage",
-      "description": "The stage of development advanced by the laureate's contribution.",
-      "tags": [
-        {
-          "id": "stage:origin",
-          "label": "Origin",
-          "description": "Opened or initiated the research direction."
-        },
-        {
-          "id": "stage:validation",
-          "label": "Validation",
-          "description": "Established that the central idea or phenomenon was real."
-        },
-        {
-          "id": "stage:maturation",
-          "label": "Maturation",
-          "description": "Made the result stable, general, systematic or widely usable."
-        },
-        {
-          "id": "stage:application",
-          "label": "Application",
-          "description": "Extended the result into practical or downstream uses."
+          "id": "engineering",
+          "label": "Engineering · Maturation",
+          "description": "Solved problems of preparation, control, precision, stability, scale, or reusability."
         }
       ]
     }

@@ -31,9 +31,7 @@
       "role": {
         "summary": "Co-identified Foxp3 in scurfy mice and helped prove that its mutation causes autoimmune disease.",
         "tags": [
-          "function:discovery",
-          "function:experiment",
-          "stage:validation"
+          "empirical"
         ],
         "sources": [
           "mary-brunkow-facts",
@@ -64,9 +62,7 @@
       "role": {
         "summary": "Co-identified Foxp3 and linked its mutations in mice and humans to severe autoimmune disease.",
         "tags": [
-          "function:discovery",
-          "function:experiment",
-          "stage:validation"
+          "empirical"
         ],
         "sources": [
           "fred-ramsdell-facts",
@@ -97,11 +93,7 @@
       "role": {
         "summary": "Discovered regulatory T cells and showed that Foxp3 controls their development.",
         "tags": [
-          "function:concept",
-          "function:discovery",
-          "function:experiment",
-          "stage:origin",
-          "stage:validation"
+          "empirical"
         ],
         "sources": [
           "shimon-sakaguchi-facts",

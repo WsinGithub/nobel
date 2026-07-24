@@ -31,10 +31,7 @@
       "role": {
         "summary": "Discovered that lin-4 encodes a tiny regulatory RNA and helped reveal how it suppresses a target messenger RNA.",
         "tags": [
-          "function:discovery",
-          "function:experiment",
-          "stage:origin",
-          "stage:validation"
+          "empirical"
         ],
         "sources": [
           "victor-ambros-facts",
@@ -71,10 +68,7 @@
       "role": {
         "summary": "Identified microRNA target regulation and helped show that this mechanism is conserved across multicellular organisms.",
         "tags": [
-          "function:discovery",
-          "function:experiment",
-          "stage:validation",
-          "stage:maturation"
+          "empirical"
         ],
         "sources": [
           "gary-ruvkun-facts",

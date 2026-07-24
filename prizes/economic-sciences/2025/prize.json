@@ -35,9 +35,8 @@
       "role": {
         "summary": "Used economic history to identify the knowledge and social conditions that make technological growth self-sustaining.",
         "tags": [
-          "function:concept",
-          "function:theory",
-          "stage:origin"
+          "conceptual",
+          "empirical"
         ],
         "sources": [
           "joel-mokyr-facts",
@@ -76,9 +75,7 @@
       "role": {
         "summary": "Jointly built a general-equilibrium model linking creative destruction, firm-level innovation and long-run growth.",
         "tags": [
-          "function:theory",
-          "function:model",
-          "stage:origin"
+          "conceptual"
         ],
         "sources": [
           "philippe-aghion-facts",
@@ -109,9 +106,7 @@
       "role": {
         "summary": "Jointly built a general-equilibrium model linking creative destruction, firm-level innovation and long-run growth.",
         "tags": [
-          "function:theory",
-          "function:model",
-          "stage:origin"
+          "conceptual"
         ],
         "sources": [
           "peter-howitt-facts",

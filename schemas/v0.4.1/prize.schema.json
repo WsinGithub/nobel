@@ -221,7 +221,7 @@
     },
     "roleTag": {
       "type": "string",
-      "pattern": "^(function|stage):[a-z0-9][a-z0-9-]*$"
+      "pattern": "^[a-z][a-z0-9-]*$"
     },
     "role": {
       "type": "object",

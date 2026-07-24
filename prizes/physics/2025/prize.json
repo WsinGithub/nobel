@@ -31,10 +31,8 @@
       "role": {
         "summary": "Led the Berkeley superconducting-circuit program that established macroscopic quantum behaviour.",
         "tags": [
-          "function:experiment",
-          "function:method",
-          "stage:origin",
-          "stage:validation"
+          "empirical",
+          "engineering"
         ],
         "sources": [
           "john-clarke-facts",
@@ -75,9 +73,8 @@
       "role": {
         "summary": "Co-developed the low-noise Josephson-junction experiments that exposed macroscopic quantum effects.",
         "tags": [
-          "function:experiment",
-          "function:method",
-          "stage:validation"
+          "empirical",
+          "engineering"
         ],
         "sources": [
           "michel-devoret-facts",
@@ -112,10 +109,8 @@
       "role": {
         "summary": "Co-executed the decisive circuit measurements and later extended quantised circuits toward superconducting qubits.",
         "tags": [
-          "function:experiment",
-          "function:method",
-          "stage:validation",
-          "stage:application"
+          "empirical",
+          "engineering"
         ],
         "sources": [
           "john-martinis-facts",

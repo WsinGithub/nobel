@@ -760,17 +760,15 @@ def main() -> None:
         raise ValueError("role tag vocabulary is empty")
     if len(role_tag_ids) != len(allowed_role_tags):
         raise ValueError("role tag vocabulary contains duplicate ids")
-    for dimension in role_tag_config["dimensions"]:
-        prefix = f"{dimension['id']}:"
-        invalid = [
-            tag["id"]
-            for tag in dimension["tags"]
-            if not tag["id"].startswith(prefix)
-        ]
-        if invalid:
-            raise ValueError(
-                f"role tag dimension {dimension['id']} has invalid ids: {invalid}"
-            )
+    invalid_role_tag_ids = [
+        tag_id
+        for tag_id in role_tag_ids
+        if not re.fullmatch(r"[a-z][a-z0-9-]*", tag_id)
+    ]
+    if invalid_role_tag_ids:
+        raise ValueError(
+            f"role tag vocabulary contains invalid ids: {invalid_role_tag_ids}"
+        )
 
     records = sorted(PRIZE_ROOT.glob("*/*/prize.json"))
     if not records:

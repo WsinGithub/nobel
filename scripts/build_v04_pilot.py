@@ -1698,10 +1698,8 @@ ROLE_PROFILES = {
                 "proteins from amino-acid building blocks."
             ),
             "tags": [
-                "function:model",
-                "function:method",
-                "stage:origin",
-                "stage:maturation",
+                "conceptual",
+                "engineering",
             ],
             "sources": [
                 "david-baker-facts",
@@ -1717,10 +1715,8 @@ ROLE_PROFILES = {
                 "structure prediction broadly usable."
             ),
             "tags": [
-                "function:model",
-                "function:method",
-                "stage:maturation",
-                "stage:application",
+                "conceptual",
+                "engineering",
             ],
             "sources": [
                 "demis-hassabis-facts",
@@ -1736,10 +1732,8 @@ ROLE_PROFILES = {
                 "predicting protein structures at unprecedented scale."
             ),
             "tags": [
-                "function:model",
-                "function:method",
-                "stage:maturation",
-                "stage:application",
+                "conceptual",
+                "engineering",
             ],
             "sources": [
                 "john-jumper-facts",
@@ -1758,9 +1752,7 @@ ROLE_PROFILES = {
                 "landscape."
             ),
             "tags": [
-                "function:concept",
-                "function:model",
-                "stage:origin",
+                "conceptual",
             ],
             "sources": [
                 "john-j-hopfield-facts",
@@ -1776,10 +1768,8 @@ ROLE_PROFILES = {
                 "to learn characteristic features from data."
             ),
             "tags": [
-                "function:model",
-                "function:method",
-                "stage:origin",
-                "stage:maturation",
+                "conceptual",
+                "engineering",
             ],
             "sources": [
                 "geoffrey-hinton-facts",
@@ -1797,10 +1787,7 @@ ROLE_PROFILES = {
                 "helped reveal how it suppresses a target messenger RNA."
             ),
             "tags": [
-                "function:discovery",
-                "function:experiment",
-                "stage:origin",
-                "stage:validation",
+                "empirical",
             ],
             "sources": [
                 "victor-ambros-facts",
@@ -1816,10 +1803,7 @@ ROLE_PROFILES = {
                 "this mechanism is conserved across multicellular organisms."
             ),
             "tags": [
-                "function:discovery",
-                "function:experiment",
-                "stage:validation",
-                "stage:maturation",
+                "empirical",
             ],
             "sources": [
                 "gary-ruvkun-facts",
@@ -1837,10 +1821,8 @@ ROLE_PROFILES = {
                 "and change."
             ),
             "tags": [
-                "function:discovery",
-                "function:theory",
-                "function:model",
-                "stage:origin",
+                "conceptual",
+                "empirical",
             ],
             "sources": [
                 "daron-acemoglu-facts",
@@ -1856,9 +1838,7 @@ ROLE_PROFILES = {
                 "colonial institutions caused persistent prosperity gaps."
             ),
             "tags": [
-                "function:discovery",
-                "function:method",
-                "stage:validation",
+                "empirical",
             ],
             "sources": [
                 "simon-henry-roberts-johnson-facts",
@@ -1874,10 +1854,8 @@ ROLE_PROFILES = {
                 "or extractive institutions persist and change."
             ),
             "tags": [
-                "function:discovery",
-                "function:theory",
-                "function:model",
-                "stage:origin",
+                "conceptual",
+                "empirical",
             ],
             "sources": [
                 "james-a-robinson-facts",
@@ -1895,9 +1873,8 @@ ROLE_PROFILES = {
                 "frameworks."
             ),
             "tags": [
-                "function:concept",
-                "function:experiment",
-                "stage:origin",
+                "conceptual",
+                "empirical",
             ],
             "sources": [
                 "richard-robson-facts",
@@ -1911,10 +1888,8 @@ ROLE_PROFILES = {
                 "MOFs."
             ),
             "tags": [
-                "function:experiment",
-                "function:method",
-                "stage:validation",
-                "stage:maturation",
+                "empirical",
+                "engineering",
             ],
             "sources": [
                 "susumu-kitagawa-facts",
@@ -1928,8 +1903,8 @@ ROLE_PROFILES = {
                 "structural variation."
             ),
             "tags": [
-                "function:method",
-                "stage:maturation",
+                "conceptual",
+                "engineering",
             ],
             "sources": [
                 "omar-m-yaghi-facts",
@@ -1945,9 +1920,7 @@ ROLE_PROFILES = {
                 "mutation causes autoimmune disease."
             ),
             "tags": [
-                "function:discovery",
-                "function:experiment",
-                "stage:validation",
+                "empirical",
             ],
             "sources": [
                 "mary-brunkow-facts",
@@ -1961,9 +1934,7 @@ ROLE_PROFILES = {
                 "humans to severe autoimmune disease."
             ),
             "tags": [
-                "function:discovery",
-                "function:experiment",
-                "stage:validation",
+                "empirical",
             ],
             "sources": [
                 "fred-ramsdell-facts",
@@ -1977,11 +1948,7 @@ ROLE_PROFILES = {
                 "their development."
             ),
             "tags": [
-                "function:concept",
-                "function:discovery",
-                "function:experiment",
-                "stage:origin",
-                "stage:validation",
+                "empirical",
             ],
             "sources": [
                 "shimon-sakaguchi-facts",
@@ -1997,10 +1964,8 @@ ROLE_PROFILES = {
                 "established macroscopic quantum behaviour."
             ),
             "tags": [
-                "function:experiment",
-                "function:method",
-                "stage:origin",
-                "stage:validation",
+                "empirical",
+                "engineering",
             ],
             "sources": [
                 "john-clarke-facts",
@@ -2016,9 +1981,8 @@ ROLE_PROFILES = {
                 "that exposed macroscopic quantum effects."
             ),
             "tags": [
-                "function:experiment",
-                "function:method",
-                "stage:validation",
+                "empirical",
+                "engineering",
             ],
             "sources": [
                 "michel-devoret-facts",
@@ -2033,10 +1997,8 @@ ROLE_PROFILES = {
                 "extended quantised circuits toward superconducting qubits."
             ),
             "tags": [
-                "function:experiment",
-                "function:method",
-                "stage:validation",
-                "stage:application",
+                "empirical",
+                "engineering",
             ],
             "sources": [
                 "john-martinis-facts",
@@ -2054,9 +2016,8 @@ ROLE_PROFILES = {
                 "conditions that make technological growth self-sustaining."
             ),
             "tags": [
-                "function:concept",
-                "function:theory",
-                "stage:origin",
+                "conceptual",
+                "empirical",
             ],
             "sources": [
                 "joel-mokyr-facts",
@@ -2070,9 +2031,7 @@ ROLE_PROFILES = {
                 "destruction, firm-level innovation and long-run growth."
             ),
             "tags": [
-                "function:theory",
-                "function:model",
-                "stage:origin",
+                "conceptual",
             ],
             "sources": [
                 "philippe-aghion-facts",
@@ -2086,9 +2045,7 @@ ROLE_PROFILES = {
                 "destruction, firm-level innovation and long-run growth."
             ),
             "tags": [
-                "function:theory",
-                "function:model",
-                "stage:origin",
+                "conceptual",
             ],
             "sources": [
                 "peter-howitt-facts",

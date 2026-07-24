@@ -31,10 +31,8 @@
       "role": {
         "summary": "Demonstrated stable gas adsorption and developed flexible MOFs.",
         "tags": [
-          "function:experiment",
-          "function:method",
-          "stage:validation",
-          "stage:maturation"
+          "empirical",
+          "engineering"
         ],
         "sources": [
           "susumu-kitagawa-facts",
@@ -65,9 +63,8 @@
       "role": {
         "summary": "Proposed and demonstrated rationally designed open molecular frameworks.",
         "tags": [
-          "function:concept",
-          "function:experiment",
-          "stage:origin"
+          "conceptual",
+          "empirical"
         ],
         "sources": [
           "richard-robson-facts",
@@ -98,8 +95,8 @@
       "role": {
         "summary": "Established stable, highly porous frameworks and systematic structural variation.",
         "tags": [
-          "function:method",
-          "stage:maturation"
+          "conceptual",
+          "engineering"
         ],
         "sources": [
           "omar-m-yaghi-facts",

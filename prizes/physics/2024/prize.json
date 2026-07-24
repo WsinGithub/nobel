@@ -31,9 +31,7 @@
       "role": {
         "summary": "Created an associative-memory network that stores and reconstructs patterns through a physics-inspired energy landscape.",
         "tags": [
-          "function:concept",
-          "function:model",
-          "stage:origin"
+          "conceptual"
         ],
         "sources": [
           "john-j-hopfield-facts",
@@ -66,10 +64,8 @@
       "role": {
         "summary": "Developed the Boltzmann machine, enabling neural networks to learn characteristic features from data.",
         "tags": [
-          "function:model",
-          "function:method",
-          "stage:origin",
-          "stage:maturation"
+          "conceptual",
+          "engineering"
         ],
         "sources": [
           "geoffrey-hinton-facts",

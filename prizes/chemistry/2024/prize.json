@@ -35,10 +35,8 @@
       "role": {
         "summary": "Developed computational methods that design entirely new proteins from amino-acid building blocks.",
         "tags": [
-          "function:model",
-          "function:method",
-          "stage:origin",
-          "stage:maturation"
+          "conceptual",
+          "engineering"
         ],
         "sources": [
           "david-baker-facts",
@@ -71,10 +69,8 @@
       "role": {
         "summary": "Co-created AlphaFold2, using AI to make accurate protein-structure prediction broadly usable.",
         "tags": [
-          "function:model",
-          "function:method",
-          "stage:maturation",
-          "stage:application"
+          "conceptual",
+          "engineering"
         ],
         "sources": [
           "demis-hassabis-facts",
@@ -107,10 +103,8 @@
       "role": {
         "summary": "Co-developed AlphaFold2 into a highly accurate model for predicting protein structures at unprecedented scale.",
         "tags": [
-          "function:model",
-          "function:method",
-          "stage:maturation",
-          "stage:application"
+          "conceptual",
+          "engineering"
         ],
         "sources": [
           "john-jumper-facts",

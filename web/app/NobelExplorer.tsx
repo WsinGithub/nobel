@@ -181,19 +181,13 @@ const countryNames: Record<string, string> = {
 };
 
 const roleTagLabels: Record<string, string> = {
-  "function:concept": "概念构想",
-  "function:theory": "理论提出",
-  "function:discovery": "关键发现",
-  "function:experiment": "实验实现",
-  "function:method": "方法发展",
-  "stage:origin": "开创阶段",
-  "stage:validation": "关键验证",
-  "stage:maturation": "成熟化",
-  "stage:application": "应用拓展",
+  conceptual: "概念 · 理论",
+  empirical: "实验 · 实证",
+  engineering: "工程 · 成熟",
 };
 
 function roleTagLabel(tag: string) {
-  return roleTagLabels[tag] ?? tag.split(":").at(-1)?.replaceAll("-", " ") ?? tag;
+  return roleTagLabels[tag] ?? tag.replaceAll("-", " ");
 }
 
 const topicTagLabels: Record<string, string> = {

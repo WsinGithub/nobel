@@ -38,8 +38,9 @@
   alternative text, and complete copyright credit.
 - Laureate `role` is optional and contains a one-line summary, multi-valued
   tags, and block-level source references. Use only tags listed in
-  `config/role-tags.json` under the orthogonal `function:*` and `stage:*`
-  namespaces; keep collaboration or independence in narrative text instead.
+  `config/role-tags.json`: `conceptual`, `empirical`, and `engineering`.
+  These tags describe contribution mode, not chronology; keep stages,
+  collaboration, or independence in narrative text instead.
 - Do not expose local-archive state, P0/P1/P2, or other maintainer metadata in
   the reader-facing Web app.
 
