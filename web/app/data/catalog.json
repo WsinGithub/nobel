@@ -1,5 +1,4 @@
 {
-  "generated_from": "prizes/<category>/<year>/prize.json",
   "methodology": {
     "institution_count": "Counts laureate–award affiliations. A laureate with multiple award-time affiliations contributes once to each institution.",
     "country_count": "Counts countries of award-time affiliations, not nationality or birthplace.",
@@ -176,14 +175,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2025/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/summary/"
             }
           ]
         },
@@ -191,7 +188,6 @@
           "id": "susumu-kitagawa-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "susumu-kitagawa"
           ],
@@ -199,8 +195,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2025/kitagawa/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/kitagawa/facts/"
             }
           ]
         },
@@ -208,7 +203,6 @@
           "id": "richard-robson-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "richard-robson"
           ],
@@ -216,8 +210,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2025/robson/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/robson/facts/"
             }
           ]
         },
@@ -225,7 +218,6 @@
           "id": "omar-m-yaghi-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "omar-m-yaghi"
           ],
@@ -233,8 +225,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2025/yaghi/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/yaghi/facts/"
             }
           ]
         },
@@ -242,20 +233,17 @@
           "id": "press-release",
           "title": null,
           "kind": "press-release",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2025/press-release/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/press-release/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/10/press-chemistryprize2025.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/10/press-chemistryprize2025.pdf"
             }
           ]
         },
@@ -263,20 +251,17 @@
           "id": "popular-information",
           "title": "They have created new rooms for chemistry",
           "kind": "popular-information",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2025/popular-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/popular-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/11/popular-chemistryprize2025-2.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/11/popular-chemistryprize2025-2.pdf"
             }
           ]
         },
@@ -284,20 +269,17 @@
           "id": "scientific-background",
           "title": "Metal–organic frameworks",
           "kind": "scientific-background",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2025/advanced-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/advanced-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/10/advanced-chemistryprize2025-1.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/10/advanced-chemistryprize2025-1.pdf"
             }
           ]
         },
@@ -305,7 +287,6 @@
           "id": "susumu-kitagawa-nobel-lecture",
           "title": "The Usefulness of the Useless — How MOFs Transformed the Concept of Porous Matter",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "susumu-kitagawa"
           ],
@@ -313,8 +294,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2025/kitagawa/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/kitagawa/lecture/"
             }
           ]
         },
@@ -322,7 +302,6 @@
           "id": "richard-robson-nobel-lecture",
           "title": "Design and Construction of Targeted Extended Structures using Pre-Organized Building Blocks",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "richard-robson"
           ],
@@ -330,8 +309,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2025/robson/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/robson/lecture/"
             }
           ]
         },
@@ -339,7 +317,6 @@
           "id": "richard-robson-lecture-slides",
           "title": "Design and Construction of Targeted Extended Structures using Pre-Organized Building Blocks",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "richard-robson"
           ],
@@ -347,8 +324,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-robson.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-robson.pdf"
             }
           ]
         },
@@ -356,7 +332,6 @@
           "id": "omar-m-yaghi-nobel-lecture",
           "title": "Metal-Organic Frameworks – From Molecules to Society",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "omar-m-yaghi"
           ],
@@ -364,8 +339,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2025/yaghi/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2025/yaghi/lecture/"
             }
           ]
         },
@@ -373,7 +347,6 @@
           "id": "omar-m-yaghi-lecture-slides",
           "title": "Metal-Organic Frameworks – From Molecules to Society",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "omar-m-yaghi"
           ],
@@ -381,8 +354,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-yaghi.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-yaghi.pdf"
             }
           ]
         }
@@ -393,7 +365,6 @@
           "id": "richard-robson-lecture-slides",
           "title": "Design and Construction of Targeted Extended Structures using Pre-Organized Building Blocks",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "richard-robson"
           ],
@@ -401,8 +372,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-robson.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-robson.pdf"
             }
           ]
         },
@@ -410,7 +380,6 @@
           "id": "omar-m-yaghi-lecture-slides",
           "title": "Metal-Organic Frameworks – From Molecules to Society",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "omar-m-yaghi"
           ],
@@ -418,16 +387,11 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-yaghi.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-yaghi.pdf"
             }
           ]
         }
-      ],
-      "source_counts": {
-        "P0": 6,
-        "P1": 6
-      }
+      ]
     },
     {
       "id": "economic-sciences/2025",
@@ -611,14 +575,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/"
             }
           ]
         },
@@ -626,7 +588,6 @@
           "id": "joel-mokyr-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "joel-mokyr"
           ],
@@ -634,8 +595,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts/"
             }
           ]
         },
@@ -643,7 +603,6 @@
           "id": "philippe-aghion-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "philippe-aghion"
           ],
@@ -651,8 +610,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/facts/"
             }
           ]
         },
@@ -660,7 +618,6 @@
           "id": "peter-howitt-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "peter-howitt"
           ],
@@ -668,8 +625,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/facts/"
             }
           ]
         },
@@ -677,20 +633,17 @@
           "id": "press-release",
           "title": null,
           "kind": "press-release",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/10/press-economicsciences2025-1.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/10/press-economicsciences2025-1.pdf"
             }
           ]
         },
@@ -698,20 +651,17 @@
           "id": "popular-information",
           "title": "From stagnation to sustained growth",
           "kind": "popular-information",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/popular-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/popular-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/10/popular-economicsciences2025-3.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/10/popular-economicsciences2025-3.pdf"
             }
           ]
         },
@@ -719,20 +669,17 @@
           "id": "scientific-background",
           "title": "Scientific background to the Prize in Economic Sciences 2025",
           "kind": "scientific-background",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/advanced-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/advanced-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/10/advanced-economicsciencesprize2025-1.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/10/advanced-economicsciencesprize2025-1.pdf"
             }
           ]
         },
@@ -740,7 +687,6 @@
           "id": "joel-mokyr-nobel-lecture",
           "title": "The Past and Future of Innovation: Can Progress be sustained?",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "joel-mokyr"
           ],
@@ -748,8 +694,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/lecture/"
             }
           ]
         },
@@ -757,7 +702,6 @@
           "id": "joel-mokyr-lecture-slides",
           "title": "The Past and Future of Innovation: Can Progress be sustained?",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "joel-mokyr"
           ],
@@ -765,8 +709,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2026/04/mokyr-lecture-slides.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2026/04/mokyr-lecture-slides.pdf"
             }
           ]
         },
@@ -774,7 +717,6 @@
           "id": "philippe-aghion-nobel-lecture",
           "title": "The Economics of Creative Destruction",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "philippe-aghion"
           ],
@@ -782,8 +724,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/lecture/"
             }
           ]
         },
@@ -791,7 +732,6 @@
           "id": "philippe-aghion-lecture-slides",
           "title": "The Economics of Creative Destruction",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "philippe-aghion"
           ],
@@ -799,8 +739,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-aghion.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-aghion.pdf"
             }
           ]
         },
@@ -808,7 +747,6 @@
           "id": "peter-howitt-nobel-lecture",
           "title": "Creative Destruction and Economic Growth",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "peter-howitt"
           ],
@@ -816,8 +754,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/lecture/"
             }
           ]
         }
@@ -828,7 +765,6 @@
           "id": "joel-mokyr-lecture-slides",
           "title": "The Past and Future of Innovation: Can Progress be sustained?",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "joel-mokyr"
           ],
@@ -836,8 +772,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2026/04/mokyr-lecture-slides.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2026/04/mokyr-lecture-slides.pdf"
             }
           ]
         },
@@ -845,7 +780,6 @@
           "id": "philippe-aghion-lecture-slides",
           "title": "The Economics of Creative Destruction",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "philippe-aghion"
           ],
@@ -853,16 +787,11 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-aghion.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-aghion.pdf"
             }
           ]
         }
-      ],
-      "source_counts": {
-        "P0": 6,
-        "P1": 6
-      }
+      ]
     },
     {
       "id": "medicine/2025",
@@ -1031,14 +960,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2025/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/summary/"
             }
           ]
         },
@@ -1046,7 +973,6 @@
           "id": "mary-brunkow-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "mary-brunkow"
           ],
@@ -1054,8 +980,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2025/brunkow/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/brunkow/facts/"
             }
           ]
         },
@@ -1063,7 +988,6 @@
           "id": "fred-ramsdell-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "fred-ramsdell"
           ],
@@ -1071,8 +995,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2025/ramsdell/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/ramsdell/facts/"
             }
           ]
         },
@@ -1080,7 +1003,6 @@
           "id": "shimon-sakaguchi-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "shimon-sakaguchi"
           ],
@@ -1088,8 +1010,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2025/sakaguchi/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/sakaguchi/facts/"
             }
           ]
         },
@@ -1097,20 +1018,17 @@
           "id": "press-release",
           "title": null,
           "kind": "press-release",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2025/press-release/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/press-release/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/10/press-medicineprize2025.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/10/press-medicineprize2025.pdf"
             }
           ]
         },
@@ -1118,20 +1036,17 @@
           "id": "popular-information",
           "title": "They understood how the immune system is kept in check",
           "kind": "popular-information",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2025/popular-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/popular-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/10/popular-medicineprize2025-2.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/10/popular-medicineprize2025-2.pdf"
             }
           ]
         },
@@ -1139,14 +1054,12 @@
           "id": "popular-information-regulatory-t-cells",
           "title": "How regulatory T cells protect us",
           "kind": "figure",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "jpg",
               "language": "en",
-              "url": "https://www.nobelprize.org/images/175983-large-2x.jpg",
-              "archived": true
+              "url": "https://www.nobelprize.org/images/175983-large-2x.jpg"
             }
           ]
         },
@@ -1154,20 +1067,17 @@
           "id": "scientific-background",
           "title": "Immune tolerance: The identification of regulatory T cells and FOXP3",
           "kind": "scientific-background",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2025/advanced-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/advanced-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/advanced-medicineprize2025-2.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/advanced-medicineprize2025-2.pdf"
             }
           ]
         },
@@ -1175,7 +1085,6 @@
           "id": "mary-brunkow-nobel-lecture",
           "title": "FoxP3/Scurfin: A Key Driver of Peripheral Immune Tolerance",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "mary-brunkow"
           ],
@@ -1183,8 +1092,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2025/brunkow/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/brunkow/lecture/"
             }
           ]
         },
@@ -1192,7 +1100,6 @@
           "id": "mary-brunkow-lecture-slides",
           "title": "FoxP3/Scurfin: A Key Driver of Peripheral Immune Tolerance",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "mary-brunkow"
           ],
@@ -1200,8 +1107,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2026/04/brunkow-lecture-slides.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2026/04/brunkow-lecture-slides.pdf"
             }
           ]
         },
@@ -1209,7 +1115,6 @@
           "id": "fred-ramsdell-nobel-lecture",
           "title": "From the Manhattan Project to Autoimmune therapy",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "fred-ramsdell"
           ],
@@ -1217,8 +1122,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2025/ramsdell/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/ramsdell/lecture/"
             }
           ]
         },
@@ -1226,7 +1130,6 @@
           "id": "fred-ramsdell-lecture-slides",
           "title": "From the Manhattan Project to Autoimmune therapy",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "fred-ramsdell"
           ],
@@ -1234,8 +1137,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2026/04/ramsdell-lecture-slides.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2026/04/ramsdell-lecture-slides.pdf"
             }
           ]
         },
@@ -1243,7 +1145,6 @@
           "id": "shimon-sakaguchi-nobel-lecture",
           "title": "Regulatory T cells for Immune Tolerance: Discovery and Clinical Prospects",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "shimon-sakaguchi"
           ],
@@ -1251,8 +1152,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2025/sakaguchi/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2025/sakaguchi/lecture/"
             }
           ]
         },
@@ -1260,7 +1160,6 @@
           "id": "shimon-sakaguchi-lecture-slides",
           "title": "Regulatory T cells for Immune Tolerance: Discovery and Clinical Prospects",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "shimon-sakaguchi"
           ],
@@ -1268,8 +1167,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2026/05/sakaguchi-lecture-slides.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2026/05/sakaguchi-lecture-slides.pdf"
             }
           ]
         }
@@ -1280,7 +1178,6 @@
           "id": "mary-brunkow-lecture-slides",
           "title": "FoxP3/Scurfin: A Key Driver of Peripheral Immune Tolerance",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "mary-brunkow"
           ],
@@ -1288,8 +1185,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2026/04/brunkow-lecture-slides.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2026/04/brunkow-lecture-slides.pdf"
             }
           ]
         },
@@ -1297,7 +1193,6 @@
           "id": "fred-ramsdell-lecture-slides",
           "title": "From the Manhattan Project to Autoimmune therapy",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "fred-ramsdell"
           ],
@@ -1305,8 +1200,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2026/04/ramsdell-lecture-slides.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2026/04/ramsdell-lecture-slides.pdf"
             }
           ]
         },
@@ -1314,7 +1208,6 @@
           "id": "shimon-sakaguchi-lecture-slides",
           "title": "Regulatory T cells for Immune Tolerance: Discovery and Clinical Prospects",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "shimon-sakaguchi"
           ],
@@ -1322,16 +1215,11 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2026/05/sakaguchi-lecture-slides.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2026/05/sakaguchi-lecture-slides.pdf"
             }
           ]
         }
-      ],
-      "source_counts": {
-        "P0": 7,
-        "P1": 7
-      }
+      ]
     },
     {
       "id": "physics/2025",
@@ -1486,14 +1374,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2025/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2025/summary/"
             }
           ]
         },
@@ -1501,7 +1387,6 @@
           "id": "john-clarke-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "john-clarke"
           ],
@@ -1509,8 +1394,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2025/clarke/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2025/clarke/facts/"
             }
           ]
         },
@@ -1518,7 +1402,6 @@
           "id": "michel-devoret-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "michel-devoret"
           ],
@@ -1526,8 +1409,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2025/devoret/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2025/devoret/facts/"
             }
           ]
         },
@@ -1535,7 +1417,6 @@
           "id": "john-martinis-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "john-martinis"
           ],
@@ -1543,8 +1424,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2025/martinis/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2025/martinis/facts/"
             }
           ]
         },
@@ -1552,20 +1432,17 @@
           "id": "press-release",
           "title": null,
           "kind": "press-release",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2025/press-release/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2025/press-release/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/press-physicsprize2025-3.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/press-physicsprize2025-3.pdf"
             }
           ]
         },
@@ -1573,20 +1450,17 @@
           "id": "popular-information",
           "title": "Quantum properties on a human scale",
           "kind": "popular-information",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2025/popular-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2025/popular-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/popular-physicsprize2025-4.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/popular-physicsprize2025-4.pdf"
             }
           ]
         },
@@ -1594,14 +1468,12 @@
           "id": "popular-information-superconducting-circuit",
           "title": "The superconducting electrical circuit experiment",
           "kind": "figure",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "jpg",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/10/popular-physicsprize2025-figure6-1024x351.jpg",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/10/popular-physicsprize2025-figure6-1024x351.jpg"
             }
           ]
         },
@@ -1609,20 +1481,17 @@
           "id": "scientific-background",
           "title": "Scientific background to the Nobel Prize in Physics 2025",
           "kind": "scientific-background",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2025/advanced-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2025/advanced-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/10/advanced-physicsprize2025.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/10/advanced-physicsprize2025.pdf"
             }
           ]
         },
@@ -1630,7 +1499,6 @@
           "id": "john-clarke-nobel-lecture",
           "title": "From SLUGs to macroscopic quantum phenomena",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "john-clarke"
           ],
@@ -1638,8 +1506,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2025/clarke/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2025/clarke/lecture/"
             }
           ]
         },
@@ -1647,7 +1514,6 @@
           "id": "john-clarke-lecture-slides",
           "title": "From SLUGs to macroscopic quantum phenomena",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "john-clarke"
           ],
@@ -1655,8 +1521,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-clarke.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-clarke.pdf"
             }
           ]
         },
@@ -1664,7 +1529,6 @@
           "id": "michel-devoret-nobel-lecture",
           "title": "From macroscopic quantum phenomena to artificial atoms",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "michel-devoret"
           ],
@@ -1672,8 +1536,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2025/devoret/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2025/devoret/lecture/"
             }
           ]
         },
@@ -1681,7 +1544,6 @@
           "id": "john-martinis-nobel-lecture",
           "title": "Prehistoric Superconducting Qubits",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "john-martinis"
           ],
@@ -1689,8 +1551,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2025/martinis/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2025/martinis/lecture/"
             }
           ]
         },
@@ -1698,7 +1559,6 @@
           "id": "john-martinis-lecture-slides",
           "title": "Prehistoric Superconducting Qubits",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "john-martinis"
           ],
@@ -1706,8 +1566,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-martinis.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-martinis.pdf"
             }
           ]
         }
@@ -1718,7 +1577,6 @@
           "id": "john-clarke-lecture-slides",
           "title": "From SLUGs to macroscopic quantum phenomena",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "john-clarke"
           ],
@@ -1726,8 +1584,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-clarke.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-clarke.pdf"
             }
           ]
         },
@@ -1735,7 +1592,6 @@
           "id": "john-martinis-lecture-slides",
           "title": "Prehistoric Superconducting Qubits",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "john-martinis"
           ],
@@ -1743,16 +1599,11 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-martinis.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/12/lecture-martinis.pdf"
             }
           ]
         }
-      ],
-      "source_counts": {
-        "P0": 6,
-        "P1": 7
-      }
+      ]
     },
     {
       "id": "chemistry/2024",
@@ -1928,14 +1779,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/"
             }
           ]
         },
@@ -1943,7 +1792,6 @@
           "id": "david-baker-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "david-baker"
           ],
@@ -1951,8 +1799,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2024/baker/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/baker/facts/"
             }
           ]
         },
@@ -1960,7 +1807,6 @@
           "id": "demis-hassabis-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "demis-hassabis"
           ],
@@ -1968,8 +1814,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/facts/"
             }
           ]
         },
@@ -1977,7 +1822,6 @@
           "id": "john-jumper-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "john-jumper"
           ],
@@ -1985,8 +1829,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/facts/"
             }
           ]
         },
@@ -1994,14 +1837,12 @@
           "id": "press-release",
           "title": null,
           "kind": "press-release",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
             }
           ]
         },
@@ -2009,14 +1850,12 @@
           "id": "popular-information",
           "title": null,
           "kind": "popular-information",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/"
             }
           ]
         },
@@ -2024,14 +1863,12 @@
           "id": "scientific-background",
           "title": null,
           "kind": "scientific-background",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/10/advanced-chemistryprize2024.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/10/advanced-chemistryprize2024.pdf"
             }
           ]
         },
@@ -2039,7 +1876,6 @@
           "id": "david-baker-nobel-lecture",
           "title": "De Novo Protein Design",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "david-baker"
           ],
@@ -2047,8 +1883,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2024/baker/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/baker/lecture/"
             }
           ]
         },
@@ -2056,7 +1891,6 @@
           "id": "david-baker-lecture-slides",
           "title": "De Novo Protein Design",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "david-baker"
           ],
@@ -2064,8 +1898,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/baker-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/baker-lecture.pdf"
             }
           ]
         },
@@ -2073,7 +1906,6 @@
           "id": "demis-hassabis-nobel-lecture",
           "title": "Accelerating scientific discovery with AI",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "demis-hassabis"
           ],
@@ -2081,8 +1913,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/lecture/"
             }
           ]
         },
@@ -2090,7 +1921,6 @@
           "id": "demis-hassabis-lecture-slides",
           "title": "Accelerating scientific discovery with AI",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "demis-hassabis"
           ],
@@ -2098,8 +1928,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf"
             }
           ]
         },
@@ -2107,7 +1936,6 @@
           "id": "john-jumper-nobel-lecture",
           "title": "Building chemical and biological intuition into protein structure prediction",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "john-jumper"
           ],
@@ -2115,8 +1943,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/lecture/"
             }
           ]
         },
@@ -2124,7 +1951,6 @@
           "id": "john-jumper-lecture-slides",
           "title": "Building chemical and biological intuition into protein structure prediction",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "john-jumper"
           ],
@@ -2132,8 +1958,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/jumper-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/jumper-lecture.pdf"
             }
           ]
         }
@@ -2144,7 +1969,6 @@
           "id": "david-baker-lecture-slides",
           "title": "De Novo Protein Design",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "david-baker"
           ],
@@ -2152,8 +1976,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/baker-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/baker-lecture.pdf"
             }
           ]
         },
@@ -2161,7 +1984,6 @@
           "id": "demis-hassabis-lecture-slides",
           "title": "Accelerating scientific discovery with AI",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "demis-hassabis"
           ],
@@ -2169,8 +1991,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/hassabis-lecture.pdf"
             }
           ]
         },
@@ -2178,7 +1999,6 @@
           "id": "john-jumper-lecture-slides",
           "title": "Building chemical and biological intuition into protein structure prediction",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "john-jumper"
           ],
@@ -2186,16 +2006,11 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/jumper-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/jumper-lecture.pdf"
             }
           ]
         }
-      ],
-      "source_counts": {
-        "P0": 7,
-        "P1": 6
-      }
+      ]
     },
     {
       "id": "economic-sciences/2024",
@@ -2338,14 +2153,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/"
             }
           ]
         },
@@ -2353,7 +2166,6 @@
           "id": "daron-acemoglu-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "daron-acemoglu"
           ],
@@ -2361,8 +2173,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/"
             }
           ]
         },
@@ -2370,7 +2181,6 @@
           "id": "simon-henry-roberts-johnson-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "simon-henry-roberts-johnson"
           ],
@@ -2378,8 +2188,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/johnson/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/johnson/facts/"
             }
           ]
         },
@@ -2387,7 +2196,6 @@
           "id": "james-a-robinson-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "james-a-robinson"
           ],
@@ -2395,8 +2203,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/facts/"
             }
           ]
         },
@@ -2404,20 +2211,17 @@
           "id": "press-release",
           "title": null,
           "kind": "press-release",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/press-release/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/press-release/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/10/press-economicsciencesprize2024.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/10/press-economicsciencesprize2024.pdf"
             }
           ]
         },
@@ -2425,20 +2229,17 @@
           "id": "popular-information",
           "title": "They provided an explanation for why some countries are rich and others poor",
           "kind": "popular-information",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/popular-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/popular-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/10/popular-economicsciencesprize2024.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/10/popular-economicsciencesprize2024.pdf"
             }
           ]
         },
@@ -2446,20 +2247,17 @@
           "id": "scientific-background",
           "title": "Institutions and prosperity: Understanding the driving forces behind economic differences",
           "kind": "scientific-background",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/advanced-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/advanced-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/10/advanced-economicsciencesprize2024.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/10/advanced-economicsciencesprize2024.pdf"
             }
           ]
         },
@@ -2467,7 +2265,6 @@
           "id": "daron-acemoglu-nobel-lecture",
           "title": "Institutions, Technology and Prosperity",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "daron-acemoglu"
           ],
@@ -2475,8 +2272,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/lecture/"
             }
           ]
         },
@@ -2484,7 +2280,6 @@
           "id": "daron-acemoglu-lecture-slides",
           "title": "Institutions, Technology and Prosperity",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "daron-acemoglu"
           ],
@@ -2492,8 +2287,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/01/acemoglu-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/01/acemoglu-lecture.pdf"
             }
           ]
         },
@@ -2501,7 +2295,6 @@
           "id": "simon-henry-roberts-johnson-nobel-lecture",
           "title": "Disease Environments, the Mortality of Europeans, and the Creation of Institutions in the Colonial Era",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "simon-henry-roberts-johnson"
           ],
@@ -2509,8 +2302,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/johnson/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/johnson/lecture/"
             }
           ]
         },
@@ -2518,7 +2310,6 @@
           "id": "simon-henry-roberts-johnson-lecture-slides",
           "title": "Disease Environments, the Mortality of Europeans, and the Creation of Institutions in the Colonial Era",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "simon-henry-roberts-johnson"
           ],
@@ -2526,8 +2317,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/johnson-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/johnson-lecture.pdf"
             }
           ]
         },
@@ -2535,7 +2325,6 @@
           "id": "james-a-robinson-nobel-lecture",
           "title": "Paths towards the Periphery",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "james-a-robinson"
           ],
@@ -2543,8 +2332,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/lecture/"
             }
           ]
         },
@@ -2552,7 +2340,6 @@
           "id": "james-a-robinson-lecture-slides",
           "title": "Paths towards the Periphery",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "james-a-robinson"
           ],
@@ -2560,8 +2347,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/robinson-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/robinson-lecture.pdf"
             }
           ]
         }
@@ -2572,7 +2358,6 @@
           "id": "daron-acemoglu-lecture-slides",
           "title": "Institutions, Technology and Prosperity",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "daron-acemoglu"
           ],
@@ -2580,8 +2365,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/01/acemoglu-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/01/acemoglu-lecture.pdf"
             }
           ]
         },
@@ -2589,7 +2373,6 @@
           "id": "simon-henry-roberts-johnson-lecture-slides",
           "title": "Disease Environments, the Mortality of Europeans, and the Creation of Institutions in the Colonial Era",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "simon-henry-roberts-johnson"
           ],
@@ -2597,8 +2380,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/johnson-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/johnson-lecture.pdf"
             }
           ]
         },
@@ -2606,7 +2388,6 @@
           "id": "james-a-robinson-lecture-slides",
           "title": "Paths towards the Periphery",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "james-a-robinson"
           ],
@@ -2614,16 +2395,11 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/robinson-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/robinson-lecture.pdf"
             }
           ]
         }
-      ],
-      "source_counts": {
-        "P0": 7,
-        "P1": 6
-      }
+      ]
     },
     {
       "id": "medicine/2024",
@@ -2743,14 +2519,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2024/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2024/summary/"
             }
           ]
         },
@@ -2758,7 +2532,6 @@
           "id": "victor-ambros-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "victor-ambros"
           ],
@@ -2766,8 +2539,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2024/ambros/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2024/ambros/facts/"
             }
           ]
         },
@@ -2775,7 +2547,6 @@
           "id": "gary-ruvkun-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "gary-ruvkun"
           ],
@@ -2783,8 +2554,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2024/ruvkun/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2024/ruvkun/facts/"
             }
           ]
         },
@@ -2792,20 +2562,17 @@
           "id": "press-release",
           "title": "The discovery of microRNA and its role in post-transcriptional gene regulation",
           "kind": "press-release",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2024/press-release/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2024/press-release/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/11/press-medicineprize2024.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/11/press-medicineprize2024.pdf"
             }
           ]
         },
@@ -2813,20 +2580,17 @@
           "id": "scientific-background",
           "title": "The discovery of microRNA and its role in post-transcriptional gene regulation",
           "kind": "scientific-background",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2024/advanced-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2024/advanced-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/10/advanced-medicineprize2024-2.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/10/advanced-medicineprize2024-2.pdf"
             }
           ]
         },
@@ -2834,7 +2598,6 @@
           "id": "victor-ambros-nobel-lecture",
           "title": "A marvelous unfolding story of microRNAs",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "victor-ambros"
           ],
@@ -2842,8 +2605,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2024/ambros/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2024/ambros/lecture/"
             }
           ]
         },
@@ -2851,7 +2613,6 @@
           "id": "victor-ambros-lecture-slides",
           "title": "A marvelous unfolding story of microRNAs",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "victor-ambros"
           ],
@@ -2859,8 +2620,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/ambros-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/ambros-lecture.pdf"
             }
           ]
         },
@@ -2868,7 +2628,6 @@
           "id": "gary-ruvkun-nobel-lecture",
           "title": "A vast and ancient hidden world of microRNAs across the eukaryotes",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "gary-ruvkun"
           ],
@@ -2876,8 +2635,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/2024/ruvkun/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/2024/ruvkun/lecture/"
             }
           ]
         }
@@ -2888,7 +2646,6 @@
           "id": "victor-ambros-lecture-slides",
           "title": "A marvelous unfolding story of microRNAs",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "victor-ambros"
           ],
@@ -2896,16 +2653,11 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/ambros-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/ambros-lecture.pdf"
             }
           ]
         }
-      ],
-      "source_counts": {
-        "P0": 4,
-        "P1": 4
-      }
+      ]
     },
     {
       "id": "physics/2024",
@@ -3022,14 +2774,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2024/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2024/summary/"
             }
           ]
         },
@@ -3037,7 +2787,6 @@
           "id": "john-j-hopfield-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "john-j-hopfield"
           ],
@@ -3045,8 +2794,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2024/hopfield/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2024/hopfield/facts/"
             }
           ]
         },
@@ -3054,7 +2802,6 @@
           "id": "geoffrey-hinton-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "geoffrey-hinton"
           ],
@@ -3062,8 +2809,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/"
             }
           ]
         },
@@ -3071,20 +2817,17 @@
           "id": "press-release",
           "title": null,
           "kind": "press-release",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/11/press-physicsprize2024-2.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/11/press-physicsprize2024-2.pdf"
             }
           ]
         },
@@ -3092,20 +2835,17 @@
           "id": "popular-information",
           "title": "They used physics to find patterns in information",
           "kind": "popular-information",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/11/popular-physicsprize2024-3.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/11/popular-physicsprize2024-3.pdf"
             }
           ]
         },
@@ -3113,20 +2853,17 @@
           "id": "scientific-background",
           "title": "Foundational discoveries and inventions that enable machine learning with artificial neural networks",
           "kind": "scientific-background",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2024/advanced-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2024/advanced-information/"
             },
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/11/advanced-physicsprize2024-3.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/11/advanced-physicsprize2024-3.pdf"
             }
           ]
         },
@@ -3134,7 +2871,6 @@
           "id": "john-j-hopfield-nobel-lecture",
           "title": "Physics is a point of view",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "john-j-hopfield"
           ],
@@ -3142,8 +2878,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2024/hopfield/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2024/hopfield/lecture/"
             }
           ]
         },
@@ -3151,7 +2886,6 @@
           "id": "john-j-hopfield-lecture-slides",
           "title": "Physics is a point of view",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "john-j-hopfield"
           ],
@@ -3159,8 +2893,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/01/hopfield-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/01/hopfield-lecture.pdf"
             }
           ]
         },
@@ -3168,7 +2901,6 @@
           "id": "geoffrey-hinton-nobel-lecture",
           "title": "Boltzmann Machines",
           "kind": "nobel-lecture",
-          "priority": "P1",
           "laureate_ids": [
             "geoffrey-hinton"
           ],
@@ -3176,8 +2908,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/lecture/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/lecture/"
             }
           ]
         },
@@ -3185,7 +2916,6 @@
           "id": "geoffrey-hinton-lecture-slides",
           "title": "Boltzmann Machines",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "geoffrey-hinton"
           ],
@@ -3193,8 +2923,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/hinton-lecture-1.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/hinton-lecture-1.pdf"
             }
           ]
         }
@@ -3205,7 +2934,6 @@
           "id": "john-j-hopfield-lecture-slides",
           "title": "Physics is a point of view",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "john-j-hopfield"
           ],
@@ -3213,8 +2941,7 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2025/01/hopfield-lecture.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2025/01/hopfield-lecture.pdf"
             }
           ]
         },
@@ -3222,7 +2949,6 @@
           "id": "geoffrey-hinton-lecture-slides",
           "title": "Boltzmann Machines",
           "kind": "lecture-slides",
-          "priority": "P0",
           "laureate_ids": [
             "geoffrey-hinton"
           ],
@@ -3230,16 +2956,11 @@
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2024/12/hinton-lecture-1.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2024/12/hinton-lecture-1.pdf"
             }
           ]
         }
-      ],
-      "source_counts": {
-        "P0": 5,
-        "P1": 5
-      }
+      ]
     },
     {
       "id": "chemistry/2007",
@@ -3293,14 +3014,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2007/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2007/summary/"
             }
           ]
         },
@@ -3308,7 +3027,6 @@
           "id": "gerhard-ertl-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "gerhard-ertl"
           ],
@@ -3316,8 +3034,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2007/ertl/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2007/ertl/facts/"
             }
           ]
         },
@@ -3325,14 +3042,12 @@
           "id": "press-release",
           "title": null,
           "kind": "press-release",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2007/press-release/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2007/press-release/"
             }
           ]
         },
@@ -3340,14 +3055,12 @@
           "id": "popular-information",
           "title": null,
           "kind": "popular-information",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/2007/popular-information/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/2007/popular-information/"
             }
           ]
         },
@@ -3355,24 +3068,18 @@
           "id": "scientific-background",
           "title": null,
           "kind": "scientific-background",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "pdf",
               "language": "en",
-              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2007-1.pdf",
-              "archived": true
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2007-1.pdf"
             }
           ]
         }
       ],
       "slide_count": 0,
-      "slides": [],
-      "source_counts": {
-        "P0": 2,
-        "P1": 3
-      }
+      "slides": []
     },
     {
       "id": "medicine/1984",
@@ -3501,14 +3208,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/1984/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/1984/summary/"
             }
           ]
         },
@@ -3516,7 +3221,6 @@
           "id": "niels-jerne-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "niels-jerne"
           ],
@@ -3524,8 +3228,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/1984/jerne/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/1984/jerne/facts/"
             }
           ]
         },
@@ -3533,7 +3236,6 @@
           "id": "georges-kohler-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "georges-kohler"
           ],
@@ -3541,8 +3243,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/1984/kohler/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/1984/kohler/facts/"
             }
           ]
         },
@@ -3550,7 +3251,6 @@
           "id": "cesar-milstein-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "cesar-milstein"
           ],
@@ -3558,8 +3258,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/1984/milstein/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/1984/milstein/facts/"
             }
           ]
         },
@@ -3567,24 +3266,18 @@
           "id": "press-release",
           "title": null,
           "kind": "press-release",
-          "priority": "P1",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/medicine/1984/press-release/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/medicine/1984/press-release/"
             }
           ]
         }
       ],
       "slide_count": 0,
-      "slides": [],
-      "source_counts": {
-        "P0": 4,
-        "P1": 1
-      }
+      "slides": []
     },
     {
       "id": "physics/1921",
@@ -3641,14 +3334,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/1921/summary/"
             }
           ]
         },
@@ -3656,7 +3347,6 @@
           "id": "albert-einstein-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "albert-einstein"
           ],
@@ -3664,17 +3354,13 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/"
             }
           ]
         }
       ],
       "slide_count": 0,
-      "slides": [],
-      "source_counts": {
-        "P0": 2
-      }
+      "slides": []
     },
     {
       "id": "chemistry/1912",
@@ -3762,14 +3448,12 @@
           "id": "summary",
           "title": null,
           "kind": "summary",
-          "priority": "P0",
           "laureate_ids": [],
           "representations": [
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/1912/summary/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/1912/summary/"
             }
           ]
         },
@@ -3777,7 +3461,6 @@
           "id": "paul-sabatier-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "paul-sabatier"
           ],
@@ -3785,8 +3468,7 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/1912/sabatier/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/1912/sabatier/facts/"
             }
           ]
         },
@@ -3794,7 +3476,6 @@
           "id": "victor-grignard-facts",
           "title": null,
           "kind": "laureate-facts",
-          "priority": "P0",
           "laureate_ids": [
             "victor-grignard"
           ],
@@ -3802,17 +3483,13 @@
             {
               "format": "html",
               "language": "en",
-              "url": "https://www.nobelprize.org/prizes/chemistry/1912/grignard/facts/",
-              "archived": true
+              "url": "https://www.nobelprize.org/prizes/chemistry/1912/grignard/facts/"
             }
           ]
         }
       ],
       "slide_count": 0,
-      "slides": [],
-      "source_counts": {
-        "P0": 3
-      }
+      "slides": []
     }
   ],
   "rankings": {

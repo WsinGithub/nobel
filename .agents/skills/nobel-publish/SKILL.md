@@ -1,76 +1,68 @@
 ---
 name: nobel-publish
-description: Run the Nobel Research Atlas in local hot-reload mode or publish a validated production version through Codex Sites. Use whenever the user invokes $nobel-publish or asks to preview, run, package, deploy, redeploy, or publish the Nobel site. Ask whether to use local rapid preview or remote production publish when the user has not already selected a mode.
+description: Preview, validate and package, or publish the Nobel Research Atlas through the repository's deterministic commands and Codex Sites. Use whenever the user invokes $nobel-publish or asks to run, preview, prepare, deploy, redeploy, or publish the Nobel site.
 ---
 
 # Nobel Publish
 
 ## Select the mode
 
-If the user explicitly says local or remote, proceed without asking again.
-Otherwise ask the user to choose:
+Honor an explicit mode without asking again. Otherwise ask the user to choose:
 
-1. **Local rapid preview (recommended for debugging)** - start or reuse a local
-   hot-reload server; do not commit, push, package, or contact Sites.
-2. **Remote production publish** - validate, package, synchronize source, save
-   an immutable Sites version, and deploy it publicly.
+1. **Local preview** — start or reuse hot reload; no Git, archive, or Sites.
+2. **Prepare only** — validate, build, test, and create a production archive;
+   no Git push or Sites deployment.
+3. **Production publish** — commit and push the exact validated source, then
+   save and deploy that version with Sites.
 
-Use `request_user_input` when available, with local preview as the recommended
-choice. Otherwise ask one concise plain-text question.
+Use local preview as the recommended choice when the intent is ambiguous.
 
-## Local rapid preview
+## Local preview
 
-Run exactly one deterministic command from the repository root:
+Run exactly:
 
 `.\scripts\nobel.cmd local-start`
 
-Treat its output as authoritative and immediately return the printed URL,
-normally `http://localhost:3000/`. The script checks health, reuses an existing
-server, generates data when needed, starts a background hot-reload server, and
-waits for readiness.
+Return the printed URL, normally `http://localhost:3000/`. The command handles
+data generation, health checks, server reuse, startup, and readiness.
 
-Do not inspect ports or processes separately. Do not initialize a browser, read
-Sites skills, run production checks, package, modify Git, push, or call Sites
-tools. Open the in-app browser only when the user explicitly asks to open or
-show the preview.
+After canonical data changes, use `.\scripts\nobel.cmd data`. Use
+`local-status` or `local-stop` only for an explicit lifecycle request. Do not
+commit, package, push, or call Sites in this mode. Open a browser only when the
+user asks to see the preview.
 
-After canonical prize or taxonomy data changes, run:
+## Prepare only
 
-`.\scripts\nobel.cmd data`
+Run exactly:
 
-Useful explicit lifecycle commands are:
+`.\scripts\nobel.cmd prepare`
 
-- `.\scripts\nobel.cmd local-status`
-- `.\scripts\nobel.cmd local-stop`
+Return the printed archive path. Do not stage, commit, push, save a Sites
+version, or deploy.
 
-## Remote production publish
+## Production publish
 
-1. Run once from the repository root:
+1. Run `.\scripts\nobel.cmd check`.
+2. Inspect Git status and the relevant diff. Stage only intended canonical,
+   generated, code, and documentation changes.
+3. Commit and push the requested branch to its normal remote.
+4. Confirm the worktree is clean and record the pushed `HEAD` SHA.
+5. Run `.\scripts\nobel.cmd prepare`. If it changes tracked files, stop:
+   inspect, commit, push, and prepare again so the archive corresponds to the
+   pushed clean commit.
+6. Read `web/.openai/hosting.json` and reuse its exact opaque `project_id`.
+7. Follow the repository-applicable Sites building and hosting skills. Push the
+   exact source state, save a version with the recorded commit SHA, and upload
+   the existing `artifacts/nobel-site-prepared.tar.gz`.
+8. Deploy only that saved version. Poll a non-terminal deployment until it
+   succeeds or fails, then return the confirmed production URL.
 
-   `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\nobel.ps1 prepare`
-
-   Stop at the failing stage if it fails; address the failure before retrying.
-2. Inspect `git status` and the relevant diff. Never stage unrelated user
-   changes. The script must not perform `git add`, commits, or pushes.
-3. Commit only intended source and generated changes. Push the requested branch
-   to its normal remote. Retry once only for a clearly transient network error.
-4. Read `web/.openai/hosting.json` and reuse its exact `project_id`.
-5. Follow the Sites hosting skill. Push the exact validated commit with a
-   short-lived Sites source credential and use that pushed commit SHA when
-   saving the version.
-6. Upload the existing `artifacts/nobel-site-prepared.tar.gz`; do not rebuild or
-   repackage it.
-7. Treat the user's explicit selection of **Remote production publish** as
-   authorization for the public production deployment. Deploy the saved version
-   with the access-appropriate Sites action.
-8. Poll the returned deployment directly until it succeeds or fails. On
-   success, return the production URL.
+The user's explicit production-publish request authorizes the production
+deployment. Keep credentials out of files, remotes, command output, and Git
+configuration.
 
 ## Reuse completed work
 
-If `prepare` already succeeded in the current task and no relevant source or
-generated file changed afterward, reuse its build and archive. Do not run
-`npm test`, a second build, browser QA, screenshots, or a second packaging
-step.
-
-Keep credentials out of files, remotes, command output, and Git configuration.
+Reuse a successful check or prepared archive only when no relevant source,
+generated file, dependency, or commit changed afterward. Do not duplicate
+builds, screenshots, or packaging without a reason.

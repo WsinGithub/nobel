@@ -11,6 +11,9 @@
         "laureates[].motivation",
         "laureates[].work.official_text",
         "summary-and-facts-sources"
+      ],
+      "availability_based": [
+        "lecture-slides"
       ]
     },
     {
@@ -26,7 +29,6 @@
         "popular-information",
         "scientific-background",
         "presentation-speech",
-        "lecture-slides",
         "nobel-lecture",
         "contributions[].story.question",
         "contributions[].story.advance",

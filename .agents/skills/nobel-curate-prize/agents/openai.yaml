@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nobel Curate Prize"
+  short_description: "Research and curate one Nobel prize dossier"
+  default_prompt: "Use $nobel-curate-prize to add or enrich one Nobel prize dossier from official sources."

@@ -1,8 +1,11 @@
 [CmdletBinding()]
 param(
     [Parameter(Position = 0)]
-    [ValidateSet("dev", "local-start", "local-status", "local-stop", "data", "check", "prepare")]
+    [ValidateSet("dev", "local-start", "local-status", "local-stop", "data", "audit", "overview-images", "check", "prepare")]
     [string]$Command = "check",
+
+    [Parameter(Position = 1)]
+    [string]$InputPath,
 
     [string]$ArchivePath
 )
@@ -123,16 +126,66 @@ function Validate-Data {
     Invoke-Checked "Validate canonical prize data" $python $pythonArgs $repoRoot
 }
 
+function Show-CorpusCoverage {
+    $python = Resolve-Python
+    $pythonArgs = @("scripts/report_coverage.py")
+    if ([IO.Path]::GetFileNameWithoutExtension($python) -eq "py") {
+        $pythonArgs = @("-3") + $pythonArgs
+    }
+    Invoke-Checked "Report canonical corpus coverage" $python $pythonArgs $repoRoot
+}
+
+function Show-OverviewImages {
+    if (-not $InputPath) {
+        throw "overview-images requires a saved official HTML snapshot path."
+    }
+    $candidatePath = if ([IO.Path]::IsPathRooted($InputPath)) {
+        [IO.Path]::GetFullPath($InputPath)
+    }
+    else {
+        [IO.Path]::GetFullPath((Join-Path $repoRoot $InputPath))
+    }
+    if (-not (Test-Path -LiteralPath $candidatePath -PathType Leaf)) {
+        throw "Official HTML snapshot not found: $candidatePath"
+    }
+
+    $python = Resolve-Python
+    $pythonArgs = @(
+        ".agents/skills/nobel-select-overview-image/scripts/list_popular_images.py",
+        $candidatePath
+    )
+    if ([IO.Path]::GetFileNameWithoutExtension($python) -eq "py") {
+        $pythonArgs = @("-3") + $pythonArgs
+    }
+    Invoke-Checked "List official page figure candidates" $python $pythonArgs $repoRoot
+}
+
 function Build-And-Test-Web {
     $node = Resolve-Node
     $vinext = Join-Path $webRoot "node_modules/vinext/dist/cli.js"
+    $eslint = Join-Path $webRoot "node_modules/eslint/bin/eslint.js"
     if (-not (Test-Path -LiteralPath $vinext -PathType Leaf)) {
         throw "Web dependencies are missing. Install them before running check or prepare."
     }
+    if (-not (Test-Path -LiteralPath $eslint -PathType Leaf)) {
+        throw "Web lint dependencies are missing. Install them before running check or prepare."
+    }
+    Invoke-Checked "Lint Web App" $node @(
+        $eslint,
+        ".",
+        "--ignore-pattern",
+        "dist",
+        "--ignore-pattern",
+        ".next"
+    ) $webRoot
     Invoke-Checked "Build Web App" $node @($vinext, "build") $webRoot
     Invoke-Checked "Test rendered HTML" $node @(
         "--test",
         "tests/rendered-html.test.mjs"
+    ) $webRoot
+    Invoke-Checked "Test Web catalog contract" $node @(
+        "--test",
+        "tests/catalog-contract.test.mjs"
     ) $webRoot
 }
 
@@ -374,6 +427,13 @@ try {
         }
         "data" {
             Build-WebData
+        }
+        "audit" {
+            Validate-Data
+            Show-CorpusCoverage
+        }
+        "overview-images" {
+            Show-OverviewImages
         }
         "check" {
             Validate-Data

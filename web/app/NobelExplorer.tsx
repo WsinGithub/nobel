@@ -65,14 +65,12 @@ type Representation = {
   format: string;
   language: string;
   url: string;
-  archived: boolean;
 };
 
 type Source = {
   id: string;
   title: string | null;
   kind: string;
-  priority: "P0" | "P1" | "P2";
   laureate_ids: string[];
   representations: Representation[];
 };
@@ -91,7 +89,6 @@ type Prize = {
   sources: Source[];
   slide_count: number;
   slides: Source[];
-  source_counts: Record<string, number>;
 };
 
 type Ranking = {
@@ -129,7 +126,6 @@ type Cluster = {
 };
 
 export type Catalog = {
-  generated_from: string;
   methodology: {
     institution_count: string;
     country_count: string;
@@ -328,6 +324,8 @@ function Dossier({ prize }: { prize: Prize }) {
         {prize.display.figure && (
           <figure className="overview-figure">
             <div className="overview-media">
+              {/* Derived local assets keep their source aspect ratios. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 alt={prize.display.figure.alt}
                 src={prize.display.figure.src}
@@ -490,40 +488,42 @@ function Dossier({ prize }: { prize: Prize }) {
         )}
       </section>
 
-      <section className="dossier-section">
-        <div className="section-title-row">
-          <h3>Research sources</h3>
-          <span>{prize.sources.length} references</span>
-        </div>
-        <div className="source-list">
-          {nonFactSources.map((source) => (
-            <a
-              className="source-link"
-              href={firstOfficialUrl(source)}
-              key={source.id}
-              rel="noreferrer"
-              target="_blank"
-            >
-              <div>
-                <strong>{source.title ?? sourceLabel(source.kind)}</strong>
-                <div className="source-meta">
-                  <span>{sourceLabel(source.kind)}</span>
-                  <span>
-                    {Array.from(
-                      new Set(
-                        source.representations.map((representation) =>
-                          representation.format.toUpperCase(),
+      {nonFactSources.length > 0 && (
+        <section className="dossier-section">
+          <div className="section-title-row">
+            <h3>Research sources</h3>
+            <span>{nonFactSources.length} references</span>
+          </div>
+          <div className="source-list">
+            {nonFactSources.map((source) => (
+              <a
+                className="source-link"
+                href={firstOfficialUrl(source)}
+                key={source.id}
+                rel="noreferrer"
+                target="_blank"
+              >
+                <div>
+                  <strong>{source.title ?? sourceLabel(source.kind)}</strong>
+                  <div className="source-meta">
+                    <span>{sourceLabel(source.kind)}</span>
+                    <span>
+                      {Array.from(
+                        new Set(
+                          source.representations.map((representation) =>
+                            representation.format.toUpperCase(),
+                          ),
                         ),
-                      ),
-                    ).join(" · ")}
-                  </span>
+                      ).join(" · ")}
+                    </span>
+                  </div>
                 </div>
-              </div>
-              <span className="source-action">Open ↗</span>
-            </a>
-          ))}
-        </div>
-      </section>
+                <span className="source-action">Open ↗</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
     </article>
   );
 }
@@ -719,7 +719,7 @@ function InsightsView({ catalog }: { catalog: Catalog }) {
           <h2>从事实记录生成统计</h2>
         </div>
         <p>
-          当前只有九个试点奖项，排行榜用于验证口径，不代表完整诺奖历史。
+          当前只有 {catalog.stats.prizes} 个试点奖项，排行榜用于验证口径，不代表完整诺奖历史。
         </p>
       </div>
       <div className="insight-grid">
@@ -846,7 +846,7 @@ function ClustersView({
           </div>
         ) : (
           <div className="empty-state">
-            词表已准备，但当前九个试点奖项中尚无文本匹配。录入相关奖项后会自动出现。
+            词表已准备，但当前 {catalog.stats.prizes} 个试点奖项中尚无文本匹配。录入相关奖项后会自动出现。
           </div>
         )}
       </section>
@@ -875,13 +875,21 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
   );
 
   useEffect(() => {
+    let frame: number | undefined;
     try {
-      setRailCollapsed(
-        window.localStorage.getItem("nobel-atlas:rail-collapsed") === "true",
-      );
+      if (
+        window.localStorage.getItem("nobel-atlas:rail-collapsed") === "true"
+      ) {
+        frame = window.requestAnimationFrame(() => setRailCollapsed(true));
+      }
     } catch {
       // Keep the default expanded state when browser storage is unavailable.
     }
+    return () => {
+      if (frame !== undefined) {
+        window.cancelAnimationFrame(frame);
+      }
+    };
   }, []);
 
   const toggleRail = () => {
@@ -915,8 +923,27 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
           ...prize.display.tags,
           prize.statement,
           ...prize.motivations,
-          ...prize.laureates.map((laureate) => laureate.name),
-          ...prize.contributions.map((contribution) => contribution.title),
+          ...prize.laureates.flatMap((laureate) => [
+            laureate.name,
+            laureate.motivation,
+            laureate.work,
+            laureate.role?.summary ?? "",
+            ...(laureate.role?.tags ?? []),
+            ...laureate.affiliations.flatMap((affiliation) => [
+              affiliation.organization,
+              affiliation.country ?? "",
+            ]),
+          ]),
+          ...prize.contributions.flatMap((contribution) => [
+            contribution.title,
+            ...(contribution.tags ?? []),
+            contribution.story?.question.text ?? "",
+            contribution.story?.advance.text ?? "",
+            contribution.story?.significance.text ?? "",
+            ...(contribution.story?.validation ?? []).map(
+              (note) => note.text,
+            ),
+          ]),
         ]
           .join(" ")
           .toLowerCase();
@@ -928,9 +955,9 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
   }, [catalog.prizes, category, query, sort]);
 
   const selectedPrize =
-    catalog.prizes.find((prize) => prize.id === selectedId) ??
+    filteredPrizes.find((prize) => prize.id === selectedId) ??
     filteredPrizes[0] ??
-    catalog.prizes[0];
+    null;
 
   const changeCategory = (id: string) => {
     setCategory(id);
@@ -1133,14 +1160,18 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                         key={prize.id}
                         onSelect={() => selectPrize(prize.id)}
                         prize={prize}
-                        selected={selectedPrize.id === prize.id}
+                        selected={selectedPrize?.id === prize.id}
                       />
                     ))
                   ) : (
                     <div className="empty-state">没有匹配的试点奖项。</div>
                   )}
                 </div>
-                <Dossier prize={selectedPrize} />
+                {selectedPrize ? (
+                  <Dossier prize={selectedPrize} />
+                ) : (
+                  <div className="empty-state">调整筛选条件以浏览奖项。</div>
+                )}
               </div>
             </>
           )}

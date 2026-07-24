@@ -5,7 +5,6 @@ from __future__ import annotations
 import filecmp
 import json
 import shutil
-from collections import Counter
 from pathlib import Path
 
 
@@ -71,14 +70,12 @@ def source_view(source: dict) -> dict:
         "id": source["id"],
         "title": source.get("title"),
         "kind": source["kind"],
-        "priority": source["priority"],
         "laureate_ids": source.get("laureate_ids", []),
         "representations": [
             {
                 "format": representation["format"],
                 "language": representation["language"],
                 "url": representation["url"],
-                "archived": "path" in representation,
             }
             for representation in source["representations"]
         ],
@@ -171,10 +168,24 @@ def prize_view(record: dict) -> dict:
         "sources": sources,
         "slide_count": len(slides),
         "slides": slides,
-        "source_counts": dict(
-            Counter(source["priority"] for source in record["sources"])
-        ),
     }
+
+
+def prune_unused_public_assets(prizes: list[dict]) -> None:
+    """Remove obsolete files from the derived, flat public asset directory."""
+    if not PUBLIC_ASSET_ROOT.exists():
+        return
+    expected = {
+        Path(prize["display"]["figure"]["src"]).name
+        for prize in prizes
+        if prize["display"].get("figure")
+    }
+    expected_parent = (ROOT / "web" / "public").resolve()
+    if PUBLIC_ASSET_ROOT.resolve().parent != expected_parent:
+        raise RuntimeError("Refusing to prune an unexpected public asset path.")
+    for path in PUBLIC_ASSET_ROOT.iterdir():
+        if path.is_file() and path.name not in expected:
+            path.unlink()
 
 
 def build_clusters(records: list[dict], prize_views: list[dict]) -> list[dict]:
@@ -291,10 +302,10 @@ def main() -> None:
         [prize_view(record) for record in records],
         key=lambda prize: (-prize["year"], prize["category"]),
     )
+    prune_unused_public_assets(prizes)
     sources = [source for prize in prizes for source in prize["sources"]]
     laureates = [laureate for prize in prizes for laureate in prize["laureates"]]
     catalog = {
-        "generated_from": "prizes/<category>/<year>/prize.json",
         "methodology": {
             "institution_count": (
                 "Counts laureate–award affiliations. A laureate with multiple "

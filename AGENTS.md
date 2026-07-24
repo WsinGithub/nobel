@@ -59,8 +59,9 @@
 
 1. Save Summary and Facts snapshots.
 2. Extract P0 without paraphrasing official text.
-3. Validate the JSON, source references, prize shares, and exact Work text.
-4. Add P1 sources and contributions only after P0 passes.
-5. Regenerate Wiki and analysis outputs from canonical prize records.
+3. Run `.\scripts\nobel.cmd audit`.
+4. Add P1 sources, display, roles, and contributions only after P0 passes.
+5. Run `.\scripts\nobel.cmd check` to validate canonical data and regenerate
+   available derived views.
 
 Prefer small, reviewable prize-level changes. Do not begin a full-corpus import until representative pilots continue to validate.

@@ -1,4 +1,4 @@
 interface:
   display_name: "Nobel Publish"
-  short_description: "Choose local preview or production publish"
-  default_prompt: "Use $nobel-publish and ask me to choose local preview or remote production publishing."
+  short_description: "Preview, prepare, or publish the Nobel Atlas"
+  default_prompt: "Use $nobel-publish to choose local preview, production preparation, or production publishing."

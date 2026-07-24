@@ -16,7 +16,7 @@ P0 不要求 contribution。
 
 ## P1：科学解释
 
-根据该奖项实际存在的官方资料，选择 Press release、Popular information、Scientific background、Speed read、Presentation speech、Lecture slides 或 Nobel lecture，整理：
+根据该奖项实际存在的官方资料，选择 Press release、Popular information、Scientific background、Speed read、Presentation speech 或 Nobel lecture，整理：
 
 - 带块级来源的 display label、one-liner、主题标签和一张总览图
 - 带块级来源的 laureate role summary 与多值角色标签
@@ -26,7 +26,7 @@ P0 不要求 contribution。
 - significance
 - optional validation
 
-来源类型与优先级不强绑定；历史奖项可以把 Presentation speech 提升为 P1。只有 Summary 和 Facts 固定为 P0。
+来源类型与优先级不强绑定；历史奖项可以把 Presentation speech 提升为 P1。Summary、Facts 和官网实际提供的 lecture slides 固定为 P0；slides 属于 availability-based P0。
 
 Nobel lecture 页面若存在，应作为 P1 快照长期保存；lecture slides 按上面的 P0 规则处理。它们不一定排在快速阅读顺序的最前面，但保存价值高：slides 保留获奖者实际使用的图表和叙事结构，完整 lecture 保留获奖者本人的历史回顾。
 

@@ -27,8 +27,8 @@ prizes/<category>/<year>/
 
 schemas/v0.4.1/               JSON Schema
 config/                       P0/P1/P2 collection policy
-scripts/                      deterministic import and validation
-wiki/                         derived Logseq-compatible pages
+scripts/                      deterministic validation and derived-data commands
+wiki/                         planned Logseq-compatible derived pages
 analysis/                     derived databases, statistics, and reports
 web/                          derived interactive Wiki
 docs/                         data-model documentation
@@ -37,10 +37,7 @@ docs/                         data-model documentation
 ## Web Wiki
 
 ```powershell
-python scripts/build_web_data.py
-cd web
-npm install
-npm run dev
+.\scripts\nobel.cmd local-start
 ```
 
 Web app 当前提供奖项浏览、横向比较、机构/国家排行、近似获奖年龄排行，以及
@@ -50,7 +47,24 @@ SQLite/PostgreSQL 查询层仍从 canonical JSON 重建，不取代原始数据�
 ## 验证
 
 ```powershell
-python scripts/validate.py
+.\scripts\nobel.cmd audit
+.\scripts\nobel.cmd check
 ```
 
-当前 v0.4.1 pilot 覆盖九个跨年代、跨结构案例：1912、2007、2024、2025 化学奖，1984、2025 医学奖，1921、2025 物理奖，以及 2025 经济学奖。验证器会同时执行 JSON Schema、跨引用检查、角色标签词表检查和官网快照一致性检查。
+新增或完善奖项时，主流程固定为：
+
+```text
+$nobel-curate-prize → audit → check
+```
+
+`prize.json` 直接作为唯一 canonical record；仓库不保留会批量重写现有奖项的整库生成器。
+
+当前 v0.4.1 pilot 覆盖十二个跨年代、跨结构案例：1912、2007、2024、2025 化学奖；1984、2024、2025 医学奖；1921、2024、2025 物理奖；以及 2024、2025 经济学奖。验证器会同时执行 JSON Schema、跨引用检查、角色标签词表检查和官网快照一致性检查。
+
+## Repo-local skills
+
+- `$nobel-curate-prize`：研究并完善单个奖项的 P0/P1 资料。
+- `$nobel-select-overview-image`：从官网材料选择、保存并接入总览图。
+- `$nobel-publish`：本地预览、仅准备生产包或按精确 commit 发布。
+
+这些 skill 位于 `.agents/skills/`，只服务本仓库，不安装为全局 skill。
