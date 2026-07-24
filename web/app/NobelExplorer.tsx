@@ -333,10 +333,12 @@ function Dossier({ prize }: { prize: Prize }) {
         </div>
         {prize.display.figure && (
           <figure className="overview-figure">
-            <img
-              alt={prize.display.figure.alt}
-              src={prize.display.figure.src}
-            />
+            <div className="overview-media">
+              <img
+                alt={prize.display.figure.alt}
+                src={prize.display.figure.src}
+              />
+            </div>
             <figcaption>
               {prize.display.figure.caption && (
                 <span>{prize.display.figure.caption}</span>

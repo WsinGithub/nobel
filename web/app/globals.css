@@ -620,11 +620,20 @@ summary:focus-visible {
   background: var(--paper-strong);
 }
 
-.overview-figure img {
+.overview-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #fff;
+}
+
+.overview-media img {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
-  height: auto;
-  background: #fff;
+  height: 100%;
+  object-fit: contain;
 }
 
 .overview-figure figcaption {
