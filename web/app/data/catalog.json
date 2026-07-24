@@ -9,7 +9,7 @@
   "stats": {
     "prizes": 9,
     "laureates": 22,
-    "sources": 77,
+    "sources": 79,
     "p0_slides": 12,
     "year_min": 1912,
     "year_max": 2025
@@ -887,10 +887,10 @@
           "immune-tolerance"
         ],
         "figure": {
-          "src": "/prize-assets/medicine-2025-popular-information-regulatory-t-cells_2026-07-24.jpg",
+          "src": "/prize-assets/medicine-2025-popular-information-carrier_2026-07-24.jpg",
           "source_id": "popular-information",
-          "alt": "Regulatory T cells intervene to calm a self-reactive T cell before it damages the body's own tissue.",
-          "caption": "Regulatory T cells calm self-reactive T cells, preventing autoimmune damage.",
+          "alt": "An illustrated FOXP3 observer pilots a TREG patrol craft among cells, depicting regulatory T cells as the immune system's security guards.",
+          "caption": "Regulatory T cells act as the immune system's security guards, with FOXP3 central to their development.",
           "credit": "© The Nobel Committee for Physiology or Medicine. Illustration: Mattias Karlén"
         }
       },
@@ -1152,6 +1152,21 @@
           ]
         },
         {
+          "id": "popular-information-regulatory-t-cells",
+          "title": "How regulatory T cells protect us",
+          "kind": "figure",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "jpg",
+              "language": "en",
+              "url": "https://www.nobelprize.org/images/175983-large-2x.jpg",
+              "archived": true
+            }
+          ]
+        },
+        {
           "id": "scientific-background",
           "title": "Immune tolerance: The identification of regulatory T cells and FOXP3",
           "kind": "scientific-background",
@@ -1331,7 +1346,7 @@
       ],
       "source_counts": {
         "P0": 7,
-        "P1": 6
+        "P1": 7
       }
     },
     {
@@ -1348,10 +1363,10 @@
           "superconducting-circuits"
         ],
         "figure": {
-          "src": "/prize-assets/physics-2025-popular-information-superconducting-circuit_2026-07-24.jpg",
+          "src": "/prize-assets/physics-2025-popular-information-overview_2026-07-24.jpg",
           "source_id": "popular-information",
-          "alt": "A cutaway drawing of the shielded apparatus and silicon chip used to measure a superconducting Josephson junction.",
-          "caption": "A centimetre-scale superconducting circuit made collective quantum behaviour directly measurable.",
+          "alt": "A stylised superconducting circuit links an atomic quantum symbol to a macroscopic object crossing a barrier.",
+          "caption": "A superconducting circuit brings quantum tunnelling and quantised energy to a human-scale system.",
           "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
         }
       },
@@ -1597,6 +1612,21 @@
           ]
         },
         {
+          "id": "popular-information-superconducting-circuit",
+          "title": "The superconducting electrical circuit experiment",
+          "kind": "figure",
+          "priority": "P1",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "jpg",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/10/popular-physicsprize2025-figure6-1024x351.jpg",
+              "archived": true
+            }
+          ]
+        },
+        {
           "id": "scientific-background",
           "title": "Scientific background to the Nobel Prize in Physics 2025",
           "kind": "scientific-background",
@@ -1742,7 +1772,7 @@
       ],
       "source_counts": {
         "P0": 6,
-        "P1": 6
+        "P1": 7
       }
     },
     {

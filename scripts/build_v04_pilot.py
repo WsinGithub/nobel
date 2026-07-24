@@ -49,6 +49,23 @@ def document_source(
     return result
 
 
+def figure_source(
+    source_id: str,
+    title: str,
+    url: str,
+    filename: str,
+) -> dict:
+    return {
+        "id": source_id,
+        "title": title,
+        "kind": "figure",
+        "priority": "P1",
+        "representations": [
+            stored_representation("jpg", url, filename),
+        ],
+    }
+
+
 def lecture_sources(
     category: str,
     year: int,
@@ -320,6 +337,18 @@ CASES = [
                 "https://www.nobelprize.org/uploads/2025/12/popular-physicsprize2025-4.pdf",
                 "popular-information_2026-07-23.pdf",
                 "Quantum properties on a human scale",
+            ),
+            figure_source(
+                "popular-information-superconducting-circuit",
+                "The superconducting electrical circuit experiment",
+                (
+                    "https://www.nobelprize.org/uploads/2025/10/"
+                    "popular-physicsprize2025-figure6-1024x351.jpg"
+                ),
+                (
+                    "popular-information-superconducting-circuit_"
+                    "2026-07-24.jpg"
+                ),
             ),
             document_source(
                 "scientific-background",
@@ -607,6 +636,15 @@ CASES = [
                 "https://www.nobelprize.org/uploads/2025/10/popular-medicineprize2025-2.pdf",
                 "popular-information_2026-07-23.pdf",
                 "They understood how the immune system is kept in check",
+            ),
+            figure_source(
+                "popular-information-regulatory-t-cells",
+                "How regulatory T cells protect us",
+                "https://www.nobelprize.org/images/175983-large-2x.jpg",
+                (
+                    "popular-information-regulatory-t-cells_"
+                    "2026-07-24.jpg"
+                ),
             ),
             document_source(
                 "scientific-background",
@@ -943,17 +981,17 @@ DISPLAY_PROFILES = {
         "sources": ["summary", "popular-information", "scientific-background"],
         "figure": {
             "path": (
-                "sources/popular-information-regulatory-t-cells_"
-                "2026-07-24.jpg"
+                "sources/popular-information-carrier_2026-07-24.jpg"
             ),
             "source_id": "popular-information",
             "alt": (
-                "Regulatory T cells intervene to calm a self-reactive T cell "
-                "before it damages the body's own tissue."
+                "An illustrated FOXP3 observer pilots a TREG patrol craft "
+                "among cells, depicting regulatory T cells as the immune "
+                "system's security guards."
             ),
             "caption": (
-                "Regulatory T cells calm self-reactive T cells, preventing "
-                "autoimmune damage."
+                "Regulatory T cells act as the immune system's security "
+                "guards, with FOXP3 central to their development."
             ),
             "credit": (
                 "© The Nobel Committee for Physiology or Medicine. "
@@ -980,17 +1018,16 @@ DISPLAY_PROFILES = {
         "sources": ["summary", "popular-information", "scientific-background"],
         "figure": {
             "path": (
-                "sources/popular-information-superconducting-circuit_"
-                "2026-07-24.jpg"
+                "sources/popular-information-overview_2026-07-24.jpg"
             ),
             "source_id": "popular-information",
             "alt": (
-                "A cutaway drawing of the shielded apparatus and silicon chip "
-                "used to measure a superconducting Josephson junction."
+                "A stylised superconducting circuit links an atomic quantum "
+                "symbol to a macroscopic object crossing a barrier."
             ),
             "caption": (
-                "A centimetre-scale superconducting circuit made collective "
-                "quantum behaviour directly measurable."
+                "A superconducting circuit brings quantum tunnelling and "
+                "quantised energy to a human-scale system."
             ),
             "credit": (
                 "© Johan Jarnestad/The Royal Swedish Academy of Sciences"

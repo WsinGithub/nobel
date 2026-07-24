@@ -295,7 +295,8 @@ function Dossier({ prize }: { prize: Prize }) {
     (source) =>
       source.kind !== "summary" &&
       source.kind !== "laureate-facts" &&
-      source.kind !== "lecture-slides",
+      source.kind !== "lecture-slides" &&
+      source.kind !== "figure",
   );
 
   return (
@@ -510,11 +511,13 @@ function Dossier({ prize }: { prize: Prize }) {
                 <div className="source-meta">
                   <span>{sourceLabel(source.kind)}</span>
                   <span>
-                    {source.representations
-                      .map((representation) =>
-                        representation.format.toUpperCase(),
-                      )
-                      .join(" · ")}
+                    {Array.from(
+                      new Set(
+                        source.representations.map((representation) =>
+                          representation.format.toUpperCase(),
+                        ),
+                      ),
+                    ).join(" · ")}
                   </span>
                 </div>
               </div>

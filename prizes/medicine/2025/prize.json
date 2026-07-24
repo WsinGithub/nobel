@@ -213,6 +213,20 @@
       "title": "They understood how the immune system is kept in check"
     },
     {
+      "id": "popular-information-regulatory-t-cells",
+      "title": "How regulatory T cells protect us",
+      "kind": "figure",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "jpg",
+          "language": "en",
+          "url": "https://www.nobelprize.org/images/175983-large-2x.jpg",
+          "path": "sources/popular-information-regulatory-t-cells_2026-07-24.jpg"
+        }
+      ]
+    },
+    {
       "id": "scientific-background",
       "kind": "scientific-background",
       "priority": "P1",
@@ -349,10 +363,10 @@
       "scientific-background"
     ],
     "figure": {
-      "path": "sources/popular-information-regulatory-t-cells_2026-07-24.jpg",
+      "path": "sources/popular-information-carrier_2026-07-24.jpg",
       "source_id": "popular-information",
-      "alt": "Regulatory T cells intervene to calm a self-reactive T cell before it damages the body's own tissue.",
-      "caption": "Regulatory T cells calm self-reactive T cells, preventing autoimmune damage.",
+      "alt": "An illustrated FOXP3 observer pilots a TREG patrol craft among cells, depicting regulatory T cells as the immune system's security guards.",
+      "caption": "Regulatory T cells act as the immune system's security guards, with FOXP3 central to their development.",
       "credit": "© The Nobel Committee for Physiology or Medicine. Illustration: Mattias Karlén"
     }
   },

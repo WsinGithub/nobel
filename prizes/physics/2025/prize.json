@@ -229,6 +229,20 @@
       "title": "Quantum properties on a human scale"
     },
     {
+      "id": "popular-information-superconducting-circuit",
+      "title": "The superconducting electrical circuit experiment",
+      "kind": "figure",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "jpg",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/10/popular-physicsprize2025-figure6-1024x351.jpg",
+          "path": "sources/popular-information-superconducting-circuit_2026-07-24.jpg"
+        }
+      ]
+    },
+    {
       "id": "scientific-background",
       "kind": "scientific-background",
       "priority": "P1",
@@ -347,10 +361,10 @@
       "scientific-background"
     ],
     "figure": {
-      "path": "sources/popular-information-superconducting-circuit_2026-07-24.jpg",
+      "path": "sources/popular-information-overview_2026-07-24.jpg",
       "source_id": "popular-information",
-      "alt": "A cutaway drawing of the shielded apparatus and silicon chip used to measure a superconducting Josephson junction.",
-      "caption": "A centimetre-scale superconducting circuit made collective quantum behaviour directly measurable.",
+      "alt": "A stylised superconducting circuit links an atomic quantum symbol to a macroscopic object crossing a barrier.",
+      "caption": "A superconducting circuit brings quantum tunnelling and quantised energy to a human-scale system.",
       "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
     }
   },
