@@ -6,10 +6,10 @@
     "clusters": "Controlled vocabulary terms are matched against canonical Summary, Facts Work, motivations, and contribution text."
   },
   "stats": {
-    "prizes": 16,
-    "laureates": 38,
-    "sources": 145,
-    "p0_slides": 20,
+    "prizes": 20,
+    "laureates": 48,
+    "sources": 190,
+    "p0_slides": 26,
     "year_min": 1912,
     "year_max": 2025
   },
@@ -4087,6 +4087,1518 @@
       "slides": []
     },
     {
+      "id": "chemistry/2022",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2022,
+      "title": "The Nobel Prize in Chemistry 2022",
+      "display": {
+        "label": "Click & Bioorthogonal Chemistry",
+        "one_liner": "Reliable molecular reactions that snap building blocks together, even inside living systems.",
+        "tags": [
+          "click-chemistry",
+          "bioorthogonal-chemistry",
+          "chemical-biology"
+        ],
+        "figure": {
+          "src": "/prize-assets/chemistry-2022-popular-information-overview_2026-07-24.jpg",
+          "source_id": "popular-information",
+          "alt": "Carolyn Bertozzi links two molecular structures with a seat-belt buckle while Morten Meldal and Barry Sharpless hold matching molecular building blocks.",
+          "caption": "Click chemistry joins molecular building blocks reliably, and bioorthogonal chemistry extends those connections into living systems.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Chemistry 2022 was awarded jointly to Carolyn R. Bertozzi, Morten Meldal and K. Barry Sharpless \"for the development of click chemistry and bioorthogonal chemistry\"",
+      "motivations": [
+        "for the development of click chemistry and bioorthogonal chemistry"
+      ],
+      "laureates": [
+        {
+          "id": "carolyn-r-bertozzi",
+          "name": "Carolyn R. Bertozzi",
+          "share": "1/3",
+          "motivation": "for the development of click chemistry and bioorthogonal chemistry",
+          "born": {
+            "date": "1966-10-10",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 56,
+          "affiliations": [
+            {
+              "organization": "Stanford University",
+              "country": "US"
+            },
+            {
+              "organization": "Howard Hughes Medical Institute",
+              "country": "US"
+            }
+          ],
+          "work": "Chemists strive to build increasingly complicated molecules. For a long time, this has been very time consuming and expensive. Click chemistry means that molecular building blocks snap together quickly and efficiently. Around 2000, Carolyn Bertozzi started utilising click chemistry in living organisms. She developed bioorthogonal reactions which take place inside living organisms without disrupting the normal chemistry of the cell. These reactions are now used to explore cells, track biological processes, and improve the targeting of cancer pharmaceuticals.",
+          "role": {
+            "summary": "Developed bioorthogonal reactions that bring selective click chemistry into living systems without disrupting normal cellular chemistry.",
+            "tags": [
+              "conceptual",
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "morten-meldal",
+          "name": "Morten Meldal",
+          "share": "1/3",
+          "motivation": "for the development of click chemistry and bioorthogonal chemistry",
+          "born": {
+            "date": "1954-01-16",
+            "country": "DK"
+          },
+          "died": null,
+          "approx_award_age": 68,
+          "affiliations": [
+            {
+              "organization": "University of Copenhagen",
+              "country": "DK"
+            }
+          ],
+          "work": "Chemists strive to build increasingly complicated molecules. For a long time, this has been very time consuming and expensive. Click chemistry means that molecular building blocks snap together quickly and efficiently. In 2002, Morten Meldal and Barry Sharpless, independently of each other, developed an elegant and efficient chemical reaction: the copper catalysed azide-alkyne cycloaddition. This is now in widespread use and is utilised in the development of pharmaceuticals, for mapping DNA and creating new materials.",
+          "role": {
+            "summary": "Independently discovered the copper-catalysed azide–alkyne cycloaddition, a selective and efficient reaction central to click chemistry.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "k-barry-sharpless",
+          "name": "K. Barry Sharpless",
+          "share": "1/3",
+          "motivation": "for the development of click chemistry and bioorthogonal chemistry",
+          "born": {
+            "date": "1941-04-28",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 81,
+          "affiliations": [
+            {
+              "organization": "Scripps Research",
+              "country": "US"
+            }
+          ],
+          "work": "Chemists strive to build increasingly complicated molecules. For a long time, this has been very time consuming and expensive. Barry Sharpless coined the concept of click chemistry, where molecular building blocks snap together quickly and efficiently. In 2002, Sharpless and Morten Meldal, independently of each other, developed an elegant and efficient chemical reaction: the copper catalysed azide-alkyne cycloaddition. This is now in widespread use and is utilised in the development of pharmaceuticals, for mapping DNA and creating new materials.",
+          "role": {
+            "summary": "Formulated the click-chemistry concept and independently developed the copper-catalysed azide–alkyne cycloaddition.",
+            "tags": [
+              "conceptual",
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "A functional ideal for building molecules",
+          "laureate_ids": [
+            "k-barry-sharpless"
+          ],
+          "story": {
+            "question": {
+              "text": "Can chemists prioritise reliable, selective connections between molecular building blocks instead of repeatedly pursuing difficult bespoke syntheses?",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "sharpless-nobel-lecture"
+              ]
+            },
+            "advance": {
+              "text": "Sharpless formulated click chemistry as a functional approach based on fast, high-yielding and dependable reactions with minimal unwanted by-products.",
+              "sources": [
+                "sharpless-facts",
+                "popular-information",
+                "scientific-background",
+                "sharpless-lecture-slides"
+              ]
+            },
+            "significance": {
+              "text": "The concept redirected molecular construction toward modular reactions that are easy to use across chemistry, materials science and biomedicine.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "The copper-catalysed click reaction",
+          "laureate_ids": [
+            "morten-meldal",
+            "k-barry-sharpless"
+          ],
+          "story": {
+            "question": {
+              "text": "Which reaction could join azides and alkynes rapidly, selectively and broadly enough to serve as a practical click-chemistry workhorse?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Meldal and Sharpless independently developed copper-catalysed azide–alkyne cycloaddition, which efficiently forms stable triazole links.",
+              "sources": [
+                "meldal-facts",
+                "sharpless-facts",
+                "popular-information",
+                "scientific-background",
+                "meldal-lecture-slides",
+                "sharpless-lecture-slides"
+              ]
+            },
+            "significance": {
+              "text": "The reaction became widely used for pharmaceutical development, DNA mapping and the creation of new materials.",
+              "sources": [
+                "meldal-facts",
+                "sharpless-facts",
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Click chemistry inside living systems",
+          "laureate_ids": [
+            "carolyn-r-bertozzi"
+          ],
+          "story": {
+            "question": {
+              "text": "Can selective chemical reactions label and track biomolecules in living organisms without interfering with normal cellular chemistry?",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "bertozzi-nobel-lecture"
+              ]
+            },
+            "advance": {
+              "text": "Bertozzi developed bioorthogonal reactions that operate in living systems and used them to map glycans on cell surfaces.",
+              "sources": [
+                "bertozzi-facts",
+                "popular-information",
+                "scientific-background",
+                "bertozzi-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "Bioorthogonal chemistry made it possible to explore cells, track biological processes and improve the targeting of cancer pharmaceuticals.",
+              "sources": [
+                "bertozzi-facts",
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2022/summary/"
+            }
+          ]
+        },
+        {
+          "id": "bertozzi-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "carolyn-r-bertozzi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2022/bertozzi/facts/"
+            }
+          ]
+        },
+        {
+          "id": "meldal-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "morten-meldal"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2022/meldal/facts/"
+            }
+          ]
+        },
+        {
+          "id": "sharpless-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "k-barry-sharpless"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2022/sharpless/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2022/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/10/press-chemistryprize2022.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Their functional chemistry works wonders",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2022/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/10/popular-chemistryprize2022-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Click Chemistry and Bioorthogonal Chemistry",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2022/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/10/advanced-chemistryprize2022-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "bertozzi-nobel-lecture",
+          "title": "The Bioorthogonal Chemistry Journey, from Laboratory to Life",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "carolyn-r-bertozzi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2022/bertozzi/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "meldal-nobel-lecture",
+          "title": "Molecular Click Adventures, a Leap from Shoulders of Giants",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "morten-meldal"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2022/meldal/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "meldal-lecture-slides",
+          "title": "Molecular Click Adventures, a Leap from Shoulders of Giants",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "morten-meldal"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/02/meldal-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "sharpless-nobel-lecture",
+          "title": "Click Chemistry: the Certainty of Chance",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "k-barry-sharpless"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2022/sharpless/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "sharpless-lecture-slides",
+          "title": "Click Chemistry: the Certainty of Chance",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "k-barry-sharpless"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/02/sharpless-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 2,
+      "slides": [
+        {
+          "id": "meldal-lecture-slides",
+          "title": "Molecular Click Adventures, a Leap from Shoulders of Giants",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "morten-meldal"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/02/meldal-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "sharpless-lecture-slides",
+          "title": "Click Chemistry: the Certainty of Chance",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "k-barry-sharpless"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/02/sharpless-lecture.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences/2022",
+      "category": "economic-sciences",
+      "category_label": "Economic Sciences",
+      "year": 2022,
+      "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2022",
+      "display": {
+        "label": "Banks and Financial Crises",
+        "one_liner": "Theory and historical evidence explaining why banks exist, why runs occur and how bank failures can deepen economic crises.",
+        "tags": [
+          "banking",
+          "financial-crises",
+          "financial-intermediation"
+        ],
+        "figure": {
+          "src": "/prize-assets/economic-sciences-2022-overview-bank-run_2026-07-25.jpg",
+          "source_id": "popular-information",
+          "alt": "Depositors rush toward a visibly cracking bank while others carry stacks of coins away, illustrating how rumours can trigger a self-fulfilling bank run and collapse.",
+          "caption": "Rumours can cause depositors to rush for withdrawals, turning fear of failure into a self-fulfilling bank run.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2022 was awarded jointly to Ben S. Bernanke, Douglas W. Diamond and Philip H. Dybvig \"for research on banks and financial crises\"",
+      "motivations": [
+        "for research on banks and financial crises"
+      ],
+      "laureates": [
+        {
+          "id": "ben-s-bernanke",
+          "name": "Ben S. Bernanke",
+          "share": "1/3",
+          "motivation": "for research on banks and financial crises",
+          "born": {
+            "date": "1953-12-13",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 69,
+          "affiliations": [
+            {
+              "organization": "The Brookings Institution",
+              "country": "US"
+            }
+          ],
+          "work": "What is the role of banks in the economy and society? What happens if they collapse? The foundations of modern banking research were laid by Ben Bernanke, Douglas Diamond and Philip Dybvig in the early 1980s. Through statistical analysis and historical source research, Bernanke demonstrated how failing banks played a decisive role in the global depression of the 1930s. Bernanke’s research shows that bank crises can potentially have catastrophic consequences. This insight illustrates the importance of well-functioning bank regulation.",
+          "role": {
+            "summary": "Used historical sources and statistical evidence to show how bank failures deepened the Great Depression by disrupting credit intermediation.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "douglas-w-diamond",
+          "name": "Douglas W. Diamond",
+          "share": "1/3",
+          "motivation": "for research on banks and financial crises",
+          "born": {
+            "date": "1953-10-25",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 69,
+          "affiliations": [
+            {
+              "organization": "University of Chicago",
+              "country": "US"
+            }
+          ],
+          "work": "What is the role of banks in the economy and society? What happens if they collapse? The foundations of modern banking research were laid by Ben Bernanke, Douglas Diamond and Philip Dybvig in the early 1980s. Diamond and Dybvig developed theoretical models that explain why banks exist, how their role in society makes them vulnerable to rumours about their impending collapse, and how society can lessen this vulnerability. These insights form the foundation of modern bank regulation.",
+          "role": {
+            "summary": "Explained banks as delegated monitors of borrowers and, with Dybvig, modelled how liquidity transformation makes useful banks vulnerable to runs.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "philip-h-dybvig",
+          "name": "Philip H. Dybvig",
+          "share": "1/3",
+          "motivation": "for research on banks and financial crises",
+          "born": {
+            "date": "1955-05-22",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 67,
+          "affiliations": [
+            {
+              "organization": "Washington University",
+              "country": "US"
+            }
+          ],
+          "work": "What is the role of banks in the economy and society? What happens if they collapse? The foundations of modern banking research were laid by Ben Bernanke, Douglas Diamond and Philip Dybvig in the early 1980s. Dybvig and Diamond developed theoretical models that explain why banks exist, how their role in society makes them vulnerable to rumours about their impending collapse, and how society can lessen this vulnerability. These insights form the foundation of modern bank regulation.",
+          "role": {
+            "summary": "With Diamond, formalised how banks provide liquidity insurance, why self-fulfilling runs can occur and how deposit insurance can prevent them.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Why banks exist and why they are fragile",
+          "laureate_ids": [
+            "douglas-w-diamond",
+            "philip-h-dybvig"
+          ],
+          "story": {
+            "question": {
+              "text": "How can banks provide socially valuable liquidity and credit while remaining vulnerable to self-fulfilling runs?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Diamond and Dybvig showed that banks transform illiquid long-term investments into liquid deposits, creating both valuable liquidity insurance and the possibility of multiple equilibria, including destructive runs.",
+              "sources": [
+                "diamond-facts",
+                "dybvig-facts",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "The model clarified how deposit insurance can prevent runs and became a foundation for understanding bank regulation and financial stability.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "How bank failures deepen economic depressions",
+          "laureate_ids": [
+            "ben-s-bernanke"
+          ],
+          "story": {
+            "question": {
+              "text": "Were bank failures merely a consequence of the Great Depression, or did they independently make the downturn more severe and persistent?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Bernanke combined historical sources and statistical analysis to show that bank collapses destroyed valuable borrower knowledge and credit relationships, sharply restricting the economy’s ability to channel savings into productive investment.",
+              "sources": [
+                "bernanke-facts",
+                "popular-information",
+                "scientific-background",
+                "bernanke-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "His evidence established bank distress as a cause of deep and prolonged economic contractions, underscoring the importance of preventing widespread banking collapse.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Complementary theories and evidence on banking crises",
+          "laureate_ids": [
+            "ben-s-bernanke",
+            "douglas-w-diamond",
+            "philip-h-dybvig"
+          ],
+          "story": {
+            "question": {
+              "text": "How do banks’ essential economic functions generate systemic vulnerability, and what are the real-economy consequences when that vulnerability produces widespread failures?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Diamond and Dybvig supplied the theoretical account of liquidity transformation and run vulnerability, while Bernanke provided historical empirical evidence that disrupted bank intermediation can magnify and prolong a macroeconomic crisis.",
+              "sources": [
+                "bernanke-facts",
+                "diamond-facts",
+                "dybvig-facts",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Together, their work connects the microeconomic design of banks to the macroeconomic costs of bank collapse and provides a coherent basis for deposit insurance, supervision and crisis prevention.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/"
+            }
+          ]
+        },
+        {
+          "id": "bernanke-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "ben-s-bernanke"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/bernanke/facts/"
+            }
+          ]
+        },
+        {
+          "id": "diamond-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "douglas-w-diamond"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/diamond/facts/"
+            }
+          ]
+        },
+        {
+          "id": "dybvig-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "philip-h-dybvig"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/dybvig/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/10/press-economicsciencesprize2022.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "The laureates explained the central role of banks in financial crises",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/10/popular-economicsciencesprize2022-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Financial intermediation and the economy",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/10/advanced-economicsciencesprize2022-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "bernanke-nobel-lecture",
+          "title": "Banking, Credit, and Economic Fluctuations",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "ben-s-bernanke"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/bernanke/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "bernanke-lecture-transcript",
+          "title": "Banking, Credit, and Economic Fluctuations",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "ben-s-bernanke"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/bernanke/lecture/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/03/bernanke-lecture-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "bernanke-lecture-slides",
+          "title": "Banking, Credit, and Economic Fluctuations",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "ben-s-bernanke"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/11/bernanke-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "diamond-nobel-lecture",
+          "title": "Financial Intermediation and Financial Crises",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "douglas-w-diamond"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/diamond/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "diamond-lecture-transcript",
+          "title": "Financial Intermediation and Financial Crises",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "douglas-w-diamond"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/diamond/lecture/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/03/diamond-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "diamond-lecture-slides",
+          "title": "Financial Intermediation and Financial Crises",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "douglas-w-diamond"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/11/diamond-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "dybvig-nobel-lecture",
+          "title": "Multiple Equilibria",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "philip-h-dybvig"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/dybvig/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "dybvig-lecture-transcript",
+          "title": "Multiple Equilibria",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "philip-h-dybvig"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/dybvig/lecture/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/03/dybvig-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "dybvig-lecture-slides",
+          "title": "Multiple Equilibria",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "philip-h-dybvig"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/11/dybvig-lecture-slides.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "bernanke-lecture-slides",
+          "title": "Banking, Credit, and Economic Fluctuations",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "ben-s-bernanke"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/11/bernanke-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "diamond-lecture-slides",
+          "title": "Financial Intermediation and Financial Crises",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "douglas-w-diamond"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/11/diamond-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "dybvig-lecture-slides",
+          "title": "Multiple Equilibria",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "philip-h-dybvig"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/11/dybvig-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicine/2022",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 2022,
+      "title": "The Nobel Prize in Physiology or Medicine 2022",
+      "display": {
+        "label": "Ancient Genomes and Human Evolution",
+        "one_liner": "Ancient DNA revealed Neanderthals, Denisovans, and their enduring genetic legacy in modern humans.",
+        "tags": [
+          "ancient-dna",
+          "human-evolution",
+          "paleogenomics"
+        ],
+        "figure": {
+          "src": "/prize-assets/medicine-2022-overview-hominin-genomes-gene-flow_2026-07-25.jpg",
+          "source_id": "press-release",
+          "alt": "Bone samples from Neanderthal and Denisova sites are linked to a phylogenetic tree showing relationships and gene flow among Neanderthals, Denisovans, and Homo sapiens.",
+          "caption": "Ancient hominin DNA revealed the relationships among Neanderthals, Denisovans, and Homo sapiens, including gene flow between their populations.",
+          "credit": "© The Nobel Committee for Physiology or Medicine. Illustrator: Mattias Karlén"
+        }
+      },
+      "statement": "The Nobel Prize in Physiology or Medicine 2022 was awarded to Svante Pääbo \"for his discoveries concerning the genomes of extinct hominins and human evolution\"",
+      "motivations": [
+        "for his discoveries concerning the genomes of extinct hominins and human evolution"
+      ],
+      "laureates": [
+        {
+          "id": "svante-paabo",
+          "name": "Svante Pääbo",
+          "share": "1/1",
+          "motivation": "for his discoveries concerning the genomes of extinct hominins and human evolution",
+          "born": {
+            "date": "1955-04-20",
+            "country": "SE"
+          },
+          "died": null,
+          "approx_award_age": 67,
+          "affiliations": [
+            {
+              "organization": "Max Planck Institute for Evolutionary Anthropology",
+              "country": "DE"
+            },
+            {
+              "organization": "Okinawa Institute of Science and Technology",
+              "country": "JP"
+            },
+            {
+              "organization": "Leipzig University",
+              "country": "DE"
+            }
+          ],
+          "work": "Where do we humans come from, and how are we related to extinct hominins? In 2010, Svante Pääbo succeeded in sequencing the genome of the Neanderthal. He also discovered a previously unknown hominin, Denisova. He also found that gene transfer had occurred from these now extinct hominins to Homo sapiens following the migration out of Africa around 70,000 years ago. This ancient flow of genes to present-day humans has physiological relevance today, for example affecting how our immune system reacts to infections.",
+          "role": {
+            "summary": "Developed ancient-DNA methods, sequenced the Neanderthal genome, identified Denisovans, and revealed gene flow from extinct hominins into modern humans.",
+            "tags": [
+              "conceptual",
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Genomes of extinct hominins and their legacy in modern humans",
+          "laureate_ids": [
+            "svante-paabo"
+          ],
+          "story": {
+            "question": {
+              "text": "Can DNA surviving in ancient remains reveal how extinct hominins were related to modern humans?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Pääbo established methods for recovering and analyzing ancient DNA, sequenced the Neanderthal genome, identified Denisovans from genetic evidence, and demonstrated gene flow from both groups into Homo sapiens.",
+              "sources": [
+                "paabo-facts",
+                "press-release",
+                "scientific-background",
+                "svante-paabo-nobel-lecture-archive",
+                "svante-paabo-lecture-slides"
+              ]
+            },
+            "significance": {
+              "text": "The discoveries founded paleogenomics, transformed the study of human origins, and showed that archaic genetic variants still influence present-day human physiology.",
+              "sources": [
+                "paabo-facts",
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2022/summary/"
+            }
+          ]
+        },
+        {
+          "id": "paabo-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "svante-paabo"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2022/paabo/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": "The Nobel Prize in Physiology or Medicine 2022",
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2022/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/10/press-medicine2022.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "The genetic history of humankind: a tribute to Svante Pääbo",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2022/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/10/advanced-medicineprize2022.pdf"
+            }
+          ]
+        },
+        {
+          "id": "svante-paabo-nobel-lecture",
+          "title": "The Neandertal Genome and the Evolution of Modern Humans",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "svante-paabo"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2022/paabo/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "svante-paabo-nobel-lecture-archive",
+          "title": "The Neandertal Genome and the Evolution of Modern Humans",
+          "kind": "nobel-lecture-archive",
+          "laureate_ids": [
+            "svante-paabo"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2022/paabo/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "svante-paabo-lecture-slides",
+          "title": "The Neandertal Genome and the Evolution of Modern Humans",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "svante-paabo"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/11/paabo-lecture-slides.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 1,
+      "slides": [
+        {
+          "id": "svante-paabo-lecture-slides",
+          "title": "The Neandertal Genome and the Evolution of Modern Humans",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "svante-paabo"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/11/paabo-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics/2022",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 2022,
+      "title": "The Nobel Prize in Physics 2022",
+      "display": {
+        "label": "Entangled Photons",
+        "one_liner": "Experiments that ruled out local hidden-variable explanations and turned quantum entanglement into an information resource.",
+        "tags": [
+          "quantum-entanglement",
+          "bell-inequalities",
+          "quantum-information"
+        ],
+        "figure": {
+          "src": "/prize-assets/physics-2022-popular-information-overview-bell-inequality_2026-07-24.jpg",
+          "source_id": "popular-information",
+          "alt": "Two diagrams compare entangled-particle outcomes under hidden-variable and quantum-mechanical explanations.",
+          "caption": "Bell inequalities distinguish pre-existing hidden instructions from the correlated outcomes predicted by quantum mechanics.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Physics 2022 was awarded jointly to Alain Aspect, John F. Clauser and Anton Zeilinger \"for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science\"",
+      "motivations": [
+        "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science"
+      ],
+      "laureates": [
+        {
+          "id": "alain-aspect",
+          "name": "Alain Aspect",
+          "share": "1/3",
+          "motivation": "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science",
+          "born": {
+            "date": "1947-06-15",
+            "country": "FR"
+          },
+          "died": null,
+          "approx_award_age": 75,
+          "affiliations": [
+            {
+              "organization": "Institut d’Optique Graduate School – Université Paris-Saclay",
+              "country": "FR"
+            },
+            {
+              "organization": "École Polytechnique",
+              "country": "FR"
+            }
+          ],
+          "work": "One of the most remarkable traits of quantum mechanics is that it allows two or more particles to exist in what is called an entangled state. What happens to one of the particles in an entangled pair determines what happens to the other particle, even if they are far apart. In 1981–1982, Alain Aspect conducted groundbreaking experiments using entangled light particles, photons. These and other experiments confirm that quantum mechanics is correct and pave the way for quantum computers, quantum networks and quantum encrypted communication.",
+          "role": {
+            "summary": "Refined Bell tests with rapidly switched measurement settings, closing an important loophole after entangled photons had left their source.",
+            "tags": [
+              "conceptual",
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "john-f-clauser",
+          "name": "John F. Clauser",
+          "share": "1/3",
+          "motivation": "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science",
+          "born": {
+            "date": "1942-12-01",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 80,
+          "affiliations": [
+            {
+              "organization": "J.F. Clauser & Assoc.",
+              "country": "US"
+            }
+          ],
+          "work": "One of the most remarkable traits of quantum mechanics is that it allows two or more particles to exist in what is called an entangled state. What happens to one of the particles in an entangled pair determines what happens to the other particle, even if they are far apart. In 1972, John Clauser conducted groundbreaking experiments using entangled light particles, photons. This and other experiments confirm that quantum mechanics is correct and pave the way for quantum computers, quantum networks and quantum encrypted communication.",
+          "role": {
+            "summary": "Turned Bell’s inequality into a practical two-photon test and produced the first clear experimental violation consistent with quantum mechanics.",
+            "tags": [
+              "conceptual",
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "anton-zeilinger",
+          "name": "Anton Zeilinger",
+          "share": "1/3",
+          "motivation": "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science",
+          "born": {
+            "date": "1945-05-20",
+            "country": "AT"
+          },
+          "died": null,
+          "approx_award_age": 77,
+          "affiliations": [
+            {
+              "organization": "University of Vienna",
+              "country": "AT"
+            },
+            {
+              "organization": "Institute for Quantum Optics and Quantum Information, Austrian Academy of Sciences",
+              "country": "AT"
+            }
+          ],
+          "work": "One of the most remarkable traits of quantum mechanics is that it allows two or more particles to exist in what is called an entangled state. What happens to one of the particles in an entangled pair determines what happens to the other particle, even if they are far apart. In 1997–1998, Anton Zeilinger conducted groundbreaking experiments using entangled light particles, photons. These and other experiments confirm that quantum mechanics is correct and pave the way for quantum computers, quantum networks and quantum encrypted communication.",
+          "role": {
+            "summary": "Extended entanglement experiments to multi-particle states and demonstrated quantum teleportation, making entanglement an operational information resource.",
+            "tags": [
+              "conceptual",
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "From Bell tests to quantum information science",
+          "laureate_ids": [
+            "alain-aspect",
+            "john-f-clauser",
+            "anton-zeilinger"
+          ],
+          "story": {
+            "question": {
+              "text": "Can correlations between entangled particles be explained by pre-existing local hidden variables, or do they require quantum mechanics?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Clauser built a practical Bell-inequality experiment and observed a violation; Aspect improved the experiment with rapidly switched settings to close an important loophole; Zeilinger extended entanglement to multi-particle systems and demonstrated quantum teleportation.",
+              "sources": [
+                "aspect-facts",
+                "clauser-facts",
+                "zeilinger-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Together, the experiments established entanglement as a testable feature of nature and a practical resource for quantum computing, networks and encrypted communication.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "validation": [
+              {
+                "text": "Successive experiments strengthened the Bell tests by improving photon production and detection, changing settings after emission and testing more complex entangled states.",
+                "sources": [
+                  "popular-information",
+                  "scientific-background"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+            }
+          ]
+        },
+        {
+          "id": "aspect-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "alain-aspect"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2022/aspect/facts/"
+            }
+          ]
+        },
+        {
+          "id": "clauser-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "john-f-clauser"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2022/clauser/facts/"
+            }
+          ]
+        },
+        {
+          "id": "zeilinger-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "anton-zeilinger"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2022/zeilinger/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2022/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/10/press-physicsprize2022-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "How entanglement has become a powerful tool",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2022/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2022/10/popular-physicsprize2022-3.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "For experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2022/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2026/05/advanced-physicsprize-2022-5.pdf"
+            }
+          ]
+        },
+        {
+          "id": "aspect-nobel-lecture",
+          "title": "From Einstein’s doubts to quantum technologies: non-locality a fruitful image",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "alain-aspect"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2022/aspect/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "clauser-nobel-lecture",
+          "title": "Experimental proof that nonlocal quantum entanglement is real",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "john-f-clauser"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2022/clauser/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "zeilinger-nobel-lecture",
+          "title": "A Voyage through Quantum Wonderland",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "anton-zeilinger"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2022/zeilinger/lecture/"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
       "id": "chemistry/2007",
       "category": "chemistry",
       "category_label": "Chemistry",
@@ -4634,6 +6146,11 @@
         "prize_count": 1
       },
       {
+        "name": "Howard Hughes Medical Institute",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
         "name": "University of California, Berkeley",
         "laureate_affiliations": 2,
         "prize_count": 2
@@ -4642,6 +6159,11 @@
         "name": "University of California, Santa Barbara",
         "laureate_affiliations": 2,
         "prize_count": 1
+      },
+      {
+        "name": "University of Chicago",
+        "laureate_affiliations": 2,
+        "prize_count": 2
       },
       {
         "name": "Brown University",
@@ -4684,17 +6206,27 @@
         "prize_count": 1
       },
       {
-        "name": "Howard Hughes Medical Institute",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
         "name": "INSEAD",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
       {
+        "name": "Institut d’Optique Graduate School – Université Paris-Saclay",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Institute for Quantum Optics and Quantum Information, Austrian Academy of Sciences",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Institute for Systems Biology",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "J.F. Clauser & Assoc.",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -4705,6 +6237,11 @@
       },
       {
         "name": "Kyoto University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Leipzig University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -4734,6 +6271,11 @@
         "prize_count": 1
       },
       {
+        "name": "Max Planck Institute for Evolutionary Anthropology",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Max Planck Institute of Quantum Optics",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -4754,6 +6296,11 @@
         "prize_count": 1
       },
       {
+        "name": "Okinawa Institute of Science and Technology",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Penn Institute for RNA Innovations, University of Pennsylvania",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -4769,12 +6316,27 @@
         "prize_count": 1
       },
       {
+        "name": "Scripps Research",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Sonoma Biotherapeutics",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
       {
+        "name": "Stanford University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Szeged University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "The Brookings Institution",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -4799,7 +6361,7 @@
         "prize_count": 1
       },
       {
-        "name": "University of Chicago",
+        "name": "University of Copenhagen",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -4819,7 +6381,17 @@
         "prize_count": 1
       },
       {
+        "name": "University of Vienna",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "University of Washington",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Washington University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -4827,13 +6399,28 @@
         "name": "Yale University",
         "laureate_affiliations": 1,
         "prize_count": 1
+      },
+      {
+        "name": "École Polytechnique",
+        "laureate_affiliations": 1,
+        "prize_count": 1
       }
     ],
     "countries": [
       {
         "code": "US",
-        "laureate_affiliations": 22,
-        "prize_count": 12
+        "laureate_affiliations": 28,
+        "prize_count": 15
+      },
+      {
+        "code": "DE",
+        "laureate_affiliations": 4,
+        "prize_count": 4
+      },
+      {
+        "code": "FR",
+        "laureate_affiliations": 4,
+        "prize_count": 3
       },
       {
         "code": "GB",
@@ -4841,14 +6428,9 @@
         "prize_count": 3
       },
       {
-        "code": "DE",
+        "code": "JP",
         "laureate_affiliations": 3,
         "prize_count": 3
-      },
-      {
-        "code": "FR",
-        "laureate_affiliations": 3,
-        "prize_count": 2
       },
       {
         "code": "CH",
@@ -4856,9 +6438,9 @@
         "prize_count": 1
       },
       {
-        "code": "JP",
-        "laureate_affiliations": 2,
-        "prize_count": 2
+        "code": "AT",
+        "laureate_affiliations": 1,
+        "prize_count": 1
       },
       {
         "code": "AU",
@@ -4867,6 +6449,11 @@
       },
       {
         "code": "CA",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "code": "DK",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -4923,6 +6510,13 @@
         "age": 48
       },
       {
+        "prize_id": "chemistry/2022",
+        "category": "Chemistry",
+        "year": 2022,
+        "laureate": "Carolyn R. Bertozzi",
+        "age": 56
+      },
+      {
         "prize_id": "medicine/1984",
         "category": "Physiology or Medicine",
         "year": 1984,
@@ -4935,13 +6529,6 @@
         "year": 2024,
         "laureate": "Daron Acemoglu",
         "age": 57
-      },
-      {
-        "prize_id": "chemistry/1912",
-        "category": "Chemistry",
-        "year": 1912,
-        "laureate": "Paul Sabatier",
-        "age": 58
       }
     ],
     "oldest": [
@@ -4974,10 +6561,24 @@
         "age": 82
       },
       {
+        "prize_id": "chemistry/2022",
+        "category": "Chemistry",
+        "year": 2022,
+        "laureate": "K. Barry Sharpless",
+        "age": 81
+      },
+      {
         "prize_id": "chemistry/2023",
         "category": "Chemistry",
         "year": 2023,
         "laureate": "Louis E. Brus",
+        "age": 80
+      },
+      {
+        "prize_id": "physics/2022",
+        "category": "Physics",
+        "year": 2022,
+        "laureate": "John F. Clauser",
         "age": 80
       },
       {
@@ -4986,20 +6587,6 @@
         "year": 2025,
         "laureate": "Peter Howitt",
         "age": 79
-      },
-      {
-        "prize_id": "economic-sciences/2025",
-        "category": "Economic Sciences",
-        "year": 2025,
-        "laureate": "Joel Mokyr",
-        "age": 79
-      },
-      {
-        "prize_id": "chemistry/2023",
-        "category": "Chemistry",
-        "year": 2023,
-        "laureate": "Aleksey Yekimov",
-        "age": 78
       }
     ],
     "age_method": "Approximate age = prize year − birth year."
@@ -5078,13 +6665,15 @@
       "description": "Immune regulation, antibodies, lymphocytes, and immune tolerance.",
       "prize_ids": [
         "medicine/1984",
+        "medicine/2022",
         "medicine/2023",
         "medicine/2024",
         "medicine/2025"
       ],
-      "prize_count": 4,
+      "prize_count": 5,
       "prize_titles": [
         "Immune-System Theory · Monoclonal Antibodies",
+        "Ancient Genomes and Human Evolution",
         "Nucleoside-Modified mRNA Vaccines",
         "microRNA · Gene Regulation",
         "Peripheral Immune Tolerance"
@@ -5099,12 +6688,14 @@
       "prize_ids": [
         "chemistry/2023",
         "physics/1921",
+        "physics/2022",
         "physics/2025"
       ],
-      "prize_count": 3,
+      "prize_count": 4,
       "prize_titles": [
         "Quantum Dots",
         "Photoelectric Effect",
+        "Entangled Photons",
         "Macroscopic Quantum Tunnelling"
       ],
       "children": []

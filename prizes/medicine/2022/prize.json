@@ -1,0 +1,233 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2022",
+  "category": "medicine",
+  "year": 2022,
+  "title": "The Nobel Prize in Physiology or Medicine 2022",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2022 was awarded to Svante Pääbo \"for his discoveries concerning the genomes of extinct hominins and human evolution\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "svante-paabo",
+      "name": "Svante Pääbo",
+      "share": "1/1",
+      "motivation": "for his discoveries concerning the genomes of extinct hominins and human evolution",
+      "born": {
+        "date": "1955-04-20",
+        "country": "SE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Max Planck Institute for Evolutionary Anthropology",
+          "country": "DE"
+        },
+        {
+          "organization": "Okinawa Institute of Science and Technology",
+          "country": "JP"
+        },
+        {
+          "organization": "Leipzig University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Where do we humans come from, and how are we related to extinct hominins? In 2010, Svante Pääbo succeeded in sequencing the genome of the Neanderthal. He also discovered a previously unknown hominin, Denisova. He also found that gene transfer had occurred from these now extinct hominins to Homo sapiens following the migration out of Africa around 70,000 years ago. This ancient flow of genes to present-day humans has physiological relevance today, for example affecting how our immune system reacts to infections."
+      },
+      "facts_source_id": "paabo-facts",
+      "role": {
+        "summary": "Developed ancient-DNA methods, sequenced the Neanderthal genome, identified Denisovans, and revealed gene flow from extinct hominins into modern humans.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "paabo-facts",
+          "press-release",
+          "scientific-background",
+          "svante-paabo-nobel-lecture-archive",
+          "svante-paabo-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2022/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "paabo-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "svante-paabo"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2022/paabo/facts/",
+          "path": "sources/paabo-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physiology or Medicine 2022",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2022/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2022/10/press-medicine2022.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The genetic history of humankind: a tribute to Svante Pääbo",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2022/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2022/10/advanced-medicineprize2022.pdf",
+          "path": "sources/scientific-background_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "svante-paabo-nobel-lecture",
+      "title": "The Neandertal Genome and the Evolution of Modern Humans",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "svante-paabo"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2022/paabo/lecture/"
+        }
+      ]
+    },
+    {
+      "id": "svante-paabo-nobel-lecture-archive",
+      "title": "The Neandertal Genome and the Evolution of Modern Humans",
+      "kind": "nobel-lecture-archive",
+      "priority": "P1",
+      "laureate_ids": [
+        "svante-paabo"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2022/paabo/lecture/",
+          "path": "sources/paabo-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "svante-paabo-lecture-slides",
+      "title": "The Neandertal Genome and the Evolution of Modern Humans",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "svante-paabo"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2022/11/paabo-lecture-slides.pdf",
+          "path": "sources/paabo-lecture-slides_2026-07-25.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Ancient Genomes and Human Evolution",
+    "one_liner": "Ancient DNA revealed Neanderthals, Denisovans, and their enduring genetic legacy in modern humans.",
+    "tags": [
+      "ancient-dna",
+      "human-evolution",
+      "paleogenomics"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/overview-hominin-genomes-gene-flow_2026-07-25.jpg",
+      "source_id": "press-release",
+      "alt": "Bone samples from Neanderthal and Denisova sites are linked to a phylogenetic tree showing relationships and gene flow among Neanderthals, Denisovans, and Homo sapiens.",
+      "caption": "Ancient hominin DNA revealed the relationships among Neanderthals, Denisovans, and Homo sapiens, including gene flow between their populations.",
+      "credit": "© The Nobel Committee for Physiology or Medicine. Illustrator: Mattias Karlén"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Genomes of extinct hominins and their legacy in modern humans",
+      "laureate_ids": [
+        "svante-paabo"
+      ],
+      "story": {
+        "question": {
+          "text": "Can DNA surviving in ancient remains reveal how extinct hominins were related to modern humans?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Pääbo established methods for recovering and analyzing ancient DNA, sequenced the Neanderthal genome, identified Denisovans from genetic evidence, and demonstrated gene flow from both groups into Homo sapiens.",
+          "sources": [
+            "paabo-facts",
+            "press-release",
+            "scientific-background",
+            "svante-paabo-nobel-lecture-archive",
+            "svante-paabo-lecture-slides"
+          ]
+        },
+        "significance": {
+          "text": "The discoveries founded paleogenomics, transformed the study of human origins, and showed that archaic genetic variants still influence present-day human physiology.",
+          "sources": [
+            "paabo-facts",
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

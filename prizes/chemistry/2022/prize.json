@@ -1,0 +1,452 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2022",
+  "category": "chemistry",
+  "year": 2022,
+  "title": "The Nobel Prize in Chemistry 2022",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2022 was awarded jointly to Carolyn R. Bertozzi, Morten Meldal and K. Barry Sharpless \"for the development of click chemistry and bioorthogonal chemistry\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "carolyn-r-bertozzi",
+      "name": "Carolyn R. Bertozzi",
+      "share": "1/3",
+      "motivation": "for the development of click chemistry and bioorthogonal chemistry",
+      "born": {
+        "date": "1966-10-10",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Chemists strive to build increasingly complicated molecules. For a long time, this has been very time consuming and expensive. Click chemistry means that molecular building blocks snap together quickly and efficiently. Around 2000, Carolyn Bertozzi started utilising click chemistry in living organisms. She developed bioorthogonal reactions which take place inside living organisms without disrupting the normal chemistry of the cell. These reactions are now used to explore cells, track biological processes, and improve the targeting of cancer pharmaceuticals."
+      },
+      "facts_source_id": "bertozzi-facts",
+      "role": {
+        "summary": "Developed bioorthogonal reactions that bring selective click chemistry into living systems without disrupting normal cellular chemistry.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "bertozzi-facts",
+          "popular-information",
+          "scientific-background",
+          "bertozzi-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "morten-meldal",
+      "name": "Morten Meldal",
+      "share": "1/3",
+      "motivation": "for the development of click chemistry and bioorthogonal chemistry",
+      "born": {
+        "date": "1954-01-16",
+        "country": "DK"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Copenhagen",
+          "country": "DK"
+        }
+      ],
+      "work": {
+        "official_text": "Chemists strive to build increasingly complicated molecules. For a long time, this has been very time consuming and expensive. Click chemistry means that molecular building blocks snap together quickly and efficiently. In 2002, Morten Meldal and Barry Sharpless, independently of each other, developed an elegant and efficient chemical reaction: the copper catalysed azide-alkyne cycloaddition. This is now in widespread use and is utilised in the development of pharmaceuticals, for mapping DNA and creating new materials."
+      },
+      "facts_source_id": "meldal-facts",
+      "role": {
+        "summary": "Independently discovered the copper-catalysed azide–alkyne cycloaddition, a selective and efficient reaction central to click chemistry.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "meldal-facts",
+          "popular-information",
+          "scientific-background",
+          "meldal-nobel-lecture",
+          "meldal-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "k-barry-sharpless",
+      "name": "K. Barry Sharpless",
+      "share": "1/3",
+      "motivation": "for the development of click chemistry and bioorthogonal chemistry",
+      "born": {
+        "date": "1941-04-28",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Scripps Research",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Chemists strive to build increasingly complicated molecules. For a long time, this has been very time consuming and expensive. Barry Sharpless coined the concept of click chemistry, where molecular building blocks snap together quickly and efficiently. In 2002, Sharpless and Morten Meldal, independently of each other, developed an elegant and efficient chemical reaction: the copper catalysed azide-alkyne cycloaddition. This is now in widespread use and is utilised in the development of pharmaceuticals, for mapping DNA and creating new materials."
+      },
+      "facts_source_id": "sharpless-facts",
+      "role": {
+        "summary": "Formulated the click-chemistry concept and independently developed the copper-catalysed azide–alkyne cycloaddition.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "sharpless-facts",
+          "popular-information",
+          "scientific-background",
+          "sharpless-nobel-lecture",
+          "sharpless-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2022/summary/",
+          "path": "sources/summary_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "bertozzi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "carolyn-r-bertozzi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2022/bertozzi/facts/",
+          "path": "sources/bertozzi-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "meldal-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "morten-meldal"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2022/meldal/facts/",
+          "path": "sources/meldal-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "sharpless-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "k-barry-sharpless"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2022/sharpless/facts/",
+          "path": "sources/sharpless-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2022/press-release/",
+          "path": "sources/press-release_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2022/10/press-chemistryprize2022.pdf",
+          "path": "sources/press-release_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Their functional chemistry works wonders",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2022/popular-information/",
+          "path": "sources/popular-information_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2022/10/popular-chemistryprize2022-2.pdf",
+          "path": "sources/popular-information_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Click Chemistry and Bioorthogonal Chemistry",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2022/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2022/10/advanced-chemistryprize2022-2.pdf",
+          "path": "sources/scientific-background_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "bertozzi-nobel-lecture",
+      "title": "The Bioorthogonal Chemistry Journey, from Laboratory to Life",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "carolyn-r-bertozzi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2022/bertozzi/lecture/",
+          "path": "sources/bertozzi-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "meldal-nobel-lecture",
+      "title": "Molecular Click Adventures, a Leap from Shoulders of Giants",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "morten-meldal"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2022/meldal/lecture/",
+          "path": "sources/meldal-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "meldal-lecture-slides",
+      "title": "Molecular Click Adventures, a Leap from Shoulders of Giants",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "morten-meldal"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/02/meldal-lecture.pdf",
+          "path": "sources/meldal-lecture-slides_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sharpless-nobel-lecture",
+      "title": "Click Chemistry: the Certainty of Chance",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "k-barry-sharpless"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2022/sharpless/lecture/",
+          "path": "sources/sharpless-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "sharpless-lecture-slides",
+      "title": "Click Chemistry: the Certainty of Chance",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "k-barry-sharpless"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/02/sharpless-lecture.pdf",
+          "path": "sources/sharpless-lecture-slides_2026-07-24.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Click & Bioorthogonal Chemistry",
+    "one_liner": "Reliable molecular reactions that snap building blocks together, even inside living systems.",
+    "tags": [
+      "click-chemistry",
+      "bioorthogonal-chemistry",
+      "chemical-biology"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview_2026-07-24.jpg",
+      "source_id": "popular-information",
+      "alt": "Carolyn Bertozzi links two molecular structures with a seat-belt buckle while Morten Meldal and Barry Sharpless hold matching molecular building blocks.",
+      "caption": "Click chemistry joins molecular building blocks reliably, and bioorthogonal chemistry extends those connections into living systems.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "A functional ideal for building molecules",
+      "laureate_ids": [
+        "k-barry-sharpless"
+      ],
+      "story": {
+        "question": {
+          "text": "Can chemists prioritise reliable, selective connections between molecular building blocks instead of repeatedly pursuing difficult bespoke syntheses?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "sharpless-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Sharpless formulated click chemistry as a functional approach based on fast, high-yielding and dependable reactions with minimal unwanted by-products.",
+          "sources": [
+            "sharpless-facts",
+            "popular-information",
+            "scientific-background",
+            "sharpless-lecture-slides"
+          ]
+        },
+        "significance": {
+          "text": "The concept redirected molecular construction toward modular reactions that are easy to use across chemistry, materials science and biomedicine.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "The copper-catalysed click reaction",
+      "laureate_ids": [
+        "morten-meldal",
+        "k-barry-sharpless"
+      ],
+      "story": {
+        "question": {
+          "text": "Which reaction could join azides and alkynes rapidly, selectively and broadly enough to serve as a practical click-chemistry workhorse?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Meldal and Sharpless independently developed copper-catalysed azide–alkyne cycloaddition, which efficiently forms stable triazole links.",
+          "sources": [
+            "meldal-facts",
+            "sharpless-facts",
+            "popular-information",
+            "scientific-background",
+            "meldal-lecture-slides",
+            "sharpless-lecture-slides"
+          ]
+        },
+        "significance": {
+          "text": "The reaction became widely used for pharmaceutical development, DNA mapping and the creation of new materials.",
+          "sources": [
+            "meldal-facts",
+            "sharpless-facts",
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Click chemistry inside living systems",
+      "laureate_ids": [
+        "carolyn-r-bertozzi"
+      ],
+      "story": {
+        "question": {
+          "text": "Can selective chemical reactions label and track biomolecules in living organisms without interfering with normal cellular chemistry?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "bertozzi-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Bertozzi developed bioorthogonal reactions that operate in living systems and used them to map glycans on cell surfaces.",
+          "sources": [
+            "bertozzi-facts",
+            "popular-information",
+            "scientific-background",
+            "bertozzi-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "Bioorthogonal chemistry made it possible to explore cells, track biological processes and improve the targeting of cancer pharmaceuticals.",
+          "sources": [
+            "bertozzi-facts",
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

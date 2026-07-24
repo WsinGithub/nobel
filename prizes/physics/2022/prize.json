@@ -1,0 +1,367 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2022",
+  "category": "physics",
+  "year": 2022,
+  "title": "The Nobel Prize in Physics 2022",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2022 was awarded jointly to Alain Aspect, John F. Clauser and Anton Zeilinger \"for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "alain-aspect",
+      "name": "Alain Aspect",
+      "share": "1/3",
+      "motivation": "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science",
+      "born": {
+        "date": "1947-06-15",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Institut d’Optique Graduate School – Université Paris-Saclay",
+          "country": "FR"
+        },
+        {
+          "organization": "École Polytechnique",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "One of the most remarkable traits of quantum mechanics is that it allows two or more particles to exist in what is called an entangled state. What happens to one of the particles in an entangled pair determines what happens to the other particle, even if they are far apart. In 1981–1982, Alain Aspect conducted groundbreaking experiments using entangled light particles, photons. These and other experiments confirm that quantum mechanics is correct and pave the way for quantum computers, quantum networks and quantum encrypted communication."
+      },
+      "facts_source_id": "aspect-facts",
+      "role": {
+        "summary": "Refined Bell tests with rapidly switched measurement settings, closing an important loophole after entangled photons had left their source.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "aspect-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "aspect-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "john-f-clauser",
+      "name": "John F. Clauser",
+      "share": "1/3",
+      "motivation": "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science",
+      "born": {
+        "date": "1942-12-01",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "J.F. Clauser & Assoc.",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One of the most remarkable traits of quantum mechanics is that it allows two or more particles to exist in what is called an entangled state. What happens to one of the particles in an entangled pair determines what happens to the other particle, even if they are far apart. In 1972, John Clauser conducted groundbreaking experiments using entangled light particles, photons. This and other experiments confirm that quantum mechanics is correct and pave the way for quantum computers, quantum networks and quantum encrypted communication."
+      },
+      "facts_source_id": "clauser-facts",
+      "role": {
+        "summary": "Turned Bell’s inequality into a practical two-photon test and produced the first clear experimental violation consistent with quantum mechanics.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "clauser-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "clauser-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "anton-zeilinger",
+      "name": "Anton Zeilinger",
+      "share": "1/3",
+      "motivation": "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science",
+      "born": {
+        "date": "1945-05-20",
+        "country": "AT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Vienna",
+          "country": "AT"
+        },
+        {
+          "organization": "Institute for Quantum Optics and Quantum Information, Austrian Academy of Sciences",
+          "country": "AT"
+        }
+      ],
+      "work": {
+        "official_text": "One of the most remarkable traits of quantum mechanics is that it allows two or more particles to exist in what is called an entangled state. What happens to one of the particles in an entangled pair determines what happens to the other particle, even if they are far apart. In 1997–1998, Anton Zeilinger conducted groundbreaking experiments using entangled light particles, photons. These and other experiments confirm that quantum mechanics is correct and pave the way for quantum computers, quantum networks and quantum encrypted communication."
+      },
+      "facts_source_id": "zeilinger-facts",
+      "role": {
+        "summary": "Extended entanglement experiments to multi-particle states and demonstrated quantum teleportation, making entanglement an operational information resource.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "zeilinger-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "zeilinger-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/summary/",
+          "path": "sources/summary_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "aspect-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "alain-aspect"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/aspect/facts/",
+          "path": "sources/aspect-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "clauser-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-f-clauser"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/clauser/facts/",
+          "path": "sources/clauser-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "zeilinger-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "anton-zeilinger"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/zeilinger/facts/",
+          "path": "sources/zeilinger-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/press-release/",
+          "path": "sources/press-release_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2022/10/press-physicsprize2022-2.pdf",
+          "path": "sources/press-release_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "How entanglement has become a powerful tool",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/popular-information/",
+          "path": "sources/popular-information_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2022/10/popular-physicsprize2022-3.pdf",
+          "path": "sources/popular-information_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "For experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2026/05/advanced-physicsprize-2022-5.pdf",
+          "path": "sources/scientific-background_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "aspect-nobel-lecture",
+      "title": "From Einstein’s doubts to quantum technologies: non-locality a fruitful image",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "alain-aspect"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/aspect/lecture/",
+          "path": "sources/aspect-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "clauser-nobel-lecture",
+      "title": "Experimental proof that nonlocal quantum entanglement is real",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-f-clauser"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/clauser/lecture/",
+          "path": "sources/clauser-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "zeilinger-nobel-lecture",
+      "title": "A Voyage through Quantum Wonderland",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "anton-zeilinger"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/zeilinger/lecture/",
+          "path": "sources/zeilinger-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Entangled Photons",
+    "one_liner": "Experiments that ruled out local hidden-variable explanations and turned quantum entanglement into an information resource.",
+    "tags": [
+      "quantum-entanglement",
+      "bell-inequalities",
+      "quantum-information"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-bell-inequality_2026-07-24.jpg",
+      "source_id": "popular-information",
+      "alt": "Two diagrams compare entangled-particle outcomes under hidden-variable and quantum-mechanical explanations.",
+      "caption": "Bell inequalities distinguish pre-existing hidden instructions from the correlated outcomes predicted by quantum mechanics.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "From Bell tests to quantum information science",
+      "laureate_ids": [
+        "alain-aspect",
+        "john-f-clauser",
+        "anton-zeilinger"
+      ],
+      "story": {
+        "question": {
+          "text": "Can correlations between entangled particles be explained by pre-existing local hidden variables, or do they require quantum mechanics?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Clauser built a practical Bell-inequality experiment and observed a violation; Aspect improved the experiment with rapidly switched settings to close an important loophole; Zeilinger extended entanglement to multi-particle systems and demonstrated quantum teleportation.",
+          "sources": [
+            "aspect-facts",
+            "clauser-facts",
+            "zeilinger-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Together, the experiments established entanglement as a testable feature of nature and a practical resource for quantum computing, networks and encrypted communication.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "validation": [
+          {
+            "text": "Successive experiments strengthened the Bell tests by improving photon production and detection, changing settings after emission and testing more complex entangled states.",
+            "sources": [
+              "popular-information",
+              "scientific-background"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

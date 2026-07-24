@@ -41,10 +41,20 @@ Read the schema or research-priority documentation only when the target report
 does not settle an unfamiliar field. Edit only the intended prize plus
 deterministic derived outputs; preserve unrelated user changes.
 
+## Parallel batches
+
+When several prizes are curated concurrently, keep directory ownership
+exclusive. Each worker may edit only its assigned prize directory and must not
+run Git or corpus-wide commands. Complete the target report and target-scoped
+review, then hand the prize directory back to the coordinating task. The
+coordinator normalizes P1 terminology and performs all corpus-wide validation,
+derived-data generation, deployment, and Git work.
+
 ## Finish
 
-Run `.\scripts\nobel.cmd audit` after the target edit. This is the normal
-fast curation gate.
+For standalone curation, run `.\scripts\nobel.cmd audit` after the target edit.
+This is the normal fast curation gate. In a parallel batch, leave this
+corpus-wide gate to the coordinating task.
 
 Run `.\scripts\nobel.cmd check` once before a release/handoff, or when code,
 schema, or the derived-data pipeline changed. Do not repeat the full Web build

@@ -55,6 +55,18 @@
 - Do not create separate source-entity JSON files.
 - Keep negative or incomplete historical coverage checks in `analysis/`, not canonical prize records.
 
+## Parallel prize curation
+
+- Assign exactly one prize directory to each worker.
+- Workers may modify only their assigned `prizes/<category>/<year>/`.
+- Workers must not run Git operations or corpus-wide build, data, audit, check,
+  or deployment commands.
+- Do not expose an incomplete `prize.json` to the shared repository.
+- Only the coordinating task runs corpus-wide audit, check, Web-data generation,
+  deployment, and Git operations.
+- Shared schema, config, scripts, skills, and documentation are
+  coordinator-owned.
+
 ## Workflow
 
 1. Save Summary and Facts snapshots.

@@ -19,7 +19,9 @@ FORBIDDEN_LOCATION_KEYS = {"place", "city", "state"}
 COUNTRY_CODES = {
     "Argentina": "AR",
     "Australia": "AU",
+    "Austria": "AT",
     "Canada": "CA",
+    "Denmark": "DK",
     "France": "FR",
     "Germany": "DE",
     "Hungary": "HU",
@@ -335,14 +337,18 @@ def extract_facts_snapshot(path: Path) -> dict:
 
 def extract_lecture_title(path: Path) -> str:
     source = path.read_text(encoding="utf-8")
-    match = re.search(
+    patterns = (
         r'<h2 class="wp-block-heading">(.*?)</h2>',
-        source,
-        re.IGNORECASE | re.DOTALL,
+        (
+            r'<select\b(?=[^>]*\bname=["\']Go to laureate page["\'])'
+            r"[^>]*>.*?</select>\s*<h2\b[^>]*>(.*?)</h2>"
+        ),
     )
-    if not match:
-        raise ValueError(f"lecture title not found in {path.relative_to(ROOT)}")
-    return clean_html(match.group(1))
+    for pattern in patterns:
+        match = re.search(pattern, source, re.IGNORECASE | re.DOTALL)
+        if match:
+            return clean_html(match.group(1))
+    raise ValueError(f"lecture title not found in {path.relative_to(ROOT)}")
 
 
 def source_id(reference: str) -> str:
