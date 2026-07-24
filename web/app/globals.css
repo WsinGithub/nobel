@@ -803,17 +803,9 @@ summary:focus-visible {
   transform: translateY(-2px);
 }
 
-.contribution-kicker {
-  color: var(--oxide);
-  font-size: 8px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
 .laureate-name {
   display: block;
-  margin: 7px 0 10px;
+  margin: 0 0 10px;
   font-family: var(--serif);
   font-size: 19px;
   font-weight: 600;

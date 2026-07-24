@@ -42,7 +42,8 @@ test("server-renders the Nobel research atlas", async () => {
   assert.match(html, /概念构想/);
   assert.match(html, /奖金份额/);
   assert.match(html, /Laureates · Who did what\?/);
-  assert.match(html, /Contribution at a glance/);
+  assert.doesNotMatch(html, /Contribution at a glance/);
+  assert.doesNotMatch(html, /文件树仍是资料的主要组织方式/);
   assert.match(
     html,
     /Demonstrated stable gas adsorption and developed flexible MOFs/,

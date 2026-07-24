@@ -382,7 +382,6 @@ function Dossier({ prize }: { prize: Prize }) {
               }
               type="button"
             >
-              <span className="contribution-kicker">Contribution at a glance</span>
               <span className="laureate-name">{laureate.name}</span>
               <span className="role-summary">
                 {laureate.role?.summary ?? laureate.motivation}
@@ -1093,9 +1092,6 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                   <span className="section-kicker">Prize dossier</span>
                   <h2>按奖项浏览完整资料</h2>
                 </div>
-                <p>
-                  文件树仍是资料的主要组织方式；这里的筛选和排序只是便于浏览的视图。
-                </p>
               </div>
               <div className="filter-bar">
                 <label className="field">
