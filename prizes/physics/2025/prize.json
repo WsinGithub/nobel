@@ -1,5 +1,5 @@
 {
-  "schema": "nobel-prize/0.4",
+  "schema": "nobel-prize/0.4.1",
   "id": "physics/2025",
   "category": "physics",
   "year": 2025,
@@ -294,6 +294,11 @@
     "tags": [
       "quantum-physics",
       "superconducting-circuits"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
     ]
   },
   "contributions": [

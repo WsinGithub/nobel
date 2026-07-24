@@ -1,0 +1,67 @@
+{
+  "schema": "nobel-role-tags/1",
+  "dimensions": [
+    {
+      "id": "function",
+      "description": "The intellectual or practical function of the laureate's contribution.",
+      "tags": [
+        {
+          "id": "function:concept",
+          "label": "Concept",
+          "description": "Introduced a framing idea, architecture or conceptual possibility."
+        },
+        {
+          "id": "function:theory",
+          "label": "Theory",
+          "description": "Formulated a theoretical explanation or formal framework."
+        },
+        {
+          "id": "function:discovery",
+          "label": "Discovery",
+          "description": "Identified a phenomenon, mechanism, object or relationship."
+        },
+        {
+          "id": "function:experiment",
+          "label": "Experiment",
+          "description": "Produced decisive experimental evidence or realization."
+        },
+        {
+          "id": "function:method",
+          "label": "Method",
+          "description": "Developed a reusable technique, process or research method."
+        },
+        {
+          "id": "function:model",
+          "label": "Model",
+          "description": "Built a computational, mathematical or explanatory model."
+        }
+      ]
+    },
+    {
+      "id": "stage",
+      "description": "The stage of development advanced by the laureate's contribution.",
+      "tags": [
+        {
+          "id": "stage:origin",
+          "label": "Origin",
+          "description": "Opened or initiated the research direction."
+        },
+        {
+          "id": "stage:validation",
+          "label": "Validation",
+          "description": "Established that the central idea or phenomenon was real."
+        },
+        {
+          "id": "stage:maturation",
+          "label": "Maturation",
+          "description": "Made the result stable, general, systematic or widely usable."
+        },
+        {
+          "id": "stage:application",
+          "label": "Application",
+          "description": "Extended the result into practical or downstream uses."
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-"""Build the v0.4 pilot records from immutable NobelPrize.org snapshots."""
+"""Build the v0.4.1 pilot records from immutable NobelPrize.org snapshots."""
 
 from __future__ import annotations
 
@@ -872,6 +872,11 @@ DISPLAY_PROFILES = {
             "organic molecules."
         ),
         "tags": ["organic-chemistry", "synthesis", "catalysis"],
+        "sources": [
+            "summary",
+            "paul-sabatier-facts",
+            "victor-grignard-facts",
+        ],
     },
     "chemistry/2007": {
         "label": "Surface Chemistry",
@@ -880,6 +885,11 @@ DISPLAY_PROFILES = {
             "to atmospheric chemistry."
         ),
         "tags": ["surface-science", "catalysis"],
+        "sources": [
+            "summary",
+            "popular-information",
+            "scientific-background",
+        ],
     },
     "chemistry/2024": {
         "label": "Protein Design · Structure Prediction",
@@ -888,6 +898,7 @@ DISPLAY_PROFILES = {
             "from amino-acid sequences."
         ),
         "tags": ["protein-science", "artificial-intelligence"],
+        "sources": ["summary", "popular-information"],
     },
     "chemistry/2025": {
         "label": "Metal–Organic Frameworks (MOFs)",
@@ -896,6 +907,7 @@ DISPLAY_PROFILES = {
             "molecules."
         ),
         "tags": ["materials-science", "porous-materials", "catalysis"],
+        "sources": ["summary", "popular-information", "scientific-background"],
         "figure": {
             "path": "sources/popular-information-overview_2026-07-23.jpg",
             "source_id": "popular-information",
@@ -919,6 +931,7 @@ DISPLAY_PROFILES = {
             "specific antibodies."
         ),
         "tags": ["immunology", "antibodies", "biotechnology"],
+        "sources": ["summary", "press-release"],
     },
     "medicine/2025": {
         "label": "Peripheral Immune Tolerance",
@@ -927,6 +940,7 @@ DISPLAY_PROFILES = {
             "the body."
         ),
         "tags": ["immunology", "regulatory-t-cells", "immune-tolerance"],
+        "sources": ["summary", "popular-information", "scientific-background"],
     },
     "physics/1921": {
         "label": "Photoelectric Effect",
@@ -935,6 +949,7 @@ DISPLAY_PROFILES = {
             "of quantum physics."
         ),
         "tags": ["quantum-physics", "light", "electrons"],
+        "sources": ["summary", "albert-einstein-facts"],
     },
     "physics/2025": {
         "label": "Macroscopic Quantum Tunnelling",
@@ -943,6 +958,7 @@ DISPLAY_PROFILES = {
             "superconducting electric circuit."
         ),
         "tags": ["quantum-physics", "superconducting-circuits"],
+        "sources": ["summary", "popular-information", "scientific-background"],
     },
     "economic-sciences/2025": {
         "label": "Innovation-Driven Economic Growth",
@@ -951,43 +967,59 @@ DISPLAY_PROFILES = {
             "long-run growth."
         ),
         "tags": ["innovation", "technological-progress", "economic-growth"],
+        "sources": ["summary", "popular-information", "scientific-background"],
     },
 }
 
 ROLE_PROFILES = {
     "chemistry/2025": {
         "richard-robson": {
-            "role_tags": [
+            "summary": (
+                "Proposed and demonstrated rationally designed open molecular "
+                "frameworks."
+            ),
+            "tags": [
                 "function:concept",
                 "function:experiment",
                 "stage:origin",
             ],
-            "role_summary": (
-                "Proposed and demonstrated rationally designed open molecular "
-                "frameworks."
-            ),
+            "sources": [
+                "richard-robson-facts",
+                "popular-information",
+                "scientific-background",
+            ],
         },
         "susumu-kitagawa": {
-            "role_tags": [
+            "summary": (
+                "Demonstrated stable gas adsorption and developed flexible "
+                "MOFs."
+            ),
+            "tags": [
                 "function:experiment",
                 "function:method",
                 "stage:validation",
                 "stage:maturation",
             ],
-            "role_summary": (
-                "Demonstrated stable gas adsorption and developed flexible "
-                "MOFs."
-            ),
+            "sources": [
+                "susumu-kitagawa-facts",
+                "popular-information",
+                "scientific-background",
+            ],
         },
         "omar-m-yaghi": {
-            "role_tags": [
-                "function:method",
-                "stage:maturation",
-            ],
-            "role_summary": (
+            "summary": (
                 "Established stable, highly porous frameworks and systematic "
                 "structural variation."
             ),
+            "tags": [
+                "function:method",
+                "stage:maturation",
+            ],
+            "sources": [
+                "omar-m-yaghi-facts",
+                "popular-information",
+                "scientific-background",
+            ],
         },
     }
 }
@@ -1120,7 +1152,7 @@ def build_case(case: dict) -> dict:
         laureate["facts_source_id"] = f"{config['id']}-facts"
         role_profile = ROLE_PROFILES.get(prize_id, {}).get(config["id"])
         if role_profile:
-            laureate.update(role_profile)
+            laureate["role"] = role_profile
         laureates.append(laureate)
         sources.append(
             source_record(
@@ -1141,7 +1173,7 @@ def build_case(case: dict) -> dict:
             sources.append(source_record(*values))
 
     result = {
-        "schema": "nobel-prize/0.4",
+        "schema": "nobel-prize/0.4.1",
         "id": prize_id,
         "category": case["category"],
         "year": case["year"],

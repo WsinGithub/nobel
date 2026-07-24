@@ -45,12 +45,14 @@ def searchable_text(record: dict) -> str:
         ]
     )
     for laureate in record["laureates"]:
+        role = laureate.get("role", {})
         values.extend(
             [
                 laureate["name"],
                 laureate["motivation"],
                 laureate["work"]["official_text"],
-                laureate.get("role_summary", ""),
+                role.get("summary", ""),
+                *role.get("tags", []),
             ]
         )
     for contribution in record.get("contributions", []):
@@ -154,8 +156,14 @@ def prize_view(record: dict) -> dict:
                 ),
                 "affiliations": laureate.get("affiliations_at_award", []),
                 "work": laureate["work"]["official_text"],
-                "role_tags": laureate.get("role_tags", []),
-                "role_summary": laureate.get("role_summary"),
+                "role": (
+                    {
+                        "summary": laureate["role"]["summary"],
+                        "tags": laureate["role"]["tags"],
+                    }
+                    if laureate.get("role")
+                    else None
+                ),
             }
             for laureate in record["laureates"]
         ],

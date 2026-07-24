@@ -1,5 +1,5 @@
 {
-  "schema": "nobel-prize/0.4",
+  "schema": "nobel-prize/0.4.1",
   "id": "medicine/1984",
   "category": "medicine",
   "year": 1984,
@@ -165,6 +165,10 @@
       "immunology",
       "antibodies",
       "biotechnology"
+    ],
+    "sources": [
+      "summary",
+      "press-release"
     ]
   },
   "contributions": [

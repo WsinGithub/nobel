@@ -1,5 +1,5 @@
 {
-  "schema": "nobel-prize/0.4",
+  "schema": "nobel-prize/0.4.1",
   "id": "medicine/2025",
   "category": "medicine",
   "year": 2025,
@@ -301,6 +301,11 @@
       "immunology",
       "regulatory-t-cells",
       "immune-tolerance"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
     ]
   },
   "contributions": [

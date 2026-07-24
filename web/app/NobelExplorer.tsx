@@ -22,8 +22,10 @@ type Laureate = {
   approx_award_age: number | null;
   affiliations: Affiliation[];
   work: string;
-  role_tags: string[];
-  role_summary?: string | null;
+  role?: {
+    summary: string;
+    tags: string[];
+  } | null;
 };
 
 type DisplayFigure = {
@@ -380,11 +382,11 @@ function Dossier({ prize }: { prize: Prize }) {
               <span className="contribution-kicker">Contribution at a glance</span>
               <span className="laureate-name">{laureate.name}</span>
               <span className="role-summary">
-                {laureate.role_summary ?? laureate.motivation}
+                {laureate.role?.summary ?? laureate.motivation}
               </span>
-              {laureate.role_tags.length > 0 && (
+              {laureate.role && laureate.role.tags.length > 0 && (
                 <span className="role-tags">
-                  {laureate.role_tags.map((tag) => (
+                  {laureate.role.tags.map((tag) => (
                     <span key={tag}>{roleTagLabel(tag)}</span>
                   ))}
                 </span>

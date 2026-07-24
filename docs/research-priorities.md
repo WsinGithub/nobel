@@ -18,6 +18,8 @@ P0 不要求 contribution。
 
 根据该奖项实际存在的官方资料，选择 Press release、Popular information、Scientific background、Speed read、Presentation speech、Lecture slides 或 Nobel lecture，整理：
 
+- 带块级来源的 display label、one-liner、主题标签和一张总览图
+- 带块级来源的 laureate role summary 与多值角色标签
 - contribution
 - scientific question
 - advance

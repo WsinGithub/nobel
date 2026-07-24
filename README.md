@@ -25,7 +25,7 @@ prizes/<category>/<year>/
 ├── prize.json                 canonical structured data
 └── sources/                   immutable source snapshots
 
-schemas/v0.4/                 JSON Schema
+schemas/v0.4.1/               JSON Schema
 config/                       P0/P1/P2 collection policy
 scripts/                      deterministic import and validation
 wiki/                         derived Logseq-compatible pages
@@ -53,4 +53,4 @@ SQLite/PostgreSQL 查询层仍从 canonical JSON 重建，不取代原始数据�
 python scripts/validate.py
 ```
 
-当前 v0.4 pilot 覆盖九个跨年代、跨结构案例：1912、2007、2024、2025 化学奖，1984、2025 医学奖，1921、2025 物理奖，以及 2025 经济学奖。验证器会同时执行 JSON Schema、跨引用检查和官网快照一致性检查。
+当前 v0.4.1 pilot 覆盖九个跨年代、跨结构案例：1912、2007、2024、2025 化学奖，1984、2025 医学奖，1921、2025 物理奖，以及 2025 经济学奖。验证器会同时执行 JSON Schema、跨引用检查、角色标签词表检查和官网快照一致性检查。

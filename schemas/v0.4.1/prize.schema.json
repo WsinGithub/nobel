@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://nobel.local/schemas/v0.4/prize.schema.json",
+  "$id": "https://nobel.local/schemas/v0.4.1/prize.schema.json",
   "title": "Prize-centered Nobel record",
   "type": "object",
   "additionalProperties": false,
@@ -16,7 +16,7 @@
   ],
   "properties": {
     "schema": {
-      "const": "nobel-prize/0.4"
+      "const": "nobel-prize/0.4.1"
     },
     "id": {
       "type": "string",
@@ -64,9 +64,6 @@
       "items": {
         "$ref": "#/$defs/contribution"
       }
-    },
-    "tags": {
-      "$ref": "#/$defs/tags"
     }
   },
   "$defs": {
@@ -90,8 +87,7 @@
       "type": "array",
       "uniqueItems": true,
       "items": {
-        "type": "string",
-        "minLength": 1
+        "$ref": "#/$defs/slug"
       }
     },
     "summary": {
@@ -122,7 +118,8 @@
       "additionalProperties": false,
       "required": [
         "label",
-        "one_liner"
+        "one_liner",
+        "sources"
       ],
       "properties": {
         "label": {
@@ -135,6 +132,9 @@
         },
         "tags": {
           "$ref": "#/$defs/tags"
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceRefs"
         },
         "figure": {
           "$ref": "#/$defs/displayFigure"
@@ -219,6 +219,36 @@
         }
       }
     },
+    "roleTag": {
+      "type": "string",
+      "pattern": "^(function|stage):[a-z0-9][a-z0-9-]*$"
+    },
+    "role": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary",
+        "tags",
+        "sources"
+      ],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/roleTag"
+          }
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceRefs"
+        }
+      }
+    },
     "laureate": {
       "type": "object",
       "additionalProperties": false,
@@ -261,15 +291,8 @@
         "work": {
           "$ref": "#/$defs/officialText"
         },
-        "life": {
-          "$ref": "#/$defs/officialText"
-        },
-        "role_tags": {
-          "$ref": "#/$defs/tags"
-        },
-        "role_summary": {
-          "type": "string",
-          "minLength": 1
+        "role": {
+          "$ref": "#/$defs/role"
         },
         "facts_source_id": {
           "$ref": "#/$defs/slug"

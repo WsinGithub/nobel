@@ -78,13 +78,15 @@
             }
           ],
           "work": "Metal–organic frameworks (MOFs) are porous materials in which metal ions and long carbon-based molecules form crystals with built-in cavities. By varying the building blocks, specific substances can be captured and stored inside the cavities. Following pioneering work by Richard Robson, around the turn of the millenium, Susumu Kitagawa and Omar Yaghi developed more flexible and stable MOFs. These are possible to use, for example, to harvest water from desert air, capture carbon dioxide, store toxic gases or catalyse chemical reactions.",
-          "role_tags": [
-            "function:experiment",
-            "function:method",
-            "stage:validation",
-            "stage:maturation"
-          ],
-          "role_summary": "Demonstrated stable gas adsorption and developed flexible MOFs."
+          "role": {
+            "summary": "Demonstrated stable gas adsorption and developed flexible MOFs.",
+            "tags": [
+              "function:experiment",
+              "function:method",
+              "stage:validation",
+              "stage:maturation"
+            ]
+          }
         },
         {
           "id": "richard-robson",
@@ -104,12 +106,14 @@
             }
           ],
           "work": "Metal–organic frameworks (MOFs) are porous materials in which metal ions and long carbon-based molecules form crystals with built-in cavities. By varying the building blocks, specific substances can be captured and stored inside the cavities. Richard Robson developed the first MOFs in 1989. Since Susumu Kitagawa and Omar Yaghi developed more flexible and stable MOFs, they have become possible to use, for example, to harvest water from desert air, capture carbon dioxide, store toxic gases or catalyse chemical reactions.",
-          "role_tags": [
-            "function:concept",
-            "function:experiment",
-            "stage:origin"
-          ],
-          "role_summary": "Proposed and demonstrated rationally designed open molecular frameworks."
+          "role": {
+            "summary": "Proposed and demonstrated rationally designed open molecular frameworks.",
+            "tags": [
+              "function:concept",
+              "function:experiment",
+              "stage:origin"
+            ]
+          }
         },
         {
           "id": "omar-m-yaghi",
@@ -129,11 +133,13 @@
             }
           ],
           "work": "Metal–organic frameworks (MOFs) are porous materials in which metal ions and long carbon-based molecules form crystals with built-in cavities. By varying the building blocks, specific substances can be captured and stored inside the cavities. Following pioneering work by Richard Robson, around the turn of the millenium, Omar Yaghi and Susumu Kitagawa developed more flexible and stable MOFs. These are possible to use, for example, to harvest water from desert air, capture carbon dioxide, store toxic gases or catalyse chemical reactions.",
-          "role_tags": [
-            "function:method",
-            "stage:maturation"
-          ],
-          "role_summary": "Established stable, highly porous frameworks and systematic structural variation."
+          "role": {
+            "summary": "Established stable, highly porous frameworks and systematic structural variation.",
+            "tags": [
+              "function:method",
+              "stage:maturation"
+            ]
+          }
         }
       ],
       "contributions": [
@@ -469,8 +475,7 @@
             }
           ],
           "work": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. In the 1990s Joel Mokyr used historical sources as one means to uncover the causes of this sustained growth. He demonstrated that if innovations are to succeed one another in a self-generating process, scientific explanations for why innovations work are needed. Mokyr also emphasised the importance of society being open to new ideas and allowing change.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "philippe-aghion",
@@ -498,8 +503,7 @@
             }
           ],
           "work": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. Philippe Aghion and Peter Howitt studied the mechanisms behind sustained growth. In 1992, they presented a mathematical model for what is called creative destruction: when a new and better product enters the market, the companies selling the older products lose out. Creative destruction creates conflicts that must be managed in a constructive manner so that innovation will not be blocked.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "peter-howitt",
@@ -519,8 +523,7 @@
             }
           ],
           "work": "Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case. In fact it was quite the opposite – in the past there was often stagnation. Peter Howitt and Philippe Aghion studied the mechanisms behind sustained growth. In 1992, they presented a mathematical model for what is called creative destruction: when a new and better product enters the market, the companies selling the older products lose out. Creative destruction creates conflicts that must be managed in a constructive manner so that innovation will not be blocked.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         }
       ],
       "contributions": [
@@ -879,8 +882,7 @@
             }
           ],
           "work": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. Following Mary Brunkow and Fred Ramsdell’s discovery, six years later, that mutations in a gene cause autoimmune diseases, Sakaguchi was able to show that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "fred-ramsdell",
@@ -900,8 +902,7 @@
             }
           ],
           "work": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. In 2001, Fred Ramsdell and Mary Brunkow found that mutations in a gene cause autoimmune diseases. Two years later Sakaguchi showed that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "shimon-sakaguchi",
@@ -921,8 +922,7 @@
             }
           ],
           "work": "The body’s powerful immune system must be regulated, or it may attack our own organs. In 1995, Shimon Sakaguchi discovered a class of immune cells, regulatory T cells, which protect the body from autoimmune diseases. Following Mary Brunkow and Fred Ramsdell’s discovery, six years later, that mutations in a gene cause autoimmune diseases, Sakaguchi was able to show that the gene controls the development of the cells he had identified. The discoveries can help the development of medical treatments for cancer and autoimmune diseases and lead to more successful transplantations.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         }
       ],
       "contributions": [
@@ -1313,8 +1313,7 @@
             }
           ],
           "work": "In quantum mechanics, particles can move straight through a barrier, in a process called tunnelling. Quantum mechanical behaviour is mainly exhibited at extremely microscopic scales. However, in 1984 and 1985, John Clarke, Michel H. Devoret and John M. Martinis demonstrated quantum mechanical properties on a macroscopic scale. In an electrical circuit built from superconductors – which conduct current without any resistance – tunnelling through an insulating layer occurred because the charged particles behaved as a single particle.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "michel-devoret",
@@ -1342,8 +1341,7 @@
             }
           ],
           "work": "In quantum mechanics, particles can move straight through a barrier, in a process called tunnelling. Quantum mechanical behaviour is mainly exhibited at extremely microscopic scales. However, in 1984 and 1985, Michel H. Devoret, John Clarke and John M. Martinis demonstrated quantum mechanical properties on a macroscopic scale. In an electrical circuit built from superconductors – which conduct current without any resistance – tunnelling through an insulating layer occurred because the charged particles behaved as a single particle.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "john-martinis",
@@ -1366,8 +1364,7 @@
             }
           ],
           "work": "In quantum mechanics, particles can move straight through a barrier, in a process called tunnelling. Quantum mechanical behaviour is mainly exhibited at extremely microscopic scales. However, in 1984 and 1985, John M. Martinis, Michel H. Devoret and John Clarke demonstrated quantum mechanical properties on a macroscopic scale. In an electrical circuit built from superconductors – which conduct current without any resistance – tunnelling through an insulating layer occurred because the charged particles behaved as a single particle.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         }
       ],
       "contributions": [
@@ -1702,8 +1699,7 @@
             }
           ],
           "work": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids, which can be described as life’s building blocks. In 2003, David Baker succeeded in using these blocks to design a new protein that was unlike any other protein. Baker used computer-based methods, which he had developed. This created opportunities to develop an enormous diversity of new proteins. New proteins can be used in, for example, drugs, vaccines and materials and sensors.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "demis-hassabis",
@@ -1723,8 +1719,7 @@
             }
           ],
           "work": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids. These are linked together in long strings that fold up to make a three-dimensional structure. In 2020, Demis Hassabis and John Jumper presented an AI model called AlphaFold2. With its help, they have been able to predict the structure of virtually all known proteins. AlphaFold2 has been widely used in many areas, including research into pharmaceuticals and environmental technology.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "john-jumper",
@@ -1744,8 +1739,7 @@
             }
           ],
           "work": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids. These are linked together in long strings that fold up to make a three-dimensional structure. In 2020, John Jumper and Demis Hassabis presented an AI model called AlphaFold2. With its help, they have been able to predict the structure of virtually all known proteins. AlphaFold2 has been widely used in many areas, including research into pharmaceuticals and environmental technology.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         }
       ],
       "contributions": [
@@ -2074,8 +2068,7 @@
             }
           ],
           "work": "Often, chemical reactions are speeded up by surfaces, as in the case when gaseous molecules come in contact with a metal surface. During the 1960s Gerhard Ertl developed a number of methods for studying surface chemical reactions. Among other things, he made use of techniques for producing a very pure vacuum, which had been developed within the semiconductor industry. Ertl was able to map out details of a process of great importance in the production of artificial fertilizer: the Haber-Bosch process in which nitrogen in the air is converted to ammonia via an iron catalyst.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         }
       ],
       "contributions": [],
@@ -2206,8 +2199,7 @@
             }
           ],
           "work": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. In 1955 Niels Jerne asserted that all kinds of antibodies already have developed during the fetus stage and that the immune system functions through selection. In 1971 he asserted that lymphocytes teach themselves to recognize the body’s own substances in the thymus gland. His 1974 network theory is based on the idea that antibodies not only attach themselves to an antigen, but also can become attached to other antibodies. An immunological reaction arises when an antigen disturbs the system’s equilibrium.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "georges-kohler",
@@ -2230,8 +2222,7 @@
             }
           ],
           "work": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. We have millions of different antibodies, but each cell can produce only one kind of antibody. Sometimes a cell that forms a certain kind of antibody grows abnormally and a tumor is formed. In 1975 George Köhler and Cesar Milstein developed a method for combining such tumor cells with cells that are immune to a certain antigen so that antibodies of the same type—monoclonal antibodies—can be produced.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "cesar-milstein",
@@ -2254,8 +2245,7 @@
             }
           ],
           "work": "The immune system includes cells, lymphocytes and antibodies that neutralize substances foreign to the body, or antigens. We have millions of different antibodies, but each cell can produce only one kind of antibody. Sometimes a cell that forms a certain kind of antibody grows abnormally and a tumor is formed. In 1975 Cesar Milstein and George Köhler developed a method for combining such tumor cells with cells that are immune to a certain antigen so that antibodies of the same type—monoclonal antibodies—can be produced.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         }
       ],
       "contributions": [
@@ -2404,8 +2394,7 @@
             }
           ],
           "work": "If metal electrodes are exposed to light, electrical sparks between them occur more readily. For this photoelectric effect to occur, the light waves must be above a certain frequency, however. According to physics theory, the light's intensity should be critical. In one of several epoch-making studies beginning in 1905, Albert Einstein explained that light consists of quanta—packets with fixed energies corresponding to certain frequencies. One such light quantum, a photon, must have a certain minimum frequency before it can liberate an electron.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         }
       ],
       "contributions": [],
@@ -2491,8 +2480,7 @@
             }
           ],
           "work": "Nature is full of organic substances—a large and varied quantity of chemical compounds that contain the element carbon. Combining—synthesizing—organic substances by chemical means is important in both scientific and industrial contexts. Around 1897 Paul Sabatier developed a method for causing unsaturated organic substances to absorb hydrogen and form new organic compounds. The method primarily uses nickel, but also other metals, as catalysts—substances that facilitate the process without being integrated into the final product.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         },
         {
           "id": "victor-grignard",
@@ -2515,8 +2503,7 @@
             }
           ],
           "work": "Nature is full of organic substances—a large and varied quantity of chemical compounds that contain the element carbon. Combining—synthesizing—organic substances by chemical means is important in both scientific and industrial contexts. In 1900 Victor Grignard developed a method for combining more basic organic compounds into more complex ones by causing carbon atoms to be bound to one another. The method uses magnesium as a reagent - a substance that activates the process.",
-          "role_tags": [],
-          "role_summary": null
+          "role": null
         }
       ],
       "contributions": [],

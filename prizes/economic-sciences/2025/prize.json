@@ -1,5 +1,5 @@
 {
-  "schema": "nobel-prize/0.4",
+  "schema": "nobel-prize/0.4.1",
   "id": "economic-sciences/2025",
   "category": "economic-sciences",
   "year": 2025,
@@ -296,6 +296,11 @@
       "innovation",
       "technological-progress",
       "economic-growth"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
     ]
   },
   "contributions": [

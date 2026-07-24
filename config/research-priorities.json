@@ -1,5 +1,5 @@
 {
-  "schema": "nobel-priorities/0.4",
+  "schema": "nobel-priorities/0.4.1",
   "levels": [
     {
       "code": "P0",
@@ -17,6 +17,11 @@
       "code": "P1",
       "name": "科学解释",
       "optional": [
+        "display.label",
+        "display.one_liner",
+        "display.tags",
+        "display.figure",
+        "laureates[].role",
         "press-release",
         "popular-information",
         "scientific-background",

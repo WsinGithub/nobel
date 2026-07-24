@@ -32,11 +32,14 @@
 - Keep `display` optional and editorial; it must never replace official Summary,
   motivation, or Work text.
 - Use a concise `display.label` and one-line explanation for browsing.
+- Cite the editorial display block once through `display.sources`; do not repeat
+  field-level evidence objects for its label, one-liner, and tags.
 - A display figure must point to a local source asset and retain its source,
   alternative text, and complete copyright credit.
-- Laureate `role_tags` are optional and multi-valued. Use only the orthogonal
-  `function:*` and `stage:*` namespaces; keep collaboration or independence in
-  narrative text instead of role tags.
+- Laureate `role` is optional and contains a one-line summary, multi-valued
+  tags, and block-level source references. Use only tags listed in
+  `config/role-tags.json` under the orthogonal `function:*` and `stage:*`
+  namespaces; keep collaboration or independence in narrative text instead.
 - Do not expose local-archive state, P0/P1/P2, or other maintainer metadata in
   the reader-facing Web app.
 

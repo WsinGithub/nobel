@@ -13,7 +13,8 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PRIZE_ROOT = ROOT / "prizes"
-SCHEMA_PATH = ROOT / "schemas" / "v0.4" / "prize.schema.json"
+SCHEMA_PATH = ROOT / "schemas" / "v0.4.1" / "prize.schema.json"
+ROLE_TAG_PATH = ROOT / "config" / "role-tags.json"
 FORBIDDEN_LOCATION_KEYS = {"place", "city", "state"}
 COUNTRY_CODES = {
     "Argentina": "AR",
@@ -455,7 +456,11 @@ def validate_affiliations(laureate: dict, official_text: str | None) -> None:
             )
 
 
-def validate_record(path: Path, schema: dict) -> tuple[int, int, int, int]:
+def validate_record(
+    path: Path,
+    schema: dict,
+    allowed_role_tags: set[str],
+) -> tuple[int, int, int, int]:
     record = load_json(path)
     try:
         validate_json_schema(record, schema, schema)
@@ -636,6 +641,14 @@ def validate_record(path: Path, schema: dict) -> tuple[int, int, int, int]:
                     f"{laureate['id']} {field} differs from Facts snapshot"
                 )
         validate_affiliations(laureate, snapshot["affiliations"])
+        role = laureate.get("role")
+        if role:
+            unknown_role_tags = set(role["tags"]) - allowed_role_tags
+            if unknown_role_tags:
+                raise ValueError(
+                    f"{laureate['id']} uses unknown role tags: "
+                    f"{sorted(unknown_role_tags)}"
+                )
 
     facts_source_ids = {
         source["id"]
@@ -734,7 +747,29 @@ def validate_record(path: Path, schema: dict) -> tuple[int, int, int, int]:
 def main() -> None:
     schema = load_json(SCHEMA_PATH)
     if schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
-        raise ValueError("v0.4 schema is not Draft 2020-12")
+        raise ValueError("v0.4.1 schema is not Draft 2020-12")
+    role_tag_config = load_json(ROLE_TAG_PATH)
+    role_tag_ids = [
+        tag["id"]
+        for dimension in role_tag_config["dimensions"]
+        for tag in dimension["tags"]
+    ]
+    allowed_role_tags = set(role_tag_ids)
+    if not allowed_role_tags:
+        raise ValueError("role tag vocabulary is empty")
+    if len(role_tag_ids) != len(allowed_role_tags):
+        raise ValueError("role tag vocabulary contains duplicate ids")
+    for dimension in role_tag_config["dimensions"]:
+        prefix = f"{dimension['id']}:"
+        invalid = [
+            tag["id"]
+            for tag in dimension["tags"]
+            if not tag["id"].startswith(prefix)
+        ]
+        if invalid:
+            raise ValueError(
+                f"role tag dimension {dimension['id']} has invalid ids: {invalid}"
+            )
 
     records = sorted(PRIZE_ROOT.glob("*/*/prize.json"))
     if not records:
@@ -753,13 +788,14 @@ def main() -> None:
         ) = validate_record(
             path,
             schema,
+            allowed_role_tags,
         )
         laureates += record_laureates
         contributions += record_contributions
         local_files += record_files
         slide_decks += record_slides
     print(
-        f"Validated {len(records)} v0.4 prizes against JSON Schema: "
+        f"Validated {len(records)} v0.4.1 prizes against JSON Schema: "
         f"{laureates} laureates, {contributions} optional contributions, and "
         f"{local_files} local source representations, including {slide_decks} "
         "P0 lecture slide decks. Complete official Summary and Facts fields, "

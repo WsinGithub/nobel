@@ -1,5 +1,5 @@
 {
-  "schema": "nobel-prize/0.4",
+  "schema": "nobel-prize/0.4.1",
   "id": "chemistry/2024",
   "category": "chemistry",
   "year": 2024,
@@ -284,6 +284,10 @@
     "tags": [
       "protein-science",
       "artificial-intelligence"
+    ],
+    "sources": [
+      "summary",
+      "popular-information"
     ]
   },
   "contributions": [

@@ -1,5 +1,5 @@
 {
-  "schema": "nobel-prize/0.4",
+  "schema": "nobel-prize/0.4.1",
   "id": "chemistry/1912",
   "category": "chemistry",
   "year": 1912,
@@ -112,6 +112,11 @@
       "organic-chemistry",
       "synthesis",
       "catalysis"
+    ],
+    "sources": [
+      "summary",
+      "paul-sabatier-facts",
+      "victor-grignard-facts"
     ]
   }
 }
