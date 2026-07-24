@@ -1,0 +1,310 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2024",
+  "category": "physics",
+  "year": 2024,
+  "title": "The Nobel Prize in Physics 2024",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2024 was awarded jointly to John J. Hopfield and Geoffrey Hinton \"for foundational discoveries and inventions that enable machine learning with artificial neural networks\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "john-j-hopfield",
+      "name": "John J. Hopfield",
+      "share": "1/2",
+      "motivation": "for foundational discoveries and inventions that enable machine learning with artificial neural networks",
+      "born": {
+        "date": "1933-07-15",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "When we talk about artificial intelligence, we often mean machine learning using artificial neural networks. This technology was originally inspired by the structure of the brain. In an artificial neural network, the brain’s neurons are represented by nodes that have different values. In 1982, John Hopfield invented a network that uses a method for saving and recreating patterns. He found inspiration in physics' models of how many small parts in a system affect the system as a whole. The invention became important in, for example, image analysis."
+      },
+      "facts_source_id": "john-j-hopfield-facts",
+      "role": {
+        "summary": "Created an associative-memory network that stores and reconstructs patterns through a physics-inspired energy landscape.",
+        "tags": [
+          "function:concept",
+          "function:model",
+          "stage:origin"
+        ],
+        "sources": [
+          "john-j-hopfield-facts",
+          "popular-information",
+          "scientific-background",
+          "john-j-hopfield-nobel-lecture",
+          "john-j-hopfield-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "geoffrey-hinton",
+      "name": "Geoffrey Hinton",
+      "share": "1/2",
+      "motivation": "for foundational discoveries and inventions that enable machine learning with artificial neural networks",
+      "born": {
+        "date": "1947-12-06",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Toronto",
+          "country": "CA"
+        }
+      ],
+      "work": {
+        "official_text": "When we talk about artificial intelligence, we often mean machine learning using artificial neural networks. This technology was originally inspired by the structure of the brain. In an artificial neural network, the brain’s neurons are represented by nodes that have different values. In 1983–1985, Geoffrey Hinton used tools from statistical physics to create the Boltzmann machine, which can learn to recognise characteristic elements in a set of data. The invention became significant, for example, for classifying and creating images."
+      },
+      "facts_source_id": "geoffrey-hinton-facts",
+      "role": {
+        "summary": "Developed the Boltzmann machine, enabling neural networks to learn characteristic features from data.",
+        "tags": [
+          "function:model",
+          "function:method",
+          "stage:origin",
+          "stage:maturation"
+        ],
+        "sources": [
+          "geoffrey-hinton-facts",
+          "popular-information",
+          "scientific-background",
+          "geoffrey-hinton-nobel-lecture",
+          "geoffrey-hinton-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/summary/",
+          "path": "sources/summary_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "john-j-hopfield-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-j-hopfield"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/hopfield/facts/",
+          "path": "sources/hopfield-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "geoffrey-hinton-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "geoffrey-hinton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/",
+          "path": "sources/hinton-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+          "path": "sources/press-release_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/11/press-physicsprize2024-2.pdf",
+          "path": "sources/press-release_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+          "path": "sources/popular-information_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/11/popular-physicsprize2024-3.pdf",
+          "path": "sources/popular-information_2026-07-24.pdf"
+        }
+      ],
+      "title": "They used physics to find patterns in information"
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/11/advanced-physicsprize2024-3.pdf",
+          "path": "sources/scientific-background_2026-07-24.pdf"
+        }
+      ],
+      "title": "Foundational discoveries and inventions that enable machine learning with artificial neural networks"
+    },
+    {
+      "id": "john-j-hopfield-nobel-lecture",
+      "title": "Physics is a point of view",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-j-hopfield"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/hopfield/lecture/",
+          "path": "sources/hopfield-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "john-j-hopfield-lecture-slides",
+      "title": "Physics is a point of view",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-j-hopfield"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/01/hopfield-lecture.pdf",
+          "path": "sources/hopfield-lecture-slides_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "geoffrey-hinton-nobel-lecture",
+      "title": "Boltzmann Machines",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "geoffrey-hinton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/lecture/",
+          "path": "sources/hinton-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "geoffrey-hinton-lecture-slides",
+      "title": "Boltzmann Machines",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "geoffrey-hinton"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/12/hinton-lecture-1.pdf",
+          "path": "sources/hinton-lecture-slides_2026-07-24.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Artificial Neural Networks",
+    "one_liner": "Hopfield networks and Boltzmann machines that laid foundations for modern machine learning.",
+    "tags": [
+      "machine-learning",
+      "neural-networks",
+      "statistical-physics"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview_2026-07-24.jpg",
+      "source_id": "popular-information",
+      "alt": "A person balances on interconnected nodes of an artificial neural network.",
+      "caption": "Physics-inspired network models made it possible to store patterns and learn features from data.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Physics-inspired foundations for artificial neural networks",
+      "laureate_ids": [
+        "john-j-hopfield",
+        "geoffrey-hinton"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a network of simple units store patterns and learn characteristic features from data?",
+          "sources": [
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Hopfield created an associative-memory network with a physics-inspired energy landscape, while Hinton developed the Boltzmann machine to learn statistical properties of data.",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Their work supplied foundational methods for modern machine learning with artificial neural networks.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

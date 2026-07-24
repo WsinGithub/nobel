@@ -923,6 +923,14 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     );
   };
 
+  const selectPrize = (id: string) => {
+    if (id === selectedId) return;
+    setSelectedId(id);
+    requestAnimationFrame(() =>
+      document.getElementById("dossier")?.scrollIntoView({ block: "start" }),
+    );
+  };
+
   return (
     <div className="app-shell">
       <aside className="side-rail">
@@ -1089,7 +1097,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                     filteredPrizes.map((prize) => (
                       <PrizeCard
                         key={prize.id}
-                        onSelect={() => setSelectedId(prize.id)}
+                        onSelect={() => selectPrize(prize.id)}
                         prize={prize}
                         selected={selectedPrize.id === prize.id}
                       />

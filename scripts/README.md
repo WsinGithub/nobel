@@ -11,11 +11,21 @@ python scripts/validate.py
 Run from the repository root:
 
 ```powershell
-.\scripts\nobel.ps1 data
-.\scripts\nobel.ps1 check
-.\scripts\nobel.ps1 prepare
+.\scripts\nobel.cmd local-start
+.\scripts\nobel.cmd local-status
+.\scripts\nobel.cmd local-stop
+.\scripts\nobel.cmd dev
+.\scripts\nobel.cmd data
+.\scripts\nobel.cmd check
+.\scripts\nobel.cmd prepare
 ```
 
+- `local-start` starts or reuses a background hot-reload server and returns its
+  URL after it is ready.
+- `local-status` reports whether the local site is available.
+- `local-stop` stops a server previously started by `local-start`.
+- `dev` regenerates the current catalog and runs the server in the foreground;
+  press Ctrl+C to stop it.
 - `data` regenerates the Web catalog and reader-facing prize assets.
 - `check` validates canonical records, regenerates derived data, builds once,
   and tests the rendered HTML.
@@ -23,6 +33,8 @@ Run from the repository root:
   `artifacts/nobel-site-prepared.tar.gz`.
 
 The script deliberately does not stage, commit, push, or deploy changes.
+The `.cmd` entry point bypasses the restrictive PowerShell execution policy for
+this repository script; no machine-wide policy change is required.
 
 - `build_v04_pilot.py` 从不可修改的 NobelPrize.org 快照确定性生成九份 v0.4.1 pilot records。
 - `build_web_data.py` 从 canonical JSON 和主题词表生成 Web Wiki 使用的只读 catalog、排行和聚类视图。

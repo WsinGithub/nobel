@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Position = 0)]
-    [ValidateSet("data", "check", "prepare")]
+    [ValidateSet("dev", "local-start", "local-status", "local-stop", "data", "check", "prepare")]
     [string]$Command = "check",
 
     [string]$ArchivePath
@@ -14,6 +14,9 @@ $repoRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot ".."))
 $webRoot = Join-Path $repoRoot "web"
 $artifactRoot = Join-Path $repoRoot "artifacts"
 $defaultArchive = Join-Path $artifactRoot "nobel-site-prepared.tar.gz"
+$localStateRoot = Join-Path $repoRoot "tmp/local-dev"
+$localStatePath = Join-Path $localStateRoot "state.json"
+$localUrl = "http://localhost:3000/"
 $stopwatch = [Diagnostics.Stopwatch]::StartNew()
 
 function Invoke-Checked {
@@ -133,6 +136,147 @@ function Build-And-Test-Web {
     ) $webRoot
 }
 
+function Start-WebDev {
+    Build-WebData
+
+    $node = Resolve-Node
+    $vinext = Join-Path $webRoot "node_modules/vinext/dist/cli.js"
+    if (-not (Test-Path -LiteralPath $vinext -PathType Leaf)) {
+        throw "Web dependencies are missing. Install them before running dev."
+    }
+
+    Write-Host "[Nobel] Starting local Web App with hot reload"
+    Write-Host "[Nobel] Press Ctrl+C to stop"
+    Push-Location $webRoot
+    try {
+        & $node $vinext "dev"
+        if ($LASTEXITCODE -ne 0) {
+            throw "Local Web App failed with exit code $LASTEXITCODE."
+        }
+    }
+    finally {
+        Pop-Location
+    }
+}
+
+function Test-LocalWeb {
+    try {
+        $response = Invoke-WebRequest -Uri $localUrl -UseBasicParsing -TimeoutSec 2
+        return $response.StatusCode -eq 200
+    }
+    catch {
+        return $false
+    }
+}
+
+function Get-LocalState {
+    if (-not (Test-Path -LiteralPath $localStatePath -PathType Leaf)) {
+        return $null
+    }
+    try {
+        return Get-Content -LiteralPath $localStatePath -Raw | ConvertFrom-Json
+    }
+    catch {
+        return $null
+    }
+}
+
+function Show-LocalStatus {
+    if (Test-LocalWeb) {
+        $state = Get-LocalState
+        $management = if ($state) { "managed" } else { "unmanaged" }
+        Write-Host "[Nobel] RUNNING url=$localUrl mode=$management"
+    }
+    else {
+        Write-Host "[Nobel] STOPPED url=$localUrl"
+    }
+}
+
+function Start-LocalWeb {
+    if (Test-LocalWeb) {
+        Write-Host "[Nobel] REUSED url=$localUrl"
+        return
+    }
+
+    Build-WebData
+
+    $node = Resolve-Node
+    $vinext = Join-Path $webRoot "node_modules/vinext/dist/cli.js"
+    if (-not (Test-Path -LiteralPath $vinext -PathType Leaf)) {
+        throw "Web dependencies are missing. Install them before running local-start."
+    }
+
+    New-Item -ItemType Directory -Force -Path $localStateRoot | Out-Null
+    $timestamp = Get-Date -Format "yyyyMMdd-HHmmss"
+    $stdoutPath = Join-Path $localStateRoot "vinext-$timestamp.stdout.log"
+    $stderrPath = Join-Path $localStateRoot "vinext-$timestamp.stderr.log"
+
+    # Some host environments expose both PATH and Path. Start-Process rejects
+    # that duplicate when constructing the child environment.
+    $processEnvironment = [Environment]::GetEnvironmentVariables("Process")
+    $pathKeys = @($processEnvironment.Keys | Where-Object { $_ -ceq "PATH" })
+    $mixedCasePathKeys = @($processEnvironment.Keys | Where-Object { $_ -ceq "Path" })
+    if ($pathKeys.Count -gt 0 -and $mixedCasePathKeys.Count -gt 0) {
+        [Environment]::SetEnvironmentVariable("PATH", $null, "Process")
+    }
+
+    $process = Start-Process `
+        -FilePath $node `
+        -ArgumentList @($vinext, "dev", "--host", "127.0.0.1", "--port", "3000") `
+        -WorkingDirectory $webRoot `
+        -WindowStyle Hidden `
+        -RedirectStandardOutput $stdoutPath `
+        -RedirectStandardError $stderrPath `
+        -PassThru
+
+    [ordered]@{
+        pid = $process.Id
+        url = $localUrl
+        stdout = $stdoutPath
+        stderr = $stderrPath
+        started_at = (Get-Date).ToString("o")
+    } | ConvertTo-Json | Set-Content -LiteralPath $localStatePath -Encoding UTF8
+
+    for ($attempt = 0; $attempt -lt 20; $attempt++) {
+        if (Test-LocalWeb) {
+            Write-Host "[Nobel] STARTED url=$localUrl pid=$($process.Id)"
+            return
+        }
+        if ($process.HasExited) {
+            break
+        }
+        Start-Sleep -Milliseconds 250
+    }
+
+    if (-not $process.HasExited) {
+        Stop-Process -Id $process.Id -ErrorAction SilentlyContinue
+    }
+    Remove-Item -LiteralPath $localStatePath -Force -ErrorAction SilentlyContinue
+    throw "Local Web App did not become ready. See $stdoutPath and $stderrPath."
+}
+
+function Stop-LocalWeb {
+    $state = Get-LocalState
+    if (-not $state) {
+        if (Test-LocalWeb) {
+            Write-Host "[Nobel] RUNNING url=$localUrl mode=unmanaged"
+            Write-Host "[Nobel] Refusing to stop a process that this script did not start."
+        }
+        else {
+            Write-Host "[Nobel] STOPPED already"
+        }
+        return
+    }
+
+    $process = Get-Process -Id ([int]$state.pid) -ErrorAction SilentlyContinue
+    if ($process) {
+        Stop-Process -Id $process.Id
+        $process.WaitForExit(5000)
+    }
+    Remove-Item -LiteralPath $localStatePath -Force -ErrorAction SilentlyContinue
+    Write-Host "[Nobel] STOPPED pid=$($state.pid)"
+}
+
 function New-DeploymentArchive {
     param([Parameter(Mandatory = $true)][string]$Destination)
 
@@ -216,6 +360,18 @@ function New-DeploymentArchive {
 
 try {
     switch ($Command) {
+        "dev" {
+            Start-WebDev
+        }
+        "local-start" {
+            Start-LocalWeb
+        }
+        "local-status" {
+            Show-LocalStatus
+        }
+        "local-stop" {
+            Stop-LocalWeb
+        }
         "data" {
             Build-WebData
         }

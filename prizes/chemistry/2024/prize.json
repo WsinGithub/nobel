@@ -31,7 +31,23 @@
       "work": {
         "official_text": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids, which can be described as life’s building blocks. In 2003, David Baker succeeded in using these blocks to design a new protein that was unlike any other protein. Baker used computer-based methods, which he had developed. This created opportunities to develop an enormous diversity of new proteins. New proteins can be used in, for example, drugs, vaccines and materials and sensors."
       },
-      "facts_source_id": "david-baker-facts"
+      "facts_source_id": "david-baker-facts",
+      "role": {
+        "summary": "Developed computational methods that design entirely new proteins from amino-acid building blocks.",
+        "tags": [
+          "function:model",
+          "function:method",
+          "stage:origin",
+          "stage:maturation"
+        ],
+        "sources": [
+          "david-baker-facts",
+          "popular-information",
+          "scientific-background",
+          "david-baker-nobel-lecture",
+          "david-baker-lecture-slides"
+        ]
+      }
     },
     {
       "id": "demis-hassabis",
@@ -51,7 +67,23 @@
       "work": {
         "official_text": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids. These are linked together in long strings that fold up to make a three-dimensional structure. In 2020, Demis Hassabis and John Jumper presented an AI model called AlphaFold2. With its help, they have been able to predict the structure of virtually all known proteins. AlphaFold2 has been widely used in many areas, including research into pharmaceuticals and environmental technology."
       },
-      "facts_source_id": "demis-hassabis-facts"
+      "facts_source_id": "demis-hassabis-facts",
+      "role": {
+        "summary": "Co-created AlphaFold2, using AI to make accurate protein-structure prediction broadly usable.",
+        "tags": [
+          "function:model",
+          "function:method",
+          "stage:maturation",
+          "stage:application"
+        ],
+        "sources": [
+          "demis-hassabis-facts",
+          "popular-information",
+          "scientific-background",
+          "demis-hassabis-nobel-lecture",
+          "demis-hassabis-lecture-slides"
+        ]
+      }
     },
     {
       "id": "john-jumper",
@@ -71,7 +103,23 @@
       "work": {
         "official_text": "Proteins control and drive all the chemical reactions that together are the basis of life. Proteins generally consist of 20 different amino acids. These are linked together in long strings that fold up to make a three-dimensional structure. In 2020, John Jumper and Demis Hassabis presented an AI model called AlphaFold2. With its help, they have been able to predict the structure of virtually all known proteins. AlphaFold2 has been widely used in many areas, including research into pharmaceuticals and environmental technology."
       },
-      "facts_source_id": "john-jumper-facts"
+      "facts_source_id": "john-jumper-facts",
+      "role": {
+        "summary": "Co-developed AlphaFold2 into a highly accurate model for predicting protein structures at unprecedented scale.",
+        "tags": [
+          "function:model",
+          "function:method",
+          "stage:maturation",
+          "stage:application"
+        ],
+        "sources": [
+          "john-jumper-facts",
+          "popular-information",
+          "scientific-background",
+          "john-jumper-nobel-lecture",
+          "john-jumper-lecture-slides"
+        ]
+      }
     }
   ],
   "sources": [
@@ -288,21 +336,72 @@
     "sources": [
       "summary",
       "popular-information"
-    ]
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview_2026-07-24.jpg",
+      "source_id": "popular-information",
+      "alt": "Children assemble protein-like structures while a small robot observes, representing protein design and AI-based structure prediction.",
+      "caption": "Computational tools can both design new proteins and predict how amino-acid sequences fold.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
   },
   "contributions": [
     {
       "title": "Computational protein design",
       "laureate_ids": [
         "david-baker"
-      ]
+      ],
+      "story": {
+        "question": {
+          "text": "Can researchers design amino-acid sequences that fold into entirely new, functional proteins?",
+          "sources": [
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Baker developed computational methods for protein design and demonstrated them by creating proteins unlike any found in nature.",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Designed proteins can be tailored for medicines, vaccines, materials and sensors.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
     },
     {
       "title": "Protein structure prediction",
       "laureate_ids": [
         "demis-hassabis",
         "john-jumper"
-      ]
+      ],
+      "story": {
+        "question": {
+          "text": "Can a protein's three-dimensional structure be predicted reliably from its amino-acid sequence?",
+          "sources": [
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Hassabis and Jumper developed AlphaFold2, an AI model that predicts protein structures with high accuracy.",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "AlphaFold2 made structural predictions available for virtually all known proteins and accelerated research across biology and chemistry.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
     }
   ]
 }

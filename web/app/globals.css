@@ -416,6 +416,16 @@ summary:focus-visible {
   padding: 3px 4px 0 0;
 }
 
+@media (min-width: 1181px) {
+  .prize-list {
+    position: sticky;
+    top: 18px;
+    max-height: calc(100dvh - 36px);
+    overscroll-behavior-y: contain;
+    scrollbar-gutter: stable;
+  }
+}
+
 .prize-card {
   position: relative;
   width: 100%;
@@ -526,6 +536,7 @@ summary:focus-visible {
   border-radius: 3px;
   background: var(--paper-strong);
   padding: clamp(24px, 4vw, 44px);
+  scroll-margin-top: 18px;
 }
 
 .dossier-header {

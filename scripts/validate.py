@@ -27,6 +27,7 @@ COUNTRY_CODES = {
     "Jordan": "JO",
     "Switzerland": "CH",
     "the Netherlands": "NL",
+    "Turkey": "TR",
     "United Kingdom": "GB",
     "USA": "US",
 }

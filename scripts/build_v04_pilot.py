@@ -74,6 +74,7 @@ def lecture_sources(
     title: str,
     slides_url: str | None = None,
     slides_filename: str | None = None,
+    page_filename: str | None = None,
 ) -> list[dict]:
     result = [
         {
@@ -86,7 +87,10 @@ def lecture_sources(
                 stored_representation(
                     "html",
                     f"https://www.nobelprize.org/prizes/{category}/{year}/{slug}/lecture/",
-                    f"{slug}-nobel-lecture-page_2026-07-23.html",
+                    (
+                        page_filename
+                        or f"{slug}-nobel-lecture-page_2026-07-23.html"
+                    ),
                 )
             ],
         }
@@ -273,10 +277,65 @@ CASES = [
             {
                 "title": "Computational protein design",
                 "laureate_ids": ["david-baker"],
+                "story": {
+                    "question": {
+                        "text": (
+                            "Can researchers design amino-acid sequences that "
+                            "fold into entirely new, functional proteins?"
+                        ),
+                        "sources": ["popular-information"],
+                    },
+                    "advance": {
+                        "text": (
+                            "Baker developed computational methods for protein "
+                            "design and demonstrated them by creating proteins "
+                            "unlike any found in nature."
+                        ),
+                        "sources": [
+                            "popular-information",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": (
+                            "Designed proteins can be tailored for medicines, "
+                            "vaccines, materials and sensors."
+                        ),
+                        "sources": ["press-release", "popular-information"],
+                    },
+                },
             },
             {
                 "title": "Protein structure prediction",
                 "laureate_ids": ["demis-hassabis", "john-jumper"],
+                "story": {
+                    "question": {
+                        "text": (
+                            "Can a protein's three-dimensional structure be "
+                            "predicted reliably from its amino-acid sequence?"
+                        ),
+                        "sources": ["popular-information"],
+                    },
+                    "advance": {
+                        "text": (
+                            "Hassabis and Jumper developed AlphaFold2, an AI "
+                            "model that predicts protein structures with high "
+                            "accuracy."
+                        ),
+                        "sources": [
+                            "popular-information",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": (
+                            "AlphaFold2 made structural predictions available "
+                            "for virtually all known proteins and accelerated "
+                            "research across biology and chemistry."
+                        ),
+                        "sources": ["press-release", "popular-information"],
+                    },
+                },
             },
         ],
     },
@@ -902,6 +961,475 @@ CASES = [
     },
 ]
 
+CASES += [
+    {
+        "category": "physics",
+        "year": 2024,
+        "title": "The Nobel Prize in Physics 2024",
+        "summary": (
+            "summary_2026-07-24.html",
+            "https://www.nobelprize.org/prizes/physics/2024/summary/",
+        ),
+        "laureates": [
+            {
+                "id": "john-j-hopfield",
+                "file": "hopfield-facts_2026-07-24.html",
+                "url": (
+                    "https://www.nobelprize.org/prizes/physics/2024/"
+                    "hopfield/facts/"
+                ),
+                "born": ("1933-07-15", "US"),
+                "affiliations": [("Princeton University", "US")],
+            },
+            {
+                "id": "geoffrey-hinton",
+                "file": "hinton-facts_2026-07-24.html",
+                "url": (
+                    "https://www.nobelprize.org/prizes/physics/2024/"
+                    "hinton/facts/"
+                ),
+                "born": ("1947-12-06", "GB"),
+                "affiliations": [("University of Toronto", "CA")],
+            },
+        ],
+        "extra_sources": [
+            document_source(
+                "press-release",
+                "press-release",
+                "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+                "press-release_2026-07-24.html",
+                (
+                    "https://www.nobelprize.org/uploads/2024/11/"
+                    "press-physicsprize2024-2.pdf"
+                ),
+                "press-release_2026-07-24.pdf",
+            ),
+            document_source(
+                "popular-information",
+                "popular-information",
+                (
+                    "https://www.nobelprize.org/prizes/physics/2024/"
+                    "popular-information/"
+                ),
+                "popular-information_2026-07-24.html",
+                (
+                    "https://www.nobelprize.org/uploads/2024/11/"
+                    "popular-physicsprize2024-3.pdf"
+                ),
+                "popular-information_2026-07-24.pdf",
+                "They used physics to find patterns in information",
+            ),
+            document_source(
+                "scientific-background",
+                "scientific-background",
+                (
+                    "https://www.nobelprize.org/prizes/physics/2024/"
+                    "advanced-information/"
+                ),
+                "advanced-information-page_2026-07-24.html",
+                (
+                    "https://www.nobelprize.org/uploads/2024/11/"
+                    "advanced-physicsprize2024-3.pdf"
+                ),
+                "scientific-background_2026-07-24.pdf",
+                (
+                    "Foundational discoveries and inventions that enable "
+                    "machine learning with artificial neural networks"
+                ),
+            ),
+            *lecture_sources(
+                "physics",
+                2024,
+                "hopfield",
+                "john-j-hopfield",
+                "Physics is a point of view",
+                (
+                    "https://www.nobelprize.org/uploads/2025/01/"
+                    "hopfield-lecture.pdf"
+                ),
+                "hopfield-lecture-slides_2026-07-24.pdf",
+                page_filename="hopfield-nobel-lecture-page_2026-07-24.html",
+            ),
+            *lecture_sources(
+                "physics",
+                2024,
+                "hinton",
+                "geoffrey-hinton",
+                "Boltzmann Machines",
+                (
+                    "https://www.nobelprize.org/uploads/2024/12/"
+                    "hinton-lecture-1.pdf"
+                ),
+                "hinton-lecture-slides_2026-07-24.pdf",
+                page_filename="hinton-nobel-lecture-page_2026-07-24.html",
+            ),
+        ],
+        "contributions": [
+            {
+                "title": (
+                    "Physics-inspired foundations for artificial neural "
+                    "networks"
+                ),
+                "laureate_ids": [
+                    "john-j-hopfield",
+                    "geoffrey-hinton",
+                ],
+                "story": {
+                    "question": {
+                        "text": (
+                            "How can a network of simple units store patterns "
+                            "and learn characteristic features from data?"
+                        ),
+                        "sources": ["popular-information"],
+                    },
+                    "advance": {
+                        "text": (
+                            "Hopfield created an associative-memory network "
+                            "with a physics-inspired energy landscape, while "
+                            "Hinton developed the Boltzmann machine to learn "
+                            "statistical properties of data."
+                        ),
+                        "sources": [
+                            "popular-information",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": (
+                            "Their work supplied foundational methods for "
+                            "modern machine learning with artificial neural "
+                            "networks."
+                        ),
+                        "sources": ["press-release", "popular-information"],
+                    },
+                },
+            }
+        ],
+    },
+    {
+        "category": "medicine",
+        "year": 2024,
+        "title": "The Nobel Prize in Physiology or Medicine 2024",
+        "summary": (
+            "summary_2026-07-24.html",
+            "https://www.nobelprize.org/prizes/medicine/2024/summary/",
+        ),
+        "laureates": [
+            {
+                "id": "victor-ambros",
+                "file": "ambros-facts_2026-07-24.html",
+                "url": (
+                    "https://www.nobelprize.org/prizes/medicine/2024/"
+                    "ambros/facts/"
+                ),
+                "born": ("1953-12-01", "US"),
+                "affiliations": [("UMass Chan Medical School", "US")],
+            },
+            {
+                "id": "gary-ruvkun",
+                "file": "ruvkun-facts_2026-07-24.html",
+                "url": (
+                    "https://www.nobelprize.org/prizes/medicine/2024/"
+                    "ruvkun/facts/"
+                ),
+                "born": ("1952", "US"),
+                "affiliations": [
+                    ("Massachusetts General Hospital", "US"),
+                    ("Harvard Medical School", "US"),
+                ],
+            },
+        ],
+        "extra_sources": [
+            document_source(
+                "press-release",
+                "press-release",
+                (
+                    "https://www.nobelprize.org/prizes/medicine/2024/"
+                    "press-release/"
+                ),
+                "press-release_2026-07-24.html",
+                (
+                    "https://www.nobelprize.org/uploads/2024/11/"
+                    "press-medicineprize2024.pdf"
+                ),
+                "press-release_2026-07-24.pdf",
+                (
+                    "The discovery of microRNA and its role in "
+                    "post-transcriptional gene regulation"
+                ),
+            ),
+            document_source(
+                "scientific-background",
+                "scientific-background",
+                (
+                    "https://www.nobelprize.org/prizes/medicine/2024/"
+                    "advanced-information/"
+                ),
+                "advanced-information-page_2026-07-24.html",
+                (
+                    "https://www.nobelprize.org/uploads/2024/10/"
+                    "advanced-medicineprize2024-2.pdf"
+                ),
+                "scientific-background_2026-07-24.pdf",
+                (
+                    "The discovery of microRNA and its role in "
+                    "post-transcriptional gene regulation"
+                ),
+            ),
+            *lecture_sources(
+                "medicine",
+                2024,
+                "ambros",
+                "victor-ambros",
+                "A marvelous unfolding story of microRNAs",
+                (
+                    "https://www.nobelprize.org/uploads/2024/12/"
+                    "ambros-lecture.pdf"
+                ),
+                "ambros-lecture-slides_2026-07-24.pdf",
+                page_filename="ambros-nobel-lecture-page_2026-07-24.html",
+            ),
+            *lecture_sources(
+                "medicine",
+                2024,
+                "ruvkun",
+                "gary-ruvkun",
+                (
+                    "A vast and ancient hidden world of microRNAs across "
+                    "the eukaryotes"
+                ),
+                page_filename="ruvkun-nobel-lecture-page_2026-07-24.html",
+            ),
+        ],
+        "contributions": [
+            {
+                "title": (
+                    "Discovery of microRNA-mediated gene regulation"
+                ),
+                "laureate_ids": ["victor-ambros", "gary-ruvkun"],
+                "story": {
+                    "question": {
+                        "text": (
+                            "How do cells with the same genome produce "
+                            "different proteins at the right time and place?"
+                        ),
+                        "sources": ["press-release"],
+                    },
+                    "advance": {
+                        "text": (
+                            "Ambros and Ruvkun discovered microRNA and showed "
+                            "that these tiny non-coding RNAs regulate gene "
+                            "activity by binding to messenger RNA."
+                        ),
+                        "sources": [
+                            "press-release",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": (
+                            "The discovery revealed a previously unknown and "
+                            "widely conserved layer of gene regulation that "
+                            "is fundamental to development and physiology."
+                        ),
+                        "sources": [
+                            "press-release",
+                            "scientific-background",
+                        ],
+                    },
+                },
+            }
+        ],
+    },
+    {
+        "category": "economic-sciences",
+        "year": 2024,
+        "title": (
+            "The Sveriges Riksbank Prize in Economic Sciences in Memory of "
+            "Alfred Nobel 2024"
+        ),
+        "summary": (
+            "summary_2026-07-24.html",
+            (
+                "https://www.nobelprize.org/prizes/economic-sciences/2024/"
+                "summary/"
+            ),
+        ),
+        "laureates": [
+            {
+                "id": "daron-acemoglu",
+                "file": "acemoglu-facts_2026-07-24.html",
+                "url": (
+                    "https://www.nobelprize.org/prizes/economic-sciences/"
+                    "2024/acemoglu/facts/"
+                ),
+                "born": ("1967-09-03", "TR"),
+                "affiliations": [
+                    ("Massachusetts Institute of Technology (MIT)", "US")
+                ],
+            },
+            {
+                "id": "simon-henry-roberts-johnson",
+                "file": "johnson-facts_2026-07-24.html",
+                "url": (
+                    "https://www.nobelprize.org/prizes/economic-sciences/"
+                    "2024/johnson/facts/"
+                ),
+                "born": ("1963", "GB"),
+                "affiliations": [
+                    ("Massachusetts Institute of Technology (MIT)", "US")
+                ],
+            },
+            {
+                "id": "james-a-robinson",
+                "file": "robinson-facts_2026-07-24.html",
+                "url": (
+                    "https://www.nobelprize.org/prizes/economic-sciences/"
+                    "2024/robinson/facts/"
+                ),
+                "born": ("1960", None),
+                "affiliations": [("University of Chicago", "US")],
+            },
+        ],
+        "extra_sources": [
+            document_source(
+                "press-release",
+                "press-release",
+                (
+                    "https://www.nobelprize.org/prizes/economic-sciences/"
+                    "2024/press-release/"
+                ),
+                "press-release_2026-07-24.html",
+                (
+                    "https://www.nobelprize.org/uploads/2024/10/"
+                    "press-economicsciencesprize2024.pdf"
+                ),
+                "press-release_2026-07-24.pdf",
+            ),
+            document_source(
+                "popular-information",
+                "popular-information",
+                (
+                    "https://www.nobelprize.org/prizes/economic-sciences/"
+                    "2024/popular-information/"
+                ),
+                "popular-information_2026-07-24.html",
+                (
+                    "https://www.nobelprize.org/uploads/2024/10/"
+                    "popular-economicsciencesprize2024.pdf"
+                ),
+                "popular-information_2026-07-24.pdf",
+                (
+                    "They provided an explanation for why some countries "
+                    "are rich and others poor"
+                ),
+            ),
+            document_source(
+                "scientific-background",
+                "scientific-background",
+                (
+                    "https://www.nobelprize.org/prizes/economic-sciences/"
+                    "2024/advanced-information/"
+                ),
+                "advanced-information-page_2026-07-24.html",
+                (
+                    "https://www.nobelprize.org/uploads/2024/10/"
+                    "advanced-economicsciencesprize2024.pdf"
+                ),
+                "scientific-background_2026-07-24.pdf",
+                (
+                    "Institutions and prosperity: Understanding the "
+                    "driving forces behind economic differences"
+                ),
+            ),
+            *lecture_sources(
+                "economic-sciences",
+                2024,
+                "acemoglu",
+                "daron-acemoglu",
+                "Institutions, Technology and Prosperity",
+                (
+                    "https://www.nobelprize.org/uploads/2025/01/"
+                    "acemoglu-lecture.pdf"
+                ),
+                "acemoglu-lecture-slides_2026-07-24.pdf",
+                page_filename="acemoglu-nobel-lecture-page_2026-07-24.html",
+            ),
+            *lecture_sources(
+                "economic-sciences",
+                2024,
+                "johnson",
+                "simon-henry-roberts-johnson",
+                (
+                    "Disease Environments, the Mortality of Europeans, and "
+                    "the Creation of Institutions in the Colonial Era"
+                ),
+                (
+                    "https://www.nobelprize.org/uploads/2024/12/"
+                    "johnson-lecture.pdf"
+                ),
+                "johnson-lecture-slides_2026-07-24.pdf",
+                page_filename="johnson-nobel-lecture-page_2026-07-24.html",
+            ),
+            *lecture_sources(
+                "economic-sciences",
+                2024,
+                "robinson",
+                "james-a-robinson",
+                "Paths towards the Periphery",
+                (
+                    "https://www.nobelprize.org/uploads/2024/12/"
+                    "robinson-lecture.pdf"
+                ),
+                "robinson-lecture-slides_2026-07-24.pdf",
+                page_filename="robinson-nobel-lecture-page_2026-07-24.html",
+            ),
+        ],
+        "contributions": [
+            {
+                "title": (
+                    "How institutions shape long-run national prosperity"
+                ),
+                "laureate_ids": [
+                    "daron-acemoglu",
+                    "simon-henry-roberts-johnson",
+                    "james-a-robinson",
+                ],
+                "story": {
+                    "question": {
+                        "text": (
+                            "Why do large and persistent differences in "
+                            "prosperity remain between nations?"
+                        ),
+                        "sources": ["popular-information"],
+                    },
+                    "advance": {
+                        "text": (
+                            "The laureates used the historical formation of "
+                            "colonial institutions to establish a causal link "
+                            "between institutions and prosperity, and built "
+                            "theories of why institutions persist or change."
+                        ),
+                        "sources": [
+                            "popular-information",
+                            "scientific-background",
+                        ],
+                    },
+                    "significance": {
+                        "text": (
+                            "Their work explains why inclusive institutions "
+                            "support broad prosperity while extractive "
+                            "institutions can lock countries into persistent "
+                            "inequality and low growth."
+                        ),
+                        "sources": ["press-release", "popular-information"],
+                    },
+                },
+            }
+        ],
+    },
+]
+
 DISPLAY_PROFILES = {
     "chemistry/1912": {
         "label": "Grignard Reagents · Catalytic Hydrogenation",
@@ -937,6 +1465,22 @@ DISPLAY_PROFILES = {
         ),
         "tags": ["protein-science", "artificial-intelligence"],
         "sources": ["summary", "popular-information"],
+        "figure": {
+            "path": "sources/popular-information-overview_2026-07-24.jpg",
+            "source_id": "popular-information",
+            "alt": (
+                "Children assemble protein-like structures while a small "
+                "robot observes, representing protein design and AI-based "
+                "structure prediction."
+            ),
+            "caption": (
+                "Computational tools can both design new proteins and predict "
+                "how amino-acid sequences fold."
+            ),
+            "credit": (
+                "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+            ),
+        },
     },
     "chemistry/2025": {
         "label": "Metal–Organic Frameworks (MOFs)",
@@ -970,6 +1514,33 @@ DISPLAY_PROFILES = {
         ),
         "tags": ["immunology", "antibodies", "biotechnology"],
         "sources": ["summary", "press-release"],
+    },
+    "medicine/2024": {
+        "label": "microRNA · Gene Regulation",
+        "one_liner": (
+            "Tiny non-coding RNAs that regulate gene activity after "
+            "transcription."
+        ),
+        "tags": ["genetics", "gene-regulation", "microrna"],
+        "sources": ["summary", "press-release", "scientific-background"],
+        "figure": {
+            "path": (
+                "sources/press-release-microrna-overview_2026-07-24.jpg"
+            ),
+            "source_id": "press-release",
+            "alt": (
+                "A microRNA binds messenger RNA and blocks protein production, "
+                "affecting development, physiology and disease."
+            ),
+            "caption": (
+                "microRNAs add a conserved regulatory layer between messenger "
+                "RNA and protein production."
+            ),
+            "credit": (
+                "© The Nobel Committee for Physiology or Medicine. "
+                "Illustration: Mattias Karlén"
+            ),
+        },
     },
     "medicine/2025": {
         "label": "Peripheral Immune Tolerance",
@@ -1008,6 +1579,34 @@ DISPLAY_PROFILES = {
         "tags": ["quantum-physics", "light", "electrons"],
         "sources": ["summary", "albert-einstein-facts"],
     },
+    "physics/2024": {
+        "label": "Artificial Neural Networks",
+        "one_liner": (
+            "Hopfield networks and Boltzmann machines that laid foundations "
+            "for modern machine learning."
+        ),
+        "tags": [
+            "machine-learning",
+            "neural-networks",
+            "statistical-physics",
+        ],
+        "sources": ["summary", "popular-information", "scientific-background"],
+        "figure": {
+            "path": "sources/popular-information-overview_2026-07-24.jpg",
+            "source_id": "popular-information",
+            "alt": (
+                "A person balances on interconnected nodes of an artificial "
+                "neural network."
+            ),
+            "caption": (
+                "Physics-inspired network models made it possible to store "
+                "patterns and learn features from data."
+            ),
+            "credit": (
+                "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+            ),
+        },
+    },
     "physics/2025": {
         "label": "Macroscopic Quantum Tunnelling",
         "one_liner": (
@@ -1028,6 +1627,34 @@ DISPLAY_PROFILES = {
             "caption": (
                 "A superconducting circuit brings quantum tunnelling and "
                 "quantised energy to a human-scale system."
+            ),
+            "credit": (
+                "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+            ),
+        },
+    },
+    "economic-sciences/2024": {
+        "label": "Institutions · Prosperity",
+        "one_liner": (
+            "How inclusive and extractive institutions create persistent "
+            "differences in national prosperity."
+        ),
+        "tags": [
+            "institutions",
+            "economic-development",
+            "political-economy",
+        ],
+        "sources": ["summary", "popular-information", "scientific-background"],
+        "figure": {
+            "path": "sources/popular-information-overview_2026-07-24.jpg",
+            "source_id": "popular-information",
+            "alt": (
+                "A mirrored institutional building depicts inclusive and "
+                "extractive political and economic systems."
+            ),
+            "caption": (
+                "Institutional structures can distribute power broadly or "
+                "concentrate it, shaping long-run prosperity."
             ),
             "credit": (
                 "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
@@ -1064,6 +1691,203 @@ DISPLAY_PROFILES = {
 }
 
 ROLE_PROFILES = {
+    "chemistry/2024": {
+        "david-baker": {
+            "summary": (
+                "Developed computational methods that design entirely new "
+                "proteins from amino-acid building blocks."
+            ),
+            "tags": [
+                "function:model",
+                "function:method",
+                "stage:origin",
+                "stage:maturation",
+            ],
+            "sources": [
+                "david-baker-facts",
+                "popular-information",
+                "scientific-background",
+                "david-baker-nobel-lecture",
+                "david-baker-lecture-slides",
+            ],
+        },
+        "demis-hassabis": {
+            "summary": (
+                "Co-created AlphaFold2, using AI to make accurate protein-"
+                "structure prediction broadly usable."
+            ),
+            "tags": [
+                "function:model",
+                "function:method",
+                "stage:maturation",
+                "stage:application",
+            ],
+            "sources": [
+                "demis-hassabis-facts",
+                "popular-information",
+                "scientific-background",
+                "demis-hassabis-nobel-lecture",
+                "demis-hassabis-lecture-slides",
+            ],
+        },
+        "john-jumper": {
+            "summary": (
+                "Co-developed AlphaFold2 into a highly accurate model for "
+                "predicting protein structures at unprecedented scale."
+            ),
+            "tags": [
+                "function:model",
+                "function:method",
+                "stage:maturation",
+                "stage:application",
+            ],
+            "sources": [
+                "john-jumper-facts",
+                "popular-information",
+                "scientific-background",
+                "john-jumper-nobel-lecture",
+                "john-jumper-lecture-slides",
+            ],
+        },
+    },
+    "physics/2024": {
+        "john-j-hopfield": {
+            "summary": (
+                "Created an associative-memory network that stores and "
+                "reconstructs patterns through a physics-inspired energy "
+                "landscape."
+            ),
+            "tags": [
+                "function:concept",
+                "function:model",
+                "stage:origin",
+            ],
+            "sources": [
+                "john-j-hopfield-facts",
+                "popular-information",
+                "scientific-background",
+                "john-j-hopfield-nobel-lecture",
+                "john-j-hopfield-lecture-slides",
+            ],
+        },
+        "geoffrey-hinton": {
+            "summary": (
+                "Developed the Boltzmann machine, enabling neural networks "
+                "to learn characteristic features from data."
+            ),
+            "tags": [
+                "function:model",
+                "function:method",
+                "stage:origin",
+                "stage:maturation",
+            ],
+            "sources": [
+                "geoffrey-hinton-facts",
+                "popular-information",
+                "scientific-background",
+                "geoffrey-hinton-nobel-lecture",
+                "geoffrey-hinton-lecture-slides",
+            ],
+        },
+    },
+    "medicine/2024": {
+        "victor-ambros": {
+            "summary": (
+                "Discovered that lin-4 encodes a tiny regulatory RNA and "
+                "helped reveal how it suppresses a target messenger RNA."
+            ),
+            "tags": [
+                "function:discovery",
+                "function:experiment",
+                "stage:origin",
+                "stage:validation",
+            ],
+            "sources": [
+                "victor-ambros-facts",
+                "press-release",
+                "scientific-background",
+                "victor-ambros-nobel-lecture",
+                "victor-ambros-lecture-slides",
+            ],
+        },
+        "gary-ruvkun": {
+            "summary": (
+                "Identified microRNA target regulation and helped show that "
+                "this mechanism is conserved across multicellular organisms."
+            ),
+            "tags": [
+                "function:discovery",
+                "function:experiment",
+                "stage:validation",
+                "stage:maturation",
+            ],
+            "sources": [
+                "gary-ruvkun-facts",
+                "press-release",
+                "scientific-background",
+                "gary-ruvkun-nobel-lecture",
+            ],
+        },
+    },
+    "economic-sciences/2024": {
+        "daron-acemoglu": {
+            "summary": (
+                "Co-developed empirical evidence linking institutions to "
+                "prosperity and theories explaining institutional persistence "
+                "and change."
+            ),
+            "tags": [
+                "function:discovery",
+                "function:theory",
+                "function:model",
+                "stage:origin",
+            ],
+            "sources": [
+                "daron-acemoglu-facts",
+                "popular-information",
+                "scientific-background",
+                "daron-acemoglu-nobel-lecture",
+                "daron-acemoglu-lecture-slides",
+            ],
+        },
+        "simon-henry-roberts-johnson": {
+            "summary": (
+                "Co-developed the historical empirical strategy showing how "
+                "colonial institutions caused persistent prosperity gaps."
+            ),
+            "tags": [
+                "function:discovery",
+                "function:method",
+                "stage:validation",
+            ],
+            "sources": [
+                "simon-henry-roberts-johnson-facts",
+                "popular-information",
+                "scientific-background",
+                "simon-henry-roberts-johnson-nobel-lecture",
+                "simon-henry-roberts-johnson-lecture-slides",
+            ],
+        },
+        "james-a-robinson": {
+            "summary": (
+                "Co-developed evidence and models explaining why inclusive "
+                "or extractive institutions persist and change."
+            ),
+            "tags": [
+                "function:discovery",
+                "function:theory",
+                "function:model",
+                "stage:origin",
+            ],
+            "sources": [
+                "james-a-robinson-facts",
+                "popular-information",
+                "scientific-background",
+                "james-a-robinson-nobel-lecture",
+                "james-a-robinson-lecture-slides",
+            ],
+        },
+    },
     "chemistry/2025": {
         "richard-robson": {
             "summary": (

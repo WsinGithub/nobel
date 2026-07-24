@@ -1,0 +1,278 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2024",
+  "category": "medicine",
+  "year": 2024,
+  "title": "The Nobel Prize in Physiology or Medicine 2024",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2024 was awarded jointly to Victor Ambros and Gary Ruvkun \"for the discovery of microRNA and its role in post-transcriptional gene regulation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "victor-ambros",
+      "name": "Victor Ambros",
+      "share": "1/2",
+      "motivation": "for the discovery of microRNA and its role in post-transcriptional gene regulation",
+      "born": {
+        "date": "1953-12-01",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "UMass Chan Medical School",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Our genome can be likened to an instruction manual for all cells in our body. Every cell contains the same set of instructions. Yet, different cell types have very distinct characteristics. These differences arise from gene regulation, which allows each cell to select only the relevant instructions. In 1993, Victor Ambros and Gary Ruvkun discovered microRNA, a new class of tiny RNA molecules that play a crucial role in gene regulation. This new dimension to gene regulation is fundamentally important for how organisms develop and function."
+      },
+      "facts_source_id": "victor-ambros-facts",
+      "role": {
+        "summary": "Discovered that lin-4 encodes a tiny regulatory RNA and helped reveal how it suppresses a target messenger RNA.",
+        "tags": [
+          "function:discovery",
+          "function:experiment",
+          "stage:origin",
+          "stage:validation"
+        ],
+        "sources": [
+          "victor-ambros-facts",
+          "press-release",
+          "scientific-background",
+          "victor-ambros-nobel-lecture",
+          "victor-ambros-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "gary-ruvkun",
+      "name": "Gary Ruvkun",
+      "share": "1/2",
+      "motivation": "for the discovery of microRNA and its role in post-transcriptional gene regulation",
+      "born": {
+        "date": "1952",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts General Hospital",
+          "country": "US"
+        },
+        {
+          "organization": "Harvard Medical School",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Our genome can be likened to an instruction manual for all cells in our body. Every cell contains the same set of instructions. Yet, different cell types have very distinct characteristics. These differences arise from gene regulation, which allows each cell to select only the relevant instructions. In 1993, Gary Ruvkun and Victor Ambros discovered microRNA, a new class of tiny RNA molecules that play a crucial role in gene regulation. This new dimension to gene regulation is fundamentally important for how organisms develop and function."
+      },
+      "facts_source_id": "gary-ruvkun-facts",
+      "role": {
+        "summary": "Identified microRNA target regulation and helped show that this mechanism is conserved across multicellular organisms.",
+        "tags": [
+          "function:discovery",
+          "function:experiment",
+          "stage:validation",
+          "stage:maturation"
+        ],
+        "sources": [
+          "gary-ruvkun-facts",
+          "press-release",
+          "scientific-background",
+          "gary-ruvkun-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2024/summary/",
+          "path": "sources/summary_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "victor-ambros-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "victor-ambros"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2024/ambros/facts/",
+          "path": "sources/ambros-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "gary-ruvkun-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "gary-ruvkun"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2024/ruvkun/facts/",
+          "path": "sources/ruvkun-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2024/press-release/",
+          "path": "sources/press-release_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/11/press-medicineprize2024.pdf",
+          "path": "sources/press-release_2026-07-24.pdf"
+        }
+      ],
+      "title": "The discovery of microRNA and its role in post-transcriptional gene regulation"
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2024/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/10/advanced-medicineprize2024-2.pdf",
+          "path": "sources/scientific-background_2026-07-24.pdf"
+        }
+      ],
+      "title": "The discovery of microRNA and its role in post-transcriptional gene regulation"
+    },
+    {
+      "id": "victor-ambros-nobel-lecture",
+      "title": "A marvelous unfolding story of microRNAs",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "victor-ambros"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2024/ambros/lecture/",
+          "path": "sources/ambros-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "victor-ambros-lecture-slides",
+      "title": "A marvelous unfolding story of microRNAs",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "victor-ambros"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/12/ambros-lecture.pdf",
+          "path": "sources/ambros-lecture-slides_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gary-ruvkun-nobel-lecture",
+      "title": "A vast and ancient hidden world of microRNAs across the eukaryotes",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "gary-ruvkun"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2024/ruvkun/lecture/",
+          "path": "sources/ruvkun-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "microRNA · Gene Regulation",
+    "one_liner": "Tiny non-coding RNAs that regulate gene activity after transcription.",
+    "tags": [
+      "genetics",
+      "gene-regulation",
+      "microrna"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/press-release-microrna-overview_2026-07-24.jpg",
+      "source_id": "press-release",
+      "alt": "A microRNA binds messenger RNA and blocks protein production, affecting development, physiology and disease.",
+      "caption": "microRNAs add a conserved regulatory layer between messenger RNA and protein production.",
+      "credit": "© The Nobel Committee for Physiology or Medicine. Illustration: Mattias Karlén"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Discovery of microRNA-mediated gene regulation",
+      "laureate_ids": [
+        "victor-ambros",
+        "gary-ruvkun"
+      ],
+      "story": {
+        "question": {
+          "text": "How do cells with the same genome produce different proteins at the right time and place?",
+          "sources": [
+            "press-release"
+          ]
+        },
+        "advance": {
+          "text": "Ambros and Ruvkun discovered microRNA and showed that these tiny non-coding RNAs regulate gene activity by binding to messenger RNA.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The discovery revealed a previously unknown and widely conserved layer of gene regulation that is fundamental to development and physiology.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

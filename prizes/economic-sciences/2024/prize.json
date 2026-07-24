@@ -1,0 +1,396 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2024",
+  "category": "economic-sciences",
+  "year": 2024,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2024",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2024 was awarded jointly to Daron Acemoglu, Simon Henry Roberts Johnson and James A. Robinson \"for studies of how institutions are formed and affect prosperity\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "daron-acemoglu",
+      "name": "Daron Acemoglu",
+      "share": "1/3",
+      "motivation": "for studies of how institutions are formed and affect prosperity",
+      "born": {
+        "date": "1967-09-03",
+        "country": "TR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "There are vast differences in prosperity between nations. One important explanation for this is persistent differences in societal institutions. By examining the various political and economic systems introduced by European colonisers, Daron Acemoglu, Simon Johnson and James A. Robinson have been able to demonstrate a relationship between institutions and prosperity. They have also developed theoretical tools that can explain why differences in institutions persist and how institutions can change."
+      },
+      "facts_source_id": "daron-acemoglu-facts",
+      "role": {
+        "summary": "Co-developed empirical evidence linking institutions to prosperity and theories explaining institutional persistence and change.",
+        "tags": [
+          "function:discovery",
+          "function:theory",
+          "function:model",
+          "stage:origin"
+        ],
+        "sources": [
+          "daron-acemoglu-facts",
+          "popular-information",
+          "scientific-background",
+          "daron-acemoglu-nobel-lecture",
+          "daron-acemoglu-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "simon-henry-roberts-johnson",
+      "name": "Simon Henry Roberts Johnson",
+      "share": "1/3",
+      "motivation": "for studies of how institutions are formed and affect prosperity",
+      "born": {
+        "date": "1963",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "There are vast differences in prosperity between nations. One important explanation for this is persistent differences in societal institutions. By examining the various political and economic systems introduced by European colonisers, Simon Johnson, Daron Acemoglu and James A. Robinson have been able to demonstrate a relationship between institutions and prosperity. They have also developed theoretical tools that can explain why differences in institutions persist and how institutions can change."
+      },
+      "facts_source_id": "simon-henry-roberts-johnson-facts",
+      "role": {
+        "summary": "Co-developed the historical empirical strategy showing how colonial institutions caused persistent prosperity gaps.",
+        "tags": [
+          "function:discovery",
+          "function:method",
+          "stage:validation"
+        ],
+        "sources": [
+          "simon-henry-roberts-johnson-facts",
+          "popular-information",
+          "scientific-background",
+          "simon-henry-roberts-johnson-nobel-lecture",
+          "simon-henry-roberts-johnson-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "james-a-robinson",
+      "name": "James A. Robinson",
+      "share": "1/3",
+      "motivation": "for studies of how institutions are formed and affect prosperity",
+      "born": {
+        "date": "1960"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "There are vast differences in prosperity between nations. One important explanation for this is persistent differences in societal institutions. By examining the various political and economic systems introduced by European colonisers, James A. Robinson, Daron Acemoglu and Simon Johnson have been able to demonstrate a relationship between institutions and prosperity. They have also developed theoretical tools that can explain why differences in institutions persist and how institutions can change."
+      },
+      "facts_source_id": "james-a-robinson-facts",
+      "role": {
+        "summary": "Co-developed evidence and models explaining why inclusive or extractive institutions persist and change.",
+        "tags": [
+          "function:discovery",
+          "function:theory",
+          "function:model",
+          "stage:origin"
+        ],
+        "sources": [
+          "james-a-robinson-facts",
+          "popular-information",
+          "scientific-background",
+          "james-a-robinson-nobel-lecture",
+          "james-a-robinson-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/",
+          "path": "sources/summary_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "daron-acemoglu-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "daron-acemoglu"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/",
+          "path": "sources/acemoglu-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "simon-henry-roberts-johnson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "simon-henry-roberts-johnson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/johnson/facts/",
+          "path": "sources/johnson-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "james-a-robinson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "james-a-robinson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/facts/",
+          "path": "sources/robinson-facts_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/press-release/",
+          "path": "sources/press-release_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/10/press-economicsciencesprize2024.pdf",
+          "path": "sources/press-release_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/popular-information/",
+          "path": "sources/popular-information_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/10/popular-economicsciencesprize2024.pdf",
+          "path": "sources/popular-information_2026-07-24.pdf"
+        }
+      ],
+      "title": "They provided an explanation for why some countries are rich and others poor"
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-24.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/10/advanced-economicsciencesprize2024.pdf",
+          "path": "sources/scientific-background_2026-07-24.pdf"
+        }
+      ],
+      "title": "Institutions and prosperity: Understanding the driving forces behind economic differences"
+    },
+    {
+      "id": "daron-acemoglu-nobel-lecture",
+      "title": "Institutions, Technology and Prosperity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "daron-acemoglu"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/lecture/",
+          "path": "sources/acemoglu-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "daron-acemoglu-lecture-slides",
+      "title": "Institutions, Technology and Prosperity",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "daron-acemoglu"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/01/acemoglu-lecture.pdf",
+          "path": "sources/acemoglu-lecture-slides_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "simon-henry-roberts-johnson-nobel-lecture",
+      "title": "Disease Environments, the Mortality of Europeans, and the Creation of Institutions in the Colonial Era",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "simon-henry-roberts-johnson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/johnson/lecture/",
+          "path": "sources/johnson-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "simon-henry-roberts-johnson-lecture-slides",
+      "title": "Disease Environments, the Mortality of Europeans, and the Creation of Institutions in the Colonial Era",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "simon-henry-roberts-johnson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/12/johnson-lecture.pdf",
+          "path": "sources/johnson-lecture-slides_2026-07-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "james-a-robinson-nobel-lecture",
+      "title": "Paths towards the Periphery",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-a-robinson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/lecture/",
+          "path": "sources/robinson-nobel-lecture-page_2026-07-24.html"
+        }
+      ]
+    },
+    {
+      "id": "james-a-robinson-lecture-slides",
+      "title": "Paths towards the Periphery",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "james-a-robinson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/12/robinson-lecture.pdf",
+          "path": "sources/robinson-lecture-slides_2026-07-24.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Institutions · Prosperity",
+    "one_liner": "How inclusive and extractive institutions create persistent differences in national prosperity.",
+    "tags": [
+      "institutions",
+      "economic-development",
+      "political-economy"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview_2026-07-24.jpg",
+      "source_id": "popular-information",
+      "alt": "A mirrored institutional building depicts inclusive and extractive political and economic systems.",
+      "caption": "Institutional structures can distribute power broadly or concentrate it, shaping long-run prosperity.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "How institutions shape long-run national prosperity",
+      "laureate_ids": [
+        "daron-acemoglu",
+        "simon-henry-roberts-johnson",
+        "james-a-robinson"
+      ],
+      "story": {
+        "question": {
+          "text": "Why do large and persistent differences in prosperity remain between nations?",
+          "sources": [
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "The laureates used the historical formation of colonial institutions to establish a causal link between institutions and prosperity, and built theories of why institutions persist or change.",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Their work explains why inclusive institutions support broad prosperity while extractive institutions can lock countries into persistent inequality and low growth.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}
