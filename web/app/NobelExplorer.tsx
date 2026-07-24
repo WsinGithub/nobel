@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 type LifeEvent = {
   date: string;
@@ -860,6 +860,7 @@ function ClustersView({
 
 export function NobelExplorer({ catalog }: { catalog: Catalog }) {
   const [view, setView] = useState<View>("browse");
+  const [railCollapsed, setRailCollapsed] = useState(false);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
   const [sort, setSort] = useState("newest");
@@ -876,6 +877,31 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     catalog.clusters.find((cluster) => cluster.prize_count > 0)?.id ??
       catalog.clusters[0].id,
   );
+
+  useEffect(() => {
+    try {
+      setRailCollapsed(
+        window.localStorage.getItem("nobel-atlas:rail-collapsed") === "true",
+      );
+    } catch {
+      // Keep the default expanded state when browser storage is unavailable.
+    }
+  }, []);
+
+  const toggleRail = () => {
+    setRailCollapsed((current) => {
+      const next = !current;
+      try {
+        window.localStorage.setItem(
+          "nobel-atlas:rail-collapsed",
+          String(next),
+        );
+      } catch {
+        // The layout still works when browser storage is unavailable.
+      }
+      return next;
+    });
+  };
 
   const filteredPrizes = useMemo(() => {
     const normalized = query.trim().toLowerCase();
@@ -934,8 +960,20 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
   };
 
   return (
-    <div className="app-shell">
-      <aside className="side-rail">
+    <div className={`app-shell${railCollapsed ? " rail-collapsed" : ""}`}>
+      <aside className="side-rail" id="side-rail-navigation">
+        <button
+          aria-controls="side-rail-navigation"
+          aria-expanded={!railCollapsed}
+          aria-label={railCollapsed ? "展开侧栏" : "收起侧栏"}
+          className="rail-toggle"
+          onClick={toggleRail}
+          title={railCollapsed ? "展开侧栏" : "收起侧栏"}
+          type="button"
+        >
+          <span aria-hidden="true">{railCollapsed ? "›" : "‹"}</span>
+        </button>
+
         <div className="brand-mark">
           <div className="brand-medal">N</div>
           <div className="brand-copy">
@@ -948,6 +986,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
         <nav className="rail-nav" aria-label="Primary navigation">
           {viewLabels.map((item) => (
             <button
+              aria-label={item.label}
               className={`rail-button${view === item.id ? " active" : ""}`}
               key={item.id}
               onClick={() => setView(item.id)}

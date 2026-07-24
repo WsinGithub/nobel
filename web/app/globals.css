@@ -79,6 +79,38 @@ summary:focus-visible {
   background: rgba(246, 243, 235, 0.96);
   padding: 28px 22px 22px;
   backdrop-filter: blur(14px);
+  transition:
+    width 180ms ease,
+    padding 180ms ease;
+}
+
+.rail-toggle {
+  position: absolute;
+  top: 34px;
+  right: -15px;
+  z-index: 1;
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--paper-strong);
+  color: var(--ink-soft);
+  cursor: pointer;
+  font-family: var(--sans);
+  font-size: 20px;
+  line-height: 1;
+  transition:
+    border-color 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.rail-toggle:hover {
+  border-color: var(--ink);
+  color: var(--oxide);
+  transform: scale(1.06);
 }
 
 .brand-mark {
@@ -216,6 +248,45 @@ summary:focus-visible {
 .main-canvas {
   margin-left: 248px;
   min-height: 100vh;
+  transition: margin-left 180ms ease;
+}
+
+.app-shell.rail-collapsed .side-rail {
+  width: 72px;
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+.app-shell.rail-collapsed .main-canvas {
+  margin-left: 72px;
+}
+
+.app-shell.rail-collapsed .brand-mark {
+  justify-content: center;
+}
+
+.app-shell.rail-collapsed .brand-copy,
+.app-shell.rail-collapsed .rail-label,
+.app-shell.rail-collapsed .category-nav,
+.app-shell.rail-collapsed .rail-note,
+.app-shell.rail-collapsed .rail-button span {
+  display: none;
+}
+
+.app-shell.rail-collapsed .rail-nav {
+  gap: 8px;
+  margin: 32px 0 0;
+}
+
+.app-shell.rail-collapsed .rail-button {
+  justify-content: center;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.app-shell.rail-collapsed .rail-button small {
+  font-size: 10px;
+  letter-spacing: 0.08em;
 }
 
 .topbar {
@@ -1315,7 +1386,8 @@ summary:focus-visible {
     display: none;
   }
 
-  .main-canvas {
+  .main-canvas,
+  .app-shell.rail-collapsed .main-canvas {
     margin-left: 0;
   }
 
