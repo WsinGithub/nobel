@@ -615,20 +615,19 @@ summary:focus-visible {
 
 .overview-figure {
   display: grid;
+  align-self: start;
   margin: 0;
-  background: var(--ink);
+  background: var(--paper-strong);
 }
 
 .overview-figure img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: auto;
   background: #fff;
-  object-fit: contain;
 }
 
 .overview-figure figcaption {
-  align-self: end;
   padding: 10px 13px;
   background: var(--paper-strong);
   color: var(--ink-soft);
