@@ -1,0 +1,407 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2021",
+  "category": "physics",
+  "year": 2021,
+  "title": "The Nobel Prize in Physics 2021",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2021 was awarded \"for groundbreaking contributions to our understanding of complex physical systems\" with one half jointly to Syukuro Manabe and Klaus Hasselmann \"for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming\" and the other half to Giorgio Parisi \"for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "syukuro-manabe",
+      "name": "Syukuro Manabe",
+      "share": "1/4",
+      "motivation": "for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming",
+      "born": {
+        "date": "1931-09-21",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Our world is full of complex systems characterised by randomness and disorder. One complex system of vital importance to humankind is Earth’s climate. Syukuro Manabe demonstrated how increased levels of carbon dioxide in the atmosphere lead to increased temperatures at the surface of the Earth. In the 1960s, he led the development of physical models of the Earth’s climate and was the first person to explore the interaction between radiation balance and the vertical transport of air masses. His work laid the foundation for the development of current climate models."
+      },
+      "facts_source_id": "manabe-facts",
+      "role": {
+        "summary": "Developed physically grounded climate models that connected atmospheric carbon dioxide, radiative balance and vertical convection, establishing a quantitative basis for projected global warming.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "manabe-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "manabe-nobel-lecture",
+          "manabe-nobel-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "klaus-hasselmann",
+      "name": "Klaus Hasselmann",
+      "share": "1/4",
+      "motivation": "for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming",
+      "born": {
+        "date": "1931-10-25",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Max Planck Institute for Meteorology",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Our world is full of complex systems characterised by randomness and disorder. One complex system of vital importance to humankind is Earth’s climate. In the 1970s, Klaus Hasselmann created a model that links together weather and climate, thus answering the question of why climate models can be reliable despite weather being changeable and chaotic. He also developed methods for identifying specific signals that both natural phenomena and human activities imprint in the climate. An important result is that the increased temperature in the atmosphere is due to human emissions of carbon dioxide."
+      },
+      "facts_source_id": "hasselmann-facts",
+      "role": {
+        "summary": "Linked fast, chaotic weather to slow climate variability and developed fingerprint methods that attribute observed warming to human emissions.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "hasselmann-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "hasselmann-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "giorgio-parisi",
+      "name": "Giorgio Parisi",
+      "share": "1/2",
+      "motivation": "for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales",
+      "born": {
+        "date": "1948-08-04",
+        "country": "IT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Sapienza University of Rome",
+          "country": "IT"
+        }
+      ],
+      "work": {
+        "official_text": "Our world is full of complex systems characterised by randomness and disorder. Around 1980, Giorgio Parisi discovered hidden patterns in disordered complex materials. His discoveries are among the most important contributions to the theory of complex systems. They make it possible to understand and describe many different and apparently entirely random materials and phenomena, not only in physics but also in other, very different areas, such as mathematics, biology, neuroscience and machine learning."
+      },
+      "facts_source_id": "parisi-facts",
+      "role": {
+        "summary": "Revealed replica-symmetry-breaking structure in spin glasses, exposing hidden order and multiple equilibria across disordered complex systems.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "parisi-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "parisi-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2021/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "manabe-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "syukuro-manabe"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2021/manabe/facts/",
+          "path": "sources/manabe-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "hasselmann-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "klaus-hasselmann"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2021/hasselmann/facts/",
+          "path": "sources/hasselmann-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "parisi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "giorgio-parisi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2021/parisi/facts/",
+          "path": "sources/parisi-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2021/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/press-physicsprize2021.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "They found hidden patterns in the climate and in other complex phenomena",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2021/popular-information/",
+          "path": "sources/popular-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/popular-physicsprize2021-2.pdf",
+          "path": "sources/popular-information_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "For groundbreaking contributions to our understanding of complex physical systems",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2021/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/sciback_fy_en_21.pdf",
+          "path": "sources/scientific-background_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "manabe-nobel-lecture",
+      "title": "Physical modelling of Earth’s climate",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "syukuro-manabe"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2021/manabe/lecture/",
+          "path": "sources/manabe-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "manabe-nobel-lecture-transcript",
+      "title": "Physical modelling of Earth’s climate",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "syukuro-manabe"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/11/manabe-lecture.pdf",
+          "path": "sources/manabe-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hasselmann-nobel-lecture",
+      "title": "The human footprint of climate change",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "klaus-hasselmann"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2021/hasselmann/lecture/",
+          "path": "sources/hasselmann-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "parisi-nobel-lecture",
+      "title": "Multiple equilibria",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "giorgio-parisi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2021/parisi/lecture/",
+          "path": "sources/parisi-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Climate and Complex Systems",
+    "one_liner": "Physical models that exposed human-driven warming and hidden order in disordered systems.",
+    "tags": [
+      "climate-modeling",
+      "complex-systems",
+      "disorder-and-fluctuations"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-0216d290885b_2026-07-25.jpg",
+      "source_id": "popular-information",
+      "alt": "A blue wireframe globe marked by a large white fingerprint, symbolising physical patterns in Earth’s complex systems.",
+      "caption": "Climate fingerprints and hidden patterns reveal order within complex physical systems.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Predictable climate amid chaotic weather",
+      "laureate_ids": [
+        "syukuro-manabe",
+        "klaus-hasselmann"
+      ],
+      "story": {
+        "question": {
+          "text": "How can Earth’s climate be modelled reliably despite chaotic weather, and how can natural variability be distinguished from human influence?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Manabe built physical climate models that coupled radiation balance to vertical atmospheric transport and quantified carbon-dioxide warming; Hasselmann linked short-term weather fluctuations to long-term climate and developed fingerprint methods for separating natural and human signals.",
+          "sources": [
+            "manabe-facts",
+            "hasselmann-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Their work established foundations for modern climate modelling and for attributing the observed rise in atmospheric temperature to human carbon-dioxide emissions.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "validation": [
+          {
+            "text": "Climate fingerprints developed from the models made it possible to compare predicted spatial and temporal patterns with observations and identify the human contribution.",
+            "sources": [
+              "popular-information",
+              "scientific-background",
+              "hasselmann-nobel-lecture"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Hidden order in disordered systems",
+      "laureate_ids": [
+        "giorgio-parisi"
+      ],
+      "story": {
+        "question": {
+          "text": "How can systems with random, competing interactions be described when disorder produces frustration and many possible equilibria?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Parisi discovered a replica-symmetry-breaking structure that revealed hidden patterns and hierarchies among the many states of spin glasses and other disordered systems.",
+          "sources": [
+            "parisi-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "parisi-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The theory supplied a general framework for understanding complex systems across physics and influenced work in mathematics, biology, neuroscience and machine learning.",
+          "sources": [
+            "parisi-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

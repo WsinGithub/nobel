@@ -6,9 +6,9 @@
     "clusters": "Controlled vocabulary terms are matched against canonical Summary, Facts Work, motivations, and contribution text."
   },
   "stats": {
-    "prizes": 20,
-    "laureates": 48,
-    "sources": 190,
+    "prizes": 24,
+    "laureates": 58,
+    "sources": 233,
     "p0_slides": 26,
     "year_min": 1912,
     "year_max": 2025
@@ -5599,6 +5599,1367 @@
       "slides": []
     },
     {
+      "id": "chemistry/2021",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2021,
+      "title": "The Nobel Prize in Chemistry 2021",
+      "display": {
+        "label": "Asymmetric Organocatalysis",
+        "one_liner": "Small organic molecules that selectively build one mirror-image form while making synthesis simpler and greener.",
+        "tags": [
+          "organocatalysis",
+          "asymmetric-catalysis",
+          "organic-synthesis"
+        ],
+        "figure": {
+          "src": "/prize-assets/chemistry-2021-popular-information-overview-image-ca628504b937_2026-07-25.jpg",
+          "source_id": "popular-information",
+          "alt": "A sculptor chips rough stone blocks while a craftsperson assembles a table and chairs with precise hand tools.",
+          "caption": "Organocatalysis gave molecular construction a precise new tool, moving chemistry from blunt carving toward fine craftsmanship.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Chemistry 2021 was awarded jointly to Benjamin List and David W.C. MacMillan \"for the development of asymmetric organocatalysis\"",
+      "motivations": [
+        "for the development of asymmetric organocatalysis"
+      ],
+      "laureates": [
+        {
+          "id": "benjamin-list",
+          "name": "Benjamin List",
+          "share": "1/2",
+          "motivation": "for the development of asymmetric organocatalysis",
+          "born": {
+            "date": "1968-01-11",
+            "country": "DE"
+          },
+          "died": null,
+          "approx_award_age": 53,
+          "affiliations": [
+            {
+              "organization": "Max-Planck-Institut für Kohlenforschung",
+              "country": "DE"
+            }
+          ],
+          "work": "Catalysts, substances that accelerate chemical reactions, without becoming part of the final product, are important for chemists' ability to construct molecules. In 2000, Benjamin List and David MacMillan, independent of each other, developed a new type of catalysis that builds upon small organic molecules. An important capacity of many such catalysts is the ability to build only one of two mirror image variants of a molecule. Such catalysts are used for example in pharmaceutical research and have made chemistry more environmentally friendly.",
+          "role": {
+            "summary": "Showed that the amino acid proline could catalyse asymmetric aldol reactions and recognised the result as a general approach to asymmetric catalysis.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "david-w-c-macmillan",
+          "name": "David W.C. MacMillan",
+          "share": "1/2",
+          "motivation": "for the development of asymmetric organocatalysis",
+          "born": {
+            "date": "1968-03-16",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 53,
+          "affiliations": [
+            {
+              "organization": "Princeton University",
+              "country": "US"
+            }
+          ],
+          "work": "Catalysts, substances that accelerate chemical reactions, without becoming part of the final product, are important for chemists' ability to construct molecules. In 2000, David MacMillan and Benjamin List developed a new type of catalysis that builds upon small organic molecules. An important capacity of many such catalysts is the ability to build only one of two mirror image variants of a molecule. Such catalysts are used for example in pharmaceutical research and have made chemistry more environmentally friendly.",
+          "role": {
+            "summary": "Designed imidazolidinone catalysts for asymmetric Diels–Alder reactions and coined organocatalysis as a general strategy.",
+            "tags": [
+              "conceptual",
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Proline reveals a general catalytic principle",
+          "laureate_ids": [
+            "benjamin-list"
+          ],
+          "story": {
+            "question": {
+              "text": "Could the catalytic power of an enzyme be reduced to a small organic molecule that selectively forms one mirror-image product?",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "presentation-speech",
+                "list-nobel-lecture"
+              ]
+            },
+            "advance": {
+              "text": "List showed that the amino acid proline efficiently catalyses an asymmetric aldol reaction and recognised the finding as a broadly useful form of catalysis.",
+              "sources": [
+                "list-facts",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech",
+                "list-nobel-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "The work established small organic molecules as a practical third class of asymmetric catalyst alongside metals and enzymes.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "A designed route to iminium-ion organocatalysis",
+          "laureate_ids": [
+            "david-w-c-macmillan"
+          ],
+          "story": {
+            "question": {
+              "text": "Could robust, inexpensive organic molecules replace sensitive metal catalysts in asymmetric transformations?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "macmillan-nobel-lecture"
+              ]
+            },
+            "advance": {
+              "text": "MacMillan designed imidazolidinone catalysts that activate reactions through iminium ions, demonstrated high selectivity in a Diels–Alder reaction and named the general strategy organocatalysis.",
+              "sources": [
+                "macmillan-facts",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech",
+                "macmillan-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "The strategy opened a rapidly expanding field of cheap, stable catalysts used to build pharmaceuticals and other functional molecules with less waste.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "macmillan-nobel-lecture"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2021/summary/"
+            }
+          ]
+        },
+        {
+          "id": "list-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "benjamin-list"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2021/list/facts/"
+            }
+          ]
+        },
+        {
+          "id": "macmillan-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "david-w-c-macmillan"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2021/macmillan/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2021/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/press-chemistryprize2021.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Their tools revolutionised the construction of molecules",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2021/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/popular-chemistryprize2021.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Enamine and iminium ion-mediated organocatalysis",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2021/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/advanced-chemistryprize2021-3.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2021/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "list-nobel-lecture",
+          "title": "Asymmetric organocatalysis",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "benjamin-list"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2021/list/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "list-nobel-lecture-transcript",
+          "title": "Asymmetric organocatalysis",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "benjamin-list"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/11/list-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "macmillan-nobel-lecture",
+          "title": "Asymmetric organocatalysis: Democratizing catalysis for a sustainable world",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "david-w-c-macmillan"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2021/macmillan/lecture/"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
+      "id": "economic-sciences/2021",
+      "category": "economic-sciences",
+      "category_label": "Economic Sciences",
+      "year": 2021,
+      "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2021",
+      "display": {
+        "label": "Natural Experiments & Causal Inference",
+        "one_liner": "Real-world policy variation and transparent methods for answering causal questions about labour markets and society.",
+        "tags": [
+          "natural-experiments",
+          "causal-inference",
+          "labour-economics"
+        ],
+        "figure": {
+          "src": "/prize-assets/economic-sciences-2021-popular-information-overview-image-53664b4ae0fb_2026-07-25.jpg",
+          "source_id": "popular-information",
+          "alt": "A rising bar chart compares years of education with income and asks whether the observed correlation is causal.",
+          "caption": "The observed association between education and income introduces the central problem solved by natural experiments: distinguishing correlation from causal effects.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2021 was divided, one half awarded to David Card \"for his empirical contributions to labour economics\", the other half jointly to Joshua D. Angrist and Guido W. Imbens \"for their methodological contributions to the analysis of causal relationships\"",
+      "motivations": [
+        "for his empirical contributions to labour economics",
+        "for their methodological contributions to the analysis of causal relationships"
+      ],
+      "laureates": [
+        {
+          "id": "david-card",
+          "name": "David Card",
+          "share": "1/2",
+          "motivation": "for his empirical contributions to labour economics",
+          "born": {
+            "date": "1956",
+            "country": "CA"
+          },
+          "died": null,
+          "approx_award_age": 65,
+          "affiliations": [
+            {
+              "organization": "University of California, Berkeley",
+              "country": "US"
+            }
+          ],
+          "work": "Many of the big questions in the social sciences deal with cause and effect. Some of these questions are possible to answer using natural experiments, in which chance events or policy changes result in groups of people being treated differently. Using natural experiments, David Card has analysed the labour market effects of minimum wages, immigration and education. The results showed, among other things, that increasing the minimum wage does not necessarily lead to fewer jobs, as was previously thought.",
+          "role": {
+            "summary": "Used natural experiments to identify the labour-market effects of minimum wages, immigration and education.",
+            "tags": [
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "joshua-d-angrist",
+          "name": "Joshua D. Angrist",
+          "share": "1/4",
+          "motivation": "for their methodological contributions to the analysis of causal relationships",
+          "born": {
+            "date": "1960-09-18",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 61,
+          "affiliations": [
+            {
+              "organization": "Massachusetts Institute of Technology (MIT)",
+              "country": "US"
+            }
+          ],
+          "work": "Many of the big questions in the social sciences deal with cause and effect. Some of these questions are possible to answer using natural experiments, in which chance events or policy changes result in groups of people being treated differently. In 1994, Joshua Angrist and Guido Imbens showed what conclusions about causation can be drawn from natural experiments in which people cannot be either forced or forbidden to participate in the programme being studied.",
+          "role": {
+            "summary": "With Imbens, established how instrumental variables identify a local average treatment effect when participation responds imperfectly to an intervention.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "guido-w-imbens",
+          "name": "Guido W. Imbens",
+          "share": "1/4",
+          "motivation": "for their methodological contributions to the analysis of causal relationships",
+          "born": {
+            "date": "1963-09-03",
+            "country": "NL"
+          },
+          "died": null,
+          "approx_award_age": 58,
+          "affiliations": [
+            {
+              "organization": "Stanford University",
+              "country": "US"
+            }
+          ],
+          "work": "Many of the big questions in the social sciences deal with cause and effect. Some of these questions are possible to answer using natural experiments, in which chance events or policy changes result in groups of people being treated differently. In 1994, Joshua Angrist and Guido Imbens showed what conclusions about causation can be drawn from natural experiments in which people cannot be either forced or forbidden to participate in the programme being studied.",
+          "role": {
+            "summary": "With Angrist, formalised the assumptions and causal interpretation that make natural experiments credible under heterogeneous responses.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Natural experiments reshape labour economics",
+          "laureate_ids": [
+            "david-card"
+          ],
+          "story": {
+            "question": {
+              "text": "How can economists identify the causal effects of minimum wages, immigration and education when controlled experiments are usually impossible?",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "presentation-speech",
+                "card-nobel-lecture"
+              ]
+            },
+            "advance": {
+              "text": "Card used naturally occurring policy and institutional variation to construct credible comparison groups and estimate labour-market effects from observational data.",
+              "sources": [
+                "card-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "card-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "His studies challenged conventional claims, including that higher minimum wages necessarily reduce employment, and established design-based empirical research as a central approach in economics.",
+              "sources": [
+                "card-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "A causal interpretation for imperfect natural experiments",
+          "laureate_ids": [
+            "joshua-d-angrist",
+            "guido-w-imbens"
+          ],
+          "story": {
+            "question": {
+              "text": "What causal effect can a natural experiment identify when an intervention changes participation for some people but not for everyone?",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "angrist-nobel-lecture",
+                "imbens-nobel-lecture"
+              ]
+            },
+            "advance": {
+              "text": "Angrist and Imbens showed that, under transparent assumptions, instrumental variables identify the local average treatment effect for people whose participation is changed by the intervention.",
+              "sources": [
+                "angrist-facts",
+                "imbens-facts",
+                "popular-information",
+                "scientific-background",
+                "angrist-lecture-transcript",
+                "imbens-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "Their framework clarified what natural and randomised experiments can support, making causal findings more interpretable, transparent and credible across the social sciences.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/"
+            }
+          ]
+        },
+        {
+          "id": "card-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "david-card"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/card/facts/"
+            }
+          ]
+        },
+        {
+          "id": "angrist-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "joshua-d-angrist"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/angrist/facts/"
+            }
+          ]
+        },
+        {
+          "id": "imbens-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "guido-w-imbens"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/imbens/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/press-economicsciencesprize2021-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Natural experiments help answer important questions",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-3.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Answering causal questions using observational data",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/advanced-economicsciencesprize2021.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "card-nobel-lecture",
+          "title": "Design‐based research in empirical microeconomics",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "david-card"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/card/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "angrist-nobel-lecture",
+          "title": "Empirical strategies in economics: Illuminating the path from cause to effect",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "joshua-d-angrist"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/angrist/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "angrist-lecture-transcript",
+          "title": "Empirical strategies in economics: Illuminating the path from cause to effect",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "joshua-d-angrist"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/11/angrist-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "imbens-nobel-lecture",
+          "title": "Causality in econometrics: methods in conversation with practice",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "guido-w-imbens"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/imbens/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "imbens-lecture-transcript",
+          "title": "Causality in econometrics: methods in conversation with practice",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "guido-w-imbens"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/11/imbens-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
+      "id": "medicine/2021",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 2021,
+      "title": "The Nobel Prize in Physiology or Medicine 2021",
+      "display": {
+        "label": "Temperature and Touch Receptors",
+        "one_liner": "TRP and PIEZO ion channels reveal how heat, cold, and mechanical force become nerve signals.",
+        "tags": [
+          "ion-channels",
+          "thermosensation",
+          "mechanotransduction"
+        ],
+        "figure": {
+          "src": "/prize-assets/medicine-2021-press-release-overview-image-103514c46009_2026-07-25.jpg",
+          "source_id": "press-release",
+          "alt": "Illustrated human figure flanked by TRPV1, labelled for temperature and heat pain, and PIEZO2, labelled for touch and proprioception, with lists of related physiological functions.",
+          "caption": "TRPV1 and PIEZO2 connect temperature and mechanical-force sensing to pain, touch, proprioception, and internal physiology.",
+          "credit": "© The Nobel Committee for Physiology or Medicine. Illustrator: Mattias Karlén"
+        }
+      },
+      "statement": "The Nobel Prize in Physiology or Medicine 2021 was awarded jointly to David Julius and Ardem Patapoutian \"for their discoveries of receptors for temperature and touch\"",
+      "motivations": [
+        "for their discoveries of receptors for temperature and touch"
+      ],
+      "laureates": [
+        {
+          "id": "david-julius",
+          "name": "David Julius",
+          "share": "1/2",
+          "motivation": "for their discoveries of receptors for temperature and touch",
+          "born": {
+            "date": "1955-11-04",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 66,
+          "affiliations": [
+            {
+              "organization": "University of California, San Francisco",
+              "country": "US"
+            }
+          ],
+          "work": "Our ability to sense heat, cold and touch is essential for survival and underpins our interaction with the world around us. In the late 1990s, David Julius investigated how temperature is translated into nerve impulses. He utilized capsaicin, a compound from chili peppers that induces a burning sensation, and DNA fragments, genes, which are active in heat-sensing neurons. One single gene was able to make cells capsaicin sensitive. Further experiments revealed that the gene encoded a heat-sensing receptor on the neurons.",
+          "role": {
+            "summary": "Used capsaicin-driven functional screening to identify TRPV1 as a heat-activated ion channel, opening a molecular account of thermosensation.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "ardem-patapoutian",
+          "name": "Ardem Patapoutian",
+          "share": "1/2",
+          "motivation": "for their discoveries of receptors for temperature and touch",
+          "born": {
+            "date": "1967",
+            "country": "LB"
+          },
+          "died": null,
+          "approx_award_age": 54,
+          "affiliations": [
+            {
+              "organization": "Scripps Research",
+              "country": "US"
+            },
+            {
+              "organization": "Howard Hughes Medical Institute",
+              "country": "US"
+            }
+          ],
+          "work": "Our ability to sense heat, cold and touch is essential for survival and underpins our interaction with the world around us. In the early 2000s, Ardem Patapoutian investigated how pressure is translated into nerve impulses. He used cells that gave off a measurable electric signal when they were poked and assumed that the cause was a receptor, an ion channel, on the cell membrane. After having identified 72 candidate genes encoding possible receptors these were silenced one at a time. The pressure-sensitive ion channel was then found.",
+          "role": {
+            "summary": "Built a cell-based pressure screen that uncovered PIEZO1 and PIEZO2 and established PIEZO2 as a principal transducer of touch and proprioception.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Heat-sensing ion channels",
+          "laureate_ids": [
+            "david-julius"
+          ],
+          "story": {
+            "question": {
+              "text": "Which molecular sensor converts painful heat into electrical signals in sensory neurons?",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "david-julius-nobel-lecture-transcript"
+              ]
+            },
+            "advance": {
+              "text": "Julius used capsaicin and a functional screen of genes expressed in sensory neurons to identify TRPV1, an ion channel activated by painful heat.",
+              "sources": [
+                "julius-facts",
+                "press-release",
+                "scientific-background",
+                "david-julius-nobel-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "The discovery opened a molecular understanding of thermosensation and enabled the identification of related temperature-sensitive ion channels.",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "david-julius-nobel-lecture-transcript"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Mechanically activated PIEZO channels",
+          "laureate_ids": [
+            "ardem-patapoutian"
+          ],
+          "story": {
+            "question": {
+              "text": "Which molecular sensors convert mechanical force into the nerve signals underlying touch and body-position sensing?",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "ardem-patapoutian-nobel-lecture-transcript"
+              ]
+            },
+            "advance": {
+              "text": "Patapoutian used pressure-sensitive cells and a systematic candidate-gene screen to identify PIEZO1 and PIEZO2, then established PIEZO2 as a major transducer of touch and proprioception.",
+              "sources": [
+                "patapoutian-facts",
+                "press-release",
+                "scientific-background",
+                "ardem-patapoutian-nobel-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "The discoveries revealed a new ion-channel family that links mechanical force to touch, proprioception, and multiple internal physiological processes.",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "ardem-patapoutian-nobel-lecture-transcript"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2021/summary/"
+            }
+          ]
+        },
+        {
+          "id": "julius-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "david-julius"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2021/julius/facts/"
+            }
+          ]
+        },
+        {
+          "id": "patapoutian-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "ardem-patapoutian"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2021/patapoutian/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": "The Nobel Prize in Physiology or Medicine 2021",
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/press-medicineprize2021.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Discoveries of receptors for temperature and touch",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2021/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/advanced-medicine-2021.pdf"
+            }
+          ]
+        },
+        {
+          "id": "david-julius-nobel-lecture",
+          "title": "From peppers to peppermints: insights into thermosensation and pain",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "david-julius"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2021/julius/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "david-julius-nobel-lecture-transcript",
+          "title": "From peppers to peppermints: insights into thermosensation and pain",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "david-julius"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/04/julius-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ardem-patapoutian-nobel-lecture",
+          "title": "How do you feel? The molecules that sense touch",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "ardem-patapoutian"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2021/patapoutian/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "ardem-patapoutian-nobel-lecture-transcript",
+          "title": "How do you feel? The molecules that sense touch",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "ardem-patapoutian"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/11/patapoutian-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
+      "id": "physics/2021",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 2021,
+      "title": "The Nobel Prize in Physics 2021",
+      "display": {
+        "label": "Climate and Complex Systems",
+        "one_liner": "Physical models that exposed human-driven warming and hidden order in disordered systems.",
+        "tags": [
+          "climate-modeling",
+          "complex-systems",
+          "disorder-and-fluctuations"
+        ],
+        "figure": {
+          "src": "/prize-assets/physics-2021-popular-information-overview-image-0216d290885b_2026-07-25.jpg",
+          "source_id": "popular-information",
+          "alt": "A blue wireframe globe marked by a large white fingerprint, symbolising physical patterns in Earth’s complex systems.",
+          "caption": "Climate fingerprints and hidden patterns reveal order within complex physical systems.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Physics 2021 was awarded \"for groundbreaking contributions to our understanding of complex physical systems\" with one half jointly to Syukuro Manabe and Klaus Hasselmann \"for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming\" and the other half to Giorgio Parisi \"for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales\"",
+      "motivations": [
+        "for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming",
+        "for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales"
+      ],
+      "laureates": [
+        {
+          "id": "syukuro-manabe",
+          "name": "Syukuro Manabe",
+          "share": "1/4",
+          "motivation": "for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming",
+          "born": {
+            "date": "1931-09-21",
+            "country": "JP"
+          },
+          "died": null,
+          "approx_award_age": 90,
+          "affiliations": [
+            {
+              "organization": "Princeton University",
+              "country": "US"
+            }
+          ],
+          "work": "Our world is full of complex systems characterised by randomness and disorder. One complex system of vital importance to humankind is Earth’s climate. Syukuro Manabe demonstrated how increased levels of carbon dioxide in the atmosphere lead to increased temperatures at the surface of the Earth. In the 1960s, he led the development of physical models of the Earth’s climate and was the first person to explore the interaction between radiation balance and the vertical transport of air masses. His work laid the foundation for the development of current climate models.",
+          "role": {
+            "summary": "Developed physically grounded climate models that connected atmospheric carbon dioxide, radiative balance and vertical convection, establishing a quantitative basis for projected global warming.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "klaus-hasselmann",
+          "name": "Klaus Hasselmann",
+          "share": "1/4",
+          "motivation": "for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming",
+          "born": {
+            "date": "1931-10-25",
+            "country": "DE"
+          },
+          "died": null,
+          "approx_award_age": 90,
+          "affiliations": [
+            {
+              "organization": "Max Planck Institute for Meteorology",
+              "country": "DE"
+            }
+          ],
+          "work": "Our world is full of complex systems characterised by randomness and disorder. One complex system of vital importance to humankind is Earth’s climate. In the 1970s, Klaus Hasselmann created a model that links together weather and climate, thus answering the question of why climate models can be reliable despite weather being changeable and chaotic. He also developed methods for identifying specific signals that both natural phenomena and human activities imprint in the climate. An important result is that the increased temperature in the atmosphere is due to human emissions of carbon dioxide.",
+          "role": {
+            "summary": "Linked fast, chaotic weather to slow climate variability and developed fingerprint methods that attribute observed warming to human emissions.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "giorgio-parisi",
+          "name": "Giorgio Parisi",
+          "share": "1/2",
+          "motivation": "for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales",
+          "born": {
+            "date": "1948-08-04",
+            "country": "IT"
+          },
+          "died": null,
+          "approx_award_age": 73,
+          "affiliations": [
+            {
+              "organization": "Sapienza University of Rome",
+              "country": "IT"
+            }
+          ],
+          "work": "Our world is full of complex systems characterised by randomness and disorder. Around 1980, Giorgio Parisi discovered hidden patterns in disordered complex materials. His discoveries are among the most important contributions to the theory of complex systems. They make it possible to understand and describe many different and apparently entirely random materials and phenomena, not only in physics but also in other, very different areas, such as mathematics, biology, neuroscience and machine learning.",
+          "role": {
+            "summary": "Revealed replica-symmetry-breaking structure in spin glasses, exposing hidden order and multiple equilibria across disordered complex systems.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Predictable climate amid chaotic weather",
+          "laureate_ids": [
+            "syukuro-manabe",
+            "klaus-hasselmann"
+          ],
+          "story": {
+            "question": {
+              "text": "How can Earth’s climate be modelled reliably despite chaotic weather, and how can natural variability be distinguished from human influence?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Manabe built physical climate models that coupled radiation balance to vertical atmospheric transport and quantified carbon-dioxide warming; Hasselmann linked short-term weather fluctuations to long-term climate and developed fingerprint methods for separating natural and human signals.",
+              "sources": [
+                "manabe-facts",
+                "hasselmann-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Their work established foundations for modern climate modelling and for attributing the observed rise in atmospheric temperature to human carbon-dioxide emissions.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "validation": [
+              {
+                "text": "Climate fingerprints developed from the models made it possible to compare predicted spatial and temporal patterns with observations and identify the human contribution.",
+                "sources": [
+                  "popular-information",
+                  "scientific-background",
+                  "hasselmann-nobel-lecture"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Hidden order in disordered systems",
+          "laureate_ids": [
+            "giorgio-parisi"
+          ],
+          "story": {
+            "question": {
+              "text": "How can systems with random, competing interactions be described when disorder produces frustration and many possible equilibria?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Parisi discovered a replica-symmetry-breaking structure that revealed hidden patterns and hierarchies among the many states of spin glasses and other disordered systems.",
+              "sources": [
+                "parisi-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "parisi-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "The theory supplied a general framework for understanding complex systems across physics and influenced work in mathematics, biology, neuroscience and machine learning.",
+              "sources": [
+                "parisi-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2021/summary/"
+            }
+          ]
+        },
+        {
+          "id": "manabe-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "syukuro-manabe"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2021/manabe/facts/"
+            }
+          ]
+        },
+        {
+          "id": "hasselmann-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "klaus-hasselmann"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2021/hasselmann/facts/"
+            }
+          ]
+        },
+        {
+          "id": "parisi-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "giorgio-parisi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2021/parisi/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2021/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/press-physicsprize2021.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "They found hidden patterns in the climate and in other complex phenomena",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2021/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/popular-physicsprize2021-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "For groundbreaking contributions to our understanding of complex physical systems",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2021/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/10/sciback_fy_en_21.pdf"
+            }
+          ]
+        },
+        {
+          "id": "manabe-nobel-lecture",
+          "title": "Physical modelling of Earth’s climate",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "syukuro-manabe"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2021/manabe/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "manabe-nobel-lecture-transcript",
+          "title": "Physical modelling of Earth’s climate",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "syukuro-manabe"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2021/11/manabe-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "hasselmann-nobel-lecture",
+          "title": "The human footprint of climate change",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "klaus-hasselmann"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2021/hasselmann/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "parisi-nobel-lecture",
+          "title": "Multiple equilibria",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "giorgio-parisi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2021/parisi/lecture/"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
       "id": "chemistry/2007",
       "category": "chemistry",
       "category_label": "Chemistry",
@@ -6132,8 +7493,23 @@
     "institutions": [
       {
         "name": "Massachusetts Institute of Technology (MIT)",
+        "laureate_affiliations": 4,
+        "prize_count": 3
+      },
+      {
+        "name": "Howard Hughes Medical Institute",
         "laureate_affiliations": 3,
-        "prize_count": 2
+        "prize_count": 3
+      },
+      {
+        "name": "Princeton University",
+        "laureate_affiliations": 3,
+        "prize_count": 3
+      },
+      {
+        "name": "University of California, Berkeley",
+        "laureate_affiliations": 3,
+        "prize_count": 3
       },
       {
         "name": "Basel Institute for Immunology",
@@ -6146,12 +7522,12 @@
         "prize_count": 1
       },
       {
-        "name": "Howard Hughes Medical Institute",
+        "name": "Scripps Research",
         "laureate_affiliations": 2,
         "prize_count": 2
       },
       {
-        "name": "University of California, Berkeley",
+        "name": "Stanford University",
         "laureate_affiliations": 2,
         "prize_count": 2
       },
@@ -6276,7 +7652,17 @@
         "prize_count": 1
       },
       {
+        "name": "Max Planck Institute for Meteorology",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Max Planck Institute of Quantum Optics",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Max-Planck-Institut für Kohlenforschung",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -6306,27 +7692,17 @@
         "prize_count": 1
       },
       {
-        "name": "Princeton University",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
         "name": "Qolab",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
       {
-        "name": "Scripps Research",
+        "name": "Sapienza University of Rome",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
       {
         "name": "Sonoma Biotherapeutics",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
-        "name": "Stanford University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -6357,6 +7733,11 @@
       },
       {
         "name": "UMass Chan Medical School",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University of California, San Francisco",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -6409,13 +7790,13 @@
     "countries": [
       {
         "code": "US",
-        "laureate_affiliations": 28,
-        "prize_count": 15
+        "laureate_affiliations": 35,
+        "prize_count": 19
       },
       {
         "code": "DE",
-        "laureate_affiliations": 4,
-        "prize_count": 4
+        "laureate_affiliations": 6,
+        "prize_count": 6
       },
       {
         "code": "FR",
@@ -6468,6 +7849,11 @@
         "prize_count": 1
       },
       {
+        "code": "IT",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "code": "SE",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -6510,25 +7896,25 @@
         "age": 48
       },
       {
-        "prize_id": "chemistry/2022",
+        "prize_id": "chemistry/2021",
         "category": "Chemistry",
-        "year": 2022,
-        "laureate": "Carolyn R. Bertozzi",
-        "age": 56
+        "year": 2021,
+        "laureate": "Benjamin List",
+        "age": 53
       },
       {
-        "prize_id": "medicine/1984",
+        "prize_id": "chemistry/2021",
+        "category": "Chemistry",
+        "year": 2021,
+        "laureate": "David W.C. MacMillan",
+        "age": 53
+      },
+      {
+        "prize_id": "medicine/2021",
         "category": "Physiology or Medicine",
-        "year": 1984,
-        "laureate": "César Milstein",
-        "age": 57
-      },
-      {
-        "prize_id": "economic-sciences/2024",
-        "category": "Economic Sciences",
-        "year": 2024,
-        "laureate": "Daron Acemoglu",
-        "age": 57
+        "year": 2021,
+        "laureate": "Ardem Patapoutian",
+        "age": 54
       }
     ],
     "oldest": [
@@ -6538,6 +7924,20 @@
         "year": 2024,
         "laureate": "John J. Hopfield",
         "age": 91
+      },
+      {
+        "prize_id": "physics/2021",
+        "category": "Physics",
+        "year": 2021,
+        "laureate": "Syukuro Manabe",
+        "age": 90
+      },
+      {
+        "prize_id": "physics/2021",
+        "category": "Physics",
+        "year": 2021,
+        "laureate": "Klaus Hasselmann",
+        "age": 90
       },
       {
         "prize_id": "chemistry/2025",
@@ -6573,20 +7973,6 @@
         "year": 2023,
         "laureate": "Louis E. Brus",
         "age": 80
-      },
-      {
-        "prize_id": "physics/2022",
-        "category": "Physics",
-        "year": 2022,
-        "laureate": "John F. Clauser",
-        "age": 80
-      },
-      {
-        "prize_id": "economic-sciences/2025",
-        "category": "Economic Sciences",
-        "year": 2025,
-        "laureate": "Peter Howitt",
-        "age": 79
       }
     ],
     "age_method": "Approximate age = prize year − birth year."
@@ -6600,12 +7986,14 @@
       "prize_ids": [
         "chemistry/1912",
         "chemistry/2007",
+        "chemistry/2021",
         "chemistry/2025"
       ],
-      "prize_count": 3,
+      "prize_count": 4,
       "prize_titles": [
         "Grignard Reagents · Catalytic Hydrogenation",
         "Surface Chemistry",
+        "Asymmetric Organocatalysis",
         "Metal–Organic Frameworks (MOFs)"
       ],
       "children": []
@@ -6649,11 +8037,13 @@
       "description": "Machine learning and artificial intelligence as engines of scientific discovery.",
       "prize_ids": [
         "chemistry/2024",
+        "physics/2021",
         "physics/2024"
       ],
-      "prize_count": 2,
+      "prize_count": 3,
       "prize_titles": [
         "Protein Design · Structure Prediction",
+        "Climate and Complex Systems",
         "Artificial Neural Networks"
       ],
       "children": []

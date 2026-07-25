@@ -13,9 +13,39 @@ import validate  # noqa: E402
 
 
 class CountryMappingTests(unittest.TestCase):
-    def test_2022_country_names_are_mapped(self) -> None:
+    def test_country_reference_is_complete_and_current(self) -> None:
+        self.assertEqual(len(validate.ISO_ALPHA2_CODES), 249)
+        self.assertIn("IT", validate.ISO_ALPHA2_CODES)
+        self.assertIn("LB", validate.ISO_ALPHA2_CODES)
+        self.assertNotIn("XK", validate.ISO_ALPHA2_CODES)
+
+    def test_known_nobel_country_names_are_mapped(self) -> None:
         self.assertEqual(validate.COUNTRY_CODES["Austria"], "AT")
         self.assertEqual(validate.COUNTRY_CODES["Denmark"], "DK")
+        self.assertEqual(validate.COUNTRY_CODES["Italy"], "IT")
+        self.assertEqual(validate.COUNTRY_CODES["Lebanon"], "LB")
+
+    def test_every_saved_facts_snapshot_has_mapped_countries(self) -> None:
+        facts_paths = sorted(
+            validate.PRIZE_ROOT.glob("*/*/sources/*facts_*.html")
+        )
+        self.assertGreater(len(facts_paths), 0)
+        for path in facts_paths:
+            with self.subTest(path=path.relative_to(validate.ROOT)):
+                snapshot = validate.extract_facts_snapshot(path)
+                official_affiliations = snapshot["affiliations"]
+                if official_affiliations is None:
+                    continue
+                for affiliation in official_affiliations.split(";"):
+                    if "," not in affiliation:
+                        continue
+                    country_name = validate.normalize_official_country_name(
+                        affiliation.rsplit(",", 1)[-1].strip()
+                    )
+                    validate.country_code_for(
+                        country_name,
+                        str(path.relative_to(validate.ROOT)),
+                    )
 
 
 class LectureTitleTests(unittest.TestCase):

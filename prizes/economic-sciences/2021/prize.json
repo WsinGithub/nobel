@@ -1,0 +1,431 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2021",
+  "category": "economic-sciences",
+  "year": 2021,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2021",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2021 was divided, one half awarded to David Card \"for his empirical contributions to labour economics\", the other half jointly to Joshua D. Angrist and Guido W. Imbens \"for their methodological contributions to the analysis of causal relationships\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "david-card",
+      "name": "David Card",
+      "share": "1/2",
+      "motivation": "for his empirical contributions to labour economics",
+      "born": {
+        "date": "1956",
+        "country": "CA"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, Berkeley",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Many of the big questions in the social sciences deal with cause and effect. Some of these questions are possible to answer using natural experiments, in which chance events or policy changes result in groups of people being treated differently. Using natural experiments, David Card has analysed the labour market effects of minimum wages, immigration and education. The results showed, among other things, that increasing the minimum wage does not necessarily lead to fewer jobs, as was previously thought."
+      },
+      "facts_source_id": "card-facts",
+      "role": {
+        "summary": "Used natural experiments to identify the labour-market effects of minimum wages, immigration and education.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "card-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "card-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "joshua-d-angrist",
+      "name": "Joshua D. Angrist",
+      "share": "1/4",
+      "motivation": "for their methodological contributions to the analysis of causal relationships",
+      "born": {
+        "date": "1960-09-18",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Many of the big questions in the social sciences deal with cause and effect. Some of these questions are possible to answer using natural experiments, in which chance events or policy changes result in groups of people being treated differently. In 1994, Joshua Angrist and Guido Imbens showed what conclusions about causation can be drawn from natural experiments in which people cannot be either forced or forbidden to participate in the programme being studied."
+      },
+      "facts_source_id": "angrist-facts",
+      "role": {
+        "summary": "With Imbens, established how instrumental variables identify a local average treatment effect when participation responds imperfectly to an intervention.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "angrist-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "angrist-nobel-lecture",
+          "angrist-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "guido-w-imbens",
+      "name": "Guido W. Imbens",
+      "share": "1/4",
+      "motivation": "for their methodological contributions to the analysis of causal relationships",
+      "born": {
+        "date": "1963-09-03",
+        "country": "NL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Many of the big questions in the social sciences deal with cause and effect. Some of these questions are possible to answer using natural experiments, in which chance events or policy changes result in groups of people being treated differently. In 1994, Joshua Angrist and Guido Imbens showed what conclusions about causation can be drawn from natural experiments in which people cannot be either forced or forbidden to participate in the programme being studied."
+      },
+      "facts_source_id": "imbens-facts",
+      "role": {
+        "summary": "With Angrist, formalised the assumptions and causal interpretation that make natural experiments credible under heterogeneous responses.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "imbens-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "imbens-nobel-lecture",
+          "imbens-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "card-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "david-card"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/card/facts/",
+          "path": "sources/card-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "angrist-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "joshua-d-angrist"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/angrist/facts/",
+          "path": "sources/angrist-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "imbens-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "guido-w-imbens"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/imbens/facts/",
+          "path": "sources/imbens-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/press-economicsciencesprize2021-2.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Natural experiments help answer important questions",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/popular-information/",
+          "path": "sources/popular-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-3.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Answering causal questions using observational data",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/advanced-economicsciencesprize2021.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "card-nobel-lecture",
+      "title": "Design‐based research in empirical microeconomics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "david-card"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/card/lecture/",
+          "path": "sources/card-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "angrist-nobel-lecture",
+      "title": "Empirical strategies in economics: Illuminating the path from cause to effect",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "joshua-d-angrist"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/angrist/lecture/",
+          "path": "sources/angrist-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "angrist-lecture-transcript",
+      "title": "Empirical strategies in economics: Illuminating the path from cause to effect",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "joshua-d-angrist"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/11/angrist-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "imbens-nobel-lecture",
+      "title": "Causality in econometrics: methods in conversation with practice",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "guido-w-imbens"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/imbens/lecture/",
+          "path": "sources/imbens-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "imbens-lecture-transcript",
+      "title": "Causality in econometrics: methods in conversation with practice",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "guido-w-imbens"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/11/imbens-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Natural Experiments & Causal Inference",
+    "one_liner": "Real-world policy variation and transparent methods for answering causal questions about labour markets and society.",
+    "tags": [
+      "natural-experiments",
+      "causal-inference",
+      "labour-economics"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-53664b4ae0fb_2026-07-25.jpg",
+      "source_id": "popular-information",
+      "alt": "A rising bar chart compares years of education with income and asks whether the observed correlation is causal.",
+      "caption": "The observed association between education and income introduces the central problem solved by natural experiments: distinguishing correlation from causal effects.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Natural experiments reshape labour economics",
+      "laureate_ids": [
+        "david-card"
+      ],
+      "story": {
+        "question": {
+          "text": "How can economists identify the causal effects of minimum wages, immigration and education when controlled experiments are usually impossible?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "card-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Card used naturally occurring policy and institutional variation to construct credible comparison groups and estimate labour-market effects from observational data.",
+          "sources": [
+            "card-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "card-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "His studies challenged conventional claims, including that higher minimum wages necessarily reduce employment, and established design-based empirical research as a central approach in economics.",
+          "sources": [
+            "card-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "A causal interpretation for imperfect natural experiments",
+      "laureate_ids": [
+        "joshua-d-angrist",
+        "guido-w-imbens"
+      ],
+      "story": {
+        "question": {
+          "text": "What causal effect can a natural experiment identify when an intervention changes participation for some people but not for everyone?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "angrist-nobel-lecture",
+            "imbens-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Angrist and Imbens showed that, under transparent assumptions, instrumental variables identify the local average treatment effect for people whose participation is changed by the intervention.",
+          "sources": [
+            "angrist-facts",
+            "imbens-facts",
+            "popular-information",
+            "scientific-background",
+            "angrist-lecture-transcript",
+            "imbens-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "Their framework clarified what natural and randomised experiments can support, making causal findings more interpretable, transparent and credible across the social sciences.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

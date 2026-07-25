@@ -1,0 +1,348 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2021",
+  "category": "chemistry",
+  "year": 2021,
+  "title": "The Nobel Prize in Chemistry 2021",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2021 was awarded jointly to Benjamin List and David W.C. MacMillan \"for the development of asymmetric organocatalysis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "benjamin-list",
+      "name": "Benjamin List",
+      "share": "1/2",
+      "motivation": "for the development of asymmetric organocatalysis",
+      "born": {
+        "date": "1968-01-11",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Max-Planck-Institut für Kohlenforschung",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Catalysts, substances that accelerate chemical reactions, without becoming part of the final product, are important for chemists' ability to construct molecules. In 2000, Benjamin List and David MacMillan, independent of each other, developed a new type of catalysis that builds upon small organic molecules. An important capacity of many such catalysts is the ability to build only one of two mirror image variants of a molecule. Such catalysts are used for example in pharmaceutical research and have made chemistry more environmentally friendly."
+      },
+      "facts_source_id": "list-facts",
+      "role": {
+        "summary": "Showed that the amino acid proline could catalyse asymmetric aldol reactions and recognised the result as a general approach to asymmetric catalysis.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "list-facts",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "list-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "david-w-c-macmillan",
+      "name": "David W.C. MacMillan",
+      "share": "1/2",
+      "motivation": "for the development of asymmetric organocatalysis",
+      "born": {
+        "date": "1968-03-16",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Catalysts, substances that accelerate chemical reactions, without becoming part of the final product, are important for chemists' ability to construct molecules. In 2000, David MacMillan and Benjamin List developed a new type of catalysis that builds upon small organic molecules. An important capacity of many such catalysts is the ability to build only one of two mirror image variants of a molecule. Such catalysts are used for example in pharmaceutical research and have made chemistry more environmentally friendly."
+      },
+      "facts_source_id": "macmillan-facts",
+      "role": {
+        "summary": "Designed imidazolidinone catalysts for asymmetric Diels–Alder reactions and coined organocatalysis as a general strategy.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "macmillan-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "macmillan-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2021/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "list-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "benjamin-list"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2021/list/facts/",
+          "path": "sources/list-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "macmillan-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "david-w-c-macmillan"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2021/macmillan/facts/",
+          "path": "sources/macmillan-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2021/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/press-chemistryprize2021.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Their tools revolutionised the construction of molecules",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2021/popular-information/",
+          "path": "sources/popular-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/popular-chemistryprize2021.pdf",
+          "path": "sources/popular-information_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Enamine and iminium ion-mediated organocatalysis",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2021/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/advanced-chemistryprize2021-3.pdf",
+          "path": "sources/scientific-background_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2021/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "list-nobel-lecture",
+      "title": "Asymmetric organocatalysis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "benjamin-list"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2021/list/lecture/",
+          "path": "sources/list-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "list-nobel-lecture-transcript",
+      "title": "Asymmetric organocatalysis",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "benjamin-list"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/11/list-lecture.pdf",
+          "path": "sources/list-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "macmillan-nobel-lecture",
+      "title": "Asymmetric organocatalysis: Democratizing catalysis for a sustainable world",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "david-w-c-macmillan"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2021/macmillan/lecture/",
+          "path": "sources/macmillan-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Asymmetric Organocatalysis",
+    "one_liner": "Small organic molecules that selectively build one mirror-image form while making synthesis simpler and greener.",
+    "tags": [
+      "organocatalysis",
+      "asymmetric-catalysis",
+      "organic-synthesis"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-ca628504b937_2026-07-25.jpg",
+      "source_id": "popular-information",
+      "alt": "A sculptor chips rough stone blocks while a craftsperson assembles a table and chairs with precise hand tools.",
+      "caption": "Organocatalysis gave molecular construction a precise new tool, moving chemistry from blunt carving toward fine craftsmanship.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Proline reveals a general catalytic principle",
+      "laureate_ids": [
+        "benjamin-list"
+      ],
+      "story": {
+        "question": {
+          "text": "Could the catalytic power of an enzyme be reduced to a small organic molecule that selectively forms one mirror-image product?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "list-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "List showed that the amino acid proline efficiently catalyses an asymmetric aldol reaction and recognised the finding as a broadly useful form of catalysis.",
+          "sources": [
+            "list-facts",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "list-nobel-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "The work established small organic molecules as a practical third class of asymmetric catalyst alongside metals and enzymes.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "A designed route to iminium-ion organocatalysis",
+      "laureate_ids": [
+        "david-w-c-macmillan"
+      ],
+      "story": {
+        "question": {
+          "text": "Could robust, inexpensive organic molecules replace sensitive metal catalysts in asymmetric transformations?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "macmillan-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "MacMillan designed imidazolidinone catalysts that activate reactions through iminium ions, demonstrated high selectivity in a Diels–Alder reaction and named the general strategy organocatalysis.",
+          "sources": [
+            "macmillan-facts",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "macmillan-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The strategy opened a rapidly expanding field of cheap, stable catalysts used to build pharmaceuticals and other functional molecules with less waste.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "macmillan-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}

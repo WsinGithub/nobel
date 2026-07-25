@@ -15,33 +15,51 @@ ROOT = Path(__file__).resolve().parents[1]
 PRIZE_ROOT = ROOT / "prizes"
 SCHEMA_PATH = ROOT / "schemas" / "v0.4.1" / "prize.schema.json"
 ROLE_TAG_PATH = ROOT / "config" / "role-tags.json"
+COUNTRY_CODE_PATH = ROOT / "config" / "country-codes.json"
 FORBIDDEN_LOCATION_KEYS = {"place", "city", "state"}
-COUNTRY_CODES = {
-    "Argentina": "AR",
-    "Australia": "AU",
-    "Austria": "AT",
-    "Canada": "CA",
-    "Denmark": "DK",
-    "France": "FR",
-    "Germany": "DE",
-    "Hungary": "HU",
-    "Israel": "IL",
-    "Japan": "JP",
-    "Jordan": "JO",
-    "Russia": "RU",
-    "Sweden": "SE",
-    "Switzerland": "CH",
-    "the Netherlands": "NL",
-    "Tunisia": "TN",
-    "Turkey": "TR",
-    "United Kingdom": "GB",
-    "USA": "US",
-}
 KNOWN_SOURCE_PRIORITIES = {
     "summary": "P0",
     "laureate-facts": "P0",
     "lecture-slides": "P0",
 }
+
+
+def load_country_codes() -> tuple[frozenset[str], dict[str, str]]:
+    with COUNTRY_CODE_PATH.open(encoding="utf-8") as handle:
+        document = json.load(handle)
+    alpha2 = document.get("alpha2")
+    aliases = document.get("nobel_labels")
+    if not isinstance(alpha2, list) or not isinstance(aliases, dict):
+        raise TypeError(f"{COUNTRY_CODE_PATH.relative_to(ROOT)} is malformed")
+    if (
+        len(alpha2) != len(set(alpha2))
+        or any(
+            not isinstance(code, str)
+            or re.fullmatch(r"[A-Z]{2}", code) is None
+            for code in alpha2
+        )
+    ):
+        raise ValueError(
+            f"{COUNTRY_CODE_PATH.relative_to(ROOT)} has invalid alpha-2 codes"
+        )
+    known_codes = frozenset(alpha2)
+    invalid_aliases = {
+        name: code
+        for name, code in aliases.items()
+        if not isinstance(name, str)
+        or not name
+        or not isinstance(code, str)
+        or code not in known_codes
+    }
+    if invalid_aliases:
+        raise ValueError(
+            f"{COUNTRY_CODE_PATH.relative_to(ROOT)} has invalid aliases: "
+            f"{invalid_aliases}"
+        )
+    return known_codes, dict(aliases)
+
+
+ISO_ALPHA2_CODES, COUNTRY_CODES = load_country_codes()
 
 
 class SchemaValidationError(ValueError):
@@ -280,6 +298,22 @@ def parse_official_date(value: str, label: str, path: Path) -> str:
         ) from error
 
 
+def normalize_official_country_name(value: str) -> str:
+    if "(now " in value and value.endswith(")"):
+        return value.rsplit("(now ", 1)[1][:-1]
+    return value.rstrip(")")
+
+
+def country_code_for(name: str, context: str) -> str:
+    if name not in COUNTRY_CODES:
+        raise ValueError(
+            f"unmapped official country {name!r} in {context}; "
+            f"add its ISO alpha-2 alias to "
+            f"{COUNTRY_CODE_PATH.relative_to(ROOT)}"
+        )
+    return COUNTRY_CODES[name]
+
+
 def parse_life_event(path: Path, css_class: str, label: str) -> dict | None:
     raw = optional_fact(path, rf'<p class="{css_class}">(.*?)</p>')
     if raw is None:
@@ -290,16 +324,11 @@ def parse_life_event(path: Path, css_class: str, label: str) -> dict | None:
     parts = [part.strip() for part in raw[len(prefix) :].strip().split(",")]
     result = {"date": parse_official_date(parts[0], label, path)}
     if len(parts) > 1:
-        country_name = parts[-1]
-        if "(now " in country_name and country_name.endswith(")"):
-            country_name = country_name.rsplit("(now ", 1)[1][:-1]
-        else:
-            country_name = country_name.rstrip(")")
-        if country_name not in COUNTRY_CODES:
-            raise ValueError(
-                f"unmapped country {country_name!r} in {path.relative_to(ROOT)}"
-            )
-        result["country"] = COUNTRY_CODES[country_name]
+        country_name = normalize_official_country_name(parts[-1])
+        result["country"] = country_code_for(
+            country_name,
+            str(path.relative_to(ROOT)),
+        )
     return result
 
 
@@ -458,13 +487,14 @@ def validate_affiliations(laureate: dict, official_text: str | None) -> None:
                     f"{laureate['id']} affiliation {index} has an inferred country"
                 )
             continue
-        country_name = snapshot.rsplit(",", 1)[-1].strip()
-        if country_name not in COUNTRY_CODES:
-            raise ValueError(
-                f"{laureate['id']} affiliation {index} has unmapped official "
-                f"country {country_name!r}"
-            )
-        if affiliation.get("country") != COUNTRY_CODES[country_name]:
+        country_name = normalize_official_country_name(
+            snapshot.rsplit(",", 1)[-1].strip()
+        )
+        country_code = country_code_for(
+            country_name,
+            f"{laureate['id']} affiliation {index}",
+        )
+        if affiliation.get("country") != country_code:
             raise ValueError(
                 f"{laureate['id']} affiliation {index} country differs "
                 "from Facts snapshot"
@@ -505,6 +535,23 @@ def validate_record(
     if len(laureate_ids) != len(set(laureate_ids)):
         raise ValueError(f"{expected_id} has duplicate laureate ids")
     known_laureates = set(laureate_ids)
+    for laureate in record["laureates"]:
+        country_fields = []
+        for event in ("born", "died"):
+            country = laureate.get(event, {}).get("country")
+            if country:
+                country_fields.append((event, country))
+        country_fields.extend(
+            ("affiliation", affiliation["country"])
+            for affiliation in laureate.get("affiliations_at_award", [])
+            if "country" in affiliation
+        )
+        for field, country in country_fields:
+            if country not in ISO_ALPHA2_CODES:
+                raise ValueError(
+                    f"{laureate['id']} {field} uses unknown ISO alpha-2 "
+                    f"country code {country!r}"
+                )
 
     summary_sources = [
         source for source in record["sources"] if source["kind"] == "summary"

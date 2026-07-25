@@ -75,6 +75,8 @@ Those side effects remain explicit orchestration steps in `$nobel-publish`.
 
 - `validate.py`: schema and cross-file/source invariants, including exact P0
   comparison against saved official snapshots.
+- `config/country-codes.json`: complete current ISO alpha-2 codes plus the
+  exact English country labels observed in Nobel Facts pages.
 - `curate_report.py`: read-only target preflight built on the validator.
 - `build_web_data.py`: deterministic canonical-to-Web projection.
 - `report_coverage.py`: optional display/role/figure/contribution/lecture

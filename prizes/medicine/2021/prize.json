@@ -1,0 +1,327 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2021",
+  "category": "medicine",
+  "year": 2021,
+  "title": "The Nobel Prize in Physiology or Medicine 2021",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2021 was awarded jointly to David Julius and Ardem Patapoutian \"for their discoveries of receptors for temperature and touch\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "david-julius",
+      "name": "David Julius",
+      "share": "1/2",
+      "motivation": "for their discoveries of receptors for temperature and touch",
+      "born": {
+        "date": "1955-11-04",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, San Francisco",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Our ability to sense heat, cold and touch is essential for survival and underpins our interaction with the world around us. In the late 1990s, David Julius investigated how temperature is translated into nerve impulses. He utilized capsaicin, a compound from chili peppers that induces a burning sensation, and DNA fragments, genes, which are active in heat-sensing neurons. One single gene was able to make cells capsaicin sensitive. Further experiments revealed that the gene encoded a heat-sensing receptor on the neurons."
+      },
+      "facts_source_id": "julius-facts",
+      "role": {
+        "summary": "Used capsaicin-driven functional screening to identify TRPV1 as a heat-activated ion channel, opening a molecular account of thermosensation.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "julius-facts",
+          "press-release",
+          "scientific-background",
+          "david-julius-nobel-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "ardem-patapoutian",
+      "name": "Ardem Patapoutian",
+      "share": "1/2",
+      "motivation": "for their discoveries of receptors for temperature and touch",
+      "born": {
+        "date": "1967",
+        "country": "LB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Scripps Research",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Our ability to sense heat, cold and touch is essential for survival and underpins our interaction with the world around us. In the early 2000s, Ardem Patapoutian investigated how pressure is translated into nerve impulses. He used cells that gave off a measurable electric signal when they were poked and assumed that the cause was a receptor, an ion channel, on the cell membrane. After having identified 72 candidate genes encoding possible receptors these were silenced one at a time. The pressure-sensitive ion channel was then found."
+      },
+      "facts_source_id": "patapoutian-facts",
+      "role": {
+        "summary": "Built a cell-based pressure screen that uncovered PIEZO1 and PIEZO2 and established PIEZO2 as a principal transducer of touch and proprioception.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "patapoutian-facts",
+          "press-release",
+          "scientific-background",
+          "ardem-patapoutian-nobel-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2021/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "julius-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "david-julius"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2021/julius/facts/",
+          "path": "sources/julius-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "patapoutian-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ardem-patapoutian"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2021/patapoutian/facts/",
+          "path": "sources/patapoutian-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physiology or Medicine 2021",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/press-medicineprize2021.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Discoveries of receptors for temperature and touch",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2021/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2021/10/advanced-medicine-2021.pdf",
+          "path": "sources/scientific-background_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "david-julius-nobel-lecture",
+      "title": "From peppers to peppermints: insights into thermosensation and pain",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "david-julius"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2021/julius/lecture/",
+          "path": "sources/julius-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "david-julius-nobel-lecture-transcript",
+      "title": "From peppers to peppermints: insights into thermosensation and pain",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "david-julius"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/04/julius-lecture.pdf",
+          "path": "sources/julius-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ardem-patapoutian-nobel-lecture",
+      "title": "How do you feel? The molecules that sense touch",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ardem-patapoutian"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2021/patapoutian/lecture/",
+          "path": "sources/patapoutian-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "ardem-patapoutian-nobel-lecture-transcript",
+      "title": "How do you feel? The molecules that sense touch",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "ardem-patapoutian"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/11/patapoutian-lecture.pdf",
+          "path": "sources/patapoutian-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Temperature and Touch Receptors",
+    "one_liner": "TRP and PIEZO ion channels reveal how heat, cold, and mechanical force become nerve signals.",
+    "tags": [
+      "ion-channels",
+      "thermosensation",
+      "mechanotransduction"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/press-release-overview-image-103514c46009_2026-07-25.jpg",
+      "source_id": "press-release",
+      "alt": "Illustrated human figure flanked by TRPV1, labelled for temperature and heat pain, and PIEZO2, labelled for touch and proprioception, with lists of related physiological functions.",
+      "caption": "TRPV1 and PIEZO2 connect temperature and mechanical-force sensing to pain, touch, proprioception, and internal physiology.",
+      "credit": "© The Nobel Committee for Physiology or Medicine. Illustrator: Mattias Karlén"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Heat-sensing ion channels",
+      "laureate_ids": [
+        "david-julius"
+      ],
+      "story": {
+        "question": {
+          "text": "Which molecular sensor converts painful heat into electrical signals in sensory neurons?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "david-julius-nobel-lecture-transcript"
+          ]
+        },
+        "advance": {
+          "text": "Julius used capsaicin and a functional screen of genes expressed in sensory neurons to identify TRPV1, an ion channel activated by painful heat.",
+          "sources": [
+            "julius-facts",
+            "press-release",
+            "scientific-background",
+            "david-julius-nobel-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "The discovery opened a molecular understanding of thermosensation and enabled the identification of related temperature-sensitive ion channels.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "david-julius-nobel-lecture-transcript"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Mechanically activated PIEZO channels",
+      "laureate_ids": [
+        "ardem-patapoutian"
+      ],
+      "story": {
+        "question": {
+          "text": "Which molecular sensors convert mechanical force into the nerve signals underlying touch and body-position sensing?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "ardem-patapoutian-nobel-lecture-transcript"
+          ]
+        },
+        "advance": {
+          "text": "Patapoutian used pressure-sensitive cells and a systematic candidate-gene screen to identify PIEZO1 and PIEZO2, then established PIEZO2 as a major transducer of touch and proprioception.",
+          "sources": [
+            "patapoutian-facts",
+            "press-release",
+            "scientific-background",
+            "ardem-patapoutian-nobel-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "The discoveries revealed a new ion-channel family that links mechanical force to touch, proprioception, and multiple internal physiological processes.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "ardem-patapoutian-nobel-lecture-transcript"
+          ]
+        }
+      }
+    }
+  ]
+}

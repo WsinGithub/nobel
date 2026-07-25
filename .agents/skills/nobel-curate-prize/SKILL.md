@@ -1,6 +1,6 @@
 ---
 name: nobel-curate-prize
-description: Research, add, repair, or enrich one Nobel prize dossier in the nobel repository from official NobelPrize.org materials. Use in this repository when creating a prize directory, completing Summary, Facts, Work, or available lecture slides, adding display, contribution, or laureate-role metadata, or checking one prize before repository validation.
+description: Research, add, repair, or enrich Nobel prize dossiers in the nobel repository from official NobelPrize.org materials. Use for one prize or a coordinated parallel batch when creating prize directories, completing Summary, Facts, Work, or available lecture slides, adding display, contribution, or laureate-role metadata, or checking prizes before repository validation.
 ---
 
 # Nobel Curate Prize
@@ -49,6 +49,17 @@ run Git or corpus-wide commands. Complete the target report and target-scoped
 review, then hand the prize directory back to the coordinating task. The
 coordinator normalizes P1 terminology and performs all corpus-wide validation,
 derived-data generation, deployment, and Git work.
+
+Keep the current task as the long-lived coordinator and create fresh,
+short-lived workers by default. Give each worker one exact prize directory and
+the same target-scoped constraints above. Fill available worker slots, queue
+the remaining prizes, and assign the next prize when a completion event frees a
+slot. Prefer event-driven waiting over heartbeat polling. Reuse an old worker
+only when it retains unique unfinished files or research state.
+
+After every worker hands off, the coordinator checks the changed-path scope,
+resolves shared schema or script gaps once, and runs the corpus-wide gates.
+Do not let workers commit, publish, or modify shared files.
 
 ## Finish
 
