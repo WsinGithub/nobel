@@ -54,11 +54,19 @@ only rebuilds the catalog and reader-facing prize assets.
 
 ```powershell
 .\scripts\nobel.cmd prepare
+.\scripts\nobel.cmd sites-source
 ```
 
 `prepare` is the single production preflight. It validates, tests, builds, and
 writes `artifacts/nobel-site-prepared.tar.gz`. Archive checks require the
 server entry and Sites hosting metadata and reject duplicated nested metadata.
+
+After the prepared Web state is committed, `sites-source` creates and validates
+a deterministic synthetic commit rooted at `web/`. Its history contains only
+Web changes, matches `HEAD:web` exactly, and rejects canonical prize paths or
+PDFs. This commit is pushed to Sites and used as the Sites version
+`commit_sha`; the normal repository branch continues to preserve complete
+canonical data and local source evidence.
 
 The wrapper never stages, commits, pushes, saves a Sites version, or deploys.
 Those side effects remain explicit orchestration steps in `$nobel-publish`.

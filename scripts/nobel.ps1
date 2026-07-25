@@ -12,7 +12,8 @@ param(
         "overview-images",
         "overview-image-apply",
         "check",
-        "prepare"
+        "prepare",
+        "sites-source"
     )]
     [string]$Command = "check",
 
@@ -587,6 +588,83 @@ function New-DeploymentArchive {
     return $destinationFull
 }
 
+function New-SitesSourceCommit {
+    $webChanges = @(
+        & git status --porcelain=v1 --untracked-files=all -- web 2>&1
+    )
+    if ($LASTEXITCODE -ne 0) {
+        throw "Unable to inspect Web working-tree changes."
+    }
+    if ($webChanges.Count -gt 0) {
+        throw "The web/ tree has uncommitted changes. Commit the prepared Web state before creating a Sites source commit."
+    }
+
+    Write-Host "[Nobel] Build web-only Sites source history"
+    $subtreeOutput = @()
+    if ($env:OS -eq "Windows_NT") {
+        $gitCommand = Get-Command "git" -ErrorAction Stop
+        $gitRoot = Split-Path (Split-Path $gitCommand.Source -Parent) -Parent
+        $gitBash = Join-Path $gitRoot "bin/bash.exe"
+        if (-not (Test-Path -LiteralPath $gitBash -PathType Leaf)) {
+            throw "Git Bash was not found at $gitBash."
+        }
+
+        $bashCommand = 'export PATH="/mingw64/libexec/git-core:$PATH"; exec git subtree split --quiet --prefix=web HEAD'
+        $subtreeOutput = @(
+            & $gitBash "--noprofile" "--norc" "-c" $bashCommand 2>&1
+        )
+    }
+    else {
+        $subtreeOutput = @(
+            & git subtree split --quiet --prefix=web HEAD 2>&1
+        )
+    }
+    if ($LASTEXITCODE -ne 0) {
+        $details = ($subtreeOutput | ForEach-Object { "$_".Trim() }) -join " "
+        throw "Unable to create the web-only Sites source history. $details"
+    }
+
+    $sitesCommit = $subtreeOutput |
+        ForEach-Object { "$_".Trim() } |
+        Where-Object { $_ -match "^[0-9a-f]{40,64}$" } |
+        Select-Object -Last 1
+    if (-not $sitesCommit) {
+        throw "Git subtree did not return a Sites source commit."
+    }
+
+    $webTree = (& git rev-parse "HEAD:web" 2>&1).Trim()
+    if ($LASTEXITCODE -ne 0) {
+        throw "Unable to resolve the committed web/ tree."
+    }
+    $sitesTree = (& git rev-parse "$sitesCommit`^{tree}" 2>&1).Trim()
+    if ($LASTEXITCODE -ne 0) {
+        throw "Unable to resolve the generated Sites source tree."
+    }
+    if ($sitesTree -ne $webTree) {
+        throw "Generated Sites source does not exactly match the committed web/ tree."
+    }
+
+    $sourcePaths = @(& git ls-tree -r --name-only $sitesCommit 2>&1)
+    if ($LASTEXITCODE -ne 0) {
+        throw "Unable to inspect the generated Sites source tree."
+    }
+    foreach ($requiredPath in @(".openai/hosting.json", "package.json")) {
+        if ($sourcePaths -notcontains $requiredPath) {
+            throw "Generated Sites source is missing $requiredPath."
+        }
+    }
+    $forbiddenPaths = @(
+        $sourcePaths | Where-Object {
+            $_ -match "(^|/)prizes(/|$)" -or $_ -match "\.pdf$"
+        }
+    )
+    if ($forbiddenPaths.Count -gt 0) {
+        throw "Generated Sites source unexpectedly contains canonical prize data or PDF files."
+    }
+
+    Write-Host "[Nobel] Sites source commit: $sitesCommit"
+}
+
 function Invoke-NobelCommand {
     switch ($Command) {
         "dev" {
@@ -644,6 +722,9 @@ function Invoke-NobelCommand {
             $preparedArchive = New-DeploymentArchive $archive
             Write-Host "[Nobel] Archive: $preparedArchive"
         }
+        "sites-source" {
+            New-SitesSourceCommit
+        }
     }
 }
 
@@ -654,7 +735,8 @@ try {
         "overview-images",
         "overview-image-apply",
         "check",
-        "prepare"
+        "prepare",
+        "sites-source"
     )
     if ($serializedCommands -contains $Command) {
         Invoke-WithBuildLock $Command {

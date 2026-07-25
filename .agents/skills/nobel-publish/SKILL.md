@@ -33,16 +33,37 @@ archive path. Do not stage, commit, push, save a Sites version, or deploy.
 
 ## Production publish
 
-1. Run `prepare` once.
-2. Inspect Git status/diff, stage only intended changes, then commit and push
-   the requested branch. Preserve unrelated user changes.
-3. If relevant source or generated files changed after `prepare`, run it once
-   more; creating the commit alone does not invalidate the archive.
-4. Follow the applicable Sites building and hosting skills. Read the exact
-   `project_id` from `web/.openai/hosting.json`, push the committed source
-   state, save a version with the full pushed commit SHA and the prepared
-   archive, and deploy only that saved version.
-5. Poll a non-terminal deployment and return only a confirmed production URL.
+Use the fast path:
+
+1. Run `.\scripts\nobel.cmd prepare` exactly once. Do not separately run audit,
+   data generation, tests, lint, or build.
+2. Review the Git scope once, commit only intended changes, and push the current
+   branch. Do not rerun `prepare` when the commit itself is the only change.
+3. Run `.\scripts\nobel.cmd sites-source` exactly once. It returns a synthetic
+   commit whose root is the committed `web/` tree and whose history contains
+   only Web changes. Read `project_id` from `web/.openai/hosting.json`, push
+   this Web-only commit to the Sites source repository, and use this commit SHA
+   when saving the version with the prepared archive. Never push the canonical
+   repository commit or `prizes/` history to Sites.
+4. Deploy the saved version.
+5. If the deployment response is non-terminal, perform only the status checks
+   required to reach a terminal result. Do not narrate routine polling.
+6. Return the production URL. Do not open the site, inspect rendered content,
+   take screenshots, or perform browser QA unless the user explicitly requests
+   it.
+
+If a Sites source push times out or returns an ambiguous server error, compare
+the remote branch SHA with the intended Web-only commit once before retrying.
+Normal Sites source pushes must be fast-forward updates. Do not force-push
+unless the user explicitly requests a source-history migration.
+
+## Background publishing
+
+When the user wants to keep the main task free, run the entire production
+publish flow in one dedicated background Codex task. Do not reuse an unrelated
+task and do not split only the polling step into a subagent; the task that
+obtains the Sites credential should retain the version and deployment state
+until it reports the final URL.
 
 Never stop the local preview for a build, kill unrelated Node processes, or
 delete Vite temporary directories. If a stage fails, fix that cause before one

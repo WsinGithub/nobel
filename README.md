@@ -66,6 +66,7 @@ $nobel-curate-prize → curate-report → edit → audit
 
 - `$nobel-curate-prize`：研究并完善单个奖项的 P0/P1 资料。
 - `$nobel-select-overview-image`：从官网材料选择、保存并接入总览图。
-- `$nobel-publish`：本地预览、仅准备生产包或按精确 commit 发布。
+- `$nobel-publish`：本地预览、仅准备生产包或发布；GitHub 保存完整
+  canonical 历史，Sites 源码分支只接收经过校验的 `web/` 子树历史。
 
 这些 skill 位于 `.agents/skills/`，只服务本仓库，不安装为全局 skill。
