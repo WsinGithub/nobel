@@ -1,0 +1,436 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2020",
+  "category": "medicine",
+  "year": 2020,
+  "title": "The Nobel Prize in Physiology or Medicine 2020",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2020 was awarded jointly to Harvey J. Alter, Michael Houghton and Charles M. Rice \"for the discovery of Hepatitis C virus\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "harvey-j-alter",
+      "name": "Harvey J. Alter",
+      "share": "1/3",
+      "motivation": "for the discovery of Hepatitis C virus",
+      "born": {
+        "date": "1935-09-12",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "National Institutes of Health",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Hepatitis is a group of diseases that cause inflammation of the liver. It can be caused by different viruses that are transmitted through blood. In the 1970s, two types of hepatitis, A and B, had been identified. Studies of people who had received blood transfusions allowed Harvey Alter and his colleagues to demonstrate that a previously unknown contagion also transmitted hepatitis. They were also able to show that this contagion was a virus. The finding was an important step in developing blood tests and new medications that have saved millions of lives."
+      },
+      "facts_source_id": "alter-facts",
+      "role": {
+        "summary": "Established that unexplained transfusion-associated hepatitis was caused by a distinct, blood-borne virus, defining non-A, non-B hepatitis.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "alter-facts",
+          "press-release",
+          "scientific-background",
+          "harvey-j-alter-nobel-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "michael-houghton",
+      "name": "Michael Houghton",
+      "share": "1/3",
+      "motivation": "for the discovery of Hepatitis C virus",
+      "born": {
+        "date": "1949",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Alberta",
+          "country": "CA"
+        }
+      ],
+      "work": {
+        "official_text": "Hepatitis is a group of diseases that cause inflammation of the liver. It can be caused by different viruses that are transmitted through blood. After Harvey Alter had demonstrated that a previously unknown virus transmitted the disease, Michael Houghton and his colleagues were able to isolate the virus’s genome in 1989. The virus turned out to be an RNA virus from the Flavivirus family and was given the name the hepatitis C virus. The finding was an important step in developing blood tests and new medications that have saved millions of lives."
+      },
+      "facts_source_id": "houghton-facts",
+      "role": {
+        "summary": "Used patient sera to identify cloned viral DNA and isolate the genome of the novel RNA virus later named hepatitis C virus.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "houghton-facts",
+          "press-release",
+          "scientific-background",
+          "michael-houghton-nobel-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "charles-m-rice",
+      "name": "Charles M. Rice",
+      "share": "1/3",
+      "motivation": "for the discovery of Hepatitis C virus",
+      "born": {
+        "date": "1952-08-25",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Rockefeller University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Hepatitis is a group of diseases that cause inflammation of the liver. It can be caused by different viruses that are transmitted through blood. After a previously unknown virus, the hepatitis C virus, had been found in hepatitis patients evidence was needed to demonstrate that this virus was alone in causing hepatitis C. In 1997, Charles Rice and other research teams succeeded with this when they were able to show that a region in the virus’s genome was crucial in causing hepatitis. The finding was an important step in developing blood tests and new medications that have saved millions of lives."
+      },
+      "facts_source_id": "rice-facts",
+      "role": {
+        "summary": "Engineered an infectious hepatitis C RNA variant and showed in chimpanzees that hepatitis C virus alone can cause hepatitis.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "rice-facts",
+          "press-release",
+          "scientific-background",
+          "charles-m-rice-nobel-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2020/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "alter-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "harvey-j-alter"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2020/alter/facts/",
+          "path": "sources/alter-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "houghton-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "michael-houghton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2020/houghton/facts/",
+          "path": "sources/houghton-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "rice-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "charles-m-rice"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2020/rice/facts/",
+          "path": "sources/rice-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physiology or Medicine 2020",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2020/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/10/press-medicine2020.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The discovery of Hepatitis C virus",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2020/advanced-information/",
+          "path": "sources/advanced-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/10/advanced-medicineprize2020-2.pdf",
+          "path": "sources/scientific-background_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "harvey-j-alter-nobel-lecture",
+      "title": "Hepatitis C Virus: From Hippocrates to Cure",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "harvey-j-alter"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2020/alter/lecture/",
+          "path": "sources/alter-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "harvey-j-alter-nobel-lecture-transcript",
+      "title": "Hepatitis C Virus: From Hippocrates to Cure",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "harvey-j-alter"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf",
+          "path": "sources/alter-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "michael-houghton-nobel-lecture",
+      "title": "The Identification of the Hepatitis C Virus",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-houghton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2020/houghton/lecture/",
+          "path": "sources/houghton-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "michael-houghton-nobel-lecture-transcript",
+      "title": "The Identification of the Hepatitis C Virus",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-houghton"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/03/houghton-lecture.pdf",
+          "path": "sources/houghton-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "charles-m-rice-nobel-lecture",
+      "title": "Hepatitis C: From Discovery to Cure",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-m-rice"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2020/rice/lecture/",
+          "path": "sources/rice-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "charles-m-rice-nobel-lecture-transcript",
+      "title": "Hepatitis C: From Discovery to Cure",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-m-rice"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/03/rice-lecture.pdf",
+          "path": "sources/rice-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Discovery of Hepatitis C Virus",
+    "one_liner": "Evidence for an unknown transfusion-borne virus, its genome, and its ability to cause hepatitis made hepatitis C diagnosable and curable.",
+    "tags": [
+      "hepatitis-c",
+      "virology",
+      "blood-safety"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/press-release-overview-image-058a112e046a_2026-07-25.jpg",
+      "source_id": "press-release",
+      "alt": "Diagram tracing the discovery of hepatitis C virus from transfusion-associated hepatitis through viral genome isolation to proof that the virus causes hepatitis.",
+      "caption": "The prize-winning discoveries established the unknown transfusion-borne agent, identified hepatitis C virus, and proved that it causes hepatitis.",
+      "credit": "© The Nobel Committee for Physiology or Medicine. Illustrator: Mattias Karlén"
+    }
+  },
+  "contributions": [
+    {
+      "title": "A distinct transfusion-borne hepatitis",
+      "laureate_ids": [
+        "harvey-j-alter"
+      ],
+      "story": {
+        "question": {
+          "text": "What caused the many transfusion-associated hepatitis cases that remained after hepatitis A and B had been identified?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "harvey-j-alter-nobel-lecture-transcript"
+          ]
+        },
+        "advance": {
+          "text": "Alter and colleagues showed that blood from affected patients could transmit disease to chimpanzees and that the unknown infectious agent had the characteristics of a virus.",
+          "sources": [
+            "alter-facts",
+            "press-release",
+            "scientific-background",
+            "harvey-j-alter-nobel-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "This defined non-A, non-B hepatitis as a separate chronic viral disease and set the search for its causative agent in motion.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Isolation of the hepatitis C virus genome",
+      "laureate_ids": [
+        "michael-houghton"
+      ],
+      "story": {
+        "question": {
+          "text": "How could the elusive agent behind non-A, non-B hepatitis be identified when standard virus-hunting methods had failed?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "michael-houghton-nobel-lecture-transcript"
+          ]
+        },
+        "advance": {
+          "text": "Houghton and colleagues used patient antibodies to identify a cloned viral DNA fragment from infected-chimpanzee material, revealing a novel RNA virus in the Flavivirus family.",
+          "sources": [
+            "houghton-facts",
+            "press-release",
+            "scientific-background",
+            "michael-houghton-nobel-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "Identifying hepatitis C virus made sensitive blood tests possible and linked the virus to the remaining cases of chronic hepatitis.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Proof that hepatitis C virus causes hepatitis",
+      "laureate_ids": [
+        "charles-m-rice"
+      ],
+      "story": {
+        "question": {
+          "text": "Could hepatitis C virus alone cause the chronic hepatitis observed in patients?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "charles-m-rice-nobel-lecture-transcript"
+          ]
+        },
+        "advance": {
+          "text": "Rice engineered a hepatitis C RNA variant with the necessary genome region and without inactivating variations; after liver injection into chimpanzees, it produced virus and hepatitis-like pathology.",
+          "sources": [
+            "rice-facts",
+            "press-release",
+            "scientific-background",
+            "charles-m-rice-nobel-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "This supplied the final proof that hepatitis C virus alone caused the unexplained transfusion-mediated hepatitis and enabled the path to curative antivirals.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

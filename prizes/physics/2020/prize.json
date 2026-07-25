@@ -1,0 +1,432 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2020",
+  "category": "physics",
+  "year": 2020,
+  "title": "The Nobel Prize in Physics 2020",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2020 was divided, one half awarded to Roger Penrose \"for the discovery that black hole formation is a robust prediction of the general theory of relativity\", the other half jointly to Reinhard Genzel and Andrea Ghez \"for the discovery of a supermassive compact object at the centre of our galaxy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "roger-penrose",
+      "name": "Roger Penrose",
+      "share": "1/2",
+      "motivation": "for the discovery that black hole formation is a robust prediction of the general theory of relativity",
+      "born": {
+        "date": "1931-08-08",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Oxford",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "A black hole is a supermassive compact object with a gravitational force so large that nothing, not even light, can escape from it. In 1964, Roger Penrose proposed critical mathematical tools to describe black holes. He showed that Einstein’s general theory of relativity means the formation of black holes must be seen as a natural process in the development of the universe. He was also able to describe black holes in detail: at their farthest depths is a singularity where all known laws of nature dissolve."
+      },
+      "facts_source_id": "penrose-facts",
+      "role": {
+        "summary": "Established, with new mathematical tools, that gravitational collapse generically produces black holes and singularities under general relativity.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "penrose-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "penrose-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "reinhard-genzel",
+      "name": "Reinhard Genzel",
+      "share": "1/4",
+      "motivation": "for the discovery of a supermassive compact object at the centre of our galaxy",
+      "born": {
+        "date": "1952-03-24",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Max Planck Institute for Extraterrestrial Physics",
+          "country": "DE"
+        },
+        {
+          "organization": "University of California, Berkeley",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "A black hole is a supermassive compact object with a gravitational force so large that nothing, not even light, can escape from it. Since nothing, not even light, can escape black holes, they can only be observed by the radiation and the movement of nearby objects. Since the 1990s, Reinhard Genzel and Andrea Ghez with their respective research teams, have developed and refined techniques for studying the movement of stars. Observations of stars in the area around Sagittarius A* in the middle of our galaxy, the Milky Way, revealed a super massive black hole."
+      },
+      "facts_source_id": "genzel-facts",
+      "role": {
+        "summary": "Led long-term, high-resolution observations of stellar orbits around Sagittarius A*, providing evidence for the Milky Way’s central supermassive black hole.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "genzel-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "genzel-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "andrea-ghez",
+      "name": "Andrea Ghez",
+      "share": "1/4",
+      "motivation": "for the discovery of a supermassive compact object at the centre of our galaxy",
+      "born": {
+        "date": "1965-06-16",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, Los Angeles",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "A black hole is a supermassive compact object with a gravitational force so large that nothing, not even light, can escape from it. Since nothing, not even light, can escape black holes, they can only be observed by the radiation and the movement of nearby objects. Since the 1990s, Andrea Ghez and Reinhard Genzel with their respective research teams, have developed and refined techniques for studying the movement of stars. Observations of stars in the area around Sagittarius A* in the middle of our galaxy, the Milky Way, revealed a super massive black hole."
+      },
+      "facts_source_id": "ghez-facts",
+      "role": {
+        "summary": "Led a separate long-term programme that refined high-resolution measurements of stars orbiting Sagittarius A*, establishing the central object’s extreme mass and compactness.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ghez-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "ghez-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2020/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "penrose-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "roger-penrose"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2020/penrose/facts/",
+          "path": "sources/penrose-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "genzel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "reinhard-genzel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2020/genzel/facts/",
+          "path": "sources/genzel-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "ghez-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "andrea-ghez"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2020/ghez/facts/",
+          "path": "sources/ghez-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The Nobel Prize in Physics 2020",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2020/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/10/press-physicsprize2020.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Black holes and the Milky Way’s darkest secret",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/",
+          "path": "sources/popular-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/10/popular-physicsprize2020-1.pdf",
+          "path": "sources/popular-information_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Theoretical foundation for black holes and the supermassive compact object at the galactic centre",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2020/advanced-information/",
+          "path": "sources/advanced-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/10/advanced-physicsprize2020.pdf",
+          "path": "sources/scientific-background_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "penrose-nobel-lecture",
+      "title": "Black Holes, Cosmology, and Space-Time Singularities",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "roger-penrose"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2020/penrose/lecture/",
+          "path": "sources/penrose-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "penrose-nobel-lecture-transcript",
+      "title": "Black Holes, Cosmology, and Space-Time Singularities",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "roger-penrose"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/02/penrose-lecture.pdf",
+          "path": "sources/penrose-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "genzel-nobel-lecture",
+      "title": "A Forty Year Journey",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "reinhard-genzel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2020/genzel/lecture/",
+          "path": "sources/genzel-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "genzel-nobel-lecture-transcript",
+      "title": "A Forty Year Journey",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "reinhard-genzel"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/03/genzel-lecture.pdf",
+          "path": "sources/genzel-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ghez-nobel-lecture",
+      "title": "From the Possibility to the Certainty of a Supermassive Black Hole",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "andrea-ghez"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2020/ghez/lecture/",
+          "path": "sources/ghez-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Black Holes",
+    "one_liner": "Theory and precision stellar observations showed that black holes form and that one dominates the Milky Way’s centre.",
+    "tags": [
+      "black-holes",
+      "general-relativity",
+      "galactic-centre"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-0535bbe65e1a_2026-07-25.jpg",
+      "source_id": "popular-information",
+      "alt": "An illustrated dark vortex fills the night sky above two people observing from a hillside.",
+      "caption": "Black holes and the Milky Way's darkest secret.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Black holes as a prediction of general relativity",
+      "laureate_ids": [
+        "roger-penrose"
+      ],
+      "story": {
+        "question": {
+          "text": "Does Einstein’s general theory of relativity imply that black holes form under realistic gravitational collapse, rather than only in idealised symmetric situations?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Penrose introduced new mathematical methods, including trapped surfaces, and proved that collapse leads to a singularity, establishing black-hole formation as a natural consequence of general relativity.",
+          "sources": [
+            "penrose-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "penrose-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The result turned black holes from a speculative idealisation into a robust prediction of general relativity and made singularities central to their physical description.",
+          "sources": [
+            "penrose-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Weighing the Milky Way’s hidden central object",
+      "laureate_ids": [
+        "reinhard-genzel",
+        "andrea-ghez"
+      ],
+      "story": {
+        "question": {
+          "text": "What invisible object governs the rapid stellar orbits around Sagittarius A* at the centre of the Milky Way?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Genzel and Ghez led independent long-term teams that developed and refined high-resolution techniques, mapped the closest stars’ orbits and found an invisible mass of about four million Suns within a region no larger than the solar system.",
+          "sources": [
+            "genzel-facts",
+            "ghez-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "genzel-nobel-lecture",
+            "ghez-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The agreement of the two teams’ measurements supplied the most convincing evidence that the Milky Way’s centre contains a supermassive black hole.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The independently measured stellar orbits from the two research groups agreed, converging on the same extremely massive, compact and invisible central object.",
+            "sources": [
+              "press-release",
+              "popular-information",
+              "scientific-background"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

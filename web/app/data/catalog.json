@@ -6,9 +6,9 @@
     "clusters": "Controlled vocabulary terms are matched against canonical Summary, Facts Work, motivations, and contribution text."
   },
   "stats": {
-    "prizes": 24,
-    "laureates": 58,
-    "sources": 233,
+    "prizes": 28,
+    "laureates": 68,
+    "sources": 278,
     "p0_slides": 26,
     "year_min": 1912,
     "year_max": 2025
@@ -6960,6 +6960,1400 @@
       "slides": []
     },
     {
+      "id": "chemistry/2020",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2020,
+      "title": "The Nobel Prize in Chemistry 2020",
+      "display": {
+        "label": "CRISPR–Cas9 Genome Editing",
+        "one_liner": "A programmable genetic-scissors system that lets researchers cut DNA at chosen sites and rewrite the code of life.",
+        "tags": [
+          "crispr-cas9",
+          "genome-editing",
+          "genetic-scissors"
+        ],
+        "figure": {
+          "src": "/prize-assets/chemistry-2020-popular-information-overview-image-fd7de3da36cc_2026-07-25.jpg",
+          "source_id": "popular-information",
+          "alt": "Illustration of a researcher cutting a DNA strand with scissors, with a chromosome and DNA helix in the background.",
+          "caption": "Using genetic scissors, researchers can edit the genome of practically all living things.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Chemistry 2020 was awarded jointly to Emmanuelle Charpentier and Jennifer A. Doudna \"for the development of a method for genome editing\"",
+      "motivations": [
+        "for the development of a method for genome editing"
+      ],
+      "laureates": [
+        {
+          "id": "emmanuelle-charpentier",
+          "name": "Emmanuelle Charpentier",
+          "share": "1/2",
+          "motivation": "for the development of a method for genome editing",
+          "born": {
+            "date": "1968-12-11",
+            "country": "FR"
+          },
+          "died": null,
+          "approx_award_age": 52,
+          "affiliations": [
+            {
+              "organization": "Max Planck Unit for the Science of Pathogens",
+              "country": "DE"
+            }
+          ],
+          "work": "The life processes of organisms are controlled by genes made up of sections of DNA. In 2012, Emmanuelle Charpentier and Jennifer Doudna developed a method for high-precision genome editing. They used the immune system of a bacterium, which disables viruses by cutting their DNA up with a type of genetic scissors. By extracting and simplifying the genetic scissors' molecular components, they made it generally applicable. The CRISPR/Cas9 genetic scissors can lead to new scientific discoveries, better crops and new weapons in the fight against cancer and genetic diseases.",
+          "role": {
+            "summary": "Identified the essential tracrRNA component in the bacterial system and, with Doudna, helped turn it into programmable genetic scissors.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "jennifer-a-doudna",
+          "name": "Jennifer A. Doudna",
+          "share": "1/2",
+          "motivation": "for the development of a method for genome editing",
+          "born": {
+            "date": "1964-02-19",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 56,
+          "affiliations": [
+            {
+              "organization": "University of California, Berkeley",
+              "country": "US"
+            }
+          ],
+          "work": "The life processes of organisms are controlled by genes made up of sections of DNA. In 2012, Jennifer Doudna and Emmanuelle Charpentier developed a method for high-precision genome editing. They used the immune system of a bacterium, which disables viruses by cutting their DNA up with a type of genetic scissors. By extracting and simplifying the genetic scissors' molecular components, they made it generally applicable. The CRISPR/Cas9 genetic scissors can lead to new scientific discoveries, better crops and new weapons in the fight against cancer and genetic diseases.",
+          "role": {
+            "summary": "Brought RNA biochemistry to the collaboration that simplified CRISPR-Cas9 into a programmable tool for precise DNA cutting.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "A bacterial defence system becomes programmable genetic scissors",
+          "laureate_ids": [
+            "emmanuelle-charpentier",
+            "jennifer-a-doudna"
+          ],
+          "story": {
+            "question": {
+              "text": "Could the CRISPR-Cas9 system that bacteria use to disable invading viruses be simplified into a tool that cuts DNA at a sequence chosen by researchers?",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Charpentier and Doudna identified the RNA components needed by Cas9 and combined them into a guide RNA, making the system programmable for precise DNA cutting in 2012.",
+              "sources": [
+                "charpentier-facts",
+                "doudna-facts",
+                "popular-information",
+                "scientific-background",
+                "doudna-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "CRISPR-Cas9 made high-precision genome editing broadly usable, opening routes to new biological discoveries, improved crops, and approaches to cancer and genetic disease.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2020/summary/"
+            }
+          ]
+        },
+        {
+          "id": "charpentier-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "emmanuelle-charpentier"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2020/charpentier/facts/"
+            }
+          ]
+        },
+        {
+          "id": "doudna-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "jennifer-a-doudna"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2020/doudna/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/10/press-chemistryprize2020.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Genetic scissors: a tool for rewriting the code of life",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2020/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "A tool for genome editing",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2020/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/10/advanced-chemistryprize2020.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2020/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "charpentier-nobel-lecture",
+          "title": "For the development of a method for genome editing",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "emmanuelle-charpentier"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2020/charpentier/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "doudna-nobel-lecture",
+          "title": "The Chemistry of CRISPR: Editing the Code of Life/CRISPR-Cas9: Biology and Technology of Genome Editing",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "jennifer-a-doudna"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2020/doudna/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "doudna-nobel-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "jennifer-a-doudna"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/03/doudna-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
+      "id": "economic-sciences/2020",
+      "category": "economic-sciences",
+      "category_label": "Economic Sciences",
+      "year": 2020,
+      "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2020",
+      "display": {
+        "label": "Auction Theory & Market Design",
+        "one_liner": "How theories of bidding under uncertainty led to better auctions for complex public resources.",
+        "tags": [
+          "auction-theory",
+          "market-design",
+          "information-economics"
+        ],
+        "figure": {
+          "src": "/prize-assets/economic-sciences-2020-popular-information-overview-image-7558d9b33c35_2026-07-25.jpg",
+          "source_id": "popular-information",
+          "alt": "An illustrated wooden gavel beside auction-theory equations.",
+          "caption": "Auction theory explains how bidding rules, information and uncertainty shape outcomes for buyers and sellers.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2020 was awarded jointly to Paul R. Milgrom and Robert B. Wilson \"for improvements to auction theory and inventions of new auction formats\"",
+      "motivations": [
+        "for improvements to auction theory and inventions of new auction formats"
+      ],
+      "laureates": [
+        {
+          "id": "paul-r-milgrom",
+          "name": "Paul R. Milgrom",
+          "share": "1/2",
+          "motivation": "for improvements to auction theory and inventions of new auction formats",
+          "born": {
+            "date": "1948-04-20",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 72,
+          "affiliations": [
+            {
+              "organization": "Stanford University",
+              "country": "US"
+            }
+          ],
+          "work": "Humans have been selling things to the highest bidder or buying things from the cheapest source for thousands of years. These days, goods and services change hands for astronomical values at auctions daily. Paul Milgrom and Robert Wilson have studied how auctions work. They have also translated their theories into practice and created new auctions for goods and services that are difficult to sell through traditional means, such as radio frequencies. Their discoveries have benefited sellers, buyers and taxpayers around the world.",
+          "role": {
+            "summary": "Extended auction theory to settings with both private and common values, and helped design practical auctions for complex, interrelated goods.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "robert-b-wilson",
+          "name": "Robert B. Wilson",
+          "share": "1/2",
+          "motivation": "for improvements to auction theory and inventions of new auction formats",
+          "born": {
+            "date": "1937-05-16",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 83,
+          "affiliations": [
+            {
+              "organization": "Stanford University",
+              "country": "US"
+            }
+          ],
+          "work": "Humans have been selling things to the highest bidder or buying things from the cheapest source for thousands of years. These days, goods and services change hands for astronomical values at auctions daily. Robert Wilson and Paul Milgrom have studied how auctions work. They have also translated their theories into practice and created new auctions for goods and services that are difficult to sell through traditional means, such as radio frequencies. Their discoveries have benefited sellers, buyers and taxpayers around the world.",
+          "role": {
+            "summary": "Developed the theory of auctions with uncertain common values, explaining the winner's curse and how rational bidders respond to it.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Common-value auctions and the winner's curse",
+          "laureate_ids": [
+            "robert-b-wilson"
+          ],
+          "tags": [
+            "auction-theory",
+            "common-values"
+          ],
+          "story": {
+            "question": {
+              "text": "How should bidders act when an auctioned object's true value is uncertain but ultimately common to all bidders?",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "wilson-nobel-lecture"
+              ]
+            },
+            "advance": {
+              "text": "Wilson developed a framework for common-value auctions, showing why bidders shade their bids below their own estimates to avoid the winner's curse.",
+              "sources": [
+                "wilson-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "wilson-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "The theory made the strategic effects of uncertainty and asymmetric information central to the analysis of real auctions.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Information and design for complex auctions",
+          "laureate_ids": [
+            "paul-r-milgrom",
+            "robert-b-wilson"
+          ],
+          "tags": [
+            "auction-theory",
+            "market-design",
+            "spectrum-auctions"
+          ],
+          "story": {
+            "question": {
+              "text": "Which auction rules can reveal useful information and allocate many interrelated goods when standard formats are inadequate?",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Milgrom generalised the analysis to auctions with both private and common values, while Milgrom and Wilson used these insights to develop new formats for complex, interrelated objects.",
+              "sources": [
+                "milgrom-facts",
+                "wilson-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "milgrom-lecture-transcript",
+                "wilson-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "Their designs made auctions practical for allocating radio frequencies and other public resources, benefiting sellers, buyers and taxpayers.",
+              "sources": [
+                "summary",
+                "press-release",
+                "popular-information",
+                "presentation-speech"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/"
+            }
+          ]
+        },
+        {
+          "id": "milgrom-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "paul-r-milgrom"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/milgrom/facts/"
+            }
+          ]
+        },
+        {
+          "id": "wilson-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "robert-b-wilson"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/wilson/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/09/press-economicsciences2020.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "The quest for the perfect auction",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/09/popular-economicsciencesprize2020.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Improvements to auction theory and inventions of new auction formats",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/09/advanced-economicsciencesprize2020.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "milgrom-nobel-lecture",
+          "title": "Auction Research Evolving: Theorems and Market Designs",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "paul-r-milgrom"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/milgrom/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "milgrom-lecture-transcript",
+          "title": "Auction Research Evolving: Theorems and Market Designs",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "paul-r-milgrom"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/03/milgrom-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "wilson-nobel-lecture",
+          "title": "Strategic Analysis of Auctions",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "robert-b-wilson"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/wilson/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "wilson-lecture-transcript",
+          "title": "Strategic Analysis of Auctions",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "robert-b-wilson"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/03/wilson-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
+      "id": "medicine/2020",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 2020,
+      "title": "The Nobel Prize in Physiology or Medicine 2020",
+      "display": {
+        "label": "Discovery of Hepatitis C Virus",
+        "one_liner": "Evidence for an unknown transfusion-borne virus, its genome, and its ability to cause hepatitis made hepatitis C diagnosable and curable.",
+        "tags": [
+          "hepatitis-c",
+          "virology",
+          "blood-safety"
+        ],
+        "figure": {
+          "src": "/prize-assets/medicine-2020-press-release-overview-image-058a112e046a_2026-07-25.jpg",
+          "source_id": "press-release",
+          "alt": "Diagram tracing the discovery of hepatitis C virus from transfusion-associated hepatitis through viral genome isolation to proof that the virus causes hepatitis.",
+          "caption": "The prize-winning discoveries established the unknown transfusion-borne agent, identified hepatitis C virus, and proved that it causes hepatitis.",
+          "credit": "© The Nobel Committee for Physiology or Medicine. Illustrator: Mattias Karlén"
+        }
+      },
+      "statement": "The Nobel Prize in Physiology or Medicine 2020 was awarded jointly to Harvey J. Alter, Michael Houghton and Charles M. Rice \"for the discovery of Hepatitis C virus\"",
+      "motivations": [
+        "for the discovery of Hepatitis C virus"
+      ],
+      "laureates": [
+        {
+          "id": "harvey-j-alter",
+          "name": "Harvey J. Alter",
+          "share": "1/3",
+          "motivation": "for the discovery of Hepatitis C virus",
+          "born": {
+            "date": "1935-09-12",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 85,
+          "affiliations": [
+            {
+              "organization": "National Institutes of Health",
+              "country": "US"
+            }
+          ],
+          "work": "Hepatitis is a group of diseases that cause inflammation of the liver. It can be caused by different viruses that are transmitted through blood. In the 1970s, two types of hepatitis, A and B, had been identified. Studies of people who had received blood transfusions allowed Harvey Alter and his colleagues to demonstrate that a previously unknown contagion also transmitted hepatitis. They were also able to show that this contagion was a virus. The finding was an important step in developing blood tests and new medications that have saved millions of lives.",
+          "role": {
+            "summary": "Established that unexplained transfusion-associated hepatitis was caused by a distinct, blood-borne virus, defining non-A, non-B hepatitis.",
+            "tags": [
+              "empirical",
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "michael-houghton",
+          "name": "Michael Houghton",
+          "share": "1/3",
+          "motivation": "for the discovery of Hepatitis C virus",
+          "born": {
+            "date": "1949",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 71,
+          "affiliations": [
+            {
+              "organization": "University of Alberta",
+              "country": "CA"
+            }
+          ],
+          "work": "Hepatitis is a group of diseases that cause inflammation of the liver. It can be caused by different viruses that are transmitted through blood. After Harvey Alter had demonstrated that a previously unknown virus transmitted the disease, Michael Houghton and his colleagues were able to isolate the virus’s genome in 1989. The virus turned out to be an RNA virus from the Flavivirus family and was given the name the hepatitis C virus. The finding was an important step in developing blood tests and new medications that have saved millions of lives.",
+          "role": {
+            "summary": "Used patient sera to identify cloned viral DNA and isolate the genome of the novel RNA virus later named hepatitis C virus.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "charles-m-rice",
+          "name": "Charles M. Rice",
+          "share": "1/3",
+          "motivation": "for the discovery of Hepatitis C virus",
+          "born": {
+            "date": "1952-08-25",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 68,
+          "affiliations": [
+            {
+              "organization": "Rockefeller University",
+              "country": "US"
+            }
+          ],
+          "work": "Hepatitis is a group of diseases that cause inflammation of the liver. It can be caused by different viruses that are transmitted through blood. After a previously unknown virus, the hepatitis C virus, had been found in hepatitis patients evidence was needed to demonstrate that this virus was alone in causing hepatitis C. In 1997, Charles Rice and other research teams succeeded with this when they were able to show that a region in the virus’s genome was crucial in causing hepatitis. The finding was an important step in developing blood tests and new medications that have saved millions of lives.",
+          "role": {
+            "summary": "Engineered an infectious hepatitis C RNA variant and showed in chimpanzees that hepatitis C virus alone can cause hepatitis.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "A distinct transfusion-borne hepatitis",
+          "laureate_ids": [
+            "harvey-j-alter"
+          ],
+          "story": {
+            "question": {
+              "text": "What caused the many transfusion-associated hepatitis cases that remained after hepatitis A and B had been identified?",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "harvey-j-alter-nobel-lecture-transcript"
+              ]
+            },
+            "advance": {
+              "text": "Alter and colleagues showed that blood from affected patients could transmit disease to chimpanzees and that the unknown infectious agent had the characteristics of a virus.",
+              "sources": [
+                "alter-facts",
+                "press-release",
+                "scientific-background",
+                "harvey-j-alter-nobel-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "This defined non-A, non-B hepatitis as a separate chronic viral disease and set the search for its causative agent in motion.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Isolation of the hepatitis C virus genome",
+          "laureate_ids": [
+            "michael-houghton"
+          ],
+          "story": {
+            "question": {
+              "text": "How could the elusive agent behind non-A, non-B hepatitis be identified when standard virus-hunting methods had failed?",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "michael-houghton-nobel-lecture-transcript"
+              ]
+            },
+            "advance": {
+              "text": "Houghton and colleagues used patient antibodies to identify a cloned viral DNA fragment from infected-chimpanzee material, revealing a novel RNA virus in the Flavivirus family.",
+              "sources": [
+                "houghton-facts",
+                "press-release",
+                "scientific-background",
+                "michael-houghton-nobel-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "Identifying hepatitis C virus made sensitive blood tests possible and linked the virus to the remaining cases of chronic hepatitis.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Proof that hepatitis C virus causes hepatitis",
+          "laureate_ids": [
+            "charles-m-rice"
+          ],
+          "story": {
+            "question": {
+              "text": "Could hepatitis C virus alone cause the chronic hepatitis observed in patients?",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "charles-m-rice-nobel-lecture-transcript"
+              ]
+            },
+            "advance": {
+              "text": "Rice engineered a hepatitis C RNA variant with the necessary genome region and without inactivating variations; after liver injection into chimpanzees, it produced virus and hepatitis-like pathology.",
+              "sources": [
+                "rice-facts",
+                "press-release",
+                "scientific-background",
+                "charles-m-rice-nobel-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "This supplied the final proof that hepatitis C virus alone caused the unexplained transfusion-mediated hepatitis and enabled the path to curative antivirals.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2020/summary/"
+            }
+          ]
+        },
+        {
+          "id": "alter-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "harvey-j-alter"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2020/alter/facts/"
+            }
+          ]
+        },
+        {
+          "id": "houghton-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "michael-houghton"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2020/houghton/facts/"
+            }
+          ]
+        },
+        {
+          "id": "rice-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "charles-m-rice"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2020/rice/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": "The Nobel Prize in Physiology or Medicine 2020",
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2020/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/10/press-medicine2020.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "The discovery of Hepatitis C virus",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2020/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/10/advanced-medicineprize2020-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "harvey-j-alter-nobel-lecture",
+          "title": "Hepatitis C Virus: From Hippocrates to Cure",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "harvey-j-alter"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2020/alter/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "harvey-j-alter-nobel-lecture-transcript",
+          "title": "Hepatitis C Virus: From Hippocrates to Cure",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "harvey-j-alter"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "michael-houghton-nobel-lecture",
+          "title": "The Identification of the Hepatitis C Virus",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "michael-houghton"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2020/houghton/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "michael-houghton-nobel-lecture-transcript",
+          "title": "The Identification of the Hepatitis C Virus",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "michael-houghton"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/03/houghton-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "charles-m-rice-nobel-lecture",
+          "title": "Hepatitis C: From Discovery to Cure",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "charles-m-rice"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2020/rice/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "charles-m-rice-nobel-lecture-transcript",
+          "title": "Hepatitis C: From Discovery to Cure",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "charles-m-rice"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/03/rice-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
+      "id": "physics/2020",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 2020,
+      "title": "The Nobel Prize in Physics 2020",
+      "display": {
+        "label": "Black Holes",
+        "one_liner": "Theory and precision stellar observations showed that black holes form and that one dominates the Milky Way’s centre.",
+        "tags": [
+          "black-holes",
+          "general-relativity",
+          "galactic-centre"
+        ],
+        "figure": {
+          "src": "/prize-assets/physics-2020-popular-information-overview-image-0535bbe65e1a_2026-07-25.jpg",
+          "source_id": "popular-information",
+          "alt": "An illustrated dark vortex fills the night sky above two people observing from a hillside.",
+          "caption": "Black holes and the Milky Way's darkest secret.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Physics 2020 was divided, one half awarded to Roger Penrose \"for the discovery that black hole formation is a robust prediction of the general theory of relativity\", the other half jointly to Reinhard Genzel and Andrea Ghez \"for the discovery of a supermassive compact object at the centre of our galaxy\"",
+      "motivations": [
+        "for the discovery that black hole formation is a robust prediction of the general theory of relativity",
+        "for the discovery of a supermassive compact object at the centre of our galaxy"
+      ],
+      "laureates": [
+        {
+          "id": "roger-penrose",
+          "name": "Roger Penrose",
+          "share": "1/2",
+          "motivation": "for the discovery that black hole formation is a robust prediction of the general theory of relativity",
+          "born": {
+            "date": "1931-08-08",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 89,
+          "affiliations": [
+            {
+              "organization": "University of Oxford",
+              "country": "GB"
+            }
+          ],
+          "work": "A black hole is a supermassive compact object with a gravitational force so large that nothing, not even light, can escape from it. In 1964, Roger Penrose proposed critical mathematical tools to describe black holes. He showed that Einstein’s general theory of relativity means the formation of black holes must be seen as a natural process in the development of the universe. He was also able to describe black holes in detail: at their farthest depths is a singularity where all known laws of nature dissolve.",
+          "role": {
+            "summary": "Established, with new mathematical tools, that gravitational collapse generically produces black holes and singularities under general relativity.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "reinhard-genzel",
+          "name": "Reinhard Genzel",
+          "share": "1/4",
+          "motivation": "for the discovery of a supermassive compact object at the centre of our galaxy",
+          "born": {
+            "date": "1952-03-24",
+            "country": "DE"
+          },
+          "died": null,
+          "approx_award_age": 68,
+          "affiliations": [
+            {
+              "organization": "Max Planck Institute for Extraterrestrial Physics",
+              "country": "DE"
+            },
+            {
+              "organization": "University of California, Berkeley",
+              "country": "US"
+            }
+          ],
+          "work": "A black hole is a supermassive compact object with a gravitational force so large that nothing, not even light, can escape from it. Since nothing, not even light, can escape black holes, they can only be observed by the radiation and the movement of nearby objects. Since the 1990s, Reinhard Genzel and Andrea Ghez with their respective research teams, have developed and refined techniques for studying the movement of stars. Observations of stars in the area around Sagittarius A* in the middle of our galaxy, the Milky Way, revealed a super massive black hole.",
+          "role": {
+            "summary": "Led long-term, high-resolution observations of stellar orbits around Sagittarius A*, providing evidence for the Milky Way’s central supermassive black hole.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "andrea-ghez",
+          "name": "Andrea Ghez",
+          "share": "1/4",
+          "motivation": "for the discovery of a supermassive compact object at the centre of our galaxy",
+          "born": {
+            "date": "1965-06-16",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 55,
+          "affiliations": [
+            {
+              "organization": "University of California, Los Angeles",
+              "country": "US"
+            }
+          ],
+          "work": "A black hole is a supermassive compact object with a gravitational force so large that nothing, not even light, can escape from it. Since nothing, not even light, can escape black holes, they can only be observed by the radiation and the movement of nearby objects. Since the 1990s, Andrea Ghez and Reinhard Genzel with their respective research teams, have developed and refined techniques for studying the movement of stars. Observations of stars in the area around Sagittarius A* in the middle of our galaxy, the Milky Way, revealed a super massive black hole.",
+          "role": {
+            "summary": "Led a separate long-term programme that refined high-resolution measurements of stars orbiting Sagittarius A*, establishing the central object’s extreme mass and compactness.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Black holes as a prediction of general relativity",
+          "laureate_ids": [
+            "roger-penrose"
+          ],
+          "story": {
+            "question": {
+              "text": "Does Einstein’s general theory of relativity imply that black holes form under realistic gravitational collapse, rather than only in idealised symmetric situations?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Penrose introduced new mathematical methods, including trapped surfaces, and proved that collapse leads to a singularity, establishing black-hole formation as a natural consequence of general relativity.",
+              "sources": [
+                "penrose-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "penrose-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "The result turned black holes from a speculative idealisation into a robust prediction of general relativity and made singularities central to their physical description.",
+              "sources": [
+                "penrose-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Weighing the Milky Way’s hidden central object",
+          "laureate_ids": [
+            "reinhard-genzel",
+            "andrea-ghez"
+          ],
+          "story": {
+            "question": {
+              "text": "What invisible object governs the rapid stellar orbits around Sagittarius A* at the centre of the Milky Way?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Genzel and Ghez led independent long-term teams that developed and refined high-resolution techniques, mapped the closest stars’ orbits and found an invisible mass of about four million Suns within a region no larger than the solar system.",
+              "sources": [
+                "genzel-facts",
+                "ghez-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "genzel-nobel-lecture",
+                "ghez-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "The agreement of the two teams’ measurements supplied the most convincing evidence that the Milky Way’s centre contains a supermassive black hole.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "validation": [
+              {
+                "text": "The independently measured stellar orbits from the two research groups agreed, converging on the same extremely massive, compact and invisible central object.",
+                "sources": [
+                  "press-release",
+                  "popular-information",
+                  "scientific-background"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2020/summary/"
+            }
+          ]
+        },
+        {
+          "id": "penrose-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "roger-penrose"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2020/penrose/facts/"
+            }
+          ]
+        },
+        {
+          "id": "genzel-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "reinhard-genzel"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2020/genzel/facts/"
+            }
+          ]
+        },
+        {
+          "id": "ghez-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "andrea-ghez"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2020/ghez/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": "Press release: The Nobel Prize in Physics 2020",
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2020/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/10/press-physicsprize2020.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Black holes and the Milky Way’s darkest secret",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2020/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/10/popular-physicsprize2020-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Theoretical foundation for black holes and the supermassive compact object at the galactic centre",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2020/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2020/10/advanced-physicsprize2020.pdf"
+            }
+          ]
+        },
+        {
+          "id": "penrose-nobel-lecture",
+          "title": "Black Holes, Cosmology, and Space-Time Singularities",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "roger-penrose"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2020/penrose/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "penrose-nobel-lecture-transcript",
+          "title": "Black Holes, Cosmology, and Space-Time Singularities",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "roger-penrose"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/02/penrose-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "genzel-nobel-lecture",
+          "title": "A Forty Year Journey",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "reinhard-genzel"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2020/genzel/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "genzel-nobel-lecture-transcript",
+          "title": "A Forty Year Journey",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "reinhard-genzel"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/03/genzel-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ghez-nobel-lecture",
+          "title": "From the Possibility to the Certainty of a Supermassive Black Hole",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "andrea-ghez"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2020/ghez/lecture/"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
       "id": "chemistry/2007",
       "category": "chemistry",
       "category_label": "Chemistry",
@@ -7492,7 +8886,17 @@
   "rankings": {
     "institutions": [
       {
+        "name": "University of California, Berkeley",
+        "laureate_affiliations": 5,
+        "prize_count": 5
+      },
+      {
         "name": "Massachusetts Institute of Technology (MIT)",
+        "laureate_affiliations": 4,
+        "prize_count": 3
+      },
+      {
+        "name": "Stanford University",
         "laureate_affiliations": 4,
         "prize_count": 3
       },
@@ -7503,11 +8907,6 @@
       },
       {
         "name": "Princeton University",
-        "laureate_affiliations": 3,
-        "prize_count": 3
-      },
-      {
-        "name": "University of California, Berkeley",
         "laureate_affiliations": 3,
         "prize_count": 3
       },
@@ -7523,11 +8922,6 @@
       },
       {
         "name": "Scripps Research",
-        "laureate_affiliations": 2,
-        "prize_count": 2
-      },
-      {
-        "name": "Stanford University",
         "laureate_affiliations": 2,
         "prize_count": 2
       },
@@ -7652,12 +9046,22 @@
         "prize_count": 1
       },
       {
+        "name": "Max Planck Institute for Extraterrestrial Physics",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Max Planck Institute for Meteorology",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
       {
         "name": "Max Planck Institute of Quantum Optics",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Max Planck Unit for the Science of Pathogens",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -7673,6 +9077,11 @@
       },
       {
         "name": "Nanocrystals Technology Inc.",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "National Institutes of Health",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -7693,6 +9102,11 @@
       },
       {
         "name": "Qolab",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Rockefeller University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -7737,6 +9151,16 @@
         "prize_count": 1
       },
       {
+        "name": "University of Alberta",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University of California, Los Angeles",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "University of California, San Francisco",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -7748,6 +9172,11 @@
       },
       {
         "name": "University of Melbourne",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University of Oxford",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -7790,13 +9219,18 @@
     "countries": [
       {
         "code": "US",
-        "laureate_affiliations": 35,
-        "prize_count": 19
+        "laureate_affiliations": 42,
+        "prize_count": 23
       },
       {
         "code": "DE",
-        "laureate_affiliations": 6,
-        "prize_count": 6
+        "laureate_affiliations": 8,
+        "prize_count": 8
+      },
+      {
+        "code": "GB",
+        "laureate_affiliations": 5,
+        "prize_count": 4
       },
       {
         "code": "FR",
@@ -7804,14 +9238,14 @@
         "prize_count": 3
       },
       {
-        "code": "GB",
-        "laureate_affiliations": 4,
-        "prize_count": 3
-      },
-      {
         "code": "JP",
         "laureate_affiliations": 3,
         "prize_count": 3
+      },
+      {
+        "code": "CA",
+        "laureate_affiliations": 2,
+        "prize_count": 2
       },
       {
         "code": "CH",
@@ -7825,11 +9259,6 @@
       },
       {
         "code": "AU",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
-        "code": "CA",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -7896,6 +9325,13 @@
         "age": 48
       },
       {
+        "prize_id": "chemistry/2020",
+        "category": "Chemistry",
+        "year": 2020,
+        "laureate": "Emmanuelle Charpentier",
+        "age": 52
+      },
+      {
         "prize_id": "chemistry/2021",
         "category": "Chemistry",
         "year": 2021,
@@ -7908,13 +9344,6 @@
         "year": 2021,
         "laureate": "David W.C. MacMillan",
         "age": 53
-      },
-      {
-        "prize_id": "medicine/2021",
-        "category": "Physiology or Medicine",
-        "year": 2021,
-        "laureate": "Ardem Patapoutian",
-        "age": 54
       }
     ],
     "oldest": [
@@ -7940,11 +9369,25 @@
         "age": 90
       },
       {
+        "prize_id": "physics/2020",
+        "category": "Physics",
+        "year": 2020,
+        "laureate": "Roger Penrose",
+        "age": 89
+      },
+      {
         "prize_id": "chemistry/2025",
         "category": "Chemistry",
         "year": 2025,
         "laureate": "Richard Robson",
         "age": 88
+      },
+      {
+        "prize_id": "medicine/2020",
+        "category": "Physiology or Medicine",
+        "year": 2020,
+        "laureate": "Harvey J. Alter",
+        "age": 85
       },
       {
         "prize_id": "physics/2025",
@@ -7954,25 +9397,11 @@
         "age": 83
       },
       {
-        "prize_id": "physics/2023",
-        "category": "Physics",
-        "year": 2023,
-        "laureate": "Pierre Agostini",
-        "age": 82
-      },
-      {
-        "prize_id": "chemistry/2022",
-        "category": "Chemistry",
-        "year": 2022,
-        "laureate": "K. Barry Sharpless",
-        "age": 81
-      },
-      {
-        "prize_id": "chemistry/2023",
-        "category": "Chemistry",
-        "year": 2023,
-        "laureate": "Louis E. Brus",
-        "age": 80
+        "prize_id": "economic-sciences/2020",
+        "category": "Economic Sciences",
+        "year": 2020,
+        "laureate": "Robert B. Wilson",
+        "age": 83
       }
     ],
     "age_method": "Approximate age = prize year − birth year."
@@ -8054,15 +9483,19 @@
       "kind": "field",
       "description": "Immune regulation, antibodies, lymphocytes, and immune tolerance.",
       "prize_ids": [
+        "chemistry/2020",
         "medicine/1984",
+        "medicine/2020",
         "medicine/2022",
         "medicine/2023",
         "medicine/2024",
         "medicine/2025"
       ],
-      "prize_count": 5,
+      "prize_count": 7,
       "prize_titles": [
+        "CRISPR–Cas9 Genome Editing",
         "Immune-System Theory · Monoclonal Antibodies",
+        "Discovery of Hepatitis C Virus",
         "Ancient Genomes and Human Evolution",
         "Nucleoside-Modified mRNA Vaccines",
         "microRNA · Gene Regulation",

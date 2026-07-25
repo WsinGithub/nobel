@@ -1,0 +1,311 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2020",
+  "category": "chemistry",
+  "year": 2020,
+  "title": "The Nobel Prize in Chemistry 2020",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2020 was awarded jointly to Emmanuelle Charpentier and Jennifer A. Doudna \"for the development of a method for genome editing\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "emmanuelle-charpentier",
+      "name": "Emmanuelle Charpentier",
+      "share": "1/2",
+      "motivation": "for the development of a method for genome editing",
+      "born": {
+        "date": "1968-12-11",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Max Planck Unit for the Science of Pathogens",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "The life processes of organisms are controlled by genes made up of sections of DNA. In 2012, Emmanuelle Charpentier and Jennifer Doudna developed a method for high-precision genome editing. They used the immune system of a bacterium, which disables viruses by cutting their DNA up with a type of genetic scissors. By extracting and simplifying the genetic scissors' molecular components, they made it generally applicable. The CRISPR/Cas9 genetic scissors can lead to new scientific discoveries, better crops and new weapons in the fight against cancer and genetic diseases."
+      },
+      "facts_source_id": "charpentier-facts",
+      "role": {
+        "summary": "Identified the essential tracrRNA component in the bacterial system and, with Doudna, helped turn it into programmable genetic scissors.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "charpentier-facts",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "charpentier-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "jennifer-a-doudna",
+      "name": "Jennifer A. Doudna",
+      "share": "1/2",
+      "motivation": "for the development of a method for genome editing",
+      "born": {
+        "date": "1964-02-19",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, Berkeley",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The life processes of organisms are controlled by genes made up of sections of DNA. In 2012, Jennifer Doudna and Emmanuelle Charpentier developed a method for high-precision genome editing. They used the immune system of a bacterium, which disables viruses by cutting their DNA up with a type of genetic scissors. By extracting and simplifying the genetic scissors' molecular components, they made it generally applicable. The CRISPR/Cas9 genetic scissors can lead to new scientific discoveries, better crops and new weapons in the fight against cancer and genetic diseases."
+      },
+      "facts_source_id": "doudna-facts",
+      "role": {
+        "summary": "Brought RNA biochemistry to the collaboration that simplified CRISPR-Cas9 into a programmable tool for precise DNA cutting.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "doudna-facts",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "doudna-nobel-lecture",
+          "doudna-nobel-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "charpentier-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "emmanuelle-charpentier"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/charpentier/facts/",
+          "path": "sources/charpentier-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "doudna-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "jennifer-a-doudna"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/doudna/facts/",
+          "path": "sources/doudna-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/10/press-chemistryprize2020.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Genetic scissors: a tool for rewriting the code of life",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/popular-information/",
+          "path": "sources/popular-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf",
+          "path": "sources/popular-information_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "A tool for genome editing",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/10/advanced-chemistryprize2020.pdf",
+          "path": "sources/scientific-background_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "charpentier-nobel-lecture",
+      "title": "For the development of a method for genome editing",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "emmanuelle-charpentier"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/charpentier/lecture/",
+          "path": "sources/charpentier-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "doudna-nobel-lecture",
+      "title": "The Chemistry of CRISPR: Editing the Code of Life/CRISPR-Cas9: Biology and Technology of Genome Editing",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "jennifer-a-doudna"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/doudna/lecture/",
+          "path": "sources/doudna-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "doudna-nobel-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "jennifer-a-doudna"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/03/doudna-lecture.pdf",
+          "path": "sources/doudna-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "CRISPR–Cas9 Genome Editing",
+    "one_liner": "A programmable genetic-scissors system that lets researchers cut DNA at chosen sites and rewrite the code of life.",
+    "tags": [
+      "crispr-cas9",
+      "genome-editing",
+      "genetic-scissors"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-fd7de3da36cc_2026-07-25.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration of a researcher cutting a DNA strand with scissors, with a chromosome and DNA helix in the background.",
+      "caption": "Using genetic scissors, researchers can edit the genome of practically all living things.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "A bacterial defence system becomes programmable genetic scissors",
+      "laureate_ids": [
+        "emmanuelle-charpentier",
+        "jennifer-a-doudna"
+      ],
+      "story": {
+        "question": {
+          "text": "Could the CRISPR-Cas9 system that bacteria use to disable invading viruses be simplified into a tool that cuts DNA at a sequence chosen by researchers?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Charpentier and Doudna identified the RNA components needed by Cas9 and combined them into a guide RNA, making the system programmable for precise DNA cutting in 2012.",
+          "sources": [
+            "charpentier-facts",
+            "doudna-facts",
+            "popular-information",
+            "scientific-background",
+            "doudna-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "CRISPR-Cas9 made high-precision genome editing broadly usable, opening routes to new biological discoveries, improved crops, and approaches to cancer and genetic disease.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2020",
+  "category": "economic-sciences",
+  "year": 2020,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2020",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2020 was awarded jointly to Paul R. Milgrom and Robert B. Wilson \"for improvements to auction theory and inventions of new auction formats\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "paul-r-milgrom",
+      "name": "Paul R. Milgrom",
+      "share": "1/2",
+      "motivation": "for improvements to auction theory and inventions of new auction formats",
+      "born": {
+        "date": "1948-04-20",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Humans have been selling things to the highest bidder or buying things from the cheapest source for thousands of years. These days, goods and services change hands for astronomical values at auctions daily. Paul Milgrom and Robert Wilson have studied how auctions work. They have also translated their theories into practice and created new auctions for goods and services that are difficult to sell through traditional means, such as radio frequencies. Their discoveries have benefited sellers, buyers and taxpayers around the world."
+      },
+      "facts_source_id": "milgrom-facts",
+      "role": {
+        "summary": "Extended auction theory to settings with both private and common values, and helped design practical auctions for complex, interrelated goods.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "milgrom-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "milgrom-nobel-lecture",
+          "milgrom-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "robert-b-wilson",
+      "name": "Robert B. Wilson",
+      "share": "1/2",
+      "motivation": "for improvements to auction theory and inventions of new auction formats",
+      "born": {
+        "date": "1937-05-16",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Humans have been selling things to the highest bidder or buying things from the cheapest source for thousands of years. These days, goods and services change hands for astronomical values at auctions daily. Robert Wilson and Paul Milgrom have studied how auctions work. They have also translated their theories into practice and created new auctions for goods and services that are difficult to sell through traditional means, such as radio frequencies. Their discoveries have benefited sellers, buyers and taxpayers around the world."
+      },
+      "facts_source_id": "wilson-facts",
+      "role": {
+        "summary": "Developed the theory of auctions with uncertain common values, explaining the winner's curse and how rational bidders respond to it.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "wilson-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "wilson-nobel-lecture",
+          "wilson-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "milgrom-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-r-milgrom"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/milgrom/facts/",
+          "path": "sources/milgrom-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "wilson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-b-wilson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/wilson/facts/",
+          "path": "sources/wilson-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/09/press-economicsciences2020.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The quest for the perfect auction",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/popular-information/",
+          "path": "sources/popular-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/09/popular-economicsciencesprize2020.pdf",
+          "path": "sources/popular-information_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Improvements to auction theory and inventions of new auction formats",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/advanced-information/",
+          "path": "sources/advanced-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2020/09/advanced-economicsciencesprize2020.pdf",
+          "path": "sources/advanced-information_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "milgrom-nobel-lecture",
+      "title": "Auction Research Evolving: Theorems and Market Designs",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-r-milgrom"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/milgrom/lecture/",
+          "path": "sources/milgrom-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "milgrom-lecture-transcript",
+      "title": "Auction Research Evolving: Theorems and Market Designs",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-r-milgrom"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/03/milgrom-lecture.pdf",
+          "path": "sources/milgrom-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "wilson-nobel-lecture",
+      "title": "Strategic Analysis of Auctions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-b-wilson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/wilson/lecture/",
+          "path": "sources/wilson-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "wilson-lecture-transcript",
+      "title": "Strategic Analysis of Auctions",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-b-wilson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/03/wilson-lecture.pdf",
+          "path": "sources/wilson-lecture_2026-07-25.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Auction Theory & Market Design",
+    "one_liner": "How theories of bidding under uncertainty led to better auctions for complex public resources.",
+    "tags": [
+      "auction-theory",
+      "market-design",
+      "information-economics"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-7558d9b33c35_2026-07-25.jpg",
+      "source_id": "popular-information",
+      "alt": "An illustrated wooden gavel beside auction-theory equations.",
+      "caption": "Auction theory explains how bidding rules, information and uncertainty shape outcomes for buyers and sellers.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Common-value auctions and the winner's curse",
+      "laureate_ids": [
+        "robert-b-wilson"
+      ],
+      "tags": [
+        "auction-theory",
+        "common-values"
+      ],
+      "story": {
+        "question": {
+          "text": "How should bidders act when an auctioned object's true value is uncertain but ultimately common to all bidders?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "wilson-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Wilson developed a framework for common-value auctions, showing why bidders shade their bids below their own estimates to avoid the winner's curse.",
+          "sources": [
+            "wilson-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "wilson-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "The theory made the strategic effects of uncertainty and asymmetric information central to the analysis of real auctions.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Information and design for complex auctions",
+      "laureate_ids": [
+        "paul-r-milgrom",
+        "robert-b-wilson"
+      ],
+      "tags": [
+        "auction-theory",
+        "market-design",
+        "spectrum-auctions"
+      ],
+      "story": {
+        "question": {
+          "text": "Which auction rules can reveal useful information and allocate many interrelated goods when standard formats are inadequate?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Milgrom generalised the analysis to auctions with both private and common values, while Milgrom and Wilson used these insights to develop new formats for complex, interrelated objects.",
+          "sources": [
+            "milgrom-facts",
+            "wilson-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "milgrom-lecture-transcript",
+            "wilson-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "Their designs made auctions practical for allocating radio frequencies and other public resources, benefiting sellers, buyers and taxpayers.",
+          "sources": [
+            "summary",
+            "press-release",
+            "popular-information",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
