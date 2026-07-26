@@ -1,0 +1,435 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2015",
+  "category": "chemistry",
+  "year": 2015,
+  "title": "The Nobel Prize in Chemistry 2015",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2015 was awarded jointly to Tomas Lindahl, Paul Modrich and Aziz Sancar \"for mechanistic studies of DNA repair\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "tomas-lindahl",
+      "name": "Tomas Lindahl",
+      "share": "1/3",
+      "motivation": "for mechanistic studies of DNA repair",
+      "born": {
+        "date": "1938-01-28",
+        "country": "SE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Francis Crick Institute",
+          "country": "GB"
+        },
+        {
+          "organization": "Clare Hall Laboratory",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Living cells have DNA molecules that carry an organism's genes. For the organism to live and develop, its DNA cannot change. DNA molecules are not completely stable, and they can be damaged. From the mid 1970s, through studies of bacteria, Tomas Lindahl showed how certain protein molecules, repair enzymes, remove and replace damaged parts of DNA. These discoveries have increased our understanding of how the living cell works, the causes of cancer and aging processes."
+      },
+      "facts_source_id": "lindahl-facts",
+      "role": {
+        "summary": "Showed that DNA is intrinsically unstable and mapped base excision repair, in which enzymes remove and replace damaged bases.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["lindahl-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "lindahl-nobel-lecture", "lindahl-lecture-slides", "lindahl-lecture-transcript"]
+      }
+    },
+    {
+      "id": "paul-modrich",
+      "name": "Paul Modrich",
+      "share": "1/3",
+      "motivation": "for mechanistic studies of DNA repair",
+      "born": {
+        "date": "1946-06-13",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        },
+        {
+          "organization": "Duke University School of Medicine",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Living cells have DNA molecules that carry an organism's genes. For the organism to live and develop, its DNA cannot change. DNA molecules are not completely stable, and they can be damaged. In 1989, through studies of bacterial viruses, Modrich showed how methyl groups attached to the DNA molecule act as signals for repairing incorrect replications of DNA. These discoveries have increased our understanding of how the living cell works, the causes of cancer and about aging processes."
+      },
+      "facts_source_id": "modrich-facts",
+      "role": {
+        "summary": "Explained mismatch repair, showing how methylation marks can identify the newly copied, error-containing DNA strand for correction.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["modrich-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "modrich-nobel-lecture", "modrich-lecture-slides", "modrich-lecture-transcript"]
+      }
+    },
+    {
+      "id": "aziz-sancar",
+      "name": "Aziz Sancar",
+      "share": "1/3",
+      "motivation": "for mechanistic studies of DNA repair",
+      "born": {
+        "date": "1946-09-08",
+        "country": "TR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of North Carolina",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Living cells have DNA molecules that carry an organism's genes. For the organism to live and develop, its DNA cannot change. DNA molecules are not completely stable, and they can be damaged. In 1983, through studies of bacteria, Aziz Sancar showed how certain protein molecules, certain repair enzymes, repair DNA damaged by ultraviolet (UV) light. These discoveries have increased our understanding of how the living cell works, the causes of cancer and aging processes."
+      },
+      "facts_source_id": "sancar-facts",
+      "role": {
+        "summary": "Mapped nucleotide excision repair by identifying the enzyme system that recognizes and removes ultraviolet-light damage from DNA.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["sancar-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "sancar-nobel-lecture", "sancar-lecture-slides", "sancar-lecture-transcript"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "lindahl-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "tomas-lindahl"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/lindahl/facts/",
+          "path": "sources/lindahl-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "modrich-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-modrich"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/modrich/facts/",
+          "path": "sources/modrich-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "sancar-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "aziz-sancar"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/sancar/facts/",
+          "path": "sources/sancar-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-31.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "DNA repair – providing chemical stability for life",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2015-1.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Mechanistic studies of DNA repair",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2015-2.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "lindahl-nobel-lecture",
+      "title": "The Intrinsic Fragility of DNA",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "tomas-lindahl"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/lindahl/lecture/",
+          "path": "sources/lindahl-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "lindahl-lecture-slides",
+      "title": "The Intrinsic Fragility of DNA",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "tomas-lindahl"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/lindahl-lecture-slides.pdf",
+          "path": "sources/lindahl-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lindahl-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "tomas-lindahl"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/lindahl-lecture.pdf",
+          "path": "sources/lindahl-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "modrich-nobel-lecture",
+      "title": "Mechanisms in E. Coli and Human Mismatch Repair",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-modrich"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/modrich/lecture/",
+          "path": "sources/modrich-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "modrich-lecture-slides",
+      "title": "Mechanisms in E. Coli and Human Mismatch Repair",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-modrich"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/modrich-lecture-slides.pdf",
+          "path": "sources/modrich-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "modrich-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-modrich"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/modrich-lecture.pdf",
+          "path": "sources/modrich-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sancar-nobel-lecture",
+      "title": "Mechanisms of DNA Repair by Photolyase and Excision Nuclease",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "aziz-sancar"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2015/sancar/lecture/",
+          "path": "sources/sancar-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "sancar-lecture-slides",
+      "title": "Mechanisms of DNA Repair by Photolyase and Excision Nuclease",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "aziz-sancar"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/sancar-lecture-slides.pdf",
+          "path": "sources/sancar-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sancar-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "aziz-sancar"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/sancar-lecture.pdf",
+          "path": "sources/sancar-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "DNA Repair",
+    "one_liner": "Three repair mechanisms explain how cells preserve DNA despite continual damage and copying errors.",
+    "tags": [
+      "dna-repair",
+      "genome-stability",
+      "base-excision-repair",
+      "nucleotide-excision-repair",
+      "mismatch-repair"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-a46938f64fae_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration of the double-helical structure of DNA, the molecule protected by the repair mechanisms recognised by the 2015 Chemistry Prize.",
+      "caption": "DNA must be continually repaired to preserve genetic information; the laureates mapped key repair mechanisms at the molecular level.",
+      "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Tomas Lindahl puts together the pieces of base excision repair",
+      "laureate_ids": ["tomas-lindahl"],
+      "story": {
+        "question": {"text": "How can life persist if DNA is chemically unstable and suffers thousands of potentially damaging changes each day?", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]},
+        "advance": {"text": "Lindahl identified enzymes that remove damaged DNA bases and, over decades, pieced together base excision repair; he reconstituted the human process in vitro in 1996.", "sources": ["lindahl-facts", "press-release", "popular-information", "scientific-background", "lindahl-nobel-lecture", "lindahl-lecture-slides", "lindahl-lecture-transcript"]},
+        "significance": {"text": "Base excision repair explained how cells counter spontaneous chemical damage and established DNA repair as a fundamental field of molecular biology.", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]}
+      }
+    },
+    {
+      "title": "Aziz Sancar – investigating how cells repair UV damage",
+      "laureate_ids": ["aziz-sancar"],
+      "story": {
+        "question": {"text": "How do cells locate and remove DNA damage caused by ultraviolet radiation and other external agents?", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]},
+        "advance": {"text": "Sancar identified and characterized the bacterial UvrA, UvrB and UvrC enzyme system, showing that it cuts on both sides of UV damage and removes the injured DNA segment in nucleotide excision repair.", "sources": ["sancar-facts", "press-release", "popular-information", "scientific-background", "sancar-nobel-lecture", "sancar-lecture-slides", "sancar-lecture-transcript"]},
+        "significance": {"text": "This molecular account of nucleotide excision repair explained how cells remove UV-induced lesions; the chemically similar human system is central to protection from environmental DNA damage.", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]}
+      }
+    },
+    {
+      "title": "Paul Modrich – illustrating DNA mismatch repair",
+      "laureate_ids": ["paul-modrich"],
+      "story": {
+        "question": {"text": "When DNA is copied, how can a cell identify which strand carries a mismatched base and should be corrected?", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]},
+        "advance": {"text": "Modrich showed that methyl groups can mark the template DNA strand in bacteria and mapped the enzymes that use this signal to correct replication mismatches; he reconstituted the mechanism in vitro in 1989.", "sources": ["modrich-facts", "press-release", "popular-information", "scientific-background", "modrich-nobel-lecture", "modrich-lecture-slides", "modrich-lecture-transcript"]},
+        "significance": {"text": "Mismatch repair corrects nearly all copying errors in the human genome and made clear how accurate replication safeguards genetic information.", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]}
+      }
+    }
+  ]
+}

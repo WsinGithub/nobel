@@ -1,0 +1,385 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2015",
+  "category": "physics",
+  "year": 2015,
+  "title": "The Nobel Prize in Physics 2015",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2015 was awarded jointly to Takaaki Kajita and Arthur B. McDonald \"for the discovery of neutrino oscillations, which shows that neutrinos have mass\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "takaaki-kajita",
+      "name": "Takaaki Kajita",
+      "share": "1/2",
+      "motivation": "for the discovery of neutrino oscillations, which shows that neutrinos have mass",
+      "born": {
+        "date": "1959-03-09",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Tokyo",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "The Standard Model used by modern physics has three types of a very small and elusive particle called the neutrino. In the Super-Kamiokande detector, an experimental facility in a mine in Japan in 1998, Takaaki Kajita detected neutrinos created in reactions between cosmic rays and the Earth’s atmosphere. Measurements showed deviations, which were explained by the neutrinos switching between the different types. This means that they must have mass. The Standard Model, however, is based on neutrinos lacking mass and the model must be revised."
+      },
+      "facts_source_id": "kajita-facts",
+      "role": {
+        "summary": "Used Super-Kamiokande's atmospheric-neutrino measurements to establish that muon neutrinos change identity in flight.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "kajita-facts",
+          "press-release",
+          "popular-information",
+          "kajita-lecture-document"
+        ]
+      }
+    },
+    {
+      "id": "arthur-b-mcdonald",
+      "name": "Arthur B. McDonald",
+      "share": "1/2",
+      "motivation": "for the discovery of neutrino oscillations, which shows that neutrinos have mass",
+      "born": {
+        "date": "1943-08-29",
+        "country": "CA"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Queen's University",
+          "country": "CA"
+        }
+      ],
+      "work": {
+        "official_text": "The Standard Model used by modern physics has three types of a very small and elusive particle called the neutrino. In an experimental facility in a mine in Canada in 2000, Arthur McDonald studied neutrinos created in nuclear reactions in the sun. Measurements showed deviations, which were explained by the neutrinos switching between the different types. This means that they must have mass. The Standard Model, however, is based on neutrinos lacking mass and the model must be revised."
+      },
+      "facts_source_id": "mcdonald-facts",
+      "role": {
+        "summary": "Led the Sudbury Neutrino Observatory measurements showing that the Sun's missing electron neutrinos reappeared as other flavours.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "mcdonald-facts",
+          "press-release",
+          "popular-information",
+          "mcdonald-lecture-document"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2015/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "kajita-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "takaaki-kajita"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2015/kajita/facts/",
+          "path": "sources/kajita-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "mcdonald-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "arthur-b-mcdonald"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2015/mcdonald/facts/",
+          "path": "sources/mcdonald-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "prize-announcement",
+      "title": "The Nobel Prize in Physics 2015",
+      "kind": "prize-announcement",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2015/prize-announcement/",
+          "path": "sources/prize-announcement_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Metamorphosis in the particle world",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2015/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-30.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The chameleons of space",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2015/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2015-1.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific Background: Neutrino Oscillations",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2015/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/09/advanced-physicsprize2015.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2015/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "kajita-nobel-lecture",
+      "title": "Discovery of Atmospheric Neutrino Oscillations",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "takaaki-kajita"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2015/kajita/lecture/",
+          "path": "sources/kajita-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "kajita-lecture-slides",
+      "title": "Discovery of Atmospheric Neutrino Oscillations",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "takaaki-kajita"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kajita-lecture-slides.pdf",
+          "path": "sources/kajita-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kajita-lecture-document",
+      "title": "Discovery of Atmospheric Neutrino Oscillations",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "takaaki-kajita"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kajita-lecture.pdf",
+          "path": "sources/kajita-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mcdonald-nobel-lecture",
+      "title": "The Sudbury Neutrino Observatory: Observation of Flavor Change for Solar Neutrinos",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "arthur-b-mcdonald"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2015/mcdonald/lecture/",
+          "path": "sources/mcdonald-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "mcdonald-lecture-slides",
+      "title": "The Sudbury Neutrino Observatory: Observation of Flavor Change for Solar Neutrinos",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "arthur-b-mcdonald"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mcdonald-lecture-slides.pdf",
+          "path": "sources/mcdonald-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mcdonald-lecture-document",
+      "title": "The Sudbury Neutrino Observatory: Observation of Flavor Change for Solar Neutrinos",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "arthur-b-mcdonald"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mcdonald-lecture.pdf",
+          "path": "sources/mcdonald-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Neutrino Metamorphosis",
+    "one_liner": "Underground experiments showed that neutrinos change flavour in flight, proving that they have mass.",
+    "tags": [
+      "neutrino-oscillations",
+      "particle-physics",
+      "underground-detectors"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-f795569b067e_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Three illustrated neutrinos labelled tau, electron and muon switch identities.",
+      "caption": "Neutrino oscillations change the detected flavour of a neutrino as it travels.",
+      "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "The chameleons of space",
+      "laureate_ids": [
+        "takaaki-kajita",
+        "arthur-b-mcdonald"
+      ],
+      "story": {
+        "question": {
+          "text": "Why did Earth-based measurements find far fewer solar neutrinos than theoretical calculations predicted, and what happened to neutrinos in transit?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Super-Kamiokande found a direction-dependent deficit of atmospheric muon neutrinos, while the Sudbury Neutrino Observatory showed that the Sun's missing electron neutrinos had changed into other flavours; together the experiments established neutrino oscillations.",
+          "sources": [
+            "kajita-facts",
+            "mcdonald-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Oscillation requires neutrinos to have mass, exposing that the Standard Model's massless-neutrino description is incomplete and opening new questions in particle physics and cosmology.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The complementary atmospheric and solar measurements agreed with flavour change: the deficit of electron neutrinos at Sudbury disappeared when all three flavours were counted together.",
+            "sources": [
+              "press-release",
+              "popular-information",
+              "mcdonald-lecture-document"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

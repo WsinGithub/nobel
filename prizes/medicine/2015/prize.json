@@ -1,0 +1,476 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2015",
+  "category": "medicine",
+  "year": 2015,
+  "title": "The Nobel Prize in Physiology or Medicine 2015",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2015 was divided, one half jointly to William C. Campbell and Satoshi Ōmura \"for their discoveries concerning a novel therapy against infections caused by roundworm parasites\" and the other half to Tu Youyou \"for her discoveries concerning a novel therapy against Malaria\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "william-c-campbell",
+      "name": "William C. Campbell",
+      "share": "1/4",
+      "motivation": "for their discoveries concerning a novel therapy against infections caused by roundworm parasites",
+      "born": {
+        "date": "1930-06-28",
+        "country": "IE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Drew University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "A number of serious infectious diseases are caused by parasites spread by insects. River blindness is caused by a tiny worm that can infect the cornea and cause blindness. Lymphatic filariasis, or elephantiasis, is also caused by a worm and produces chronic swelling. Satoshi Omura cultured bacteria, which produce substances that inhibit the growth of other microorganisms. In 1978 he succeeded in culturing a strain from which William Campbell purified a substance, avermectin, which in a chemically modified form, ivermectin, proved effective against river blindness and elephantiasis."
+      },
+      "facts_source_id": "campbell-facts",
+      "role": {
+        "summary": "Purified Ōmura's microbial lead, identified avermectin and helped develop its safer derivative ivermectin into an effective therapy for filarial diseases.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "campbell-facts",
+          "press-release",
+          "scientific-background",
+          "william-c-campbell-lecture-page",
+          "william-c-campbell-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "satoshi-omura",
+      "name": "Satoshi Ōmura",
+      "share": "1/4",
+      "motivation": "for their discoveries concerning a novel therapy against infections caused by roundworm parasites",
+      "born": {
+        "date": "1935-07-12",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Kitasato University",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "A number of serious infectious diseases are caused by parasites spread by insects. River blindness is caused by a tiny worm that can infect the cornea and cause blindness. Lymphatic filariasis, or elephantiasis, is also caused by a worm and produces chronic swelling. Satoshi Omura cultured bacteria, which produce substances that inhibit the growth of other microorganisms. In 1978 he succeeded in culturing a strain from which William Campbell purified a substance, avermectin, which in a chemically modified form, ivermectin, proved effective against river blindness and elephantiasis."
+      },
+      "facts_source_id": "omura-facts",
+      "role": {
+        "summary": "Built a systematic program for culturing soil microorganisms and isolated the Streptomyces strain that yielded the avermectin family of antiparasitic compounds.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "omura-facts",
+          "press-release",
+          "scientific-background",
+          "satoshi-omura-lecture-page",
+          "satoshi-omura-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "tu-youyou",
+      "name": "Tu Youyou",
+      "share": "1/2",
+      "motivation": "for her discoveries concerning a novel therapy against Malaria",
+      "born": {
+        "date": "1930-12-30",
+        "country": "CN"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "China Academy of Traditional Chinese Medicine",
+          "country": "CN"
+        }
+      ],
+      "work": {
+        "official_text": "A number of serious infectious diseases are caused by parasites spread by insects. Malaria is caused by a single-cell parasite that causes severe fever. In the 1970s, after studies of traditional herbal medicines, Tu Youyou focused on sweet wormwood and managed to extract a substance, artemisinin, which inhibits the malaria parasite. Drugs based on artemisinin have led to the survival and improved health of millions of people."
+      },
+      "facts_source_id": "tu-facts",
+      "role": {
+        "summary": "Re-examined traditional herbal evidence, developed a low-temperature extraction of artemisinin and established its effectiveness against malaria.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "tu-facts",
+          "press-release",
+          "scientific-background",
+          "tu-youyou-lecture-page",
+          "tu-youyou-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "campbell-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "william-c-campbell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/campbell/facts/",
+          "path": "sources/campbell-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "omura-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "satoshi-omura"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/omura/facts/",
+          "path": "sources/omura-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "tu-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "tu-youyou"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/tu/facts/",
+          "path": "sources/tu-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-29.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/07/advanced-medicineprize2015.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "william-c-campbell-lecture-slides",
+      "title": "Ivermectin: A Reflection on Simplicity",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "william-c-campbell"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/campbell-lecture-slides.pdf",
+          "path": "sources/campbell-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "satoshi-omura-lecture-slides",
+      "title": "A Splendid Gift from the Earth: The Origins and Impact of Avermectin",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "satoshi-omura"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/omura-lecture-slides.pdf",
+          "path": "sources/omura-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tu-youyou-lecture-slides",
+      "title": "Discovery of Artemisinin - A Gift from Traditional Chinese Medicine to the World",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "tu-youyou"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/tu-lecture-slides.pdf",
+          "path": "sources/tu-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "william-c-campbell-lecture-page",
+      "title": "Ivermectin: A Reflection on Simplicity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "william-c-campbell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/campbell/lecture/",
+          "path": "sources/campbell-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "william-c-campbell-lecture-transcript",
+      "title": "Nobel lecture transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "william-c-campbell"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/campbell-lecture.pdf",
+          "path": "sources/campbell-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "satoshi-omura-lecture-page",
+      "title": "A Splendid Gift from the Earth: The Origins and Impact of Avermectin",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "satoshi-omura"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/omura/lecture/",
+          "path": "sources/omura-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "satoshi-omura-lecture-transcript",
+      "title": "Nobel lecture transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "satoshi-omura"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/omura-lecture.pdf",
+          "path": "sources/omura-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tu-youyou-lecture-page",
+      "title": "Discovery of Artemisinin - A Gift from Traditional Chinese Medicine to the World",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "tu-youyou"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/tu/lecture/",
+          "path": "sources/tu-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "tu-youyou-lecture-transcript",
+      "title": "Nobel lecture transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "tu-youyou"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/tu-lecture.pdf",
+          "path": "sources/tu-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Revolutionary Antiparasite Therapies",
+    "one_liner": "Natural-product discoveries delivered highly effective treatments for devastating roundworm infections and malaria.",
+    "tags": [
+      "parasitic-disease",
+      "ivermectin",
+      "artemisinin"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/press-release-overview-map_2026-07-26.jpg",
+      "source_id": "press-release",
+      "alt": "World map showing the global distribution of elephantiasis, river blindness and malaria.",
+      "caption": "The 2015 discoveries address devastating parasitic diseases with overlapping global distributions.",
+      "credit": "Illustration: Nobel Prize Outreach"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Avermectin and ivermectin against roundworm parasites",
+      "laureate_ids": [
+        "william-c-campbell",
+        "satoshi-omura"
+      ],
+      "tags": [
+        "empirical",
+        "engineering"
+      ],
+      "story": {
+        "question": {
+          "text": "Could a safe and durable therapy be developed for devastating diseases caused by parasitic roundworms?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Ōmura isolated promising Streptomyces cultures and Campbell purified avermectin, whose optimized derivative ivermectin proved highly effective against filarial parasites.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Ivermectin transformed treatment of river blindness and lymphatic filariasis and helped make control and elimination programs possible.",
+          "sources": [
+            "campbell-facts",
+            "omura-facts",
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Artemisinin against malaria",
+      "laureate_ids": [
+        "tu-youyou"
+      ],
+      "tags": [
+        "empirical",
+        "engineering"
+      ],
+      "story": {
+        "question": {
+          "text": "Could traditional medicinal knowledge reveal a new treatment for malaria when existing drugs were losing effectiveness?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Tu Youyou identified sweet wormwood as a promising lead, developed a low-temperature extraction method and isolated artemisinin, which rapidly kills malaria parasites.",
+          "sources": [
+            "tu-facts",
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Artemisinin-based therapies sharply reduced malaria illness and deaths and became a cornerstone of modern antimalarial treatment.",
+          "sources": [
+            "tu-facts",
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -6,10 +6,10 @@
     "clusters": "Controlled vocabulary terms are matched against canonical Summary, Facts Work, motivations, and contribution text."
   },
   "stats": {
-    "prizes": 44,
-    "laureates": 109,
-    "sources": 520,
-    "p0_slides": 51,
+    "prizes": 48,
+    "laureates": 118,
+    "sources": 578,
+    "p0_slides": 60,
     "year_min": 1912,
     "year_max": 2025
   },
@@ -15353,6 +15353,1763 @@
       ]
     },
     {
+      "id": "chemistry/2015",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2015,
+      "title": "The Nobel Prize in Chemistry 2015",
+      "display": {
+        "label": "DNA Repair",
+        "one_liner": "Three repair mechanisms explain how cells preserve DNA despite continual damage and copying errors.",
+        "tags": [
+          "dna-repair",
+          "genome-stability",
+          "base-excision-repair",
+          "nucleotide-excision-repair",
+          "mismatch-repair"
+        ],
+        "figure": {
+          "src": "/prize-assets/chemistry-2015-popular-information-overview-image-a46938f64fae_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Illustration of the double-helical structure of DNA, the molecule protected by the repair mechanisms recognised by the 2015 Chemistry Prize.",
+          "caption": "DNA must be continually repaired to preserve genetic information; the laureates mapped key repair mechanisms at the molecular level.",
+          "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Chemistry 2015 was awarded jointly to Tomas Lindahl, Paul Modrich and Aziz Sancar \"for mechanistic studies of DNA repair\"",
+      "motivations": [
+        "for mechanistic studies of DNA repair"
+      ],
+      "laureates": [
+        {
+          "id": "tomas-lindahl",
+          "name": "Tomas Lindahl",
+          "share": "1/3",
+          "motivation": "for mechanistic studies of DNA repair",
+          "born": {
+            "date": "1938-01-28",
+            "country": "SE"
+          },
+          "died": null,
+          "approx_award_age": 77,
+          "affiliations": [
+            {
+              "organization": "Francis Crick Institute",
+              "country": "GB"
+            },
+            {
+              "organization": "Clare Hall Laboratory",
+              "country": "GB"
+            }
+          ],
+          "work": "Living cells have DNA molecules that carry an organism's genes. For the organism to live and develop, its DNA cannot change. DNA molecules are not completely stable, and they can be damaged. From the mid 1970s, through studies of bacteria, Tomas Lindahl showed how certain protein molecules, repair enzymes, remove and replace damaged parts of DNA. These discoveries have increased our understanding of how the living cell works, the causes of cancer and aging processes.",
+          "role": {
+            "summary": "Showed that DNA is intrinsically unstable and mapped base excision repair, in which enzymes remove and replace damaged bases.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "paul-modrich",
+          "name": "Paul Modrich",
+          "share": "1/3",
+          "motivation": "for mechanistic studies of DNA repair",
+          "born": {
+            "date": "1946-06-13",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 69,
+          "affiliations": [
+            {
+              "organization": "Howard Hughes Medical Institute",
+              "country": "US"
+            },
+            {
+              "organization": "Duke University School of Medicine",
+              "country": "US"
+            }
+          ],
+          "work": "Living cells have DNA molecules that carry an organism's genes. For the organism to live and develop, its DNA cannot change. DNA molecules are not completely stable, and they can be damaged. In 1989, through studies of bacterial viruses, Modrich showed how methyl groups attached to the DNA molecule act as signals for repairing incorrect replications of DNA. These discoveries have increased our understanding of how the living cell works, the causes of cancer and about aging processes.",
+          "role": {
+            "summary": "Explained mismatch repair, showing how methylation marks can identify the newly copied, error-containing DNA strand for correction.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "aziz-sancar",
+          "name": "Aziz Sancar",
+          "share": "1/3",
+          "motivation": "for mechanistic studies of DNA repair",
+          "born": {
+            "date": "1946-09-08",
+            "country": "TR"
+          },
+          "died": null,
+          "approx_award_age": 69,
+          "affiliations": [
+            {
+              "organization": "University of North Carolina",
+              "country": "US"
+            }
+          ],
+          "work": "Living cells have DNA molecules that carry an organism's genes. For the organism to live and develop, its DNA cannot change. DNA molecules are not completely stable, and they can be damaged. In 1983, through studies of bacteria, Aziz Sancar showed how certain protein molecules, certain repair enzymes, repair DNA damaged by ultraviolet (UV) light. These discoveries have increased our understanding of how the living cell works, the causes of cancer and aging processes.",
+          "role": {
+            "summary": "Mapped nucleotide excision repair by identifying the enzyme system that recognizes and removes ultraviolet-light damage from DNA.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Tomas Lindahl puts together the pieces of base excision repair",
+          "laureate_ids": [
+            "tomas-lindahl"
+          ],
+          "story": {
+            "question": {
+              "text": "How can life persist if DNA is chemically unstable and suffers thousands of potentially damaging changes each day?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Lindahl identified enzymes that remove damaged DNA bases and, over decades, pieced together base excision repair; he reconstituted the human process in vitro in 1996.",
+              "sources": [
+                "lindahl-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "lindahl-nobel-lecture",
+                "lindahl-lecture-slides",
+                "lindahl-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "Base excision repair explained how cells counter spontaneous chemical damage and established DNA repair as a fundamental field of molecular biology.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Aziz Sancar – investigating how cells repair UV damage",
+          "laureate_ids": [
+            "aziz-sancar"
+          ],
+          "story": {
+            "question": {
+              "text": "How do cells locate and remove DNA damage caused by ultraviolet radiation and other external agents?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Sancar identified and characterized the bacterial UvrA, UvrB and UvrC enzyme system, showing that it cuts on both sides of UV damage and removes the injured DNA segment in nucleotide excision repair.",
+              "sources": [
+                "sancar-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "sancar-nobel-lecture",
+                "sancar-lecture-slides",
+                "sancar-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "This molecular account of nucleotide excision repair explained how cells remove UV-induced lesions; the chemically similar human system is central to protection from environmental DNA damage.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Paul Modrich – illustrating DNA mismatch repair",
+          "laureate_ids": [
+            "paul-modrich"
+          ],
+          "story": {
+            "question": {
+              "text": "When DNA is copied, how can a cell identify which strand carries a mismatched base and should be corrected?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Modrich showed that methyl groups can mark the template DNA strand in bacteria and mapped the enzymes that use this signal to correct replication mismatches; he reconstituted the mechanism in vitro in 1989.",
+              "sources": [
+                "modrich-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "modrich-nobel-lecture",
+                "modrich-lecture-slides",
+                "modrich-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "Mismatch repair corrects nearly all copying errors in the human genome and made clear how accurate replication safeguards genetic information.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/summary/"
+            }
+          ]
+        },
+        {
+          "id": "lindahl-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "tomas-lindahl"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/lindahl/facts/"
+            }
+          ]
+        },
+        {
+          "id": "modrich-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "paul-modrich"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/modrich/facts/"
+            }
+          ]
+        },
+        {
+          "id": "sancar-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "aziz-sancar"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/sancar/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-31.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "DNA repair – providing chemical stability for life",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2015-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Mechanistic studies of DNA repair",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2015-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "lindahl-nobel-lecture",
+          "title": "The Intrinsic Fragility of DNA",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "tomas-lindahl"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/lindahl/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "lindahl-lecture-slides",
+          "title": "The Intrinsic Fragility of DNA",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "tomas-lindahl"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/lindahl-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "lindahl-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "tomas-lindahl"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/lindahl-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "modrich-nobel-lecture",
+          "title": "Mechanisms in E. Coli and Human Mismatch Repair",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "paul-modrich"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/modrich/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "modrich-lecture-slides",
+          "title": "Mechanisms in E. Coli and Human Mismatch Repair",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "paul-modrich"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/modrich-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "modrich-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "paul-modrich"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/modrich-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "sancar-nobel-lecture",
+          "title": "Mechanisms of DNA Repair by Photolyase and Excision Nuclease",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "aziz-sancar"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2015/sancar/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "sancar-lecture-slides",
+          "title": "Mechanisms of DNA Repair by Photolyase and Excision Nuclease",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "aziz-sancar"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/sancar-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "sancar-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "aziz-sancar"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/sancar-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "lindahl-lecture-slides",
+          "title": "The Intrinsic Fragility of DNA",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "tomas-lindahl"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/lindahl-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "modrich-lecture-slides",
+          "title": "Mechanisms in E. Coli and Human Mismatch Repair",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "paul-modrich"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/modrich-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "sancar-lecture-slides",
+          "title": "Mechanisms of DNA Repair by Photolyase and Excision Nuclease",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "aziz-sancar"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/sancar-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences/2015",
+      "category": "economic-sciences",
+      "category_label": "Economic Sciences",
+      "year": 2015,
+      "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2015",
+      "display": {
+        "label": "Consumption, Poverty and Welfare",
+        "one_liner": "Tools for tracing how people spend, save and cope with changing incomes, and for using household data to measure poverty and welfare.",
+        "tags": [
+          "consumption",
+          "poverty",
+          "welfare",
+          "household-surveys"
+        ],
+        "figure": {
+          "src": "/prize-assets/economic-sciences-2015-popular-information-overview-image-5779049c8602_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "An income-over-time curve with a magnifying glass revealing varied household income paths.",
+          "caption": "Deaton's work links household consumption and saving to changing income, using detailed consumption data to understand welfare and poverty.",
+          "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2015 was awarded to Angus Deaton \"for his analysis of consumption, poverty, and welfare\"",
+      "motivations": [
+        "for his analysis of consumption, poverty, and welfare"
+      ],
+      "laureates": [
+        {
+          "id": "angus-deaton",
+          "name": "Angus Deaton",
+          "share": "1/1",
+          "motivation": "for his analysis of consumption, poverty, and welfare",
+          "born": {
+            "date": "1945-10-19",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 70,
+          "affiliations": [
+            {
+              "organization": "Princeton University",
+              "country": "US"
+            }
+          ],
+          "work": "Consumption of goods and services plays a critical role in human welfare. The understanding of these relationships is crucial for designing economic policy. Angus Deaton has examined the consumption of individuals how this relates to economic development in society at large. Deaton’s research deals with how consumption depends on prices, puts consumption in relation to savings and incomes, and shows how data on consumption can be used to analyze welfare, poverty, and economic development.",
+          "role": {
+            "summary": "Connected detailed household consumption choices to aggregate outcomes, creating methods that made consumption, poverty and welfare measurable for economic policy.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Demand systems and microeconomics",
+          "laureate_ids": [
+            "angus-deaton"
+          ],
+          "tags": [
+            "demand-systems",
+            "consumer-choice",
+            "policy-evaluation"
+          ],
+          "story": {
+            "question": {
+              "text": "How do consumers distribute their spending among different goods, and how do prices and incomes change those choices?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Deaton and John Muellbauer developed the Almost Ideal Demand System, a flexible and statistically usable way to estimate how demand for each good depends on all prices and on individual incomes.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "The demand system and later refinements became standard tools for studying policy effects, constructing price indexes, and comparing living standards across places and time.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Consumption, income and macroeconomics",
+          "laureate_ids": [
+            "angus-deaton"
+          ],
+          "tags": [
+            "consumption",
+            "income",
+            "savings",
+            "macroeconomics"
+          ],
+          "story": {
+            "question": {
+              "text": "How much of society's income is spent and how much is saved, and how do individual income changes generate aggregate consumption patterns?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Deaton showed that aggregate income and consumption cannot explain the observed relationship on their own; analysis must begin with how individuals adapt consumption to idiosyncratic income fluctuations before aggregating outcomes.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "deaton-nobel-lecture",
+                "deaton-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "This resolved a central mismatch between representative-consumer theory and aggregate data, and helped make individual-level evidence the starting point for modern macroeconomic research.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Household data and development economics",
+          "laureate_ids": [
+            "angus-deaton"
+          ],
+          "tags": [
+            "household-surveys",
+            "poverty-measurement",
+            "development-economics",
+            "welfare"
+          ],
+          "story": {
+            "question": {
+              "text": "How can welfare and poverty be measured reliably across households, places and time when prices, consumption and incomes differ?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Deaton developed and applied household-survey methods that use detailed consumption data to measure living standards, identify pitfalls in poverty comparisons, and study the determinants of poverty and welfare.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "deaton-nobel-lecture",
+                "deaton-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "The work helped transform development economics from aggregate-data theory into an empirical field grounded in detailed individual household data and practical poverty measurement.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/summary/"
+            }
+          ]
+        },
+        {
+          "id": "deaton-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "angus-deaton"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-33.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Consumption, great and small",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2015-3.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Angus Deaton: Consumption, poverty and welfare",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2015-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "deaton-nobel-lecture",
+          "title": "Measuring and Understanding Behavior, Welfare, and Poverty",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "angus-deaton"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "deaton-lecture-slides",
+          "title": "Measuring and Understanding Behavior, Welfare, and Poverty",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "angus-deaton"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/deaton-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "deaton-lecture-transcript",
+          "title": "Measuring and Understanding Behavior, Welfare, and Poverty",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "angus-deaton"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/deaton-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "deaton-prize-presentation",
+          "title": null,
+          "kind": "prize-presentation",
+          "laureate_ids": [
+            "angus-deaton"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/prize-presentation/"
+            }
+          ]
+        },
+        {
+          "id": "deaton-banquet-speech",
+          "title": null,
+          "kind": "banquet-speech",
+          "laureate_ids": [
+            "angus-deaton"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/speech/"
+            }
+          ]
+        }
+      ],
+      "slide_count": 1,
+      "slides": [
+        {
+          "id": "deaton-lecture-slides",
+          "title": "Measuring and Understanding Behavior, Welfare, and Poverty",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "angus-deaton"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/deaton-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicine/2015",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 2015,
+      "title": "The Nobel Prize in Physiology or Medicine 2015",
+      "display": {
+        "label": "Revolutionary Antiparasite Therapies",
+        "one_liner": "Natural-product discoveries delivered highly effective treatments for devastating roundworm infections and malaria.",
+        "tags": [
+          "parasitic-disease",
+          "ivermectin",
+          "artemisinin"
+        ],
+        "figure": {
+          "src": "/prize-assets/medicine-2015-press-release-overview-map_2026-07-26.jpg",
+          "source_id": "press-release",
+          "alt": "World map showing the global distribution of elephantiasis, river blindness and malaria.",
+          "caption": "The 2015 discoveries address devastating parasitic diseases with overlapping global distributions.",
+          "credit": "Illustration: Nobel Prize Outreach"
+        }
+      },
+      "statement": "The Nobel Prize in Physiology or Medicine 2015 was divided, one half jointly to William C. Campbell and Satoshi Ōmura \"for their discoveries concerning a novel therapy against infections caused by roundworm parasites\" and the other half to Tu Youyou \"for her discoveries concerning a novel therapy against Malaria\"",
+      "motivations": [
+        "for their discoveries concerning a novel therapy against infections caused by roundworm parasites",
+        "for her discoveries concerning a novel therapy against Malaria"
+      ],
+      "laureates": [
+        {
+          "id": "william-c-campbell",
+          "name": "William C. Campbell",
+          "share": "1/4",
+          "motivation": "for their discoveries concerning a novel therapy against infections caused by roundworm parasites",
+          "born": {
+            "date": "1930-06-28",
+            "country": "IE"
+          },
+          "died": null,
+          "approx_award_age": 85,
+          "affiliations": [
+            {
+              "organization": "Drew University",
+              "country": "US"
+            }
+          ],
+          "work": "A number of serious infectious diseases are caused by parasites spread by insects. River blindness is caused by a tiny worm that can infect the cornea and cause blindness. Lymphatic filariasis, or elephantiasis, is also caused by a worm and produces chronic swelling. Satoshi Omura cultured bacteria, which produce substances that inhibit the growth of other microorganisms. In 1978 he succeeded in culturing a strain from which William Campbell purified a substance, avermectin, which in a chemically modified form, ivermectin, proved effective against river blindness and elephantiasis.",
+          "role": {
+            "summary": "Purified Ōmura's microbial lead, identified avermectin and helped develop its safer derivative ivermectin into an effective therapy for filarial diseases.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "satoshi-omura",
+          "name": "Satoshi Ōmura",
+          "share": "1/4",
+          "motivation": "for their discoveries concerning a novel therapy against infections caused by roundworm parasites",
+          "born": {
+            "date": "1935-07-12",
+            "country": "JP"
+          },
+          "died": null,
+          "approx_award_age": 80,
+          "affiliations": [
+            {
+              "organization": "Kitasato University",
+              "country": "JP"
+            }
+          ],
+          "work": "A number of serious infectious diseases are caused by parasites spread by insects. River blindness is caused by a tiny worm that can infect the cornea and cause blindness. Lymphatic filariasis, or elephantiasis, is also caused by a worm and produces chronic swelling. Satoshi Omura cultured bacteria, which produce substances that inhibit the growth of other microorganisms. In 1978 he succeeded in culturing a strain from which William Campbell purified a substance, avermectin, which in a chemically modified form, ivermectin, proved effective against river blindness and elephantiasis.",
+          "role": {
+            "summary": "Built a systematic program for culturing soil microorganisms and isolated the Streptomyces strain that yielded the avermectin family of antiparasitic compounds.",
+            "tags": [
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "tu-youyou",
+          "name": "Tu Youyou",
+          "share": "1/2",
+          "motivation": "for her discoveries concerning a novel therapy against Malaria",
+          "born": {
+            "date": "1930-12-30",
+            "country": "CN"
+          },
+          "died": null,
+          "approx_award_age": 85,
+          "affiliations": [
+            {
+              "organization": "China Academy of Traditional Chinese Medicine",
+              "country": "CN"
+            }
+          ],
+          "work": "A number of serious infectious diseases are caused by parasites spread by insects. Malaria is caused by a single-cell parasite that causes severe fever. In the 1970s, after studies of traditional herbal medicines, Tu Youyou focused on sweet wormwood and managed to extract a substance, artemisinin, which inhibits the malaria parasite. Drugs based on artemisinin have led to the survival and improved health of millions of people.",
+          "role": {
+            "summary": "Re-examined traditional herbal evidence, developed a low-temperature extraction of artemisinin and established its effectiveness against malaria.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Avermectin and ivermectin against roundworm parasites",
+          "laureate_ids": [
+            "william-c-campbell",
+            "satoshi-omura"
+          ],
+          "tags": [
+            "empirical",
+            "engineering"
+          ],
+          "story": {
+            "question": {
+              "text": "Could a safe and durable therapy be developed for devastating diseases caused by parasitic roundworms?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Ōmura isolated promising Streptomyces cultures and Campbell purified avermectin, whose optimized derivative ivermectin proved highly effective against filarial parasites.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Ivermectin transformed treatment of river blindness and lymphatic filariasis and helped make control and elimination programs possible.",
+              "sources": [
+                "campbell-facts",
+                "omura-facts",
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Artemisinin against malaria",
+          "laureate_ids": [
+            "tu-youyou"
+          ],
+          "tags": [
+            "empirical",
+            "engineering"
+          ],
+          "story": {
+            "question": {
+              "text": "Could traditional medicinal knowledge reveal a new treatment for malaria when existing drugs were losing effectiveness?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Tu Youyou identified sweet wormwood as a promising lead, developed a low-temperature extraction method and isolated artemisinin, which rapidly kills malaria parasites.",
+              "sources": [
+                "tu-facts",
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Artemisinin-based therapies sharply reduced malaria illness and deaths and became a cornerstone of modern antimalarial treatment.",
+              "sources": [
+                "tu-facts",
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2015/summary/"
+            }
+          ]
+        },
+        {
+          "id": "campbell-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "william-c-campbell"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2015/campbell/facts/"
+            }
+          ]
+        },
+        {
+          "id": "omura-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "satoshi-omura"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2015/omura/facts/"
+            }
+          ]
+        },
+        {
+          "id": "tu-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "tu-youyou"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2015/tu/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2015/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-29.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": null,
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2015/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/07/advanced-medicineprize2015.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2015/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "william-c-campbell-lecture-slides",
+          "title": "Ivermectin: A Reflection on Simplicity",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "william-c-campbell"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/campbell-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "satoshi-omura-lecture-slides",
+          "title": "A Splendid Gift from the Earth: The Origins and Impact of Avermectin",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "satoshi-omura"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/omura-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "tu-youyou-lecture-slides",
+          "title": "Discovery of Artemisinin - A Gift from Traditional Chinese Medicine to the World",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "tu-youyou"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/tu-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "william-c-campbell-lecture-page",
+          "title": "Ivermectin: A Reflection on Simplicity",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "william-c-campbell"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2015/campbell/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "william-c-campbell-lecture-transcript",
+          "title": "Nobel lecture transcript",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "william-c-campbell"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/campbell-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "satoshi-omura-lecture-page",
+          "title": "A Splendid Gift from the Earth: The Origins and Impact of Avermectin",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "satoshi-omura"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2015/omura/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "satoshi-omura-lecture-transcript",
+          "title": "Nobel lecture transcript",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "satoshi-omura"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/omura-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "tu-youyou-lecture-page",
+          "title": "Discovery of Artemisinin - A Gift from Traditional Chinese Medicine to the World",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "tu-youyou"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2015/tu/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "tu-youyou-lecture-transcript",
+          "title": "Nobel lecture transcript",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "tu-youyou"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/tu-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "william-c-campbell-lecture-slides",
+          "title": "Ivermectin: A Reflection on Simplicity",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "william-c-campbell"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/campbell-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "satoshi-omura-lecture-slides",
+          "title": "A Splendid Gift from the Earth: The Origins and Impact of Avermectin",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "satoshi-omura"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/omura-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "tu-youyou-lecture-slides",
+          "title": "Discovery of Artemisinin - A Gift from Traditional Chinese Medicine to the World",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "tu-youyou"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/tu-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics/2015",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 2015,
+      "title": "The Nobel Prize in Physics 2015",
+      "display": {
+        "label": "Neutrino Metamorphosis",
+        "one_liner": "Underground experiments showed that neutrinos change flavour in flight, proving that they have mass.",
+        "tags": [
+          "neutrino-oscillations",
+          "particle-physics",
+          "underground-detectors"
+        ],
+        "figure": {
+          "src": "/prize-assets/physics-2015-popular-information-overview-image-f795569b067e_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Three illustrated neutrinos labelled tau, electron and muon switch identities.",
+          "caption": "Neutrino oscillations change the detected flavour of a neutrino as it travels.",
+          "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Physics 2015 was awarded jointly to Takaaki Kajita and Arthur B. McDonald \"for the discovery of neutrino oscillations, which shows that neutrinos have mass\"",
+      "motivations": [
+        "for the discovery of neutrino oscillations, which shows that neutrinos have mass"
+      ],
+      "laureates": [
+        {
+          "id": "takaaki-kajita",
+          "name": "Takaaki Kajita",
+          "share": "1/2",
+          "motivation": "for the discovery of neutrino oscillations, which shows that neutrinos have mass",
+          "born": {
+            "date": "1959-03-09",
+            "country": "JP"
+          },
+          "died": null,
+          "approx_award_age": 56,
+          "affiliations": [
+            {
+              "organization": "University of Tokyo",
+              "country": "JP"
+            }
+          ],
+          "work": "The Standard Model used by modern physics has three types of a very small and elusive particle called the neutrino. In the Super-Kamiokande detector, an experimental facility in a mine in Japan in 1998, Takaaki Kajita detected neutrinos created in reactions between cosmic rays and the Earth’s atmosphere. Measurements showed deviations, which were explained by the neutrinos switching between the different types. This means that they must have mass. The Standard Model, however, is based on neutrinos lacking mass and the model must be revised.",
+          "role": {
+            "summary": "Used Super-Kamiokande's atmospheric-neutrino measurements to establish that muon neutrinos change identity in flight.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "arthur-b-mcdonald",
+          "name": "Arthur B. McDonald",
+          "share": "1/2",
+          "motivation": "for the discovery of neutrino oscillations, which shows that neutrinos have mass",
+          "born": {
+            "date": "1943-08-29",
+            "country": "CA"
+          },
+          "died": null,
+          "approx_award_age": 72,
+          "affiliations": [
+            {
+              "organization": "Queen's University",
+              "country": "CA"
+            }
+          ],
+          "work": "The Standard Model used by modern physics has three types of a very small and elusive particle called the neutrino. In an experimental facility in a mine in Canada in 2000, Arthur McDonald studied neutrinos created in nuclear reactions in the sun. Measurements showed deviations, which were explained by the neutrinos switching between the different types. This means that they must have mass. The Standard Model, however, is based on neutrinos lacking mass and the model must be revised.",
+          "role": {
+            "summary": "Led the Sudbury Neutrino Observatory measurements showing that the Sun's missing electron neutrinos reappeared as other flavours.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "The chameleons of space",
+          "laureate_ids": [
+            "takaaki-kajita",
+            "arthur-b-mcdonald"
+          ],
+          "story": {
+            "question": {
+              "text": "Why did Earth-based measurements find far fewer solar neutrinos than theoretical calculations predicted, and what happened to neutrinos in transit?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Super-Kamiokande found a direction-dependent deficit of atmospheric muon neutrinos, while the Sudbury Neutrino Observatory showed that the Sun's missing electron neutrinos had changed into other flavours; together the experiments established neutrino oscillations.",
+              "sources": [
+                "kajita-facts",
+                "mcdonald-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Oscillation requires neutrinos to have mass, exposing that the Standard Model's massless-neutrino description is incomplete and opening new questions in particle physics and cosmology.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "ceremony-speech"
+              ]
+            },
+            "validation": [
+              {
+                "text": "The complementary atmospheric and solar measurements agreed with flavour change: the deficit of electron neutrinos at Sudbury disappeared when all three flavours were counted together.",
+                "sources": [
+                  "press-release",
+                  "popular-information",
+                  "mcdonald-lecture-document"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2015/summary/"
+            }
+          ]
+        },
+        {
+          "id": "kajita-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "takaaki-kajita"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2015/kajita/facts/"
+            }
+          ]
+        },
+        {
+          "id": "mcdonald-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "arthur-b-mcdonald"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2015/mcdonald/facts/"
+            }
+          ]
+        },
+        {
+          "id": "prize-announcement",
+          "title": "The Nobel Prize in Physics 2015",
+          "kind": "prize-announcement",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2015/prize-announcement/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": "Metamorphosis in the particle world",
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2015/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-30.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "The chameleons of space",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2015/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2015-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Scientific Background: Neutrino Oscillations",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2015/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2017/09/advanced-physicsprize2015.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ceremony-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2015/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "kajita-nobel-lecture",
+          "title": "Discovery of Atmospheric Neutrino Oscillations",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "takaaki-kajita"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2015/kajita/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "kajita-lecture-slides",
+          "title": "Discovery of Atmospheric Neutrino Oscillations",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "takaaki-kajita"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/kajita-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "kajita-lecture-document",
+          "title": "Discovery of Atmospheric Neutrino Oscillations",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "takaaki-kajita"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/kajita-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "mcdonald-nobel-lecture",
+          "title": "The Sudbury Neutrino Observatory: Observation of Flavor Change for Solar Neutrinos",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "arthur-b-mcdonald"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2015/mcdonald/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "mcdonald-lecture-slides",
+          "title": "The Sudbury Neutrino Observatory: Observation of Flavor Change for Solar Neutrinos",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "arthur-b-mcdonald"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/mcdonald-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "mcdonald-lecture-document",
+          "title": "The Sudbury Neutrino Observatory: Observation of Flavor Change for Solar Neutrinos",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "arthur-b-mcdonald"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/mcdonald-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 2,
+      "slides": [
+        {
+          "id": "kajita-lecture-slides",
+          "title": "Discovery of Atmospheric Neutrino Oscillations",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "takaaki-kajita"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/kajita-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "mcdonald-lecture-slides",
+          "title": "The Sudbury Neutrino Observatory: Observation of Flavor Change for Solar Neutrinos",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "arthur-b-mcdonald"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/mcdonald-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "chemistry/2007",
       "category": "chemistry",
       "category_label": "Chemistry",
@@ -15891,13 +17648,13 @@
       },
       {
         "name": "Howard Hughes Medical Institute",
-        "laureate_affiliations": 5,
-        "prize_count": 5
+        "laureate_affiliations": 6,
+        "prize_count": 6
       },
       {
         "name": "Princeton University",
-        "laureate_affiliations": 5,
-        "prize_count": 5
+        "laureate_affiliations": 6,
+        "prize_count": 6
       },
       {
         "name": "University of California, Berkeley",
@@ -15946,6 +17703,11 @@
       },
       {
         "name": "Columbia University",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "name": "Francis Crick Institute",
         "laureate_affiliations": 2,
         "prize_count": 2
       },
@@ -16035,6 +17797,16 @@
         "prize_count": 1
       },
       {
+        "name": "China Academy of Traditional Chinese Medicine",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Clare Hall Laboratory",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Collège de France",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -16045,12 +17817,17 @@
         "prize_count": 1
       },
       {
-        "name": "Eitan Berglas School of Economics, Tel Aviv University",
+        "name": "Drew University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
       {
-        "name": "Francis Crick Institute",
+        "name": "Duke University School of Medicine",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Eitan Berglas School of Economics, Tel Aviv University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -16096,6 +17873,11 @@
       },
       {
         "name": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Kitasato University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -16200,6 +17982,11 @@
         "prize_count": 1
       },
       {
+        "name": "Queen's University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Sapienza University of Rome",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -16300,6 +18087,11 @@
         "prize_count": 1
       },
       {
+        "name": "University of North Carolina",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "University of Pennsylvania",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -16316,6 +18108,11 @@
       },
       {
         "name": "University of Texas MD Anderson Cancer Center",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University of Tokyo",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -16343,16 +18140,21 @@
     "countries": [
       {
         "code": "US",
-        "laureate_affiliations": 71,
-        "prize_count": 38
+        "laureate_affiliations": 75,
+        "prize_count": 41
       },
       {
         "code": "GB",
-        "laureate_affiliations": 9,
-        "prize_count": 8
+        "laureate_affiliations": 10,
+        "prize_count": 9
       },
       {
         "code": "DE",
+        "laureate_affiliations": 8,
+        "prize_count": 8
+      },
+      {
+        "code": "JP",
         "laureate_affiliations": 8,
         "prize_count": 8
       },
@@ -16362,19 +18164,14 @@
         "prize_count": 5
       },
       {
-        "code": "JP",
-        "laureate_affiliations": 6,
-        "prize_count": 6
-      },
-      {
         "code": "CH",
         "laureate_affiliations": 5,
         "prize_count": 3
       },
       {
         "code": "CA",
-        "laureate_affiliations": 3,
-        "prize_count": 3
+        "laureate_affiliations": 4,
+        "prize_count": 4
       },
       {
         "code": "AT",
@@ -16383,6 +18180,11 @@
       },
       {
         "code": "AU",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "code": "CN",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -16578,6 +18380,7 @@
       "kind": "field",
       "description": "Protein structure, design, prediction, and biological function.",
       "prize_ids": [
+        "chemistry/2015",
         "chemistry/2018",
         "chemistry/2024",
         "medicine/2016",
@@ -16586,8 +18389,9 @@
         "medicine/2023",
         "medicine/2024"
       ],
-      "prize_count": 7,
+      "prize_count": 8,
       "prize_titles": [
+        "DNA Repair",
         "Directed Evolution",
         "Protein Design · Structure Prediction",
         "Autophagy's Cellular Machinery",

@@ -1,0 +1,376 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2015",
+  "category": "economic-sciences",
+  "year": 2015,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2015",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2015 was awarded to Angus Deaton \"for his analysis of consumption, poverty, and welfare\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "angus-deaton",
+      "name": "Angus Deaton",
+      "share": "1/1",
+      "motivation": "for his analysis of consumption, poverty, and welfare",
+      "born": {
+        "date": "1945-10-19",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Consumption of goods and services plays a critical role in human welfare. The understanding of these relationships is crucial for designing economic policy. Angus Deaton has examined the consumption of individuals how this relates to economic development in society at large. Deaton’s research deals with how consumption depends on prices, puts consumption in relation to savings and incomes, and shows how data on consumption can be used to analyze welfare, poverty, and economic development."
+      },
+      "facts_source_id": "deaton-facts",
+      "role": {
+        "summary": "Connected detailed household consumption choices to aggregate outcomes, creating methods that made consumption, poverty and welfare measurable for economic policy.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "deaton-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "deaton-nobel-lecture",
+          "deaton-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "deaton-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "angus-deaton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/facts/",
+          "path": "sources/deaton-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-33.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Consumption, great and small",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2015-3.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Angus Deaton: Consumption, poverty and welfare",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2015-1.pdf",
+          "path": "sources/advanced-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "deaton-nobel-lecture",
+      "title": "Measuring and Understanding Behavior, Welfare, and Poverty",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "angus-deaton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/lecture/",
+          "path": "sources/deaton-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "deaton-lecture-slides",
+      "title": "Measuring and Understanding Behavior, Welfare, and Poverty",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "angus-deaton"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/deaton-lecture-slides.pdf",
+          "path": "sources/deaton-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "deaton-lecture-transcript",
+      "title": "Measuring and Understanding Behavior, Welfare, and Poverty",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "angus-deaton"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/deaton-lecture.pdf",
+          "path": "sources/deaton-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "deaton-prize-presentation",
+      "kind": "prize-presentation",
+      "priority": "P2",
+      "laureate_ids": [
+        "angus-deaton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/prize-presentation/",
+          "path": "sources/deaton-prize-presentation_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "deaton-banquet-speech",
+      "kind": "banquet-speech",
+      "priority": "P2",
+      "laureate_ids": [
+        "angus-deaton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/speech/",
+          "path": "sources/deaton-banquet-speech_2026-07-26.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Consumption, Poverty and Welfare",
+    "one_liner": "Tools for tracing how people spend, save and cope with changing incomes, and for using household data to measure poverty and welfare.",
+    "tags": [
+      "consumption",
+      "poverty",
+      "welfare",
+      "household-surveys"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-5779049c8602_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "An income-over-time curve with a magnifying glass revealing varied household income paths.",
+      "caption": "Deaton's work links household consumption and saving to changing income, using detailed consumption data to understand welfare and poverty.",
+      "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Demand systems and microeconomics",
+      "laureate_ids": [
+        "angus-deaton"
+      ],
+      "tags": [
+        "demand-systems",
+        "consumer-choice",
+        "policy-evaluation"
+      ],
+      "story": {
+        "question": {
+          "text": "How do consumers distribute their spending among different goods, and how do prices and incomes change those choices?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Deaton and John Muellbauer developed the Almost Ideal Demand System, a flexible and statistically usable way to estimate how demand for each good depends on all prices and on individual incomes.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The demand system and later refinements became standard tools for studying policy effects, constructing price indexes, and comparing living standards across places and time.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Consumption, income and macroeconomics",
+      "laureate_ids": [
+        "angus-deaton"
+      ],
+      "tags": [
+        "consumption",
+        "income",
+        "savings",
+        "macroeconomics"
+      ],
+      "story": {
+        "question": {
+          "text": "How much of society's income is spent and how much is saved, and how do individual income changes generate aggregate consumption patterns?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Deaton showed that aggregate income and consumption cannot explain the observed relationship on their own; analysis must begin with how individuals adapt consumption to idiosyncratic income fluctuations before aggregating outcomes.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "deaton-nobel-lecture",
+            "deaton-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "This resolved a central mismatch between representative-consumer theory and aggregate data, and helped make individual-level evidence the starting point for modern macroeconomic research.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Household data and development economics",
+      "laureate_ids": [
+        "angus-deaton"
+      ],
+      "tags": [
+        "household-surveys",
+        "poverty-measurement",
+        "development-economics",
+        "welfare"
+      ],
+      "story": {
+        "question": {
+          "text": "How can welfare and poverty be measured reliably across households, places and time when prices, consumption and incomes differ?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Deaton developed and applied household-survey methods that use detailed consumption data to measure living standards, identify pitfalls in poverty comparisons, and study the determinants of poverty and welfare.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "deaton-nobel-lecture",
+            "deaton-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "The work helped transform development economics from aggregate-data theory into an empirical field grounded in detailed individual household data and practical poverty measurement.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}
