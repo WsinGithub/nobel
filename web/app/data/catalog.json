@@ -6,10 +6,10 @@
     "clusters": "Controlled vocabulary terms are matched against canonical Summary, Facts Work, motivations, and contribution text."
   },
   "stats": {
-    "prizes": 48,
-    "laureates": 118,
-    "sources": 578,
-    "p0_slides": 60,
+    "prizes": 52,
+    "laureates": 128,
+    "sources": 641,
+    "p0_slides": 70,
     "year_min": 1912,
     "year_max": 2025
   },
@@ -17110,6 +17110,1865 @@
       ]
     },
     {
+      "id": "chemistry/2014",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2014,
+      "title": "The Nobel Prize in Chemistry 2014",
+      "display": {
+        "label": "Super-Resolution Microscopy",
+        "one_liner": "Fluorescence microscopy overcame the optical diffraction limit, letting researchers image and follow molecular-scale processes inside living cells.",
+        "tags": [
+          "fluorescence",
+          "microscopy",
+          "super-resolution",
+          "single-molecule",
+          "sted"
+        ],
+        "figure": {
+          "src": "/prize-assets/chemistry-2014-popular-information-overview-image-bd89aed965a8_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Scale diagram showing Abbe's diffraction limit separating large cells and organelles from smaller viruses, proteins, and molecules.",
+          "caption": "Abbe's diffraction limit prevented conventional optical microscopes from resolving molecular-scale structures; the laureates' fluorescence methods overcame that barrier.",
+          "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Chemistry 2014 was awarded jointly to Eric Betzig, Stefan W. Hell and William E. Moerner \"for the development of super-resolved fluorescence microscopy\"",
+      "motivations": [
+        "for the development of super-resolved fluorescence microscopy"
+      ],
+      "laureates": [
+        {
+          "id": "eric-betzig",
+          "name": "Eric Betzig",
+          "share": "1/3",
+          "motivation": "for the development of super-resolved fluorescence microscopy",
+          "born": {
+            "date": "1960-01-13",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 54,
+          "affiliations": [
+            {
+              "organization": "Janelia Research Campus, Howard Hughes Medical Institute",
+              "country": "US"
+            }
+          ],
+          "work": "In normal microscopes the wavelength of light sets a limit to the level of detail possible. However this limitation can be circumvented by methods that make use of fluorescence, a phenomenon in which certain substances become luminous after having been exposed to light. Around 2000, Eric Betzig and William E. Moerner helped create a method in which fluorescence in individual molecules is steered by light. An image of very high resolution is achieved by combining images in which different molecules are activated. This makes it possible to track processes occurring inside living cells.",
+          "role": {
+            "summary": "Developed super-resolution imaging by localizing successive sparse sets of photoactivated fluorescent molecules and combining their positions into one image.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "stefan-w-hell",
+          "name": "Stefan W. Hell",
+          "share": "1/3",
+          "motivation": "for the development of super-resolved fluorescence microscopy",
+          "born": {
+            "date": "1962-12-23",
+            "country": "RO"
+          },
+          "died": null,
+          "approx_award_age": 52,
+          "affiliations": [
+            {
+              "organization": "Max Planck Institute for Biophysical Chemistry",
+              "country": "DE"
+            },
+            {
+              "organization": "German Cancer Research Center",
+              "country": "DE"
+            }
+          ],
+          "work": "In normal microscopes the wavelength of light sets a limit to the level of detail possible. However this limitation can be circumvented by methods that make use of fluorescence, a phenomenon in which certain substances become luminous after having been exposed to light. In 1994, Stefan W. Hell developed a method in which one light pulse causes fluorescent molecules to glow, while another causes all molecules except those in a very narrow area to become dark. An image is created by sweeping light along the sample. This makes it possible to track processes occurring inside living cells.",
+          "role": {
+            "summary": "Conceived and developed stimulated-emission-depletion microscopy, using focused light to confine fluorescence to a nanoscale region for scanning.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "william-e-moerner",
+          "name": "William E. Moerner",
+          "share": "1/3",
+          "motivation": "for the development of super-resolved fluorescence microscopy",
+          "born": {
+            "date": "1953-06-24",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 61,
+          "affiliations": [
+            {
+              "organization": "Stanford University",
+              "country": "US"
+            }
+          ],
+          "work": "In normal microscopes the wavelength of light sets a limit to the level of detail possible. However this limitation can be circumvented by methods that make use of fluorescence, a phenomenon in which certain substances become luminous after having been exposed to light. Around 2000, Eric Betzig and William E. Moerner helped create a method in which fluorescence in individual molecules is steered by light. An image of very high resolution is achieved by combining images in which different molecules are activated. This makes it possible to track processes occurring inside living cells.",
+          "role": {
+            "summary": "Made it possible to observe single fluorescent molecules and helped establish the molecular switching and localization foundations of super-resolution microscopy.",
+            "tags": [
+              "empirical",
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Stefan Hell's focused-light nanoscopy",
+          "laureate_ids": [
+            "stefan-w-hell"
+          ],
+          "story": {
+            "question": {
+              "text": "How can a light microscope resolve structures smaller than the diffraction limit set by the wavelength of light?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Hell proposed stimulated emission depletion (STED): one light pulse excites fluorescence while another suppresses it everywhere except a nanoscale central region; scanning that region yields a super-resolved image.",
+              "sources": [
+                "stefan-hell-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "stefan-hell-nobel-lecture",
+                "stefan-hell-lecture-slides",
+                "stefan-hell-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "STED showed that the diffraction limit could be bypassed in fluorescence microscopy, providing an optical nanoscope for studying structures and processes in living cells.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          },
+          "tags": [
+            "sted",
+            "fluorescence",
+            "nanoscopy"
+          ]
+        },
+        {
+          "title": "Single-molecule localization microscopy",
+          "laureate_ids": [
+            "eric-betzig",
+            "william-e-moerner"
+          ],
+          "story": {
+            "question": {
+              "text": "Can individual fluorescent molecules be separated in time and localized precisely enough to reconstruct an image beyond the diffraction limit?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Moerner's single-molecule fluorescence work and Betzig's use of controllable fluorescent molecules enabled sparse groups of molecules to be activated, localized, and combined into a high-resolution image.",
+              "sources": [
+                "eric-betzig-facts",
+                "william-moerner-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "eric-betzig-nobel-lecture",
+                "eric-betzig-lecture-slides",
+                "eric-betzig-lecture-transcript",
+                "william-moerner-nobel-lecture",
+                "william-moerner-lecture-slides",
+                "william-moerner-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "The approach made molecular-scale imaging possible with ordinary optical microscopy and enabled researchers to follow processes inside living cells.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          },
+          "tags": [
+            "single-molecule",
+            "localization",
+            "fluorescence"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/summary/"
+            }
+          ]
+        },
+        {
+          "id": "eric-betzig-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "eric-betzig"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/betzig/facts/"
+            }
+          ]
+        },
+        {
+          "id": "stefan-hell-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "stefan-w-hell"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/hell/facts/"
+            }
+          ]
+        },
+        {
+          "id": "william-moerner-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "william-e-moerner"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/moerner/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-26.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "How the optical microscope became a nanoscope",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2014-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Super-resolved fluorescence microscopy",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2014-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "eric-betzig-nobel-lecture",
+          "title": "Single Molecules, Cells, and Super-Resolution Optics",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "eric-betzig"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/betzig/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "eric-betzig-lecture-slides",
+          "title": "Single Molecules, Cells, and Super-Resolution Optics",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "eric-betzig"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/betzig-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "eric-betzig-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "eric-betzig"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/betzig-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "stefan-hell-nobel-lecture",
+          "title": "Nanoscopy with Focused Light",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "stefan-w-hell"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/hell/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "stefan-hell-lecture-slides",
+          "title": "Nanoscopy with Focused Light",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "stefan-w-hell"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/hell-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "stefan-hell-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "stefan-w-hell"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/hell-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "william-moerner-nobel-lecture",
+          "title": "Single-Molecule Spectroscopy, Imaging, and Photocontrol: Foundations for Super-Resolution Microscopy",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "william-e-moerner"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/moerner/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "william-moerner-lecture-slides",
+          "title": "Single-Molecule Spectroscopy, Imaging, and Photocontrol: Foundations for Super-Resolution Microscopy",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "william-e-moerner"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/moerner-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "william-moerner-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "william-e-moerner"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/moerner-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "eric-betzig-lecture-slides",
+          "title": "Single Molecules, Cells, and Super-Resolution Optics",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "eric-betzig"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/betzig-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "stefan-hell-lecture-slides",
+          "title": "Nanoscopy with Focused Light",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "stefan-w-hell"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/hell-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "william-moerner-lecture-slides",
+          "title": "Single-Molecule Spectroscopy, Imaging, and Photocontrol: Foundations for Super-Resolution Microscopy",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "william-e-moerner"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/moerner-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences/2014",
+      "category": "economic-sciences",
+      "category_label": "Economic Sciences",
+      "year": 2014,
+      "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2014",
+      "display": {
+        "label": "Market Power and Regulation",
+        "one_liner": "A framework for understanding powerful firms and designing industry-specific rules that protect consumers, competition and incentives to innovate.",
+        "tags": [
+          "market-power",
+          "regulation",
+          "competition-policy",
+          "contract-theory"
+        ],
+        "figure": {
+          "src": "/prize-assets/economic-sciences-2014-popular-information-overview-image-ea4337a5a090_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Illustration of a dominant businessman balancing atop a board-like market landscape surrounded by red blocks.",
+          "caption": "A dominant firm illustrates why regulation must balance incentives, competition and consumer welfare.",
+          "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2014 was awarded to Jean Tirole \"for his analysis of market power and regulation\"",
+      "motivations": [
+        "for his analysis of market power and regulation"
+      ],
+      "laureates": [
+        {
+          "id": "jean-tirole",
+          "name": "Jean Tirole",
+          "share": "1/1",
+          "motivation": "for his analysis of market power and regulation",
+          "born": {
+            "date": "1953-08-09",
+            "country": "FR"
+          },
+          "died": null,
+          "approx_award_age": 61,
+          "affiliations": [
+            {
+              "organization": "Toulouse School of Economics (TSE)",
+              "country": "FR"
+            }
+          ],
+          "work": "If markets dominated by a small number of companies are left unregulated, society often suffers negative consequences. Prices can become unjustifiably high and new companies can be prevented from entering the market. Since the mid-1980s, Jean Tirole has worked to develop a coherent theory, for example showing that regulation should be adapted to suit specific conditions in each industry. Based on game theory and other theories, Tirole has also suggested a framework for designing regulations and has applied it to a number of industries, from banking to telecommunications.",
+          "role": {
+            "summary": "Developed game- and contract-theoretic tools for analyzing firms with market power, helping regulators tailor competition and incentive policies to particular industries.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Regulation under asymmetric information",
+          "laureate_ids": [
+            "jean-tirole"
+          ],
+          "tags": [
+            "regulation",
+            "asymmetric-information",
+            "incentive-contracts",
+            "natural-monopoly"
+          ],
+          "story": {
+            "question": {
+              "text": "How can a regulator govern a powerful firm when the firm knows more about its costs, technology and quality than the authority does?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Tirole and Jean-Jacques Laffont used incentive-contract theory to show how a menu of contracts can induce firms with different costs and opportunities to reduce costs to reveal relevant information through their own choices.",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "significance": {
+              "text": "The framework replaces one-size-fits-all price controls with policy that balances compensation, cost-saving incentives and limits on excessive profit in particular regulated industries.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Dynamic and independent regulation",
+          "laureate_ids": [
+            "jean-tirole"
+          ],
+          "tags": [
+            "dynamic-regulation",
+            "regulatory-capture",
+            "long-term-contracts",
+            "incentives"
+          ],
+          "story": {
+            "question": {
+              "text": "How should regulation evolve when firms’ current effort affects future rules, and when regulators themselves may hold information or align with the firms they supervise?",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Tirole’s work analyzed the incentive problems created by repeated short-term regulation and the risk of regulator–firm collusion, linking the design of contracts to the institutional framework that constrains regulators.",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "presentation-speech",
+                "tirole-nobel-lecture",
+                "tirole-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "It showed why credible long-run rules, gradual learning and safeguards for regulatory independence can matter as much as a firm’s immediate price or profit target.",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Competition policy for concentrated markets",
+          "laureate_ids": [
+            "jean-tirole"
+          ],
+          "tags": [
+            "oligopoly",
+            "competition-policy",
+            "mergers",
+            "innovation"
+          ],
+          "story": {
+            "question": {
+              "text": "When should cooperation, mergers, patents and strategic investment by a few large firms be constrained, and when can they improve innovation or welfare?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Using game theory to study oligopolies, Tirole developed tools for tracing how firms’ choices depend on rivals’ behavior, market structure, information and the possibility of binding contracts.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech",
+                "tirole-nobel-lecture",
+                "tirole-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "The work supports industry-specific competition policy: practices such as price caps, patent pools and vertical mergers may help in some conditions and harm consumers or competition in others.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/summary/"
+            }
+          ]
+        },
+        {
+          "id": "tirole-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "jean-tirole"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-28.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Market power and regulation",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2014-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Scientific Background: Market power and regulation",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2014-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "tirole-nobel-lecture",
+          "title": "Market Failures and Public Policy",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "jean-tirole"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "tirole-lecture-slides",
+          "title": "Market Failures and Public Policy",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "jean-tirole"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/tirole-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "tirole-lecture-transcript",
+          "title": "Market Failures and Public Policy",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "jean-tirole"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/tirole-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "tirole-prize-presentation",
+          "title": null,
+          "kind": "prize-presentation",
+          "laureate_ids": [
+            "jean-tirole"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/prize-presentation/"
+            }
+          ]
+        },
+        {
+          "id": "tirole-banquet-speech",
+          "title": null,
+          "kind": "banquet-speech",
+          "laureate_ids": [
+            "jean-tirole"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/speech/"
+            }
+          ]
+        }
+      ],
+      "slide_count": 1,
+      "slides": [
+        {
+          "id": "tirole-lecture-slides",
+          "title": "Market Failures and Public Policy",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "jean-tirole"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/tirole-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicine/2014",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 2014,
+      "title": "The Nobel Prize in Physiology or Medicine 2014",
+      "display": {
+        "label": "The Brain's Inner GPS",
+        "one_liner": "Place cells and grid cells reveal how the brain builds an internal map and coordinate system for navigation.",
+        "tags": [
+          "neuroscience",
+          "spatial-navigation",
+          "place-cells",
+          "grid-cells"
+        ],
+        "figure": {
+          "src": "/prize-assets/medicine-2014-scientific-background-overview-image-49dfc77e2392_2026-07-26.jpg",
+          "source_id": "scientific-background",
+          "alt": "Schematic of blue grid cells in the entorhinal cortex and yellow place cells in the hippocampus, alongside a rat and a brain cross-section.",
+          "caption": "Grid cells and place cells work together to form the brain's positioning system.",
+          "credit": "© The Nobel Committee for Physiology or Medicine. Ill. Mattias Karlén"
+        }
+      },
+      "statement": "The Nobel Prize in Physiology or Medicine 2014 was divided, one half awarded to John O'Keefe, the other half jointly to May-Britt Moser and Edvard I. Moser \"for their discoveries of cells that constitute a positioning system in the brain\"",
+      "motivations": [
+        "for their discoveries of cells that constitute a positioning system in the brain"
+      ],
+      "laureates": [
+        {
+          "id": "john-o-keefe",
+          "name": "John O'Keefe",
+          "share": "1/2",
+          "motivation": "for their discoveries of cells that constitute a positioning system in the brain",
+          "born": {
+            "date": "1939-11-18",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 75,
+          "affiliations": [
+            {
+              "organization": "University College",
+              "country": "GB"
+            }
+          ],
+          "work": "The awareness of one’s location and how to find the way to other places is crucial for both humans and animals. To understand the ability to orient ourselves in space, John O’Keefe studied the movements of rats and signals from nerve cells in the hippocampus, an area located in the center of the brain. In 1971 he discovered that when a rat was at a certain location in a room, certain cells were activated, and that when the rat moved to another location, other cells became activated. That is to say, the cells form a kind of internal map of the room.",
+          "role": {
+            "summary": "Discovered hippocampal place cells and showed that their location-specific activity forms an internal map of an environment.",
+            "tags": [
+              "empirical",
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "may-britt-moser",
+          "name": "May-Britt Moser",
+          "share": "1/4",
+          "motivation": "for their discoveries of cells that constitute a positioning system in the brain",
+          "born": {
+            "date": "1963-01-04",
+            "country": "NO"
+          },
+          "died": null,
+          "approx_award_age": 51,
+          "affiliations": [
+            {
+              "organization": "Norwegian University of Science and Technology (NTNU)",
+              "country": "NO"
+            }
+          ],
+          "work": "The awareness of one’s location and how to find the way to other places is crucial for both humans and animals. In 2005 May-Britt Moser and Edvard I. Moser discovered a type of cell that is important for determining position close to the hippocampus, an area located in the center of the brain. They found that when a rat passed certain points arranged in a hexagonal grid in space, nerve cells that form a kind of coordinate system for navigation were activated. They then went on to demonstrate how these different cell types cooperate.",
+          "role": {
+            "summary": "Co-discovered grid cells in the entorhinal cortex and demonstrated their hexagonal spatial firing pattern and cooperation with other navigation cells.",
+            "tags": [
+              "empirical",
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "edvard-moser",
+          "name": "Edvard I. Moser",
+          "share": "1/4",
+          "motivation": "for their discoveries of cells that constitute a positioning system in the brain",
+          "born": {
+            "date": "1962-04-27",
+            "country": "NO"
+          },
+          "died": null,
+          "approx_award_age": 52,
+          "affiliations": [
+            {
+              "organization": "Norwegian University of Science and Technology (NTNU)",
+              "country": "NO"
+            }
+          ],
+          "work": "The awareness of one’s location and how to find the way to other places is crucial for both humans and animals. In 2005 May-Britt Moser and Edvard I. Moser discovered a type of cell that is important for determining position close to the hippocampus, an area located in the center of the brain. They found that when a rat passed certain points arranged in a hexagonal grid in space, nerve cells that form a kind of coordinate system for navigation were activated. They then went on to demonstrate how these different cell types cooperate.",
+          "role": {
+            "summary": "Co-discovered grid cells in the entorhinal cortex and established their coordinate-like representation of navigable space.",
+            "tags": [
+              "empirical",
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Place cells and the brain's internal map",
+          "laureate_ids": [
+            "john-o-keefe"
+          ],
+          "tags": [
+            "empirical",
+            "conceptual"
+          ],
+          "story": {
+            "question": {
+              "text": "How can a brain represent an animal's location in an environment?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "O'Keefe found hippocampal cells that become active at particular places, with combinations of cells forming an internal map of the environment.",
+              "sources": [
+                "okeefe-facts",
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Place cells provided a cellular basis for spatial navigation and for the brain's representation of place.",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Grid cells and a neural coordinate system",
+          "laureate_ids": [
+            "may-britt-moser",
+            "edvard-moser"
+          ],
+          "tags": [
+            "empirical",
+            "conceptual"
+          ],
+          "story": {
+            "question": {
+              "text": "What neural mechanism supplies a coordinate system for navigating through space?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "May-Britt Moser and Edvard I. Moser discovered grid cells whose activity forms a hexagonal pattern as a rat moves, and showed how these cell types cooperate in navigation.",
+              "sources": [
+                "may-britt-moser-facts",
+                "edvard-moser-facts",
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Grid cells supplied a neural coordinate system that, together with place cells and related circuitry, explains core elements of the brain's positioning system.",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2014/summary/"
+            }
+          ]
+        },
+        {
+          "id": "okeefe-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "john-o-keefe"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2014/okeefe/facts/"
+            }
+          ]
+        },
+        {
+          "id": "may-britt-moser-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "may-britt-moser"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2014/may-britt-moser/facts/"
+            }
+          ]
+        },
+        {
+          "id": "edvard-moser-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "edvard-moser"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2014/edvard-moser/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2014/press-release/"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Discoveries of cells that constitute a positioning system in the brain",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2014/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2014.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2014/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "press-release-illustration",
+          "title": "Illustration of the 2014 Medicine Prize",
+          "kind": "press-release-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/med_image_press_eng-7.pdf"
+            }
+          ]
+        },
+        {
+          "id": "okeefe-lecture-slides",
+          "title": "Spatial Cells in the Hippocampal Formation",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "john-o-keefe"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/okeefe-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "may-britt-moser-lecture-slides",
+          "title": "Grid Cells, Place Cells and Memory",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "may-britt-moser"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/may-britt-moser-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "edvard-moser-lecture-slides",
+          "title": "Grid Cells and the Enthorinal Map of Space",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "edvard-moser"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/edvard-moser-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "okeefe-nobel-lecture-page",
+          "title": "Spatial Cells in the Hippocampal Formation",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "john-o-keefe"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2014/okeefe/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "may-britt-moser-nobel-lecture-page",
+          "title": "Grid Cells, Place Cells and Memory",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "may-britt-moser"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2014/may-britt-moser/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "edvard-moser-nobel-lecture-page",
+          "title": "Grid Cells and the Enthorinal Map of Space",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "edvard-moser"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2014/edvard-moser/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "okeefe-lecture-transcript",
+          "title": "Nobel lecture transcript",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "john-o-keefe"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/okeefe-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "may-britt-moser-lecture-transcript",
+          "title": "Nobel lecture transcript",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "may-britt-moser"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/may-britt-moser-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "edvard-moser-lecture-transcript",
+          "title": "Nobel lecture transcript",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "edvard-moser"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/edvard-moser-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "okeefe-lecture-slides",
+          "title": "Spatial Cells in the Hippocampal Formation",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "john-o-keefe"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/okeefe-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "may-britt-moser-lecture-slides",
+          "title": "Grid Cells, Place Cells and Memory",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "may-britt-moser"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/may-britt-moser-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "edvard-moser-lecture-slides",
+          "title": "Grid Cells and the Enthorinal Map of Space",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "edvard-moser"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/edvard-moser-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics/2014",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 2014,
+      "title": "The Nobel Prize in Physics 2014",
+      "display": {
+        "label": "Blue LED Breakthrough",
+        "one_liner": "Efficient blue LEDs completed the palette needed for bright, energy-saving white light.",
+        "tags": [
+          "blue-leds",
+          "gallium-nitride",
+          "solid-state-lighting"
+        ],
+        "figure": {
+          "src": "/prize-assets/physics-2014-popular-information-overview-image-bf2e50e52eef_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Diagram of a light-emitting diode and the layered gallium-nitride structure of a blue LED lamp.",
+          "caption": "The principle for a light-emitting diode – LED (upper left) and an example of a blue LED lamp.",
+          "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Physics 2014 was awarded jointly to Isamu Akasaki, Hiroshi Amano and Shuji Nakamura \"for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources\"",
+      "motivations": [
+        "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources"
+      ],
+      "laureates": [
+        {
+          "id": "isamu-akasaki",
+          "name": "Isamu Akasaki",
+          "share": "1/3",
+          "motivation": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources",
+          "born": {
+            "date": "1929-01-30",
+            "country": "JP"
+          },
+          "died": {
+            "date": "2021-04-01",
+            "country": "JP"
+          },
+          "approx_award_age": 85,
+          "affiliations": [
+            {
+              "organization": "Meijo University",
+              "country": "JP"
+            },
+            {
+              "organization": "Nagoya University",
+              "country": "JP"
+            }
+          ],
+          "work": "Lighting plays a major role in our quality of life. The development of light-emitting diodes (LEDs) has made more efficient light sources possible. Creating white light that can be used for lighting requires a combination of red, green, and blue light. Blue LEDs proved to be much more difficult to create than red and green diodes. During the 1980s and 1990s Isamu Akasaki, Hiroshi Amano, and Shuji Nakamura successfully used the difficult-to-handle semiconductor gallium nitride to create efficient blue LEDs.",
+          "role": {
+            "summary": "With Hiroshi Amano, developed key gallium-nitride growth and p-type-doping methods that made bright blue LEDs possible.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "hiroshi-amano",
+          "name": "Hiroshi Amano",
+          "share": "1/3",
+          "motivation": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources",
+          "born": {
+            "date": "1960-09-11",
+            "country": "JP"
+          },
+          "died": null,
+          "approx_award_age": 54,
+          "affiliations": [
+            {
+              "organization": "Nagoya University",
+              "country": "JP"
+            }
+          ],
+          "work": "Lighting plays a major role in our quality of life. The development of light-emitting diodes (LEDs) has made more efficient light sources possible. Creating white light that can be used for lighting requires a combination of red, green, and blue light. Blue LEDs proved to be much more difficult to create than red and green diodes. During the 1980s and 1990s Isamu Akasaki, Hiroshi Amano, and Shuji Nakamura successfully used the difficult-to-handle semiconductor gallium nitride to create effecient blue LEDs.",
+          "role": {
+            "summary": "Established a low-temperature buffer-layer route for growing gallium nitride on sapphire and, with Akasaki, achieved p-type gallium nitride.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "shuji-nakamura",
+          "name": "Shuji Nakamura",
+          "share": "1/3",
+          "motivation": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources",
+          "born": {
+            "date": "1954-05-22",
+            "country": "JP"
+          },
+          "died": null,
+          "approx_award_age": 60,
+          "affiliations": [
+            {
+              "organization": "University of California, Santa Barbara",
+              "country": "US"
+            }
+          ],
+          "work": "Lighting plays a major role in our quality of life. The development of light-emitting diodes (LEDs) has made more efficient light sources possible. Creating white light that can be used for lighting requires a combination of red, green, and blue light. Blue LEDs proved to be much more difficult to create than red and green diodes. During the 1980s and 1990s Isamu Akasaki, Hiroshi Amano, and Shuji Nakamura successfully used the difficult-to-handle semiconductor gallium nitride to create effecient blue LEDs.",
+          "role": {
+            "summary": "Independently developed high-brightness InGaN blue LEDs and demonstrated the practical blue-light source needed for white LED lighting.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Blue LEDs – Filling the world with new light",
+          "laureate_ids": [
+            "isamu-akasaki",
+            "hiroshi-amano",
+            "shuji-nakamura"
+          ],
+          "tags": [
+            "blue-leds",
+            "gallium-nitride",
+            "solid-state-lighting"
+          ],
+          "story": {
+            "question": {
+              "text": "How could a durable, efficient blue light-emitting diode be made when red and green LEDs already existed but blue light remained the difficult missing component for white LED lighting?",
+              "sources": [
+                "summary",
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Akasaki, Amano and Nakamura overcame the material challenges of gallium nitride and made efficient blue LEDs, completing the red-green-blue combination needed to create white light.",
+              "sources": [
+                "summary",
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "White LEDs based on efficient blue light use far less energy and last much longer than earlier light sources, with worldwide implications for lighting and electricity use.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "ceremony-speech"
+              ]
+            },
+            "validation": [
+              {
+                "text": "The resulting high-brightness blue LEDs supplied the missing primary colour for white-light LED lamps and enabled the technology's practical adoption.",
+                "sources": [
+                  "press-release",
+                  "popular-information",
+                  "scientific-background"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/summary/"
+            }
+          ]
+        },
+        {
+          "id": "akasaki-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "isamu-akasaki"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/akasaki/facts/"
+            }
+          ]
+        },
+        {
+          "id": "amano-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "hiroshi-amano"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/amano/facts/"
+            }
+          ]
+        },
+        {
+          "id": "nakamura-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "shuji-nakamura"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/nakamura/facts/"
+            }
+          ]
+        },
+        {
+          "id": "prize-announcement",
+          "title": "The Nobel Prize in Physics 2014",
+          "kind": "prize-announcement",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/prize-announcement/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": "The 2014 Nobel Prize in Physics",
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-25.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Blue LEDs – Filling the world with new light",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2014-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Scientific Background: Efficient blue light-emitting diodes leading to bright and energy-saving white light sources",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2014-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ceremony-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "akasaki-nobel-lecture",
+          "title": "Fascinated Journeys into Blue Light",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "isamu-akasaki"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/akasaki/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "akasaki-lecture-slides",
+          "title": "Fascinated Journeys into Blue Light",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "isamu-akasaki"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/akasaki-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "akasaki-lecture-document",
+          "title": "Fascinated Journeys into Blue Light",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "isamu-akasaki"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/akasaki-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "amano-nobel-lecture",
+          "title": "Growth of GaN on Sapphire via Low-Temperature Deposited Buffer Layer and Realization of p-Type GaN by Mg Doping Followed by Low-Energy Electron Beam Irradiation",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "hiroshi-amano"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/amano/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "amano-lecture-slides",
+          "title": "Growth of GaN on Sapphire via Low-Temperature Deposited Buffer Layer and Realization of p-Type GaN by Mg Doping Followed by Low-Energy Electron Beam Irradiation",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "hiroshi-amano"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/amano-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "amano-lecture-document",
+          "title": "Growth of GaN on Sapphire by Low Temperature Deposited Buffer Layer and Realization of P-Type GaN by Mg-Doping Followed by LEEBI Treatment",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "hiroshi-amano"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/amano-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "nakamura-nobel-lecture",
+          "title": "Background Story of the Invention of Efficient Blue InGaN Light Emitting Diodes",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "shuji-nakamura"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2014/nakamura/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "nakamura-lecture-slides",
+          "title": "Background Story of the Invention of Efficient Blue InGaN Light Emitting Diodes",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "shuji-nakamura"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/nakamura-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "nakamura-lecture-document",
+          "title": "Background Story of the Invention of Efficient Blue InGaN Light Emitting Diodes",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "shuji-nakamura"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/nakamura-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "akasaki-lecture-slides",
+          "title": "Fascinated Journeys into Blue Light",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "isamu-akasaki"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/akasaki-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "amano-lecture-slides",
+          "title": "Growth of GaN on Sapphire via Low-Temperature Deposited Buffer Layer and Realization of p-Type GaN by Mg Doping Followed by Low-Energy Electron Beam Irradiation",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "hiroshi-amano"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/amano-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "nakamura-lecture-slides",
+          "title": "Background Story of the Invention of Efficient Blue InGaN Light Emitting Diodes",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "shuji-nakamura"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/nakamura-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "chemistry/2007",
       "category": "chemistry",
       "category_label": "Chemistry",
@@ -17657,14 +19516,14 @@
         "prize_count": 6
       },
       {
+        "name": "Stanford University",
+        "laureate_affiliations": 5,
+        "prize_count": 4
+      },
+      {
         "name": "University of California, Berkeley",
         "laureate_affiliations": 5,
         "prize_count": 5
-      },
-      {
-        "name": "Stanford University",
-        "laureate_affiliations": 4,
-        "prize_count": 3
       },
       {
         "name": "California Institute of Technology (Caltech)",
@@ -17685,6 +19544,11 @@
         "name": "MRC Laboratory of Molecular Biology",
         "laureate_affiliations": 3,
         "prize_count": 3
+      },
+      {
+        "name": "University of California, Santa Barbara",
+        "laureate_affiliations": 3,
+        "prize_count": 2
       },
       {
         "name": "University of Chicago",
@@ -17727,9 +19591,24 @@
         "prize_count": 2
       },
       {
+        "name": "Meijo University",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "name": "Nagoya University",
+        "laureate_affiliations": 2,
+        "prize_count": 1
+      },
+      {
         "name": "Northwestern University",
         "laureate_affiliations": 2,
         "prize_count": 2
+      },
+      {
+        "name": "Norwegian University of Science and Technology (NTNU)",
+        "laureate_affiliations": 2,
+        "prize_count": 1
       },
       {
         "name": "Rockefeller University",
@@ -17740,11 +19619,6 @@
         "name": "Scripps Research",
         "laureate_affiliations": 2,
         "prize_count": 2
-      },
-      {
-        "name": "University of California, Santa Barbara",
-        "laureate_affiliations": 2,
-        "prize_count": 1
       },
       {
         "name": "University of Geneva",
@@ -17837,6 +19711,11 @@
         "prize_count": 1
       },
       {
+        "name": "German Cancer Research Center",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Google Quantum AI",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -17863,6 +19742,11 @@
       },
       {
         "name": "J.F. Clauser & Assoc.",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Janelia Research Campus, Howard Hughes Medical Institute",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -17907,6 +19791,11 @@
         "prize_count": 1
       },
       {
+        "name": "Max Planck Institute for Biophysical Chemistry",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Max Planck Institute for Evolutionary Anthropology",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -17933,11 +19822,6 @@
       },
       {
         "name": "Max-Planck-Institut für Kohlenforschung",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
-        "name": "Meijo University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -18022,12 +19906,22 @@
         "prize_count": 1
       },
       {
+        "name": "Toulouse School of Economics (TSE)",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Toulouse University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
       {
         "name": "UMass Chan Medical School",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University College",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -18140,28 +20034,28 @@
     "countries": [
       {
         "code": "US",
-        "laureate_affiliations": 75,
-        "prize_count": 41
+        "laureate_affiliations": 78,
+        "prize_count": 43
       },
       {
         "code": "GB",
+        "laureate_affiliations": 11,
+        "prize_count": 10
+      },
+      {
+        "code": "JP",
         "laureate_affiliations": 10,
         "prize_count": 9
       },
       {
         "code": "DE",
-        "laureate_affiliations": 8,
-        "prize_count": 8
-      },
-      {
-        "code": "JP",
-        "laureate_affiliations": 8,
-        "prize_count": 8
+        "laureate_affiliations": 9,
+        "prize_count": 9
       },
       {
         "code": "FR",
-        "laureate_affiliations": 6,
-        "prize_count": 5
+        "laureate_affiliations": 7,
+        "prize_count": 6
       },
       {
         "code": "CH",
@@ -18172,6 +20066,11 @@
         "code": "CA",
         "laureate_affiliations": 4,
         "prize_count": 4
+      },
+      {
+        "code": "NO",
+        "laureate_affiliations": 2,
+        "prize_count": 1
       },
       {
         "code": "AT",
@@ -18263,18 +20162,18 @@
         "age": 48
       },
       {
-        "prize_id": "chemistry/2020",
-        "category": "Chemistry",
-        "year": 2020,
-        "laureate": "Emmanuelle Charpentier",
-        "age": 52
+        "prize_id": "medicine/2014",
+        "category": "Physiology or Medicine",
+        "year": 2014,
+        "laureate": "May-Britt Moser",
+        "age": 51
       },
       {
-        "prize_id": "physics/2019",
-        "category": "Physics",
-        "year": 2019,
-        "laureate": "Didier Queloz",
-        "age": 53
+        "prize_id": "medicine/2014",
+        "category": "Physiology or Medicine",
+        "year": 2014,
+        "laureate": "Edvard I. Moser",
+        "age": 52
       }
     ],
     "oldest": [
@@ -18429,6 +20328,7 @@
         "chemistry/2018",
         "chemistry/2020",
         "medicine/1984",
+        "medicine/2014",
         "medicine/2016",
         "medicine/2018",
         "medicine/2020",
@@ -18437,11 +20337,12 @@
         "medicine/2024",
         "medicine/2025"
       ],
-      "prize_count": 10,
+      "prize_count": 11,
       "prize_titles": [
         "Directed Evolution",
         "CRISPR–Cas9 Genome Editing",
         "Immune-System Theory · Monoclonal Antibodies",
+        "The Brain's Inner GPS",
         "Autophagy's Cellular Machinery",
         "Immune Checkpoint Cancer Therapy",
         "Discovery of Hepatitis C Virus",
@@ -18494,11 +20395,13 @@
       "kind": "economic-question",
       "description": "Technological progress, creative destruction, and sustained economic growth.",
       "prize_ids": [
+        "economic-sciences/2014",
         "economic-sciences/2018",
         "economic-sciences/2025"
       ],
-      "prize_count": 2,
+      "prize_count": 3,
       "prize_titles": [
+        "Market Power and Regulation",
         "Nature and Knowledge in Economic Growth",
         "Innovation-Driven Economic Growth"
       ],
@@ -18510,10 +20413,12 @@
       "kind": "method-family",
       "description": "A method family prepared for clustering microscopy-related prizes.",
       "prize_ids": [
+        "chemistry/2014",
         "chemistry/2017"
       ],
-      "prize_count": 1,
+      "prize_count": 2,
       "prize_titles": [
+        "Super-Resolution Microscopy",
         "Cryo-Electron Microscopy"
       ],
       "children": [

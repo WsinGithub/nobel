@@ -1,0 +1,500 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2014",
+  "category": "physics",
+  "year": 2014,
+  "title": "The Nobel Prize in Physics 2014",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2014 was awarded jointly to Isamu Akasaki, Hiroshi Amano and Shuji Nakamura \"for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "isamu-akasaki",
+      "name": "Isamu Akasaki",
+      "share": "1/3",
+      "motivation": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources",
+      "born": {
+        "date": "1929-01-30",
+        "country": "JP"
+      },
+      "died": {
+        "date": "2021-04-01",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Meijo University",
+          "country": "JP"
+        },
+        {
+          "organization": "Nagoya University",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "Lighting plays a major role in our quality of life. The development of light-emitting diodes (LEDs) has made more efficient light sources possible. Creating white light that can be used for lighting requires a combination of red, green, and blue light. Blue LEDs proved to be much more difficult to create than red and green diodes. During the 1980s and 1990s Isamu Akasaki, Hiroshi Amano, and Shuji Nakamura successfully used the difficult-to-handle semiconductor gallium nitride to create efficient blue LEDs."
+      },
+      "facts_source_id": "akasaki-facts",
+      "role": {
+        "summary": "With Hiroshi Amano, developed key gallium-nitride growth and p-type-doping methods that made bright blue LEDs possible.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "akasaki-facts",
+          "press-release",
+          "popular-information",
+          "akasaki-lecture-document"
+        ]
+      }
+    },
+    {
+      "id": "hiroshi-amano",
+      "name": "Hiroshi Amano",
+      "share": "1/3",
+      "motivation": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources",
+      "born": {
+        "date": "1960-09-11",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Nagoya University",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "Lighting plays a major role in our quality of life. The development of light-emitting diodes (LEDs) has made more efficient light sources possible. Creating white light that can be used for lighting requires a combination of red, green, and blue light. Blue LEDs proved to be much more difficult to create than red and green diodes. During the 1980s and 1990s Isamu Akasaki, Hiroshi Amano, and Shuji Nakamura successfully used the difficult-to-handle semiconductor gallium nitride to create effecient blue LEDs."
+      },
+      "facts_source_id": "amano-facts",
+      "role": {
+        "summary": "Established a low-temperature buffer-layer route for growing gallium nitride on sapphire and, with Akasaki, achieved p-type gallium nitride.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "amano-facts",
+          "press-release",
+          "popular-information",
+          "amano-lecture-document"
+        ]
+      }
+    },
+    {
+      "id": "shuji-nakamura",
+      "name": "Shuji Nakamura",
+      "share": "1/3",
+      "motivation": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources",
+      "born": {
+        "date": "1954-05-22",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, Santa Barbara",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Lighting plays a major role in our quality of life. The development of light-emitting diodes (LEDs) has made more efficient light sources possible. Creating white light that can be used for lighting requires a combination of red, green, and blue light. Blue LEDs proved to be much more difficult to create than red and green diodes. During the 1980s and 1990s Isamu Akasaki, Hiroshi Amano, and Shuji Nakamura successfully used the difficult-to-handle semiconductor gallium nitride to create effecient blue LEDs."
+      },
+      "facts_source_id": "nakamura-facts",
+      "role": {
+        "summary": "Independently developed high-brightness InGaN blue LEDs and demonstrated the practical blue-light source needed for white LED lighting.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "nakamura-facts",
+          "press-release",
+          "popular-information",
+          "nakamura-lecture-document"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "akasaki-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "isamu-akasaki"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/akasaki/facts/",
+          "path": "sources/akasaki-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "amano-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "hiroshi-amano"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/amano/facts/",
+          "path": "sources/amano-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "nakamura-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "shuji-nakamura"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/nakamura/facts/",
+          "path": "sources/nakamura-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "prize-announcement",
+      "title": "The Nobel Prize in Physics 2014",
+      "kind": "prize-announcement",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/prize-announcement/",
+          "path": "sources/prize-announcement_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The 2014 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-25.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Blue LEDs – Filling the world with new light",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2014-1.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific Background: Efficient blue light-emitting diodes leading to bright and energy-saving white light sources",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2014-1.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "akasaki-nobel-lecture",
+      "title": "Fascinated Journeys into Blue Light",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "isamu-akasaki"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/akasaki/lecture/",
+          "path": "sources/akasaki-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "akasaki-lecture-slides",
+      "title": "Fascinated Journeys into Blue Light",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "isamu-akasaki"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/akasaki-lecture-slides.pdf",
+          "path": "sources/akasaki-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "akasaki-lecture-document",
+      "title": "Fascinated Journeys into Blue Light",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "isamu-akasaki"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/akasaki-lecture.pdf",
+          "path": "sources/akasaki-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "amano-nobel-lecture",
+      "title": "Growth of GaN on Sapphire via Low-Temperature Deposited Buffer Layer and Realization of p-Type GaN by Mg Doping Followed by Low-Energy Electron Beam Irradiation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "hiroshi-amano"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/amano/lecture/",
+          "path": "sources/amano-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "amano-lecture-slides",
+      "title": "Growth of GaN on Sapphire via Low-Temperature Deposited Buffer Layer and Realization of p-Type GaN by Mg Doping Followed by Low-Energy Electron Beam Irradiation",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "hiroshi-amano"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/amano-lecture-slides.pdf",
+          "path": "sources/amano-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "amano-lecture-document",
+      "title": "Growth of GaN on Sapphire by Low Temperature Deposited Buffer Layer and Realization of P-Type GaN by Mg-Doping Followed by LEEBI Treatment",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "hiroshi-amano"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/amano-lecture.pdf",
+          "path": "sources/amano-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nakamura-nobel-lecture",
+      "title": "Background Story of the Invention of Efficient Blue InGaN Light Emitting Diodes",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "shuji-nakamura"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2014/nakamura/lecture/",
+          "path": "sources/nakamura-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "nakamura-lecture-slides",
+      "title": "Background Story of the Invention of Efficient Blue InGaN Light Emitting Diodes",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "shuji-nakamura"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/nakamura-lecture-slides.pdf",
+          "path": "sources/nakamura-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nakamura-lecture-document",
+      "title": "Background Story of the Invention of Efficient Blue InGaN Light Emitting Diodes",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "shuji-nakamura"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/nakamura-lecture.pdf",
+          "path": "sources/nakamura-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Blue LED Breakthrough",
+    "one_liner": "Efficient blue LEDs completed the palette needed for bright, energy-saving white light.",
+    "tags": [
+      "blue-leds",
+      "gallium-nitride",
+      "solid-state-lighting"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-bf2e50e52eef_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram of a light-emitting diode and the layered gallium-nitride structure of a blue LED lamp.",
+      "caption": "The principle for a light-emitting diode – LED (upper left) and an example of a blue LED lamp.",
+      "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Blue LEDs – Filling the world with new light",
+      "laureate_ids": [
+        "isamu-akasaki",
+        "hiroshi-amano",
+        "shuji-nakamura"
+      ],
+      "tags": [
+        "blue-leds",
+        "gallium-nitride",
+        "solid-state-lighting"
+      ],
+      "story": {
+        "question": {
+          "text": "How could a durable, efficient blue light-emitting diode be made when red and green LEDs already existed but blue light remained the difficult missing component for white LED lighting?",
+          "sources": [
+            "summary",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Akasaki, Amano and Nakamura overcame the material challenges of gallium nitride and made efficient blue LEDs, completing the red-green-blue combination needed to create white light.",
+          "sources": [
+            "summary",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "White LEDs based on efficient blue light use far less energy and last much longer than earlier light sources, with worldwide implications for lighting and electricity use.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The resulting high-brightness blue LEDs supplied the missing primary colour for white-light LED lamps and enabled the technology's practical adoption.",
+            "sources": [
+              "press-release",
+              "popular-information",
+              "scientific-background"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

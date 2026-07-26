@@ -1,0 +1,528 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2014",
+  "category": "chemistry",
+  "year": 2014,
+  "title": "The Nobel Prize in Chemistry 2014",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2014 was awarded jointly to Eric Betzig, Stefan W. Hell and William E. Moerner \"for the development of super-resolved fluorescence microscopy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "eric-betzig",
+      "name": "Eric Betzig",
+      "share": "1/3",
+      "motivation": "for the development of super-resolved fluorescence microscopy",
+      "born": {
+        "date": "1960-01-13",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Janelia Research Campus, Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In normal microscopes the wavelength of light sets a limit to the level of detail possible. However this limitation can be circumvented by methods that make use of fluorescence, a phenomenon in which certain substances become luminous after having been exposed to light. Around 2000, Eric Betzig and William E. Moerner helped create a method in which fluorescence in individual molecules is steered by light. An image of very high resolution is achieved by combining images in which different molecules are activated. This makes it possible to track processes occurring inside living cells."
+      },
+      "facts_source_id": "eric-betzig-facts",
+      "role": {
+        "summary": "Developed super-resolution imaging by localizing successive sparse sets of photoactivated fluorescent molecules and combining their positions into one image.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "eric-betzig-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "eric-betzig-nobel-lecture",
+          "eric-betzig-lecture-slides",
+          "eric-betzig-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "stefan-w-hell",
+      "name": "Stefan W. Hell",
+      "share": "1/3",
+      "motivation": "for the development of super-resolved fluorescence microscopy",
+      "born": {
+        "date": "1962-12-23",
+        "country": "RO"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Max Planck Institute for Biophysical Chemistry",
+          "country": "DE"
+        },
+        {
+          "organization": "German Cancer Research Center",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "In normal microscopes the wavelength of light sets a limit to the level of detail possible. However this limitation can be circumvented by methods that make use of fluorescence, a phenomenon in which certain substances become luminous after having been exposed to light. In 1994, Stefan W. Hell developed a method in which one light pulse causes fluorescent molecules to glow, while another causes all molecules except those in a very narrow area to become dark. An image is created by sweeping light along the sample. This makes it possible to track processes occurring inside living cells."
+      },
+      "facts_source_id": "stefan-hell-facts",
+      "role": {
+        "summary": "Conceived and developed stimulated-emission-depletion microscopy, using focused light to confine fluorescence to a nanoscale region for scanning.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "stefan-hell-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "stefan-hell-nobel-lecture",
+          "stefan-hell-lecture-slides",
+          "stefan-hell-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "william-e-moerner",
+      "name": "William E. Moerner",
+      "share": "1/3",
+      "motivation": "for the development of super-resolved fluorescence microscopy",
+      "born": {
+        "date": "1953-06-24",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In normal microscopes the wavelength of light sets a limit to the level of detail possible. However this limitation can be circumvented by methods that make use of fluorescence, a phenomenon in which certain substances become luminous after having been exposed to light. Around 2000, Eric Betzig and William E. Moerner helped create a method in which fluorescence in individual molecules is steered by light. An image of very high resolution is achieved by combining images in which different molecules are activated. This makes it possible to track processes occurring inside living cells."
+      },
+      "facts_source_id": "william-moerner-facts",
+      "role": {
+        "summary": "Made it possible to observe single fluorescent molecules and helped establish the molecular switching and localization foundations of super-resolution microscopy.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "william-moerner-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "william-moerner-nobel-lecture",
+          "william-moerner-lecture-slides",
+          "william-moerner-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "eric-betzig-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "eric-betzig"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/betzig/facts/",
+          "path": "sources/eric-betzig-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "stefan-hell-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "stefan-w-hell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/hell/facts/",
+          "path": "sources/stefan-hell-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "william-moerner-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "william-e-moerner"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/moerner/facts/",
+          "path": "sources/william-moerner-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-26.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "How the optical microscope became a nanoscope",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2014-1.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Super-resolved fluorescence microscopy",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2014-1.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "eric-betzig-nobel-lecture",
+      "title": "Single Molecules, Cells, and Super-Resolution Optics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "eric-betzig"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/betzig/lecture/",
+          "path": "sources/eric-betzig-lecture_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "eric-betzig-lecture-slides",
+      "title": "Single Molecules, Cells, and Super-Resolution Optics",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "eric-betzig"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/betzig-lecture-slides.pdf",
+          "path": "sources/eric-betzig-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "eric-betzig-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "eric-betzig"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/betzig-lecture.pdf",
+          "path": "sources/eric-betzig-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "stefan-hell-nobel-lecture",
+      "title": "Nanoscopy with Focused Light",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "stefan-w-hell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/hell/lecture/",
+          "path": "sources/stefan-hell-lecture_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "stefan-hell-lecture-slides",
+      "title": "Nanoscopy with Focused Light",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "stefan-w-hell"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hell-lecture-slides.pdf",
+          "path": "sources/stefan-hell-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "stefan-hell-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "stefan-w-hell"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hell-lecture.pdf",
+          "path": "sources/stefan-hell-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "william-moerner-nobel-lecture",
+      "title": "Single-Molecule Spectroscopy, Imaging, and Photocontrol: Foundations for Super-Resolution Microscopy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "william-e-moerner"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/moerner/lecture/",
+          "path": "sources/william-moerner-lecture_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "william-moerner-lecture-slides",
+      "title": "Single-Molecule Spectroscopy, Imaging, and Photocontrol: Foundations for Super-Resolution Microscopy",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "william-e-moerner"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/moerner-lecture-slides.pdf",
+          "path": "sources/william-moerner-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "william-moerner-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "william-e-moerner"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/moerner-lecture.pdf",
+          "path": "sources/william-moerner-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Super-Resolution Microscopy",
+    "one_liner": "Fluorescence microscopy overcame the optical diffraction limit, letting researchers image and follow molecular-scale processes inside living cells.",
+    "tags": [
+      "fluorescence",
+      "microscopy",
+      "super-resolution",
+      "single-molecule",
+      "sted"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-bd89aed965a8_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Scale diagram showing Abbe's diffraction limit separating large cells and organelles from smaller viruses, proteins, and molecules.",
+      "caption": "Abbe's diffraction limit prevented conventional optical microscopes from resolving molecular-scale structures; the laureates' fluorescence methods overcame that barrier.",
+      "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Stefan Hell's focused-light nanoscopy",
+      "laureate_ids": [
+        "stefan-w-hell"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a light microscope resolve structures smaller than the diffraction limit set by the wavelength of light?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Hell proposed stimulated emission depletion (STED): one light pulse excites fluorescence while another suppresses it everywhere except a nanoscale central region; scanning that region yields a super-resolved image.",
+          "sources": [
+            "stefan-hell-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "stefan-hell-nobel-lecture",
+            "stefan-hell-lecture-slides",
+            "stefan-hell-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "STED showed that the diffraction limit could be bypassed in fluorescence microscopy, providing an optical nanoscope for studying structures and processes in living cells.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      },
+      "tags": [
+        "sted",
+        "fluorescence",
+        "nanoscopy"
+      ]
+    },
+    {
+      "title": "Single-molecule localization microscopy",
+      "laureate_ids": [
+        "eric-betzig",
+        "william-e-moerner"
+      ],
+      "story": {
+        "question": {
+          "text": "Can individual fluorescent molecules be separated in time and localized precisely enough to reconstruct an image beyond the diffraction limit?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Moerner's single-molecule fluorescence work and Betzig's use of controllable fluorescent molecules enabled sparse groups of molecules to be activated, localized, and combined into a high-resolution image.",
+          "sources": [
+            "eric-betzig-facts",
+            "william-moerner-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "eric-betzig-nobel-lecture",
+            "eric-betzig-lecture-slides",
+            "eric-betzig-lecture-transcript",
+            "william-moerner-nobel-lecture",
+            "william-moerner-lecture-slides",
+            "william-moerner-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "The approach made molecular-scale imaging possible with ordinary optical microscopy and enabled researchers to follow processes inside living cells.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      },
+      "tags": [
+        "single-molecule",
+        "localization",
+        "fluorescence"
+      ]
+    }
+  ]
+}

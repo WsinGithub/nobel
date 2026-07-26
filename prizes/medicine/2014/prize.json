@@ -1,0 +1,488 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2014",
+  "category": "medicine",
+  "year": 2014,
+  "title": "The Nobel Prize in Physiology or Medicine 2014",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2014 was divided, one half awarded to John O'Keefe, the other half jointly to May-Britt Moser and Edvard I. Moser \"for their discoveries of cells that constitute a positioning system in the brain\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "john-o-keefe",
+      "name": "John O'Keefe",
+      "share": "1/2",
+      "motivation": "for their discoveries of cells that constitute a positioning system in the brain",
+      "born": {
+        "date": "1939-11-18",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University College",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "The awareness of one’s location and how to find the way to other places is crucial for both humans and animals. To understand the ability to orient ourselves in space, John O’Keefe studied the movements of rats and signals from nerve cells in the hippocampus, an area located in the center of the brain. In 1971 he discovered that when a rat was at a certain location in a room, certain cells were activated, and that when the rat moved to another location, other cells became activated. That is to say, the cells form a kind of internal map of the room."
+      },
+      "facts_source_id": "okeefe-facts",
+      "role": {
+        "summary": "Discovered hippocampal place cells and showed that their location-specific activity forms an internal map of an environment.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "okeefe-facts",
+          "press-release",
+          "scientific-background",
+          "okeefe-nobel-lecture-page",
+          "okeefe-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "may-britt-moser",
+      "name": "May-Britt Moser",
+      "share": "1/4",
+      "motivation": "for their discoveries of cells that constitute a positioning system in the brain",
+      "born": {
+        "date": "1963-01-04",
+        "country": "NO"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Norwegian University of Science and Technology (NTNU)",
+          "country": "NO"
+        }
+      ],
+      "work": {
+        "official_text": "The awareness of one’s location and how to find the way to other places is crucial for both humans and animals. In 2005 May-Britt Moser and Edvard I. Moser discovered a type of cell that is important for determining position close to the hippocampus, an area located in the center of the brain. They found that when a rat passed certain points arranged in a hexagonal grid in space, nerve cells that form a kind of coordinate system for navigation were activated. They then went on to demonstrate how these different cell types cooperate."
+      },
+      "facts_source_id": "may-britt-moser-facts",
+      "role": {
+        "summary": "Co-discovered grid cells in the entorhinal cortex and demonstrated their hexagonal spatial firing pattern and cooperation with other navigation cells.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "may-britt-moser-facts",
+          "press-release",
+          "scientific-background",
+          "may-britt-moser-nobel-lecture-page",
+          "may-britt-moser-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "edvard-moser",
+      "name": "Edvard I. Moser",
+      "share": "1/4",
+      "motivation": "for their discoveries of cells that constitute a positioning system in the brain",
+      "born": {
+        "date": "1962-04-27",
+        "country": "NO"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Norwegian University of Science and Technology (NTNU)",
+          "country": "NO"
+        }
+      ],
+      "work": {
+        "official_text": "The awareness of one’s location and how to find the way to other places is crucial for both humans and animals. In 2005 May-Britt Moser and Edvard I. Moser discovered a type of cell that is important for determining position close to the hippocampus, an area located in the center of the brain. They found that when a rat passed certain points arranged in a hexagonal grid in space, nerve cells that form a kind of coordinate system for navigation were activated. They then went on to demonstrate how these different cell types cooperate."
+      },
+      "facts_source_id": "edvard-moser-facts",
+      "role": {
+        "summary": "Co-discovered grid cells in the entorhinal cortex and established their coordinate-like representation of navigable space.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "edvard-moser-facts",
+          "press-release",
+          "scientific-background",
+          "edvard-moser-nobel-lecture-page",
+          "edvard-moser-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2014/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "okeefe-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-o-keefe"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2014/okeefe/facts/",
+          "path": "sources/okeefe-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "may-britt-moser-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "may-britt-moser"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2014/may-britt-moser/facts/",
+          "path": "sources/may-britt-moser-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "edvard-moser-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "edvard-moser"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2014/edvard-moser/facts/",
+          "path": "sources/edvard-moser-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2014/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Discoveries of cells that constitute a positioning system in the brain",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2014/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2014.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2014/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release-illustration",
+      "title": "Illustration of the 2014 Medicine Prize",
+      "kind": "press-release-illustration",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/med_image_press_eng-7.pdf",
+          "path": "sources/press-release-illustration_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "okeefe-lecture-slides",
+      "title": "Spatial Cells in the Hippocampal Formation",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-o-keefe"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/okeefe-lecture-slides.pdf",
+          "path": "sources/okeefe-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "may-britt-moser-lecture-slides",
+      "title": "Grid Cells, Place Cells and Memory",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "may-britt-moser"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/may-britt-moser-lecture-slides.pdf",
+          "path": "sources/may-britt-moser-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "edvard-moser-lecture-slides",
+      "title": "Grid Cells and the Enthorinal Map of Space",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "edvard-moser"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/edvard-moser-lecture-slides.pdf",
+          "path": "sources/edvard-moser-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "okeefe-nobel-lecture-page",
+      "title": "Spatial Cells in the Hippocampal Formation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-o-keefe"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2014/okeefe/lecture/",
+          "path": "sources/okeefe-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "may-britt-moser-nobel-lecture-page",
+      "title": "Grid Cells, Place Cells and Memory",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "may-britt-moser"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2014/may-britt-moser/lecture/",
+          "path": "sources/may-britt-moser-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "edvard-moser-nobel-lecture-page",
+      "title": "Grid Cells and the Enthorinal Map of Space",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "edvard-moser"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2014/edvard-moser/lecture/",
+          "path": "sources/edvard-moser-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "okeefe-lecture-transcript",
+      "title": "Nobel lecture transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-o-keefe"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/okeefe-lecture.pdf",
+          "path": "sources/okeefe-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "may-britt-moser-lecture-transcript",
+      "title": "Nobel lecture transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "may-britt-moser"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/may-britt-moser-lecture.pdf",
+          "path": "sources/may-britt-moser-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "edvard-moser-lecture-transcript",
+      "title": "Nobel lecture transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "edvard-moser"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/edvard-moser-lecture.pdf",
+          "path": "sources/edvard-moser-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The Brain's Inner GPS",
+    "one_liner": "Place cells and grid cells reveal how the brain builds an internal map and coordinate system for navigation.",
+    "tags": [
+      "neuroscience",
+      "spatial-navigation",
+      "place-cells",
+      "grid-cells"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/scientific-background-overview-image-49dfc77e2392_2026-07-26.jpg",
+      "source_id": "scientific-background",
+      "alt": "Schematic of blue grid cells in the entorhinal cortex and yellow place cells in the hippocampus, alongside a rat and a brain cross-section.",
+      "caption": "Grid cells and place cells work together to form the brain's positioning system.",
+      "credit": "© The Nobel Committee for Physiology or Medicine. Ill. Mattias Karlén"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Place cells and the brain's internal map",
+      "laureate_ids": [
+        "john-o-keefe"
+      ],
+      "tags": [
+        "empirical",
+        "conceptual"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a brain represent an animal's location in an environment?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "O'Keefe found hippocampal cells that become active at particular places, with combinations of cells forming an internal map of the environment.",
+          "sources": [
+            "okeefe-facts",
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Place cells provided a cellular basis for spatial navigation and for the brain's representation of place.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Grid cells and a neural coordinate system",
+      "laureate_ids": [
+        "may-britt-moser",
+        "edvard-moser"
+      ],
+      "tags": [
+        "empirical",
+        "conceptual"
+      ],
+      "story": {
+        "question": {
+          "text": "What neural mechanism supplies a coordinate system for navigating through space?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "May-Britt Moser and Edvard I. Moser discovered grid cells whose activity forms a hexagonal pattern as a rat moves, and showed how these cell types cooperate in navigation.",
+          "sources": [
+            "may-britt-moser-facts",
+            "edvard-moser-facts",
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Grid cells supplied a neural coordinate system that, together with place cells and related circuitry, explains core elements of the brain's positioning system.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

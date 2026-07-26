@@ -1,0 +1,382 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2014",
+  "category": "economic-sciences",
+  "year": 2014,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2014",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2014 was awarded to Jean Tirole \"for his analysis of market power and regulation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "jean-tirole",
+      "name": "Jean Tirole",
+      "share": "1/1",
+      "motivation": "for his analysis of market power and regulation",
+      "born": {
+        "date": "1953-08-09",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Toulouse School of Economics (TSE)",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "If markets dominated by a small number of companies are left unregulated, society often suffers negative consequences. Prices can become unjustifiably high and new companies can be prevented from entering the market. Since the mid-1980s, Jean Tirole has worked to develop a coherent theory, for example showing that regulation should be adapted to suit specific conditions in each industry. Based on game theory and other theories, Tirole has also suggested a framework for designing regulations and has applied it to a number of industries, from banking to telecommunications."
+      },
+      "facts_source_id": "tirole-facts",
+      "role": {
+        "summary": "Developed game- and contract-theoretic tools for analyzing firms with market power, helping regulators tailor competition and incentive policies to particular industries.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "tirole-nobel-lecture",
+          "tirole-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "tirole-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "jean-tirole"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/facts/",
+          "path": "sources/tirole-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-28.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Market power and regulation",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2014-1.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific Background: Market power and regulation",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2014-1.pdf",
+          "path": "sources/advanced-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "tirole-nobel-lecture",
+      "title": "Market Failures and Public Policy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "jean-tirole"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/lecture/",
+          "path": "sources/tirole-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "tirole-lecture-slides",
+      "title": "Market Failures and Public Policy",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "jean-tirole"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/tirole-lecture-slides.pdf",
+          "path": "sources/tirole-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tirole-lecture-transcript",
+      "title": "Market Failures and Public Policy",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "jean-tirole"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/tirole-lecture.pdf",
+          "path": "sources/tirole-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tirole-prize-presentation",
+      "kind": "prize-presentation",
+      "priority": "P2",
+      "laureate_ids": [
+        "jean-tirole"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/prize-presentation/",
+          "path": "sources/tirole-prize-presentation_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "tirole-banquet-speech",
+      "kind": "banquet-speech",
+      "priority": "P2",
+      "laureate_ids": [
+        "jean-tirole"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/speech/",
+          "path": "sources/tirole-banquet-speech_2026-07-26.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Market Power and Regulation",
+    "one_liner": "A framework for understanding powerful firms and designing industry-specific rules that protect consumers, competition and incentives to innovate.",
+    "tags": [
+      "market-power",
+      "regulation",
+      "competition-policy",
+      "contract-theory"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-ea4337a5a090_2026-07-26.jpg",
+      "source_id": "popular-information",
+        "alt": "Illustration of a dominant businessman balancing atop a board-like market landscape surrounded by red blocks.",
+        "caption": "A dominant firm illustrates why regulation must balance incentives, competition and consumer welfare.",
+      "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Regulation under asymmetric information",
+      "laureate_ids": [
+        "jean-tirole"
+      ],
+      "tags": [
+        "regulation",
+        "asymmetric-information",
+        "incentive-contracts",
+        "natural-monopoly"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a regulator govern a powerful firm when the firm knows more about its costs, technology and quality than the authority does?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Tirole and Jean-Jacques Laffont used incentive-contract theory to show how a menu of contracts can induce firms with different costs and opportunities to reduce costs to reveal relevant information through their own choices.",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The framework replaces one-size-fits-all price controls with policy that balances compensation, cost-saving incentives and limits on excessive profit in particular regulated industries.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Dynamic and independent regulation",
+      "laureate_ids": [
+        "jean-tirole"
+      ],
+      "tags": [
+        "dynamic-regulation",
+        "regulatory-capture",
+        "long-term-contracts",
+        "incentives"
+      ],
+      "story": {
+        "question": {
+          "text": "How should regulation evolve when firms’ current effort affects future rules, and when regulators themselves may hold information or align with the firms they supervise?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Tirole’s work analyzed the incentive problems created by repeated short-term regulation and the risk of regulator–firm collusion, linking the design of contracts to the institutional framework that constrains regulators.",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "tirole-nobel-lecture",
+            "tirole-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "It showed why credible long-run rules, gradual learning and safeguards for regulatory independence can matter as much as a firm’s immediate price or profit target.",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Competition policy for concentrated markets",
+      "laureate_ids": [
+        "jean-tirole"
+      ],
+      "tags": [
+        "oligopoly",
+        "competition-policy",
+        "mergers",
+        "innovation"
+      ],
+      "story": {
+        "question": {
+          "text": "When should cooperation, mergers, patents and strategic investment by a few large firms be constrained, and when can they improve innovation or welfare?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Using game theory to study oligopolies, Tirole developed tools for tracing how firms’ choices depend on rivals’ behavior, market structure, information and the possibility of binding contracts.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "tirole-nobel-lecture",
+            "tirole-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "The work supports industry-specific competition policy: practices such as price caps, patent pools and vertical mergers may help in some conditions and harm consumers or competition in others.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
