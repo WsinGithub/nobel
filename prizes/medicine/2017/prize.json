@@ -1,0 +1,473 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2017",
+  "category": "medicine",
+  "year": 2017,
+  "title": "The Nobel Prize in Physiology or Medicine 2017",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2017 was awarded jointly to Jeffrey C. Hall, Michael Rosbash and Michael W. Young \"for their discoveries of molecular mechanisms controlling the circadian rhythm\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "jeffrey-c-hall",
+      "name": "Jeffrey C. Hall",
+      "share": "1/3",
+      "motivation": "for their discoveries of molecular mechanisms controlling the circadian rhythm",
+      "born": {
+        "date": "1945-05-03",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Maine",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In our cells an internal clock helps us to adapt our biological rhythm to the different phases of day and night. Jeffrey Hall, Michael Rosbash and Michael Young studied fruit flies to figure out how this clock works. In 1984 they managed to identify a gene that encodes a protein that accumulates during the night but is degraded during the day. They also identified additional proteins that form part of a self-regulating biological clockwork in the fruit fly's cells. The same principles have been shown to apply to other animals and plants."
+      },
+      "facts_source_id": "hall-facts",
+      "role": {
+        "summary": "With Michael Rosbash, identified the period clock gene and showed that its protein product cycles in fruit-fly cells.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "hall-facts",
+          "press-release",
+          "scientific-background"
+        ]
+      }
+    },
+    {
+      "id": "michael-rosbash",
+      "name": "Michael Rosbash",
+      "share": "1/3",
+      "motivation": "for their discoveries of molecular mechanisms controlling the circadian rhythm",
+      "born": {
+        "date": "1944-03-07",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Brandeis University",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In our cells an internal clock helps us to adapt our biological rhythm to the different phases of day and night. Jeffrey Hall, Michael Rosbash and Michael Young studied fruit flies to figure out how this clock works. In 1984 they managed to identify a gene that encodes a protein that accumulates during the night but is degraded during the day. They also identified additional proteins that form part of a self-regulating biological clockwork in the fruit fly's cells. The same principles have been shown to apply to other animals and plants."
+      },
+      "facts_source_id": "rosbash-facts",
+      "role": {
+        "summary": "With Jeffrey Hall, identified period and established the daily rise and fall of PER protein that underlies the cellular clock.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "rosbash-facts",
+          "press-release",
+          "scientific-background"
+        ]
+      }
+    },
+    {
+      "id": "michael-w-young",
+      "name": "Michael W. Young",
+      "share": "1/3",
+      "motivation": "for their discoveries of molecular mechanisms controlling the circadian rhythm",
+      "born": {
+        "date": "1949-03-28",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Rockefeller University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In our cells an internal clock helps us to adapt our biological rhythm to the different phases of day and night. Jeffrey Hall, Michael Rosbash and Michael Young studied fruit flies to figure out how this clock works. In 1984 they managed to identify a gene that encodes a protein that accumulates during the night but is degraded during the day. They also identified additional proteins that form part of a self-regulating biological clockwork in the fruit fly's cells. The same principles have been shown to apply to other animals and plants."
+      },
+      "facts_source_id": "young-facts",
+      "role": {
+        "summary": "Identified timeless and doubletime, revealing the feedback loop and timing control that tune the fruit-fly circadian clock.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "young-facts",
+          "press-release",
+          "scientific-background"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2017/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "hall-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "jeffrey-c-hall"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2017/hall/facts/",
+          "path": "sources/hall-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "rosbash-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "michael-rosbash"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2017/rosbash/facts/",
+          "path": "sources/rosbash-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "young-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "michael-w-young"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2017/young/facts/",
+          "path": "sources/young-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2017/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-39.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Discoveries of Molecular Mechanisms Controlling the Circadian Rhythm",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2017/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2017.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2017/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "jeffrey-c-hall-nobel-lecture",
+      "title": "The Little Flies and their Genes:",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "jeffrey-c-hall"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2017/hall/lecture/",
+          "path": "sources/hall-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "michael-rosbash-nobel-lecture",
+      "title": "The Circadian Clock, Transcriptional Feedback and the Regulation of Gene Expression",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-rosbash"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2017/rosbash/lecture/",
+          "path": "sources/rosbash-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "michael-w-young-nobel-lecture",
+      "title": "Time Travels: A 40 Year Journey from Drosophila’s Clock Mutants to Human Circadian Disorders",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-w-young"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2017/young/lecture/",
+          "path": "sources/young-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "jeffrey-c-hall-lecture-transcript",
+      "title": "The Little Flies and their Genes",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "jeffrey-c-hall"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/12/hall-lecture.pdf",
+          "path": "sources/hall-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "michael-rosbash-lecture-slides",
+      "title": "The Circadian Clock, Transcriptional Feedback and the Regulation of Gene Expression",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "michael-rosbash"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/rosbash-lecture-slides.pdf",
+          "path": "sources/rosbash-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "michael-rosbash-lecture-transcript",
+      "title": "The Circadian Clock, Transcriptional Feedback and the Regulation of Gene Expression",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-rosbash"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/12/rosbash-lecture.pdf",
+          "path": "sources/rosbash-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "michael-w-young-lecture-slides",
+      "title": "Time Travels: A 40 Year Journey from Drosophila’s Clock Mutants to Human Circadian Disorders",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "michael-w-young"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/young-lecture-slides.pdf",
+          "path": "sources/young-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Circadian Clock Mechanisms",
+    "one_liner": "Fruit-fly clock genes revealed the self-regulating molecular feedback loops that align biology with day and night.",
+    "tags": [
+      "circadian-rhythm",
+      "molecular-genetics",
+      "fruit-flies"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/scientific-background-overview-image-91538cd4d841_2026-07-26.jpg",
+      "source_id": "scientific-background",
+      "alt": "Diagram of the feedback loop regulating the fruit-fly period gene, including PER, TIM, DBT, CLK and CYC.",
+      "caption": "The core feedback loop of the fruit-fly circadian clock: PER and TIM repress period, while DBT delays PER accumulation.",
+      "credit": "Illustration: Mattias Karlén"
+    }
+  },
+  "contributions": [
+    {
+      "title": "The clock gene",
+      "laureate_ids": [
+        "jeffrey-c-hall",
+        "michael-rosbash"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical"
+      ],
+      "story": {
+        "question": {
+          "text": "What gene provides the molecular basis for a fruit fly's daily biological rhythm?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Hall and Rosbash identified period, the first clock gene, and showed that its PER protein accumulates during the night and is degraded during the day.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Their work established a molecular entry point for explaining circadian timekeeping.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "A self-regulating clockwork",
+      "laureate_ids": [
+        "jeffrey-c-hall",
+        "michael-rosbash",
+        "michael-w-young"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the products of clock genes generate a repeating 24-hour cycle?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Young identified timeless; TIM binds PER, and the pair enters the nucleus to block period activity, forming a feedback loop.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The feedback mechanism explained how the clock can regulate itself in a daily cycle.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "The clock is fine-tuned",
+      "laureate_ids": [
+        "michael-w-young"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical"
+      ],
+      "story": {
+        "question": {
+          "text": "What controls the timing of PER accumulation so the cellular clock matches a 24-hour day?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Young identified doubletime, which encodes the DBT protein that delays PER accumulation in the cell.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "This timing control showed how the oscillation is tuned to a 24-hour cycle.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

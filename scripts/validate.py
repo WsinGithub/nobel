@@ -481,7 +481,7 @@ def validate_affiliations(laureate: dict, official_text: str | None) -> None:
                 f"{laureate['id']} affiliation {index} organization is only "
                 "a partial prefix of the official name"
             )
-        if not remainder:
+        if not remainder.strip(" ,"):
             if "country" in affiliation:
                 raise ValueError(
                     f"{laureate['id']} affiliation {index} has an inferred country"

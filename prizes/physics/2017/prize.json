@@ -1,0 +1,434 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2017",
+  "category": "physics",
+  "year": 2017,
+  "title": "The Nobel Prize in Physics 2017",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2017 was divided, one half awarded to Rainer Weiss, the other half jointly to Barry C. Barish and Kip S. Thorne \"for decisive contributions to the LIGO detector and the observation of gravitational waves\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "rainer-weiss",
+      "name": "Rainer Weiss",
+      "share": "1/2",
+      "motivation": "for decisive contributions to the LIGO detector and the observation of gravitational waves",
+      "born": {
+        "date": "1932-09-29",
+        "country": "DE"
+      },
+      "died": {
+        "date": "2025-08-25",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "LIGO/VIRGO Collaboration"
+        },
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One consequence of Einstein’s general theory of relativity is the existence of gravitational waves. These are like ripples in a four-dimensional spacetime that occur when objects with mass accelerate. The effects are very small. Beginning in the 1970s the LIGO detector was developed. In this detector laser technology is used to measure small changes in length caused by gravitational waves. Rainer Weiss has made crucial contributions to the development of the detector. In 2015 gravitational waves were detected for the first time."
+      },
+      "facts_source_id": "weiss-facts",
+      "role": {
+        "summary": "Pioneered LIGO’s laser-interferometer design and the engineering needed to suppress measurement noise.",
+        "tags": [
+          "engineering",
+          "empirical"
+        ],
+        "sources": [
+          "weiss-facts",
+          "popular-information",
+          "weiss-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "barry-c-barish",
+      "name": "Barry C. Barish",
+      "share": "1/4",
+      "motivation": "for decisive contributions to the LIGO detector and the observation of gravitational waves",
+      "born": {
+        "date": "1936-01-27",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "LIGO/VIRGO Collaboration"
+        },
+        {
+          "organization": "California Institute of Technology (Caltech)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One consequence of Einstein’s general theory of relativity is the existence of gravitational waves. These are like ripples in a four-dimensional spacetime that occur when objects with mass accelerate. The effects are very small. Beginning in the 1970s the LIGO detector was developed to record gravitational waves. Barry Barish had a leading role in the project from 1994 and made crucial contributions to the development of the detector. In 2015 gravitational waves were detected for the first time."
+      },
+      "facts_source_id": "barish-facts",
+      "role": {
+        "summary": "Led LIGO’s transformation into a large international collaboration capable of completing the observatory.",
+        "tags": [
+          "engineering"
+        ],
+        "sources": [
+          "barish-facts",
+          "popular-information",
+          "barish-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "kip-s-thorne",
+      "name": "Kip S. Thorne",
+      "share": "1/4",
+      "motivation": "for decisive contributions to the LIGO detector and the observation of gravitational waves",
+      "born": {
+        "date": "1940-06-01",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "LIGO/VIRGO Collaboration"
+        },
+        {
+          "organization": "California Institute of Technology (Caltech)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One consequence of Einstein’s general theory of relativity is the existence of gravitational waves. These are like ripples in a four-dimensional spacetime that occur when objects with mass accelerate. The effects are very small. Beginning in the 1970s the LIGO detector was developed. In this detector laser technology is used to measure small changes in length caused by gravitational waves. Kip Thorne has made crucial contributions to the development of the detector. In 2015 gravitational waves were detected for the first time."
+      },
+      "facts_source_id": "thorne-facts",
+      "role": {
+        "summary": "Provided the advanced theory and analysis that helped make gravitational-wave observations interpretable.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "thorne-facts",
+          "popular-information",
+          "thorne-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "weiss-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "rainer-weiss"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/weiss/facts/",
+          "path": "sources/weiss-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "barish-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "barry-c-barish"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/barish/facts/",
+          "path": "sources/barish-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "thorne-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "kip-s-thorne"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/thorne/facts/",
+          "path": "sources/thorne-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physics 2017",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-40.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Cosmic chirps",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2017.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The laser interferometer gravitational-wave observatory and the first direct observation of gravitational waves",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2017.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "weiss-nobel-lecture",
+      "title": "LIGO and Gravitational Waves I",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "rainer-weiss"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/weiss/lecture/",
+          "path": "sources/weiss-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "weiss-lecture-document",
+      "title": "LIGO and Gravitational Waves I",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "rainer-weiss"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/12/weiss-lecture.pdf",
+          "path": "sources/weiss-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "barish-nobel-lecture",
+      "title": "LIGO and Gravitational Waves II",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "barry-c-barish"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/barish/lecture/",
+          "path": "sources/barish-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "barish-lecture-document",
+      "title": "LIGO and Gravitational Waves II",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "barry-c-barish"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/12/barish-lecture.pdf",
+          "path": "sources/barish-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "thorne-nobel-lecture",
+      "title": "LIGO and Gravitational Waves III",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "kip-s-thorne"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/thorne/lecture/",
+          "path": "sources/thorne-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "thorne-lecture-document",
+      "title": "LIGO and Gravitational Waves III",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "kip-s-thorne"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/12/thorne-lecture.pdf",
+          "path": "sources/thorne-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "thorne-browser-rendered-capture",
+      "title": "Kip S. Thorne – Facts (browser-rendered capture)",
+      "kind": "rendered-page-capture",
+      "priority": "P2",
+      "laureate_ids": [
+        "kip-s-thorne"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/thorne/facts/",
+          "path": "sources/thorne-browser-rendered_2026-07-26.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cosmic Chirps",
+    "one_liner": "LIGO’s first direct detection of gravitational waves opened a new way to observe the universe.",
+    "tags": [
+      "gravitational-waves",
+      "ligo",
+      "interferometry"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-493673132482_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram of LIGO, showing its L-shaped laser interferometer and the gravitational wave signal it measures.",
+      "caption": "LIGO measures the minute stretching and squeezing of spacetime caused by gravitational waves.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "LIGO and the first direct observation of gravitational waves",
+      "laureate_ids": [
+        "rainer-weiss",
+        "barry-c-barish",
+        "kip-s-thorne"
+      ],
+      "story": {
+        "question": {
+          "text": "Could the minute distortions of spacetime predicted by general relativity be measured directly?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "LIGO combined laser interferometry, advanced theoretical analysis and a large international collaboration to measure changes in length far smaller than an atomic nucleus.",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "weiss-facts",
+            "barish-facts",
+            "thorne-facts"
+          ]
+        },
+        "significance": {
+          "text": "On 14 September 2015, LIGO directly observed gravitational waves from colliding black holes, opening a new way to study violent events in the universe.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

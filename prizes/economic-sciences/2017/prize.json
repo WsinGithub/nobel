@@ -1,0 +1,370 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2017",
+  "category": "economic-sciences",
+  "year": 2017,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2017",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2017 was awarded to Richard H. Thaler \"for his contributions to behavioural economics\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "richard-h-thaler",
+      "name": "Richard H. Thaler",
+      "share": "1/1",
+      "motivation": "for his contributions to behavioural economics",
+      "born": {
+        "date": "1945-09-12",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "How do human traits govern individual economic decisions and what effect do they have on markets as a whole? Since the 1980s, Richard Thaler has analyzed economic decision-making with the aid of insights from psychology. He has paid special attention to three psychological factors: the tendency to not behave completely rationally, notions of fairness and reasonableness, and lack of self-control. His findings have had a profound influence on many areas of economic research and policy."
+      },
+      "facts_source_id": "thaler-facts",
+      "role": {
+        "summary": "Integrated psychological insights on limited rationality, fairness and self-control into economic analysis, helping establish behavioural economics.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "thaler-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "thaler-nobel-lecture",
+          "thaler-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "thaler-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-h-thaler"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/facts/",
+          "path": "sources/thaler-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-43.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Easy money or a golden pension? Integrating economics and psychology",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2017.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Richard H. Thaler's Contributions to Behavioral Economics",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2017.pdf",
+          "path": "sources/advanced-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "thaler-nobel-lecture",
+      "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-h-thaler"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/lecture/",
+          "path": "sources/thaler-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "thaler-collaborators-slideshow",
+      "title": "Slideshow: Collaborators and Friends",
+      "kind": "lecture-slideshow",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-h-thaler"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/thaler-slideshow-of-collaborators.pdf",
+          "path": "sources/thaler-collaborators-slideshow_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "thaler-lecture-slides",
+      "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-h-thaler"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/thaler-lecture-slides.pdf",
+          "path": "sources/thaler-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "thaler-lecture-transcript",
+      "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-h-thaler"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/01/thaler-lecture.pdf",
+          "path": "sources/thaler-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "thaler-banquet-speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-h-thaler"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/speech/",
+          "path": "sources/thaler-banquet-speech_2026-07-26.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Behavioral Economics",
+    "one_liner": "Psychology-informed economics explains how people actually make decisions and how policy can help them act on long-term goals.",
+    "tags": [
+      "behavioral-economics",
+      "limited-rationality",
+      "self-control"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-2809f86f75e4_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration of a person considering jars labelled Rent and Vacation, representing mental accounting.",
+      "caption": "To manage the many financial decisions in our lives, we often organise them in separate accounts in our minds. The theory of mental accounting demonstrates the unintended problems that may result.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Limited rationality",
+      "laureate_ids": [
+        "richard-h-thaler"
+      ],
+      "tags": [
+        "limited-rationality",
+        "mental-accounting",
+        "behavioral-finance"
+      ],
+      "story": {
+        "question": {
+          "text": "How do cognitive limitations and simplified decision rules alter individual financial choices and market outcomes?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Thaler developed mental accounting and showed how loss aversion can produce the endowment effect, incorporating systematically limited rationality into economic analysis.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "thaler-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "This work helped found behavioural finance and made cognitive limits central to explanations of financial decision-making and markets.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Social preferences",
+      "laureate_ids": [
+        "richard-h-thaler"
+      ],
+      "tags": [
+        "fairness",
+        "social-preferences",
+        "experimental-economics"
+      ],
+      "story": {
+        "question": {
+          "text": "How do concerns about fairness and reasonableness affect prices, consumer responses and economic choices?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Thaler's theoretical and experimental research showed how fairness concerns can constrain price increases, and the dictator game provided a tool for measuring attitudes to fairness.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The research extended economic models beyond narrow self-interest by demonstrating that social preferences systematically shape market behavior.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Lack of self-control",
+      "laureate_ids": [
+        "richard-h-thaler"
+      ],
+      "tags": [
+        "self-control",
+        "nudging",
+        "pension-savings"
+      ],
+      "story": {
+        "question": {
+          "text": "Why do people fail to carry out long-term plans to save or make healthier choices despite recognizing their value?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Thaler analysed self-control with a planner-doer model and demonstrated how nudges can help people make choices that support their long-term aims, including pension saving.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "thaler-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "His applied work showed how policy and institutions can help people exercise self-control without removing choice, broadening behavioural economics' impact on research and policy.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "thaler-banquet-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

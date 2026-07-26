@@ -6,10 +6,10 @@
     "clusters": "Controlled vocabulary terms are matched against canonical Summary, Facts Work, motivations, and contribution text."
   },
   "stats": {
-    "prizes": 36,
-    "laureates": 90,
-    "sources": 394,
-    "p0_slides": 37,
+    "prizes": 40,
+    "laureates": 100,
+    "sources": 455,
+    "p0_slides": 43,
     "year_min": 1912,
     "year_max": 2025
   },
@@ -11746,6 +11746,1793 @@
       ]
     },
     {
+      "id": "chemistry/2017",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2017,
+      "title": "The Nobel Prize in Chemistry 2017",
+      "display": {
+        "label": "Cryo-Electron Microscopy",
+        "one_liner": "Three foundational advances made it possible to image biomolecules in solution at high resolution, moving biochemistry into a new era.",
+        "tags": [
+          "cryo-electron-microscopy",
+          "structural-biology",
+          "biomolecular-imaging",
+          "image-processing"
+        ],
+        "figure": {
+          "src": "/prize-assets/chemistry-2017-popular-information-overview-image-0461a92f5c26_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Three colourful high-resolution molecular structures: a circadian-rhythm protein complex, a pressure sensor, and the Zika virus.",
+          "caption": "Cryo-electron microscopy now reveals diverse molecular machines, including protein complexes and viruses, in atomic detail.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Chemistry 2017 was awarded jointly to Jacques Dubochet, Joachim Frank and Richard Henderson \"for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution\"",
+      "motivations": [
+        "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution"
+      ],
+      "laureates": [
+        {
+          "id": "jacques-dubochet",
+          "name": "Jacques Dubochet",
+          "share": "1/3",
+          "motivation": "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution",
+          "born": {
+            "date": "1942-06-08",
+            "country": "CH"
+          },
+          "died": null,
+          "approx_award_age": 75,
+          "affiliations": [
+            {
+              "organization": "University of Lausanne",
+              "country": "CH"
+            }
+          ],
+          "work": "Fundamental processes of life are governed by a number of complicated molecules. The electron microscope, which uses electron beams instead of light, expands the possibilities to image these molecules. However, many biological molecules depend on water, which evaporates in the vacuum of an electron microscope. In the early 1980s Jacques Dubochet succeeded in cooling the water so rapidly that it solidified around the molecules without the formation of distorting ice crystals. Electron microscope images provide knowledge that is important for the development of pharmaceuticals, among other things.",
+          "role": {
+            "summary": "Made cryo-EM sample preparation practical by vitrifying water around biomolecules, preserving their natural structures in the microscope vacuum.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "joachim-frank",
+          "name": "Joachim Frank",
+          "share": "1/3",
+          "motivation": "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution",
+          "born": {
+            "date": "1940-09-12",
+            "country": "DE"
+          },
+          "died": null,
+          "approx_award_age": 77,
+          "affiliations": [
+            {
+              "organization": "Columbia University",
+              "country": "US"
+            }
+          ],
+          "work": "Fundamental processes of life are governed by a number of complicated molecules. The electron microscope, which uses electron beams instead of light, expands the possibilities to image these molecules. However, electron beams destroy biological structures. Between 1975 and 1986, Joachim Frank developed a method for analyzing and merging blurry two-dimensional images of the electron microscope into a sharp three-dimensional image. Electron microscope images provide knowledge that is important for the development of pharmaceuticals, among other things.",
+          "role": {
+            "summary": "Developed the image-processing method that sorts and combines faint two-dimensional electron-microscope images into sharp three-dimensional structures.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "richard-henderson",
+          "name": "Richard Henderson",
+          "share": "1/3",
+          "motivation": "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution",
+          "born": {
+            "date": "1945-07-19",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 72,
+          "affiliations": [
+            {
+              "organization": "MRC Laboratory of Molecular Biology",
+              "country": "GB"
+            }
+          ],
+          "work": "Fundamental processes of life are governed by a number of complicated molecules. The electron microscope, which uses electron beams instead of light, expands the possibilities to image these molecules. However, electron beams destroy biological structures. Richard Henderson succeeded in finding a way to avoid by combining weaker rays and mathematical analysis. In 1990, he generated a detailed three-dimensional image of a molecule. Electron microscope images provide knowledge that is important for the development of pharmaceuticals, among other things.",
+          "role": {
+            "summary": "Demonstrated in 1990 that electron microscopy could determine a biomolecule's three-dimensional structure at atomic resolution.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Henderson produces the first image at atomic resolution",
+          "laureate_ids": [
+            "richard-henderson"
+          ],
+          "story": {
+            "question": {
+              "text": "Could electron microscopy determine the detailed three-dimensional structure of a biological molecule despite radiation damage and the limitations of earlier structural methods?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Henderson combined weaker electron rays with mathematical analysis and in 1990 generated a detailed three-dimensional molecular image at atomic resolution.",
+              "sources": [
+                "henderson-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "henderson-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "This proved electron microscopy could provide structures as detailed as X-ray crystallography and established the technology’s potential for biomolecules.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Frank refines image analysis",
+          "laureate_ids": [
+            "joachim-frank"
+          ],
+          "story": {
+            "question": {
+              "text": "Could the faint, randomly oriented molecular traces in electron-microscope images be identified and reconstructed into a high-resolution three-dimensional structure?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Between 1975 and 1986, Frank developed methods that analyse, sort and merge blurry two-dimensional images into a sharp three-dimensional image.",
+              "sources": [
+                "frank-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "frank-nobel-lecture",
+                "frank-lecture-slides"
+              ]
+            },
+            "significance": {
+              "text": "The method made cryo-EM generally applicable to biological molecules scattered in different orientations.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Dubochet makes glass from water",
+          "laureate_ids": [
+            "jacques-dubochet"
+          ],
+          "story": {
+            "question": {
+              "text": "How could water-dependent biomolecules retain their natural structure in the electron microscope’s vacuum without distorting ice crystals?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "In the early 1980s, Dubochet rapidly cooled water so it vitrified around biomolecules without forming image-distorting ice crystals.",
+              "sources": [
+                "dubochet-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "dubochet-nobel-lecture",
+                "dubochet-lecture-slides"
+              ]
+            },
+            "significance": {
+              "text": "Vitrified-water preparation preserved biomolecules in their natural form and provided the practical basis for cryo-EM imaging in solution.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/summary/"
+            }
+          ]
+        },
+        {
+          "id": "dubochet-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "jacques-dubochet"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/dubochet/facts/"
+            }
+          ]
+        },
+        {
+          "id": "frank-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "joachim-frank"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/frank/facts/"
+            }
+          ]
+        },
+        {
+          "id": "henderson-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "richard-henderson"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/henderson/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-41.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "They captured life in atomic detail",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2017.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "The development of cryo-electron microscopy",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2017-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "press-release-3d-structures",
+          "title": "3D structures",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_17_3Dstructures.pdf"
+            }
+          ]
+        },
+        {
+          "id": "press-release-blobology",
+          "title": "Blobology",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_17_blobology.pdf"
+            }
+          ]
+        },
+        {
+          "id": "press-release-dubochet-preparation",
+          "title": "Dubochet’s preparation method",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_17_dubochetspreparationmethod.pdf"
+            }
+          ]
+        },
+        {
+          "id": "press-release-frank-image-analysis",
+          "title": "Frank’s image analysis",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_17_franksimageanalysis.pdf"
+            }
+          ]
+        },
+        {
+          "id": "dubochet-nobel-lecture",
+          "title": "Early cryo-electron microscopy",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "jacques-dubochet"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/dubochet/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "dubochet-lecture-slides",
+          "title": "Early cryo-electron microscopy",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "jacques-dubochet"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/dubochet-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "dubochet-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "jacques-dubochet"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/01/dubochet-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "frank-nobel-lecture",
+          "title": "Single-Particle Reconstruction – Story in a Sample",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "joachim-frank"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/frank/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "frank-lecture-slides",
+          "title": "Single-Particle Reconstruction – Story in a Sample",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "joachim-frank"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/frank-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "frank-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "joachim-frank"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2017/12/frank-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "henderson-nobel-lecture",
+          "title": "From Electron Crystallography to Single Particle cryoEM",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "richard-henderson"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2017/henderson/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "henderson-lecture-slides",
+          "title": "From Electron Crystallography to Single Particle cryoEM",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "richard-henderson"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/henderson-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "henderson-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "richard-henderson"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2017/12/henderson-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "dubochet-lecture-slides",
+          "title": "Early cryo-electron microscopy",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "jacques-dubochet"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/dubochet-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "frank-lecture-slides",
+          "title": "Single-Particle Reconstruction – Story in a Sample",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "joachim-frank"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/frank-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "henderson-lecture-slides",
+          "title": "From Electron Crystallography to Single Particle cryoEM",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "richard-henderson"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/henderson-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences/2017",
+      "category": "economic-sciences",
+      "category_label": "Economic Sciences",
+      "year": 2017,
+      "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2017",
+      "display": {
+        "label": "Behavioral Economics",
+        "one_liner": "Psychology-informed economics explains how people actually make decisions and how policy can help them act on long-term goals.",
+        "tags": [
+          "behavioral-economics",
+          "limited-rationality",
+          "self-control"
+        ],
+        "figure": {
+          "src": "/prize-assets/economic-sciences-2017-popular-information-overview-image-2809f86f75e4_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Illustration of a person considering jars labelled Rent and Vacation, representing mental accounting.",
+          "caption": "To manage the many financial decisions in our lives, we often organise them in separate accounts in our minds. The theory of mental accounting demonstrates the unintended problems that may result.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2017 was awarded to Richard H. Thaler \"for his contributions to behavioural economics\"",
+      "motivations": [
+        "for his contributions to behavioural economics"
+      ],
+      "laureates": [
+        {
+          "id": "richard-h-thaler",
+          "name": "Richard H. Thaler",
+          "share": "1/1",
+          "motivation": "for his contributions to behavioural economics",
+          "born": {
+            "date": "1945-09-12",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 72,
+          "affiliations": [
+            {
+              "organization": "University of Chicago",
+              "country": "US"
+            }
+          ],
+          "work": "How do human traits govern individual economic decisions and what effect do they have on markets as a whole? Since the 1980s, Richard Thaler has analyzed economic decision-making with the aid of insights from psychology. He has paid special attention to three psychological factors: the tendency to not behave completely rationally, notions of fairness and reasonableness, and lack of self-control. His findings have had a profound influence on many areas of economic research and policy.",
+          "role": {
+            "summary": "Integrated psychological insights on limited rationality, fairness and self-control into economic analysis, helping establish behavioural economics.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Limited rationality",
+          "laureate_ids": [
+            "richard-h-thaler"
+          ],
+          "tags": [
+            "limited-rationality",
+            "mental-accounting",
+            "behavioral-finance"
+          ],
+          "story": {
+            "question": {
+              "text": "How do cognitive limitations and simplified decision rules alter individual financial choices and market outcomes?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Thaler developed mental accounting and showed how loss aversion can produce the endowment effect, incorporating systematically limited rationality into economic analysis.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "thaler-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "This work helped found behavioural finance and made cognitive limits central to explanations of financial decision-making and markets.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Social preferences",
+          "laureate_ids": [
+            "richard-h-thaler"
+          ],
+          "tags": [
+            "fairness",
+            "social-preferences",
+            "experimental-economics"
+          ],
+          "story": {
+            "question": {
+              "text": "How do concerns about fairness and reasonableness affect prices, consumer responses and economic choices?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Thaler's theoretical and experimental research showed how fairness concerns can constrain price increases, and the dictator game provided a tool for measuring attitudes to fairness.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "The research extended economic models beyond narrow self-interest by demonstrating that social preferences systematically shape market behavior.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Lack of self-control",
+          "laureate_ids": [
+            "richard-h-thaler"
+          ],
+          "tags": [
+            "self-control",
+            "nudging",
+            "pension-savings"
+          ],
+          "story": {
+            "question": {
+              "text": "Why do people fail to carry out long-term plans to save or make healthier choices despite recognizing their value?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Thaler analysed self-control with a planner-doer model and demonstrated how nudges can help people make choices that support their long-term aims, including pension saving.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "thaler-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "His applied work showed how policy and institutions can help people exercise self-control without removing choice, broadening behavioural economics' impact on research and policy.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "thaler-banquet-speech"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/"
+            }
+          ]
+        },
+        {
+          "id": "thaler-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "richard-h-thaler"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-43.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Easy money or a golden pension? Integrating economics and psychology",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2017.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Richard H. Thaler's Contributions to Behavioral Economics",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2017.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "thaler-nobel-lecture",
+          "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "richard-h-thaler"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "thaler-collaborators-slideshow",
+          "title": "Slideshow: Collaborators and Friends",
+          "kind": "lecture-slideshow",
+          "laureate_ids": [
+            "richard-h-thaler"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/thaler-slideshow-of-collaborators.pdf"
+            }
+          ]
+        },
+        {
+          "id": "thaler-lecture-slides",
+          "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "richard-h-thaler"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/thaler-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "thaler-lecture-transcript",
+          "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "richard-h-thaler"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/01/thaler-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "thaler-banquet-speech",
+          "title": null,
+          "kind": "banquet-speech",
+          "laureate_ids": [
+            "richard-h-thaler"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/speech/"
+            }
+          ]
+        }
+      ],
+      "slide_count": 1,
+      "slides": [
+        {
+          "id": "thaler-lecture-slides",
+          "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "richard-h-thaler"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/thaler-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicine/2017",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 2017,
+      "title": "The Nobel Prize in Physiology or Medicine 2017",
+      "display": {
+        "label": "Circadian Clock Mechanisms",
+        "one_liner": "Fruit-fly clock genes revealed the self-regulating molecular feedback loops that align biology with day and night.",
+        "tags": [
+          "circadian-rhythm",
+          "molecular-genetics",
+          "fruit-flies"
+        ],
+        "figure": {
+          "src": "/prize-assets/medicine-2017-scientific-background-overview-image-91538cd4d841_2026-07-26.jpg",
+          "source_id": "scientific-background",
+          "alt": "Diagram of the feedback loop regulating the fruit-fly period gene, including PER, TIM, DBT, CLK and CYC.",
+          "caption": "The core feedback loop of the fruit-fly circadian clock: PER and TIM repress period, while DBT delays PER accumulation.",
+          "credit": "Illustration: Mattias Karlén"
+        }
+      },
+      "statement": "The Nobel Prize in Physiology or Medicine 2017 was awarded jointly to Jeffrey C. Hall, Michael Rosbash and Michael W. Young \"for their discoveries of molecular mechanisms controlling the circadian rhythm\"",
+      "motivations": [
+        "for their discoveries of molecular mechanisms controlling the circadian rhythm"
+      ],
+      "laureates": [
+        {
+          "id": "jeffrey-c-hall",
+          "name": "Jeffrey C. Hall",
+          "share": "1/3",
+          "motivation": "for their discoveries of molecular mechanisms controlling the circadian rhythm",
+          "born": {
+            "date": "1945-05-03",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 72,
+          "affiliations": [
+            {
+              "organization": "University of Maine",
+              "country": "US"
+            }
+          ],
+          "work": "In our cells an internal clock helps us to adapt our biological rhythm to the different phases of day and night. Jeffrey Hall, Michael Rosbash and Michael Young studied fruit flies to figure out how this clock works. In 1984 they managed to identify a gene that encodes a protein that accumulates during the night but is degraded during the day. They also identified additional proteins that form part of a self-regulating biological clockwork in the fruit fly's cells. The same principles have been shown to apply to other animals and plants.",
+          "role": {
+            "summary": "With Michael Rosbash, identified the period clock gene and showed that its protein product cycles in fruit-fly cells.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "michael-rosbash",
+          "name": "Michael Rosbash",
+          "share": "1/3",
+          "motivation": "for their discoveries of molecular mechanisms controlling the circadian rhythm",
+          "born": {
+            "date": "1944-03-07",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 73,
+          "affiliations": [
+            {
+              "organization": "Brandeis University",
+              "country": "US"
+            },
+            {
+              "organization": "Howard Hughes Medical Institute",
+              "country": "US"
+            }
+          ],
+          "work": "In our cells an internal clock helps us to adapt our biological rhythm to the different phases of day and night. Jeffrey Hall, Michael Rosbash and Michael Young studied fruit flies to figure out how this clock works. In 1984 they managed to identify a gene that encodes a protein that accumulates during the night but is degraded during the day. They also identified additional proteins that form part of a self-regulating biological clockwork in the fruit fly's cells. The same principles have been shown to apply to other animals and plants.",
+          "role": {
+            "summary": "With Jeffrey Hall, identified period and established the daily rise and fall of PER protein that underlies the cellular clock.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "michael-w-young",
+          "name": "Michael W. Young",
+          "share": "1/3",
+          "motivation": "for their discoveries of molecular mechanisms controlling the circadian rhythm",
+          "born": {
+            "date": "1949-03-28",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 68,
+          "affiliations": [
+            {
+              "organization": "Rockefeller University",
+              "country": "US"
+            }
+          ],
+          "work": "In our cells an internal clock helps us to adapt our biological rhythm to the different phases of day and night. Jeffrey Hall, Michael Rosbash and Michael Young studied fruit flies to figure out how this clock works. In 1984 they managed to identify a gene that encodes a protein that accumulates during the night but is degraded during the day. They also identified additional proteins that form part of a self-regulating biological clockwork in the fruit fly's cells. The same principles have been shown to apply to other animals and plants.",
+          "role": {
+            "summary": "Identified timeless and doubletime, revealing the feedback loop and timing control that tune the fruit-fly circadian clock.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "The clock gene",
+          "laureate_ids": [
+            "jeffrey-c-hall",
+            "michael-rosbash"
+          ],
+          "tags": [
+            "conceptual",
+            "empirical"
+          ],
+          "story": {
+            "question": {
+              "text": "What gene provides the molecular basis for a fruit fly's daily biological rhythm?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Hall and Rosbash identified period, the first clock gene, and showed that its PER protein accumulates during the night and is degraded during the day.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Their work established a molecular entry point for explaining circadian timekeeping.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "A self-regulating clockwork",
+          "laureate_ids": [
+            "jeffrey-c-hall",
+            "michael-rosbash",
+            "michael-w-young"
+          ],
+          "tags": [
+            "conceptual",
+            "empirical"
+          ],
+          "story": {
+            "question": {
+              "text": "How can the products of clock genes generate a repeating 24-hour cycle?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Young identified timeless; TIM binds PER, and the pair enters the nucleus to block period activity, forming a feedback loop.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "The feedback mechanism explained how the clock can regulate itself in a daily cycle.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "The clock is fine-tuned",
+          "laureate_ids": [
+            "michael-w-young"
+          ],
+          "tags": [
+            "conceptual",
+            "empirical"
+          ],
+          "story": {
+            "question": {
+              "text": "What controls the timing of PER accumulation so the cellular clock matches a 24-hour day?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Young identified doubletime, which encodes the DBT protein that delays PER accumulation in the cell.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "This timing control showed how the oscillation is tuned to a 24-hour cycle.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2017/summary/"
+            }
+          ]
+        },
+        {
+          "id": "hall-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "jeffrey-c-hall"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2017/hall/facts/"
+            }
+          ]
+        },
+        {
+          "id": "rosbash-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "michael-rosbash"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2017/rosbash/facts/"
+            }
+          ]
+        },
+        {
+          "id": "young-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "michael-w-young"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2017/young/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2017/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-39.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Discoveries of Molecular Mechanisms Controlling the Circadian Rhythm",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2017/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2017.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2017/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "jeffrey-c-hall-nobel-lecture",
+          "title": "The Little Flies and their Genes:",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "jeffrey-c-hall"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2017/hall/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "michael-rosbash-nobel-lecture",
+          "title": "The Circadian Clock, Transcriptional Feedback and the Regulation of Gene Expression",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "michael-rosbash"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2017/rosbash/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "michael-w-young-nobel-lecture",
+          "title": "Time Travels: A 40 Year Journey from Drosophila’s Clock Mutants to Human Circadian Disorders",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "michael-w-young"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2017/young/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "jeffrey-c-hall-lecture-transcript",
+          "title": "The Little Flies and their Genes",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "jeffrey-c-hall"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2017/12/hall-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "michael-rosbash-lecture-slides",
+          "title": "The Circadian Clock, Transcriptional Feedback and the Regulation of Gene Expression",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "michael-rosbash"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/rosbash-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "michael-rosbash-lecture-transcript",
+          "title": "The Circadian Clock, Transcriptional Feedback and the Regulation of Gene Expression",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "michael-rosbash"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2017/12/rosbash-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "michael-w-young-lecture-slides",
+          "title": "Time Travels: A 40 Year Journey from Drosophila’s Clock Mutants to Human Circadian Disorders",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "michael-w-young"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/young-lecture-slides.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 2,
+      "slides": [
+        {
+          "id": "michael-rosbash-lecture-slides",
+          "title": "The Circadian Clock, Transcriptional Feedback and the Regulation of Gene Expression",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "michael-rosbash"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/rosbash-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "michael-w-young-lecture-slides",
+          "title": "Time Travels: A 40 Year Journey from Drosophila’s Clock Mutants to Human Circadian Disorders",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "michael-w-young"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/young-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics/2017",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 2017,
+      "title": "The Nobel Prize in Physics 2017",
+      "display": {
+        "label": "Cosmic Chirps",
+        "one_liner": "LIGO’s first direct detection of gravitational waves opened a new way to observe the universe.",
+        "tags": [
+          "gravitational-waves",
+          "ligo",
+          "interferometry"
+        ],
+        "figure": {
+          "src": "/prize-assets/physics-2017-popular-information-overview-image-493673132482_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Diagram of LIGO, showing its L-shaped laser interferometer and the gravitational wave signal it measures.",
+          "caption": "LIGO measures the minute stretching and squeezing of spacetime caused by gravitational waves.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Physics 2017 was divided, one half awarded to Rainer Weiss, the other half jointly to Barry C. Barish and Kip S. Thorne \"for decisive contributions to the LIGO detector and the observation of gravitational waves\"",
+      "motivations": [
+        "for decisive contributions to the LIGO detector and the observation of gravitational waves"
+      ],
+      "laureates": [
+        {
+          "id": "rainer-weiss",
+          "name": "Rainer Weiss",
+          "share": "1/2",
+          "motivation": "for decisive contributions to the LIGO detector and the observation of gravitational waves",
+          "born": {
+            "date": "1932-09-29",
+            "country": "DE"
+          },
+          "died": {
+            "date": "2025-08-25",
+            "country": "US"
+          },
+          "approx_award_age": 85,
+          "affiliations": [
+            {
+              "organization": "LIGO/VIRGO Collaboration"
+            },
+            {
+              "organization": "Massachusetts Institute of Technology (MIT)",
+              "country": "US"
+            }
+          ],
+          "work": "One consequence of Einstein’s general theory of relativity is the existence of gravitational waves. These are like ripples in a four-dimensional spacetime that occur when objects with mass accelerate. The effects are very small. Beginning in the 1970s the LIGO detector was developed. In this detector laser technology is used to measure small changes in length caused by gravitational waves. Rainer Weiss has made crucial contributions to the development of the detector. In 2015 gravitational waves were detected for the first time.",
+          "role": {
+            "summary": "Pioneered LIGO’s laser-interferometer design and the engineering needed to suppress measurement noise.",
+            "tags": [
+              "engineering",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "barry-c-barish",
+          "name": "Barry C. Barish",
+          "share": "1/4",
+          "motivation": "for decisive contributions to the LIGO detector and the observation of gravitational waves",
+          "born": {
+            "date": "1936-01-27",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 81,
+          "affiliations": [
+            {
+              "organization": "LIGO/VIRGO Collaboration"
+            },
+            {
+              "organization": "California Institute of Technology (Caltech)",
+              "country": "US"
+            }
+          ],
+          "work": "One consequence of Einstein’s general theory of relativity is the existence of gravitational waves. These are like ripples in a four-dimensional spacetime that occur when objects with mass accelerate. The effects are very small. Beginning in the 1970s the LIGO detector was developed to record gravitational waves. Barry Barish had a leading role in the project from 1994 and made crucial contributions to the development of the detector. In 2015 gravitational waves were detected for the first time.",
+          "role": {
+            "summary": "Led LIGO’s transformation into a large international collaboration capable of completing the observatory.",
+            "tags": [
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "kip-s-thorne",
+          "name": "Kip S. Thorne",
+          "share": "1/4",
+          "motivation": "for decisive contributions to the LIGO detector and the observation of gravitational waves",
+          "born": {
+            "date": "1940-06-01",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 77,
+          "affiliations": [
+            {
+              "organization": "LIGO/VIRGO Collaboration"
+            },
+            {
+              "organization": "California Institute of Technology (Caltech)",
+              "country": "US"
+            }
+          ],
+          "work": "One consequence of Einstein’s general theory of relativity is the existence of gravitational waves. These are like ripples in a four-dimensional spacetime that occur when objects with mass accelerate. The effects are very small. Beginning in the 1970s the LIGO detector was developed. In this detector laser technology is used to measure small changes in length caused by gravitational waves. Kip Thorne has made crucial contributions to the development of the detector. In 2015 gravitational waves were detected for the first time.",
+          "role": {
+            "summary": "Provided the advanced theory and analysis that helped make gravitational-wave observations interpretable.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "LIGO and the first direct observation of gravitational waves",
+          "laureate_ids": [
+            "rainer-weiss",
+            "barry-c-barish",
+            "kip-s-thorne"
+          ],
+          "story": {
+            "question": {
+              "text": "Could the minute distortions of spacetime predicted by general relativity be measured directly?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "LIGO combined laser interferometry, advanced theoretical analysis and a large international collaboration to measure changes in length far smaller than an atomic nucleus.",
+              "sources": [
+                "popular-information",
+                "scientific-background",
+                "weiss-facts",
+                "barish-facts",
+                "thorne-facts"
+              ]
+            },
+            "significance": {
+              "text": "On 14 September 2015, LIGO directly observed gravitational waves from colliding black holes, opening a new way to study violent events in the universe.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/summary/"
+            }
+          ]
+        },
+        {
+          "id": "weiss-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "rainer-weiss"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/weiss/facts/"
+            }
+          ]
+        },
+        {
+          "id": "barish-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "barry-c-barish"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/barish/facts/"
+            }
+          ]
+        },
+        {
+          "id": "thorne-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "kip-s-thorne"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/thorne/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": "The Nobel Prize in Physics 2017",
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-40.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Cosmic chirps",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2017.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "The laser interferometer gravitational-wave observatory and the first direct observation of gravitational waves",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2017.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ceremony-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "weiss-nobel-lecture",
+          "title": "LIGO and Gravitational Waves I",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "rainer-weiss"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/weiss/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "weiss-lecture-document",
+          "title": "LIGO and Gravitational Waves I",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "rainer-weiss"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2017/12/weiss-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "barish-nobel-lecture",
+          "title": "LIGO and Gravitational Waves II",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "barry-c-barish"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/barish/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "barish-lecture-document",
+          "title": "LIGO and Gravitational Waves II",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "barry-c-barish"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2017/12/barish-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "thorne-nobel-lecture",
+          "title": "LIGO and Gravitational Waves III",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "kip-s-thorne"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/thorne/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "thorne-lecture-document",
+          "title": "LIGO and Gravitational Waves III",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "kip-s-thorne"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2017/12/thorne-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "thorne-browser-rendered-capture",
+          "title": "Kip S. Thorne – Facts (browser-rendered capture)",
+          "kind": "rendered-page-capture",
+          "laureate_ids": [
+            "kip-s-thorne"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2017/thorne/facts/"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
       "id": "chemistry/2007",
       "category": "chemistry",
       "category_label": "Chemistry",
@@ -12279,18 +14066,18 @@
     "institutions": [
       {
         "name": "Massachusetts Institute of Technology (MIT)",
-        "laureate_affiliations": 6,
-        "prize_count": 4
+        "laureate_affiliations": 7,
+        "prize_count": 5
+      },
+      {
+        "name": "Howard Hughes Medical Institute",
+        "laureate_affiliations": 5,
+        "prize_count": 5
       },
       {
         "name": "University of California, Berkeley",
         "laureate_affiliations": 5,
         "prize_count": 5
-      },
-      {
-        "name": "Howard Hughes Medical Institute",
-        "laureate_affiliations": 4,
-        "prize_count": 4
       },
       {
         "name": "Princeton University",
@@ -12303,9 +14090,34 @@
         "prize_count": 3
       },
       {
+        "name": "California Institute of Technology (Caltech)",
+        "laureate_affiliations": 3,
+        "prize_count": 2
+      },
+      {
+        "name": "LIGO/VIRGO Collaboration",
+        "laureate_affiliations": 3,
+        "prize_count": 1
+      },
+      {
+        "name": "MRC Laboratory of Molecular Biology",
+        "laureate_affiliations": 3,
+        "prize_count": 3
+      },
+      {
+        "name": "University of Chicago",
+        "laureate_affiliations": 3,
+        "prize_count": 3
+      },
+      {
         "name": "Basel Institute for Immunology",
         "laureate_affiliations": 2,
         "prize_count": 1
+      },
+      {
+        "name": "Columbia University",
+        "laureate_affiliations": 2,
+        "prize_count": 2
       },
       {
         "name": "Google DeepMind",
@@ -12328,7 +14140,7 @@
         "prize_count": 2
       },
       {
-        "name": "MRC Laboratory of Molecular Biology",
+        "name": "Rockefeller University",
         "laureate_affiliations": 2,
         "prize_count": 2
       },
@@ -12341,11 +14153,6 @@
         "name": "University of California, Santa Barbara",
         "laureate_affiliations": 2,
         "prize_count": 1
-      },
-      {
-        "name": "University of Chicago",
-        "laureate_affiliations": 2,
-        "prize_count": 2
       },
       {
         "name": "University of Geneva",
@@ -12383,6 +14190,11 @@
         "prize_count": 1
       },
       {
+        "name": "Brandeis University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Brigham and Women's Hospital",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -12393,17 +14205,7 @@
         "prize_count": 1
       },
       {
-        "name": "California Institute of Technology (Caltech)",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
         "name": "Collège de France",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
-        "name": "Columbia University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -12573,11 +14375,6 @@
         "prize_count": 1
       },
       {
-        "name": "Rockefeller University",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
         "name": "Sapienza University of Rome",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -12643,6 +14440,16 @@
         "prize_count": 1
       },
       {
+        "name": "University of Lausanne",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University of Maine",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "University of Melbourne",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -12701,8 +14508,13 @@
     "countries": [
       {
         "code": "US",
-        "laureate_affiliations": 57,
-        "prize_count": 31
+        "laureate_affiliations": 65,
+        "prize_count": 35
+      },
+      {
+        "code": "GB",
+        "laureate_affiliations": 9,
+        "prize_count": 8
       },
       {
         "code": "DE",
@@ -12710,9 +14522,9 @@
         "prize_count": 8
       },
       {
-        "code": "GB",
-        "laureate_affiliations": 8,
-        "prize_count": 7
+        "code": "CH",
+        "laureate_affiliations": 5,
+        "prize_count": 3
       },
       {
         "code": "FR",
@@ -12723,11 +14535,6 @@
         "code": "JP",
         "laureate_affiliations": 5,
         "prize_count": 5
-      },
-      {
-        "code": "CH",
-        "laureate_affiliations": 4,
-        "prize_count": 2
       },
       {
         "code": "CA",
@@ -12933,14 +14740,16 @@
       "prize_ids": [
         "chemistry/2018",
         "chemistry/2024",
+        "medicine/2017",
         "medicine/2018",
         "medicine/2023",
         "medicine/2024"
       ],
-      "prize_count": 5,
+      "prize_count": 6,
       "prize_titles": [
         "Directed Evolution",
         "Protein Design · Structure Prediction",
+        "Circadian Clock Mechanisms",
         "Immune Checkpoint Cancer Therapy",
         "Nucleoside-Modified mRNA Vaccines",
         "microRNA · Gene Regulation"
@@ -13050,9 +14859,13 @@
       "label": "Microscopy",
       "kind": "method-family",
       "description": "A method family prepared for clustering microscopy-related prizes.",
-      "prize_ids": [],
-      "prize_count": 0,
-      "prize_titles": [],
+      "prize_ids": [
+        "chemistry/2017"
+      ],
+      "prize_count": 1,
+      "prize_titles": [
+        "Cryo-Electron Microscopy"
+      ],
       "children": [
         {
           "id": "stm",

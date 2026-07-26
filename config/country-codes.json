@@ -34,6 +34,7 @@
     "Austria": "AT",
     "Canada": "CA",
     "Denmark": "DK",
+    "England": "GB",
     "France": "FR",
     "Germany": "DE",
     "Hungary": "HU",
@@ -43,13 +44,16 @@
     "Japan": "JP",
     "Jordan": "JO",
     "Lebanon": "LB",
+    "Northern Ireland": "GB",
     "Russia": "RU",
+    "Scotland": "GB",
     "Sweden": "SE",
     "Switzerland": "CH",
     "the Netherlands": "NL",
     "Tunisia": "TN",
     "Turkey": "TR",
     "United Kingdom": "GB",
+    "Wales": "GB",
     "USA": "US"
   }
 }

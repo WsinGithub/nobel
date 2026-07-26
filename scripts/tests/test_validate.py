@@ -42,10 +42,24 @@ class CountryMappingTests(unittest.TestCase):
                     country_name = validate.normalize_official_country_name(
                         affiliation.rsplit(",", 1)[-1].strip()
                     )
+                    if not country_name:
+                        continue
                     validate.country_code_for(
                         country_name,
                         str(path.relative_to(validate.ROOT)),
                     )
+
+    def test_locationless_collaboration_affiliation_is_valid(self) -> None:
+        validate.validate_affiliations(
+            {
+                "id": "sample-laureate",
+                "affiliations_at_award": [
+                    {"organization": "LIGO/VIRGO Collaboration"},
+                    {"organization": "Example University", "country": "US"},
+                ],
+            },
+            "LIGO/VIRGO Collaboration, ; Example University, City, USA",
+        )
 
 
 class LectureTitleTests(unittest.TestCase):

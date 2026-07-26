@@ -1,0 +1,595 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2017",
+  "category": "chemistry",
+  "year": 2017,
+  "title": "The Nobel Prize in Chemistry 2017",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2017 was awarded jointly to Jacques Dubochet, Joachim Frank and Richard Henderson \"for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "jacques-dubochet",
+      "name": "Jacques Dubochet",
+      "share": "1/3",
+      "motivation": "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution",
+      "born": {
+        "date": "1942-06-08",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Lausanne",
+          "country": "CH"
+        }
+      ],
+      "work": {
+        "official_text": "Fundamental processes of life are governed by a number of complicated molecules. The electron microscope, which uses electron beams instead of light, expands the possibilities to image these molecules. However, many biological molecules depend on water, which evaporates in the vacuum of an electron microscope. In the early 1980s Jacques Dubochet succeeded in cooling the water so rapidly that it solidified around the molecules without the formation of distorting ice crystals. Electron microscope images provide knowledge that is important for the development of pharmaceuticals, among other things."
+      },
+      "facts_source_id": "dubochet-facts",
+      "role": {
+        "summary": "Made cryo-EM sample preparation practical by vitrifying water around biomolecules, preserving their natural structures in the microscope vacuum.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "dubochet-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "dubochet-nobel-lecture",
+          "dubochet-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "joachim-frank",
+      "name": "Joachim Frank",
+      "share": "1/3",
+      "motivation": "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution",
+      "born": {
+        "date": "1940-09-12",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Columbia University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Fundamental processes of life are governed by a number of complicated molecules. The electron microscope, which uses electron beams instead of light, expands the possibilities to image these molecules. However, electron beams destroy biological structures. Between 1975 and 1986, Joachim Frank developed a method for analyzing and merging blurry two-dimensional images of the electron microscope into a sharp three-dimensional image. Electron microscope images provide knowledge that is important for the development of pharmaceuticals, among other things."
+      },
+      "facts_source_id": "frank-facts",
+      "role": {
+        "summary": "Developed the image-processing method that sorts and combines faint two-dimensional electron-microscope images into sharp three-dimensional structures.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "frank-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "frank-nobel-lecture",
+          "frank-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "richard-henderson",
+      "name": "Richard Henderson",
+      "share": "1/3",
+      "motivation": "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution",
+      "born": {
+        "date": "1945-07-19",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "MRC Laboratory of Molecular Biology",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Fundamental processes of life are governed by a number of complicated molecules. The electron microscope, which uses electron beams instead of light, expands the possibilities to image these molecules. However, electron beams destroy biological structures. Richard Henderson succeeded in finding a way to avoid by combining weaker rays and mathematical analysis. In 1990, he generated a detailed three-dimensional image of a molecule. Electron microscope images provide knowledge that is important for the development of pharmaceuticals, among other things."
+      },
+      "facts_source_id": "henderson-facts",
+      "role": {
+        "summary": "Demonstrated in 1990 that electron microscopy could determine a biomolecule's three-dimensional structure at atomic resolution.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "henderson-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "henderson-nobel-lecture",
+          "henderson-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "dubochet-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "jacques-dubochet"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/dubochet/facts/",
+          "path": "sources/dubochet-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "frank-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "joachim-frank"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/frank/facts/",
+          "path": "sources/frank-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "henderson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-henderson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/henderson/facts/",
+          "path": "sources/henderson-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-41.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "They captured life in atomic detail",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2017.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The development of cryo-electron microscopy",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2017-2.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release-3d-structures",
+      "title": "3D structures",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_17_3Dstructures.pdf",
+          "path": "sources/press-release-3d-structures_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "press-release-blobology",
+      "title": "Blobology",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_17_blobology.pdf",
+          "path": "sources/press-release-blobology_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "press-release-dubochet-preparation",
+      "title": "Dubochet’s preparation method",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_17_dubochetspreparationmethod.pdf",
+          "path": "sources/press-release-dubochet-preparation_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "press-release-frank-image-analysis",
+      "title": "Frank’s image analysis",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_17_franksimageanalysis.pdf",
+          "path": "sources/press-release-frank-image-analysis_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dubochet-nobel-lecture",
+      "title": "Early cryo-electron microscopy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "jacques-dubochet"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/dubochet/lecture/",
+          "path": "sources/dubochet-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "dubochet-lecture-slides",
+      "title": "Early cryo-electron microscopy",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "jacques-dubochet"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/dubochet-lecture-slides.pdf",
+          "path": "sources/dubochet-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dubochet-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "jacques-dubochet"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/01/dubochet-lecture.pdf",
+          "path": "sources/dubochet-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "frank-nobel-lecture",
+      "title": "Single-Particle Reconstruction – Story in a Sample",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "joachim-frank"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/frank/lecture/",
+          "path": "sources/frank-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "frank-lecture-slides",
+      "title": "Single-Particle Reconstruction – Story in a Sample",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "joachim-frank"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/frank-lecture-slides.pdf",
+          "path": "sources/frank-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "frank-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "joachim-frank"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/12/frank-lecture.pdf",
+          "path": "sources/frank-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "henderson-nobel-lecture",
+      "title": "From Electron Crystallography to Single Particle cryoEM",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-henderson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/henderson/lecture/",
+          "path": "sources/henderson-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "henderson-lecture-slides",
+      "title": "From Electron Crystallography to Single Particle cryoEM",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-henderson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/henderson-lecture-slides.pdf",
+          "path": "sources/henderson-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "henderson-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-henderson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/12/henderson-lecture.pdf",
+          "path": "sources/henderson-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cryo-Electron Microscopy",
+    "one_liner": "Three foundational advances made it possible to image biomolecules in solution at high resolution, moving biochemistry into a new era.",
+    "tags": [
+      "cryo-electron-microscopy",
+      "structural-biology",
+      "biomolecular-imaging",
+      "image-processing"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-0461a92f5c26_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Three colourful high-resolution molecular structures: a circadian-rhythm protein complex, a pressure sensor, and the Zika virus.",
+      "caption": "Cryo-electron microscopy now reveals diverse molecular machines, including protein complexes and viruses, in atomic detail.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Henderson produces the first image at atomic resolution",
+      "laureate_ids": [
+        "richard-henderson"
+      ],
+      "story": {
+        "question": {
+          "text": "Could electron microscopy determine the detailed three-dimensional structure of a biological molecule despite radiation damage and the limitations of earlier structural methods?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Henderson combined weaker electron rays with mathematical analysis and in 1990 generated a detailed three-dimensional molecular image at atomic resolution.",
+          "sources": [
+            "henderson-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "henderson-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "This proved electron microscopy could provide structures as detailed as X-ray crystallography and established the technology’s potential for biomolecules.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Frank refines image analysis",
+      "laureate_ids": [
+        "joachim-frank"
+      ],
+      "story": {
+        "question": {
+          "text": "Could the faint, randomly oriented molecular traces in electron-microscope images be identified and reconstructed into a high-resolution three-dimensional structure?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Between 1975 and 1986, Frank developed methods that analyse, sort and merge blurry two-dimensional images into a sharp three-dimensional image.",
+          "sources": [
+            "frank-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "frank-nobel-lecture",
+            "frank-lecture-slides"
+          ]
+        },
+        "significance": {
+          "text": "The method made cryo-EM generally applicable to biological molecules scattered in different orientations.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Dubochet makes glass from water",
+      "laureate_ids": [
+        "jacques-dubochet"
+      ],
+      "story": {
+        "question": {
+          "text": "How could water-dependent biomolecules retain their natural structure in the electron microscope’s vacuum without distorting ice crystals?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "In the early 1980s, Dubochet rapidly cooled water so it vitrified around biomolecules without forming image-distorting ice crystals.",
+          "sources": [
+            "dubochet-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "dubochet-nobel-lecture",
+            "dubochet-lecture-slides"
+          ]
+        },
+        "significance": {
+          "text": "Vitrified-water preparation preserved biomolecules in their natural form and provided the practical basis for cryo-EM imaging in solution.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
