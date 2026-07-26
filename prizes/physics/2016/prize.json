@@ -1,0 +1,514 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2016",
+  "category": "physics",
+  "year": 2016,
+  "title": "The Nobel Prize in Physics 2016",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2016 was awarded with one half to David J. Thouless, and the other half to F. Duncan M. Haldane and J. Michael Kosterlitz \"for theoretical discoveries of topological phase transitions and topological phases of matter\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "david-j-thouless",
+      "name": "David J. Thouless",
+      "share": "1/2",
+      "motivation": "for theoretical discoveries of topological phase transitions and topological phases of matter",
+      "born": {
+        "date": "1934-09-21",
+        "country": "GB"
+      },
+      "died": {
+        "date": "2019-04-06",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Washington",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Matter occurs in different phases, for example as a gas, liquid or solid. At very low temperatures unusual phases, such as superconductivity or superfluidity, may also occur. In the early 1970s David Thouless and Michael Kosterlitz used the concepts of topology, a branch of mathematics, to describe phase transitions in thin layers at low temperatures. Later, Thouless also explained the quantum Hall effect, stepwise shifts in electrical conductivity in thin layers."
+      },
+      "facts_source_id": "thouless-facts",
+      "role": {
+        "summary": "Co-developed the topological description of two-dimensional phase transitions and explained quantized Hall conductance.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "thouless-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
+    },
+    {
+      "id": "f-duncan-m-haldane",
+      "name": "F. Duncan M. Haldane",
+      "share": "1/4",
+      "motivation": "for theoretical discoveries of topological phase transitions and topological phases of matter",
+      "born": {
+        "date": "1951-09-14",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Matter occurs in different phases, for example as a gas, liquid or solid. At very low temperatures unusual phases may occur, for example superconductivity and unusual types of magnetism. To describe these phases and phase transitions Duncan Haldane used the concepts of topology, a branch of mathematics. For example, during the 1980s, he explained magnetic properties of chains of atoms in certain materials. In the future, these results may contribute to the development of new materials and electronic components."
+      },
+      "facts_source_id": "haldane-facts",
+      "role": {
+        "summary": "Established topological descriptions of quantum matter, including magnetic atomic chains and quantum fluids.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "haldane-facts",
+          "popular-information",
+          "haldane-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "j-michael-kosterlitz",
+      "name": "J. Michael Kosterlitz",
+      "share": "1/4",
+      "motivation": "for theoretical discoveries of topological phase transitions and topological phases of matter",
+      "born": {
+        "date": "1943-06-22",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Brown University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Matter occurs in different phases, for example as a gas, liquid or solid. At very low temperatures unusual phases may occur, for example superconductivity, when electric current flows without resistance, and superfluidity, when a fluid flows without resistance. To describe these phases and phase transitions Michael Kosterlitz used the concepts of topology, a branch of mathematics. For example, in the early 1970s he and David Thouless described phase transitions in thin layers at low temperatures."
+      },
+      "facts_source_id": "kosterlitz-facts",
+      "role": {
+        "summary": "Co-developed the topological vortex-pair theory of phase transitions in two-dimensional matter.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "kosterlitz-facts",
+          "popular-information",
+          "kosterlitz-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "thouless-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "david-j-thouless"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/thouless/facts/",
+          "path": "sources/thouless-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "haldane-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "f-duncan-m-haldane"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/haldane/facts/",
+          "path": "sources/haldane-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "kosterlitz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "j-michael-kosterlitz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/kosterlitz/facts/",
+          "path": "sources/kosterlitz-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physics 2016",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-35.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Strange phenomena in matter's flatlands",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2016-1.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Topological phase transitions and topological phases of matter",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2016-1.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "thouless-nobel-lecture",
+      "title": "Nobel Prize lecture",
+      "kind": "lecture-page",
+      "priority": "P1",
+      "laureate_ids": [
+        "david-j-thouless"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/thouless/lecture/",
+          "path": "sources/thouless-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "haldane-lecture-page",
+      "title": "Topological Quantum Matter",
+      "kind": "lecture-page",
+      "priority": "P1",
+      "laureate_ids": [
+        "f-duncan-m-haldane"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/haldane/lecture/",
+          "path": "sources/haldane-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "haldane-nobel-lecture",
+      "title": "Topological Quantum Matter",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "f-duncan-m-haldane"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/haldane/lecture/"
+        }
+      ]
+    },
+    {
+      "id": "haldane-lecture-slides",
+      "title": "Topological Quantum Matter",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "f-duncan-m-haldane"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/haldane-lecture-slides.pdf",
+          "path": "sources/haldane-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "haldane-lecture-document",
+      "title": "Topological Quantum Matter",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "f-duncan-m-haldane"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/haldane-lecture.pdf",
+          "path": "sources/haldane-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kosterlitz-lecture-page",
+      "title": "Topological Defects and Phase Transitions",
+      "kind": "lecture-page",
+      "priority": "P1",
+      "laureate_ids": [
+        "j-michael-kosterlitz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/kosterlitz/lecture/",
+          "path": "sources/kosterlitz-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "kosterlitz-nobel-lecture",
+      "title": "Topological Defects and Phase Transitions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "j-michael-kosterlitz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2016/kosterlitz/lecture/"
+        }
+      ]
+    },
+    {
+      "id": "kosterlitz-lecture-slides",
+      "title": "Topological Defects and Phase Transitions",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "j-michael-kosterlitz"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kosterlitz-lecture-slides.pdf",
+          "path": "sources/kosterlitz-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kosterlitz-lecture-document",
+      "title": "Topological Defects and Phase Transitions",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "j-michael-kosterlitz"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kosterlitz-lecture.pdf",
+          "path": "sources/kosterlitz-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Topology in Matter",
+    "one_liner": "Topology revealed unexpected phases and transitions in ultra-cold, low-dimensional matter.",
+    "tags": [
+      "topology",
+      "quantum-matter",
+      "phase-transitions"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-c7041857e977_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration showing objects with different numbers of holes and the corresponding stepwise electrical conductance.",
+      "caption": "Topology classifies properties that change in discrete steps and explains quantized electrical conductance.",
+      "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Vortex pairs provided the solution",
+      "laureate_ids": [
+        "david-j-thouless",
+        "j-michael-kosterlitz"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a two-dimensional material undergo a phase transition when thermal fluctuations were thought to destroy order?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Thouless and Kosterlitz used topology to describe a transition in which bound vortex pairs separate as temperature rises.",
+          "sources": [
+            "thouless-facts",
+            "kosterlitz-facts",
+            "popular-information"
+          ]
+        },
+        "significance": {
+          "text": "The Kosterlitz-Thouless transition became a universal tool for low-dimensional matter and influenced atomic physics and statistical mechanics.",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "The mysterious quantum leaps",
+      "laureate_ids": [
+        "david-j-thouless",
+        "f-duncan-m-haldane"
+      ],
+      "story": {
+        "question": {
+          "text": "Why does electrical conductance in the quantum Hall effect change only in exact integer steps?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Thouless showed that topology is essential to the quantum Hall effect, while Haldane developed similarly unexpected topological descriptions of quantum matter.",
+          "sources": [
+            "thouless-facts",
+            "haldane-facts",
+            "popular-information"
+          ]
+        },
+        "significance": {
+          "text": "Their work drove major subsequent developments in the theory of new phases of matter, including experimentally confirmed topological quantum fluids.",
+          "sources": [
+            "popular-information",
+            "ceremony-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "New topological materials in the pipeline",
+      "laureate_ids": [
+        "f-duncan-m-haldane"
+      ],
+      "story": {
+        "question": {
+          "text": "Can the quantum properties of one-dimensional magnetic chains distinguish fundamentally different material phases?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Haldane predicted distinct topological behavior in magnetic atomic chains and later showed how topological quantum fluids can form without a magnetic field.",
+          "sources": [
+            "haldane-facts",
+            "popular-information",
+            "haldane-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The prediction helped establish a vigorous research field of topological materials, with prospects for electronics, superconductors and quantum computers.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

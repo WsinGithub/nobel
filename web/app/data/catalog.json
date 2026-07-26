@@ -6,10 +6,10 @@
     "clusters": "Controlled vocabulary terms are matched against canonical Summary, Facts Work, motivations, and contribution text."
   },
   "stats": {
-    "prizes": 40,
-    "laureates": 100,
-    "sources": 455,
-    "p0_slides": 43,
+    "prizes": 44,
+    "laureates": 109,
+    "sources": 520,
+    "p0_slides": 51,
     "year_min": 1912,
     "year_max": 2025
   },
@@ -13533,6 +13533,1826 @@
       "slides": []
     },
     {
+      "id": "chemistry/2016",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2016,
+      "title": "The Nobel Prize in Chemistry 2016",
+      "display": {
+        "label": "Molecular Machines",
+        "one_liner": "Mechanically interlocked molecules and directed molecular motion made it possible to build the smallest machines.",
+        "tags": [
+          "molecular-machines",
+          "supramolecular-chemistry",
+          "mechanical-bond",
+          "molecular-motors"
+        ],
+        "figure": {
+          "src": "/prize-assets/chemistry-2016-popular-information-overview-figure6_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "A molecular motor turns through four stages under ultraviolet light and heat, with arrows showing continuous rotation.",
+          "caption": "Feringa's molecular motor shows how molecular design can create continuous directed motion, the defining capability of a molecular machine.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Chemistry 2016 was awarded jointly to Jean-Pierre Sauvage, Sir J. Fraser Stoddart and Bernard L. Feringa \"for the design and synthesis of molecular machines\"",
+      "motivations": [
+        "for the design and synthesis of molecular machines"
+      ],
+      "laureates": [
+        {
+          "id": "jean-pierre-sauvage",
+          "name": "Jean-Pierre Sauvage",
+          "share": "1/3",
+          "motivation": "for the design and synthesis of molecular machines",
+          "born": {
+            "date": "1944-10-21",
+            "country": "FR"
+          },
+          "died": null,
+          "approx_award_age": 72,
+          "affiliations": [
+            {
+              "organization": "University of Strasbourg",
+              "country": "FR"
+            }
+          ],
+          "work": "We can imagine that the components of the smallest machines could be molecules. For a machine to function, its parts must be able to move relative to each other. In 1983, Jean-Pierre Sauvage managed to achieve this by connecting two ring-shaped molecules into what is called a “catenane”. Unlike ordinary chemical bonds, the molecules in catenanes are linked like a chain, where the links can move relative to each other. In the future, molecular machines could be used for new materials, sensors, and energy storage systems.",
+          "role": {
+            "summary": "Created mechanically interlocked catenanes, establishing mobile molecular components connected by a mechanical bond.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "sir-j-fraser-stoddart",
+          "name": "Sir J. Fraser Stoddart",
+          "share": "1/3",
+          "motivation": "for the design and synthesis of molecular machines",
+          "born": {
+            "date": "1942-05-24",
+            "country": "GB"
+          },
+          "died": {
+            "date": "2024-12-30"
+          },
+          "approx_award_age": 74,
+          "affiliations": [
+            {
+              "organization": "Northwestern University",
+              "country": "US"
+            }
+          ],
+          "work": "We can imagine that the components of the smallest machines could be molecules. For a machine to function, its parts must be able to move relative to each other. Fraser Stoddart has contributed to the development of molecular machines, for example by developing a “rotaxane” in 1991. A ring-shaped molecule was threaded over another molecule that functions like an axle. In the future, molecular machines could be used for new materials, sensors, and energy storage systems.",
+          "role": {
+            "summary": "Developed rotaxanes and controlled molecular shuttles, giving mechanically interlocked molecules an axle and programmable motion.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "bernard-l-feringa",
+          "name": "Bernard L. Feringa",
+          "share": "1/3",
+          "motivation": "for the design and synthesis of molecular machines",
+          "born": {
+            "date": "1951-05-18",
+            "country": "NL"
+          },
+          "died": null,
+          "approx_award_age": 65,
+          "affiliations": [
+            {
+              "organization": "University of Groningen",
+              "country": "NL"
+            }
+          ],
+          "work": "We can imagine that the components of the smallest machines could be molecules. For a machine to function, its parts must be able to move relative to each other. Bernard Feringa has contributed to the development of molecular machines. For example, in 1999 he constructed a molecular motor by making a molecular rotor blade continuously spin in the same direction. In the future, molecular machines could be used for new materials, sensors, and energy storage systems.",
+          "role": {
+            "summary": "Built the first molecular motors whose rotor blades turn continuously in one direction, converting molecular design into directed motion.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Jean-Pierre Sauvage gathers molecules around a copper ion",
+          "laureate_ids": [
+            "jean-pierre-sauvage"
+          ],
+          "story": {
+            "question": {
+              "text": "How can molecular components be linked while still retaining the relative motion that a machine requires?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "In 1983, Sauvage used a copper ion to guide the formation of a catenane: two ring-shaped molecules linked by a mechanical bond like a chain.",
+              "sources": [
+                "sauvage-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "sauvage-nobel-lecture",
+                "sauvage-lecture-slides"
+              ]
+            },
+            "significance": {
+              "text": "Catenanes supplied freely movable but connected molecular parts, the first step toward making molecular motion controllable.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Fraser Stoddart threads a molecular ring onto a molecular axle",
+          "laureate_ids": [
+            "sir-j-fraser-stoddart"
+          ],
+          "story": {
+            "question": {
+              "text": "Can mechanically interlocked molecules be arranged so a component moves in a controlled way along a molecular axis?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Stoddart developed the rotaxane in 1991, threading a ring-shaped molecule over an axle and later using this architecture for molecular shuttles and lifts.",
+              "sources": [
+                "stoddart-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "stoddart-nobel-lecture",
+                "stoddart-lecture-slides"
+              ]
+            },
+            "significance": {
+              "text": "The rotaxane architecture made controlled molecular translation and switchable functions possible in increasingly complex molecular devices.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Ben Feringa builds the first molecular motors",
+          "laureate_ids": [
+            "bernard-l-feringa"
+          ],
+          "story": {
+            "question": {
+              "text": "How can a molecule be made to turn continuously in one direction rather than simply move back and forth?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "In 1999, Feringa constructed a molecular motor whose rotor blade spins continuously in the same direction; subsequent designs increased its speed and powered larger motion.",
+              "sources": [
+                "feringa-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "feringa-nobel-lecture",
+                "feringa-lecture-slides"
+              ]
+            },
+            "significance": {
+              "text": "Directed rotation transformed molecular components into active motors and opened routes to new materials, sensors and energy-storage systems.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "presentation-speech"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/summary/"
+            }
+          ]
+        },
+        {
+          "id": "sauvage-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "jean-pierre-sauvage"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/sauvage/facts/"
+            }
+          ]
+        },
+        {
+          "id": "stoddart-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "sir-j-fraser-stoddart"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/stoddart/facts/"
+            }
+          ]
+        },
+        {
+          "id": "feringa-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "bernard-l-feringa"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/feringa/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-36.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "How molecules became machines",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2016.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "The design and synthesis of molecular machines",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2016.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "press-release-molecular-chain",
+          "title": "Molecular chain",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_16_molecularchain.pdf"
+            }
+          ]
+        },
+        {
+          "id": "press-release-molecular-shuttle",
+          "title": "Molecular shuttle",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_16_molecularshuttle.pdf"
+            }
+          ]
+        },
+        {
+          "id": "press-release-molecular-motor",
+          "title": "Molecular motor",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_16_molecularmotor.pdf"
+            }
+          ]
+        },
+        {
+          "id": "press-release-elastic-molecular-structure",
+          "title": "Elastic molecular structure",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_16_elasticmolecularstructure.pdf"
+            }
+          ]
+        },
+        {
+          "id": "press-release-molecular-elevator",
+          "title": "Molecular elevator",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_16_molecularelevator.pdf"
+            }
+          ]
+        },
+        {
+          "id": "press-release-molecular-knots",
+          "title": "Molecular knots",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_16_molecularknots.pdf"
+            }
+          ]
+        },
+        {
+          "id": "press-release-nanocar",
+          "title": "Nanocar",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_16_nanocar.pdf"
+            }
+          ]
+        },
+        {
+          "id": "sauvage-nobel-lecture",
+          "title": "From Chemical Topology to Molecular Machines",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "jean-pierre-sauvage"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/sauvage/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "sauvage-lecture-slides",
+          "title": "From Chemical Topology to Molecular Machines",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "jean-pierre-sauvage"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/sauvage-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "sauvage-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "jean-pierre-sauvage"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/sauvage-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "stoddart-nobel-lecture",
+          "title": "Mechanically Interlocked Molecules (MIMs) - Molecular Shuttles, Switches, and Machines",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "sir-j-fraser-stoddart"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/stoddart/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "stoddart-lecture-slides",
+          "title": "Mechanically Interlocked Molecules (MIMs) - Molecular Shuttles, Switches, and Machines",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "sir-j-fraser-stoddart"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/stoddart-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "stoddart-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "sir-j-fraser-stoddart"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/stoddart-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "feringa-nobel-lecture",
+          "title": "The Art of Building Small: from Molecular Switches to Motors",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "bernard-l-feringa"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2016/feringa/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "feringa-lecture-slides",
+          "title": "The Art of Building Small: from Molecular Switches to Motors",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "bernard-l-feringa"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/feringa-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "feringa-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "bernard-l-feringa"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/feringa-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "sauvage-lecture-slides",
+          "title": "From Chemical Topology to Molecular Machines",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "jean-pierre-sauvage"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/sauvage-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "stoddart-lecture-slides",
+          "title": "Mechanically Interlocked Molecules (MIMs) - Molecular Shuttles, Switches, and Machines",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "sir-j-fraser-stoddart"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/stoddart-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "feringa-lecture-slides",
+          "title": "The Art of Building Small: from Molecular Switches to Motors",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "bernard-l-feringa"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/feringa-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences/2016",
+      "category": "economic-sciences",
+      "category_label": "Economic Sciences",
+      "year": 2016,
+      "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2016",
+      "display": {
+        "label": "Contract Theory",
+        "one_liner": "A framework for designing incentives and decision rights when people must cooperate despite conflicting interests and incomplete information.",
+        "tags": [
+          "contract-theory",
+          "incentives",
+          "incomplete-contracts",
+          "corporate-governance"
+        ],
+        "figure": {
+          "src": "/prize-assets/economic-sciences-2016-popular-information-overview-image-db039b010dd3_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Illustration of Holmström’s multitasking model, showing a manager climbing a stair-step bonus plan that rewards short-term results while a long-term objective lies above.",
+          "caption": "Holmström’s multitasking model shows that if a manager’s performance pay emphasises short-term cash flow, the manager’s actions may neglect the company’s long-term health.",
+          "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2016 was awarded jointly to Oliver Hart and Bengt Holmström \"for their contributions to contract theory\"",
+      "motivations": [
+        "for their contributions to contract theory"
+      ],
+      "laureates": [
+        {
+          "id": "oliver-hart",
+          "name": "Oliver Hart",
+          "share": "1/2",
+          "motivation": "for their contributions to contract theory",
+          "born": {
+            "date": "1948-10-09",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 68,
+          "affiliations": [
+            {
+              "organization": "Harvard University",
+              "country": "US"
+            }
+          ],
+          "work": "Contracts play a fundamental role in society and the economy. They can protect against uncertainty and contribute to cooperation. Oliver Hart has developed theories on contracts. In the mid-1980s, he contributed to the theory of incomplete contracts. Since it is not possible to specify every eventuality in a contract, the right to make decisions under different circumstances should be assigned in an optimal manner. These analyses have been significant for, among other things, governance of companies and the design of laws and institutions.",
+          "role": {
+            "summary": "Developed incomplete-contract theory, showing how allocating residual control rights can shape incentives when contracts cannot specify every contingency.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "bengt-holmstrom",
+          "name": "Bengt Holmström",
+          "share": "1/2",
+          "motivation": "for their contributions to contract theory",
+          "born": {
+            "date": "1949-04-18",
+            "country": "FI"
+          },
+          "died": null,
+          "approx_award_age": 67,
+          "affiliations": [
+            {
+              "organization": "Massachusetts Institute of Technology (MIT)",
+              "country": "US"
+            }
+          ],
+          "work": "Contracts play a fundamental role in society and the economy by protecting against uncertainty and contribute to cooperation. Bengt Holmström has developed theories on contracts. At the end of the 1970s, he analyzed how a “principal”, for example, the owner of a company, should formulate an optimal contract for an “agent”, for example, the company's CEO, whose actions the principal cannot fully monitor. These analyses have been significant for, among other things, governance of companies and the design of laws and institutions.",
+          "role": {
+            "summary": "Established core results for optimal incentive contracts, including how performance measures can align an agent's incentives with a principal's interests.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Complete Contracts: Paying for Performance",
+          "laureate_ids": [
+            "bengt-holmstrom"
+          ],
+          "tags": [
+            "principal-agent-model",
+            "incentive-contracts",
+            "performance-measures"
+          ],
+          "story": {
+            "question": {
+              "text": "How should a principal design a contract when an agent's actions cannot be fully observed and available performance measures are noisy?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Holmström formalized the trade-off between incentive provision and risk-sharing, including the informativeness principle for deciding which performance measures belong in pay-for-performance contracts.",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "holmstrom-nobel-lecture",
+                "holmstrom-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "The resulting framework made incentive design central to organizational and personnel economics, with applications from executive compensation to public-service provision.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Incomplete Contracts and Control",
+          "laureate_ids": [
+            "oliver-hart"
+          ],
+          "tags": [
+            "incomplete-contracts",
+            "property-rights",
+            "decision-rights"
+          ],
+          "story": {
+            "question": {
+              "text": "How can incentives be designed when important future contingencies and performance cannot be fully specified or verified in a contract?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Hart's incomplete-contract approach showed how the allocation of ownership and residual decision rights determines bargaining power and incentives when explicit performance-based rewards are infeasible.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background",
+                "hart-nobel-lecture",
+                "hart-lecture-transcript"
+              ]
+            },
+            "significance": {
+              "text": "It provided a widely used way to analyze firm boundaries, corporate governance, privatization and the organization of public services.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/"
+            }
+          ]
+        },
+        {
+          "id": "hart-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "oliver-hart"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/hart/facts/"
+            }
+          ]
+        },
+        {
+          "id": "holmstrom-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "bengt-holmstrom"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/holmstrom/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-37.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "The Prize in Economic Sciences 2016 - Popular Science Background: Contract Theory",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2016-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Oliver Hart and Bengt Holmström: Contract Theory",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2016-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "hart-nobel-lecture",
+          "title": "Incomplete Contracts and Control",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "oliver-hart"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/hart/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "hart-lecture-slides",
+          "title": "Incomplete Contracts and Control",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "oliver-hart"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/hart-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "hart-lecture-transcript",
+          "title": "Incomplete Contracts and Control",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "oliver-hart"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/hart-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "hart-banquet-speech",
+          "title": null,
+          "kind": "banquet-speech",
+          "laureate_ids": [
+            "oliver-hart"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/hart/speech/"
+            }
+          ]
+        },
+        {
+          "id": "holmstrom-nobel-lecture",
+          "title": "Pay for Performance and Beyond",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "bengt-holmstrom"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/holmstrom/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "holmstrom-lecture-slides",
+          "title": "Pay for Performance and Beyond",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "bengt-holmstrom"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/holmstrom-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "holmstrom-lecture-transcript",
+          "title": "Pay for Performance and Beyond",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "bengt-holmstrom"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/holmstrom-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 2,
+      "slides": [
+        {
+          "id": "hart-lecture-slides",
+          "title": "Incomplete Contracts and Control",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "oliver-hart"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/hart-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "holmstrom-lecture-slides",
+          "title": "Pay for Performance and Beyond",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "bengt-holmstrom"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/holmstrom-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicine/2016",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 2016,
+      "title": "The Nobel Prize in Physiology or Medicine 2016",
+      "display": {
+        "label": "Autophagy's Cellular Machinery",
+        "one_liner": "Yeast experiments revealed the genes and protein machinery that let cells recycle their own contents.",
+        "tags": [
+          "autophagy",
+          "cellular-recycling",
+          "yeast-genetics"
+        ],
+        "figure": {
+          "src": "/prize-assets/medicine-2016-scientific-background-overview-image-706241c1ad87_2026-07-26.jpg",
+          "source_id": "scientific-background",
+          "alt": "Diagram showing a phagophore enclosing cellular material to form an autophagosome, which fuses with a lysosome for breakdown.",
+          "caption": "Autophagy recycles cellular material: a phagophore forms a double-membrane autophagosome that fuses with a lysosome for degradation.",
+          "credit": "Illustration: Mattias Karlén"
+        }
+      },
+      "statement": "The Nobel Prize in Physiology or Medicine 2016 was awarded to Yoshinori Ohsumi \"for his discoveries of mechanisms for autophagy\"",
+      "motivations": [
+        "for his discoveries of mechanisms for autophagy"
+      ],
+      "laureates": [
+        {
+          "id": "yoshinori-ohsumi",
+          "name": "Yoshinori Ohsumi",
+          "share": "1/1",
+          "motivation": "for his discoveries of mechanisms for autophagy",
+          "born": {
+            "date": "1945-02-09",
+            "country": "JP"
+          },
+          "died": null,
+          "approx_award_age": 71,
+          "affiliations": [
+            {
+              "organization": "Tokyo Institute of Technology",
+              "country": "JP"
+            }
+          ],
+          "work": "In the lysosomes of our cells its components are processed for reuse. The mechanisms of this process were mostly unknown until the early 1990s, when Yoshinori Ohsumi conducted a series of groundbreaking experiments with yeast, where he detected autophagy and identified genes important for the process. Ohsumi’s discoveries laid the foundation for a better understanding of the ability of cells to manage malnutrition and infections, the causes of certain hereditary and neurological diseases, and cancer.",
+          "role": {
+            "summary": "Used yeast to reveal autophagy, identify its essential genes and establish the molecular machinery of cellular recycling.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "A groundbreaking experiment",
+          "laureate_ids": [
+            "yoshinori-ohsumi"
+          ],
+          "tags": [
+            "empirical"
+          ],
+          "story": {
+            "question": {
+              "text": "How could autophagy be observed and investigated when the cell normally breaks down its contents so efficiently?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Ohsumi used yeast with defective vacuoles under starvation conditions, making autophagic bodies visible and allowing the process to be studied experimentally.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "The experiment turned the poorly understood self-eating process into a tractable genetic system.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Autophagy genes are discovered",
+          "laureate_ids": [
+            "yoshinori-ohsumi"
+          ],
+          "tags": [
+            "conceptual",
+            "empirical"
+          ],
+          "story": {
+            "question": {
+              "text": "Which genes and protein systems carry out autophagy?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "By screening yeast mutants unable to form autophagic bodies, Ohsumi identified autophagy genes and went on to characterize the proteins that control autophagosome formation.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "This molecular machinery provided the foundation for understanding autophagy in cell physiology, health and disease.",
+              "sources": [
+                "ohsumi-facts",
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2016/summary/"
+            }
+          ]
+        },
+        {
+          "id": "ohsumi-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "yoshinori-ohsumi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2016/ohsumi/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2016/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-34.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "The Nobel Prize in Physiology or Medicine 2016",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2016/popular-information/"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Discoveries of Mechanisms for Autophagy",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2016/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2016.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2016/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "yoshinori-ohsumi-lecture-page",
+          "title": "Nobel Prize lecture",
+          "kind": "lecture-page",
+          "laureate_ids": [
+            "yoshinori-ohsumi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2016/ohsumi/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "yoshinori-ohsumi-nobel-lecture",
+          "title": "Autophagy – an Intracellular Recycling System",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "yoshinori-ohsumi"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2016/ohsumi/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "yoshinori-ohsumi-lecture-slides",
+          "title": "Autophagy – an Intracellular Recycling System",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "yoshinori-ohsumi"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/ohsumi-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "yoshinori-ohsumi-lecture-transcript",
+          "title": "Autophagy – an Intracellular Recycling System",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "yoshinori-ohsumi"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/ohsumi-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 1,
+      "slides": [
+        {
+          "id": "yoshinori-ohsumi-lecture-slides",
+          "title": "Autophagy – an Intracellular Recycling System",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "yoshinori-ohsumi"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/ohsumi-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics/2016",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 2016,
+      "title": "The Nobel Prize in Physics 2016",
+      "display": {
+        "label": "Topology in Matter",
+        "one_liner": "Topology revealed unexpected phases and transitions in ultra-cold, low-dimensional matter.",
+        "tags": [
+          "topology",
+          "quantum-matter",
+          "phase-transitions"
+        ],
+        "figure": {
+          "src": "/prize-assets/physics-2016-popular-information-overview-image-c7041857e977_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Illustration showing objects with different numbers of holes and the corresponding stepwise electrical conductance.",
+          "caption": "Topology classifies properties that change in discrete steps and explains quantized electrical conductance.",
+          "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Physics 2016 was awarded with one half to David J. Thouless, and the other half to F. Duncan M. Haldane and J. Michael Kosterlitz \"for theoretical discoveries of topological phase transitions and topological phases of matter\"",
+      "motivations": [
+        "for theoretical discoveries of topological phase transitions and topological phases of matter"
+      ],
+      "laureates": [
+        {
+          "id": "david-j-thouless",
+          "name": "David J. Thouless",
+          "share": "1/2",
+          "motivation": "for theoretical discoveries of topological phase transitions and topological phases of matter",
+          "born": {
+            "date": "1934-09-21",
+            "country": "GB"
+          },
+          "died": {
+            "date": "2019-04-06",
+            "country": "GB"
+          },
+          "approx_award_age": 82,
+          "affiliations": [
+            {
+              "organization": "University of Washington",
+              "country": "US"
+            }
+          ],
+          "work": "Matter occurs in different phases, for example as a gas, liquid or solid. At very low temperatures unusual phases, such as superconductivity or superfluidity, may also occur. In the early 1970s David Thouless and Michael Kosterlitz used the concepts of topology, a branch of mathematics, to describe phase transitions in thin layers at low temperatures. Later, Thouless also explained the quantum Hall effect, stepwise shifts in electrical conductivity in thin layers.",
+          "role": {
+            "summary": "Co-developed the topological description of two-dimensional phase transitions and explained quantized Hall conductance.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "f-duncan-m-haldane",
+          "name": "F. Duncan M. Haldane",
+          "share": "1/4",
+          "motivation": "for theoretical discoveries of topological phase transitions and topological phases of matter",
+          "born": {
+            "date": "1951-09-14",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 65,
+          "affiliations": [
+            {
+              "organization": "Princeton University",
+              "country": "US"
+            }
+          ],
+          "work": "Matter occurs in different phases, for example as a gas, liquid or solid. At very low temperatures unusual phases may occur, for example superconductivity and unusual types of magnetism. To describe these phases and phase transitions Duncan Haldane used the concepts of topology, a branch of mathematics. For example, during the 1980s, he explained magnetic properties of chains of atoms in certain materials. In the future, these results may contribute to the development of new materials and electronic components.",
+          "role": {
+            "summary": "Established topological descriptions of quantum matter, including magnetic atomic chains and quantum fluids.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "j-michael-kosterlitz",
+          "name": "J. Michael Kosterlitz",
+          "share": "1/4",
+          "motivation": "for theoretical discoveries of topological phase transitions and topological phases of matter",
+          "born": {
+            "date": "1943-06-22",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 73,
+          "affiliations": [
+            {
+              "organization": "Brown University",
+              "country": "US"
+            }
+          ],
+          "work": "Matter occurs in different phases, for example as a gas, liquid or solid. At very low temperatures unusual phases may occur, for example superconductivity, when electric current flows without resistance, and superfluidity, when a fluid flows without resistance. To describe these phases and phase transitions Michael Kosterlitz used the concepts of topology, a branch of mathematics. For example, in the early 1970s he and David Thouless described phase transitions in thin layers at low temperatures.",
+          "role": {
+            "summary": "Co-developed the topological vortex-pair theory of phase transitions in two-dimensional matter.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Vortex pairs provided the solution",
+          "laureate_ids": [
+            "david-j-thouless",
+            "j-michael-kosterlitz"
+          ],
+          "story": {
+            "question": {
+              "text": "How can a two-dimensional material undergo a phase transition when thermal fluctuations were thought to destroy order?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Thouless and Kosterlitz used topology to describe a transition in which bound vortex pairs separate as temperature rises.",
+              "sources": [
+                "thouless-facts",
+                "kosterlitz-facts",
+                "popular-information"
+              ]
+            },
+            "significance": {
+              "text": "The Kosterlitz-Thouless transition became a universal tool for low-dimensional matter and influenced atomic physics and statistical mechanics.",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "The mysterious quantum leaps",
+          "laureate_ids": [
+            "david-j-thouless",
+            "f-duncan-m-haldane"
+          ],
+          "story": {
+            "question": {
+              "text": "Why does electrical conductance in the quantum Hall effect change only in exact integer steps?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Thouless showed that topology is essential to the quantum Hall effect, while Haldane developed similarly unexpected topological descriptions of quantum matter.",
+              "sources": [
+                "thouless-facts",
+                "haldane-facts",
+                "popular-information"
+              ]
+            },
+            "significance": {
+              "text": "Their work drove major subsequent developments in the theory of new phases of matter, including experimentally confirmed topological quantum fluids.",
+              "sources": [
+                "popular-information",
+                "ceremony-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "New topological materials in the pipeline",
+          "laureate_ids": [
+            "f-duncan-m-haldane"
+          ],
+          "story": {
+            "question": {
+              "text": "Can the quantum properties of one-dimensional magnetic chains distinguish fundamentally different material phases?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Haldane predicted distinct topological behavior in magnetic atomic chains and later showed how topological quantum fluids can form without a magnetic field.",
+              "sources": [
+                "haldane-facts",
+                "popular-information",
+                "haldane-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "The prediction helped establish a vigorous research field of topological materials, with prospects for electronics, superconductors and quantum computers.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/summary/"
+            }
+          ]
+        },
+        {
+          "id": "thouless-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "david-j-thouless"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/thouless/facts/"
+            }
+          ]
+        },
+        {
+          "id": "haldane-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "f-duncan-m-haldane"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/haldane/facts/"
+            }
+          ]
+        },
+        {
+          "id": "kosterlitz-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "j-michael-kosterlitz"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/kosterlitz/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": "The Nobel Prize in Physics 2016",
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/press-35.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Strange phenomena in matter's flatlands",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2016-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Topological phase transitions and topological phases of matter",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2016-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ceremony-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "thouless-nobel-lecture",
+          "title": "Nobel Prize lecture",
+          "kind": "lecture-page",
+          "laureate_ids": [
+            "david-j-thouless"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/thouless/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "haldane-lecture-page",
+          "title": "Topological Quantum Matter",
+          "kind": "lecture-page",
+          "laureate_ids": [
+            "f-duncan-m-haldane"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/haldane/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "haldane-nobel-lecture",
+          "title": "Topological Quantum Matter",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "f-duncan-m-haldane"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/haldane/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "haldane-lecture-slides",
+          "title": "Topological Quantum Matter",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "f-duncan-m-haldane"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/haldane-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "haldane-lecture-document",
+          "title": "Topological Quantum Matter",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "f-duncan-m-haldane"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/haldane-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "kosterlitz-lecture-page",
+          "title": "Topological Defects and Phase Transitions",
+          "kind": "lecture-page",
+          "laureate_ids": [
+            "j-michael-kosterlitz"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/kosterlitz/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "kosterlitz-nobel-lecture",
+          "title": "Topological Defects and Phase Transitions",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "j-michael-kosterlitz"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2016/kosterlitz/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "kosterlitz-lecture-slides",
+          "title": "Topological Defects and Phase Transitions",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "j-michael-kosterlitz"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/kosterlitz-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "kosterlitz-lecture-document",
+          "title": "Topological Defects and Phase Transitions",
+          "kind": "lecture-document",
+          "laureate_ids": [
+            "j-michael-kosterlitz"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/kosterlitz-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 2,
+      "slides": [
+        {
+          "id": "haldane-lecture-slides",
+          "title": "Topological Quantum Matter",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "f-duncan-m-haldane"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/haldane-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "kosterlitz-lecture-slides",
+          "title": "Topological Defects and Phase Transitions",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "j-michael-kosterlitz"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/06/kosterlitz-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "chemistry/2007",
       "category": "chemistry",
       "category_label": "Chemistry",
@@ -14066,8 +15886,8 @@
     "institutions": [
       {
         "name": "Massachusetts Institute of Technology (MIT)",
-        "laureate_affiliations": 7,
-        "prize_count": 5
+        "laureate_affiliations": 8,
+        "prize_count": 6
       },
       {
         "name": "Howard Hughes Medical Institute",
@@ -14075,14 +15895,14 @@
         "prize_count": 5
       },
       {
-        "name": "University of California, Berkeley",
+        "name": "Princeton University",
         "laureate_affiliations": 5,
         "prize_count": 5
       },
       {
-        "name": "Princeton University",
-        "laureate_affiliations": 4,
-        "prize_count": 4
+        "name": "University of California, Berkeley",
+        "laureate_affiliations": 5,
+        "prize_count": 5
       },
       {
         "name": "Stanford University",
@@ -14093,6 +15913,11 @@
         "name": "California Institute of Technology (Caltech)",
         "laureate_affiliations": 3,
         "prize_count": 2
+      },
+      {
+        "name": "Harvard University",
+        "laureate_affiliations": 3,
+        "prize_count": 3
       },
       {
         "name": "LIGO/VIRGO Collaboration",
@@ -14115,6 +15940,11 @@
         "prize_count": 1
       },
       {
+        "name": "Brown University",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
         "name": "Columbia University",
         "laureate_affiliations": 2,
         "prize_count": 2
@@ -14130,12 +15960,12 @@
         "prize_count": 2
       },
       {
-        "name": "Harvard University",
+        "name": "Kyoto University",
         "laureate_affiliations": 2,
         "prize_count": 2
       },
       {
-        "name": "Kyoto University",
+        "name": "Northwestern University",
         "laureate_affiliations": 2,
         "prize_count": 2
       },
@@ -14161,6 +15991,11 @@
       },
       {
         "name": "University of Oxford",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "name": "University of Washington",
         "laureate_affiliations": 2,
         "prize_count": 2
       },
@@ -14196,11 +16031,6 @@
       },
       {
         "name": "Brigham and Women's Hospital",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
-        "name": "Brown University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -14350,11 +16180,6 @@
         "prize_count": 1
       },
       {
-        "name": "Northwestern University",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
         "name": "Okinawa Institute of Science and Technology",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -14405,6 +16230,11 @@
         "prize_count": 1
       },
       {
+        "name": "Tokyo Institute of Technology",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Toulouse University",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -14440,6 +16270,11 @@
         "prize_count": 1
       },
       {
+        "name": "University of Groningen",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "University of Lausanne",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -14470,6 +16305,11 @@
         "prize_count": 1
       },
       {
+        "name": "University of Strasbourg",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "University of Texas",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -14490,11 +16330,6 @@
         "prize_count": 1
       },
       {
-        "name": "University of Washington",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
         "name": "University of Waterloo",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -14508,8 +16343,8 @@
     "countries": [
       {
         "code": "US",
-        "laureate_affiliations": 65,
-        "prize_count": 35
+        "laureate_affiliations": 71,
+        "prize_count": 38
       },
       {
         "code": "GB",
@@ -14522,19 +16357,19 @@
         "prize_count": 8
       },
       {
-        "code": "CH",
-        "laureate_affiliations": 5,
-        "prize_count": 3
-      },
-      {
         "code": "FR",
-        "laureate_affiliations": 5,
-        "prize_count": 4
+        "laureate_affiliations": 6,
+        "prize_count": 5
       },
       {
         "code": "JP",
+        "laureate_affiliations": 6,
+        "prize_count": 6
+      },
+      {
+        "code": "CH",
         "laureate_affiliations": 5,
-        "prize_count": 5
+        "prize_count": 3
       },
       {
         "code": "CA",
@@ -14568,6 +16403,11 @@
       },
       {
         "code": "IT",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "code": "NL",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -14740,15 +16580,17 @@
       "prize_ids": [
         "chemistry/2018",
         "chemistry/2024",
+        "medicine/2016",
         "medicine/2017",
         "medicine/2018",
         "medicine/2023",
         "medicine/2024"
       ],
-      "prize_count": 6,
+      "prize_count": 7,
       "prize_titles": [
         "Directed Evolution",
         "Protein Design · Structure Prediction",
+        "Autophagy's Cellular Machinery",
         "Circadian Clock Mechanisms",
         "Immune Checkpoint Cancer Therapy",
         "Nucleoside-Modified mRNA Vaccines",
@@ -14783,6 +16625,7 @@
         "chemistry/2018",
         "chemistry/2020",
         "medicine/1984",
+        "medicine/2016",
         "medicine/2018",
         "medicine/2020",
         "medicine/2022",
@@ -14790,11 +16633,12 @@
         "medicine/2024",
         "medicine/2025"
       ],
-      "prize_count": 9,
+      "prize_count": 10,
       "prize_titles": [
         "Directed Evolution",
         "CRISPR–Cas9 Genome Editing",
         "Immune-System Theory · Monoclonal Antibodies",
+        "Autophagy's Cellular Machinery",
         "Immune Checkpoint Cancer Therapy",
         "Discovery of Hepatitis C Virus",
         "Ancient Genomes and Human Evolution",
@@ -14812,13 +16656,15 @@
       "prize_ids": [
         "chemistry/2023",
         "physics/1921",
+        "physics/2016",
         "physics/2022",
         "physics/2025"
       ],
-      "prize_count": 4,
+      "prize_count": 5,
       "prize_titles": [
         "Quantum Dots",
         "Photoelectric Effect",
+        "Topology in Matter",
         "Entangled Photons",
         "Macroscopic Quantum Tunnelling"
       ],

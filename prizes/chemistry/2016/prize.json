@@ -1,0 +1,315 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2016",
+  "category": "chemistry",
+  "year": 2016,
+  "title": "The Nobel Prize in Chemistry 2016",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2016 was awarded jointly to Jean-Pierre Sauvage, Sir J. Fraser Stoddart and Bernard L. Feringa \"for the design and synthesis of molecular machines\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "jean-pierre-sauvage",
+      "name": "Jean-Pierre Sauvage",
+      "share": "1/3",
+      "motivation": "for the design and synthesis of molecular machines",
+      "born": {
+        "date": "1944-10-21",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Strasbourg",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "We can imagine that the components of the smallest machines could be molecules. For a machine to function, its parts must be able to move relative to each other. In 1983, Jean-Pierre Sauvage managed to achieve this by connecting two ring-shaped molecules into what is called a “catenane”. Unlike ordinary chemical bonds, the molecules in catenanes are linked like a chain, where the links can move relative to each other. In the future, molecular machines could be used for new materials, sensors, and energy storage systems."
+      },
+      "facts_source_id": "sauvage-facts",
+      "role": {
+        "summary": "Created mechanically interlocked catenanes, establishing mobile molecular components connected by a mechanical bond.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["sauvage-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "sauvage-nobel-lecture", "sauvage-lecture-slides", "sauvage-lecture-transcript"]
+      }
+    },
+    {
+      "id": "sir-j-fraser-stoddart",
+      "name": "Sir J. Fraser Stoddart",
+      "share": "1/3",
+      "motivation": "for the design and synthesis of molecular machines",
+      "born": {
+        "date": "1942-05-24",
+        "country": "GB"
+      },
+      "died": {
+        "date": "2024-12-30"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Northwestern University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "We can imagine that the components of the smallest machines could be molecules. For a machine to function, its parts must be able to move relative to each other. Fraser Stoddart has contributed to the development of molecular machines, for example by developing a “rotaxane” in 1991. A ring-shaped molecule was threaded over another molecule that functions like an axle. In the future, molecular machines could be used for new materials, sensors, and energy storage systems."
+      },
+      "facts_source_id": "stoddart-facts",
+      "role": {
+        "summary": "Developed rotaxanes and controlled molecular shuttles, giving mechanically interlocked molecules an axle and programmable motion.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["stoddart-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "stoddart-nobel-lecture", "stoddart-lecture-slides", "stoddart-lecture-transcript"]
+      }
+    },
+    {
+      "id": "bernard-l-feringa",
+      "name": "Bernard L. Feringa",
+      "share": "1/3",
+      "motivation": "for the design and synthesis of molecular machines",
+      "born": {
+        "date": "1951-05-18",
+        "country": "NL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Groningen",
+          "country": "NL"
+        }
+      ],
+      "work": {
+        "official_text": "We can imagine that the components of the smallest machines could be molecules. For a machine to function, its parts must be able to move relative to each other. Bernard Feringa has contributed to the development of molecular machines. For example, in 1999 he constructed a molecular motor by making a molecular rotor blade continuously spin in the same direction. In the future, molecular machines could be used for new materials, sensors, and energy storage systems."
+      },
+      "facts_source_id": "feringa-facts",
+      "role": {
+        "summary": "Built the first molecular motors whose rotor blades turn continuously in one direction, converting molecular design into directed motion.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["feringa-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "feringa-nobel-lecture", "feringa-lecture-slides", "feringa-lecture-transcript"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/summary/", "path": "sources/summary_2026-07-26.html"}]
+    },
+    {
+      "id": "sauvage-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["jean-pierre-sauvage"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/sauvage/facts/", "path": "sources/sauvage-facts_2026-07-26.html"}]
+    },
+    {
+      "id": "stoddart-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-j-fraser-stoddart"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/stoddart/facts/", "path": "sources/stoddart-facts_2026-07-26.html"}]
+    },
+    {
+      "id": "feringa-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["bernard-l-feringa"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/feringa/facts/", "path": "sources/feringa-facts_2026-07-26.html"}]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/press-release/", "path": "sources/press-release_2026-07-26.html"},
+        {"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/press-36.pdf", "path": "sources/press-release_2026-07-26.pdf"}
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "How molecules became machines",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/popular-information/", "path": "sources/popular-information_2026-07-26.html"},
+        {"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2016.pdf", "path": "sources/popular-information_2026-07-26.pdf"}
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The design and synthesis of molecular machines",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/advanced-information/", "path": "sources/advanced-information-page_2026-07-26.html"},
+        {"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2016.pdf", "path": "sources/scientific-background_2026-07-26.pdf"}
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/ceremony-speech/", "path": "sources/presentation-speech_2026-07-26.html"}]
+    },
+    {
+      "id": "press-release-molecular-chain",
+      "title": "Molecular chain",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_16_molecularchain.pdf", "path": "sources/press-release-molecular-chain_2026-07-26.pdf"}]
+    },
+    {
+      "id": "press-release-molecular-shuttle",
+      "title": "Molecular shuttle",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_16_molecularshuttle.pdf", "path": "sources/press-release-molecular-shuttle_2026-07-26.pdf"}]
+    },
+    {
+      "id": "press-release-molecular-motor",
+      "title": "Molecular motor",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_16_molecularmotor.pdf", "path": "sources/press-release-molecular-motor_2026-07-26.pdf"}]
+    },
+    {
+      "id": "press-release-elastic-molecular-structure",
+      "title": "Elastic molecular structure",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_16_elasticmolecularstructure.pdf", "path": "sources/press-release-elastic-molecular-structure_2026-07-26.pdf"}]
+    },
+    {
+      "id": "press-release-molecular-elevator",
+      "title": "Molecular elevator",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_16_molecularelevator.pdf", "path": "sources/press-release-molecular-elevator_2026-07-26.pdf"}]
+    },
+    {
+      "id": "press-release-molecular-knots",
+      "title": "Molecular knots",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_16_molecularknots.pdf", "path": "sources/press-release-molecular-knots_2026-07-26.pdf"}]
+    },
+    {
+      "id": "press-release-nanocar",
+      "title": "Nanocar",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fig_ke_en_16_nanocar.pdf", "path": "sources/press-release-nanocar_2026-07-26.pdf"}]
+    },
+    {
+      "id": "sauvage-nobel-lecture",
+      "title": "From Chemical Topology to Molecular Machines",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["jean-pierre-sauvage"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/sauvage/lecture/", "path": "sources/sauvage-nobel-lecture-page_2026-07-26.html"}]
+    },
+    {
+      "id": "sauvage-lecture-slides",
+      "title": "From Chemical Topology to Molecular Machines",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": ["jean-pierre-sauvage"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/sauvage-lecture-slides.pdf", "path": "sources/sauvage-lecture-slides_2026-07-26.pdf"}]
+    },
+    {
+      "id": "sauvage-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": ["jean-pierre-sauvage"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/sauvage-lecture.pdf", "path": "sources/sauvage-lecture_2026-07-26.pdf"}]
+    },
+    {
+      "id": "stoddart-nobel-lecture",
+      "title": "Mechanically Interlocked Molecules (MIMs) - Molecular Shuttles, Switches, and Machines",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-j-fraser-stoddart"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/stoddart/lecture/", "path": "sources/stoddart-nobel-lecture-page_2026-07-26.html"}]
+    },
+    {
+      "id": "stoddart-lecture-slides",
+      "title": "Mechanically Interlocked Molecules (MIMs) - Molecular Shuttles, Switches, and Machines",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": ["sir-j-fraser-stoddart"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/stoddart-lecture-slides.pdf", "path": "sources/stoddart-lecture-slides_2026-07-26.pdf"}]
+    },
+    {
+      "id": "stoddart-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": ["sir-j-fraser-stoddart"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/stoddart-lecture.pdf", "path": "sources/stoddart-lecture_2026-07-26.pdf"}]
+    },
+    {
+      "id": "feringa-nobel-lecture",
+      "title": "The Art of Building Small: from Molecular Switches to Motors",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["bernard-l-feringa"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2016/feringa/lecture/", "path": "sources/feringa-nobel-lecture-page_2026-07-26.html"}]
+    },
+    {
+      "id": "feringa-lecture-slides",
+      "title": "The Art of Building Small: from Molecular Switches to Motors",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": ["bernard-l-feringa"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/feringa-lecture-slides.pdf", "path": "sources/feringa-lecture-slides_2026-07-26.pdf"}]
+    },
+    {
+      "id": "feringa-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": ["bernard-l-feringa"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/feringa-lecture.pdf", "path": "sources/feringa-lecture_2026-07-26.pdf"}]
+    }
+  ],
+  "display": {
+    "label": "Molecular Machines",
+    "one_liner": "Mechanically interlocked molecules and directed molecular motion made it possible to build the smallest machines.",
+    "tags": ["molecular-machines", "supramolecular-chemistry", "mechanical-bond", "molecular-motors"],
+    "sources": ["summary", "press-release", "popular-information", "scientific-background", "presentation-speech"],
+    "figure": {
+      "path": "sources/popular-information-overview-figure6_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "A molecular motor turns through four stages under ultraviolet light and heat, with arrows showing continuous rotation.",
+      "caption": "Feringa's molecular motor shows how molecular design can create continuous directed motion, the defining capability of a molecular machine.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Jean-Pierre Sauvage gathers molecules around a copper ion",
+      "laureate_ids": ["jean-pierre-sauvage"],
+      "story": {
+        "question": {"text": "How can molecular components be linked while still retaining the relative motion that a machine requires?", "sources": ["press-release", "popular-information", "scientific-background"]},
+        "advance": {"text": "In 1983, Sauvage used a copper ion to guide the formation of a catenane: two ring-shaped molecules linked by a mechanical bond like a chain.", "sources": ["sauvage-facts", "press-release", "popular-information", "scientific-background", "sauvage-nobel-lecture", "sauvage-lecture-slides"]},
+        "significance": {"text": "Catenanes supplied freely movable but connected molecular parts, the first step toward making molecular motion controllable.", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]}
+      }
+    },
+    {
+      "title": "Fraser Stoddart threads a molecular ring onto a molecular axle",
+      "laureate_ids": ["sir-j-fraser-stoddart"],
+      "story": {
+        "question": {"text": "Can mechanically interlocked molecules be arranged so a component moves in a controlled way along a molecular axis?", "sources": ["press-release", "popular-information", "scientific-background"]},
+        "advance": {"text": "Stoddart developed the rotaxane in 1991, threading a ring-shaped molecule over an axle and later using this architecture for molecular shuttles and lifts.", "sources": ["stoddart-facts", "press-release", "popular-information", "scientific-background", "stoddart-nobel-lecture", "stoddart-lecture-slides"]},
+        "significance": {"text": "The rotaxane architecture made controlled molecular translation and switchable functions possible in increasingly complex molecular devices.", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]}
+      }
+    },
+    {
+      "title": "Ben Feringa builds the first molecular motors",
+      "laureate_ids": ["bernard-l-feringa"],
+      "story": {
+        "question": {"text": "How can a molecule be made to turn continuously in one direction rather than simply move back and forth?", "sources": ["press-release", "popular-information", "scientific-background"]},
+        "advance": {"text": "In 1999, Feringa constructed a molecular motor whose rotor blade spins continuously in the same direction; subsequent designs increased its speed and powered larger motion.", "sources": ["feringa-facts", "press-release", "popular-information", "scientific-background", "feringa-nobel-lecture", "feringa-lecture-slides"]},
+        "significance": {"text": "Directed rotation transformed molecular components into active motors and opened routes to new materials, sensors and energy-storage systems.", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]}
+      }
+    }
+  ]
+}

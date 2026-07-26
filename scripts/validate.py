@@ -372,6 +372,10 @@ def extract_lecture_title(path: Path) -> str:
             r'<select\b(?=[^>]*\bname=["\']Go to laureate page["\'])'
             r"[^>]*>.*?</select>\s*<h2\b[^>]*>(.*?)</h2>"
         ),
+        (
+            r'<div\b(?=[^>]*\bclass=["\'][^"\']*'
+            r"\bqbank-video-title\b[^\"\']*[\"\'])[^>]*>(.*?)</div>"
+        ),
     )
     for pattern in patterns:
         match = re.search(pattern, source, re.IGNORECASE | re.DOTALL)

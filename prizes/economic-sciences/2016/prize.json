@@ -1,0 +1,418 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2016",
+  "category": "economic-sciences",
+  "year": 2016,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2016",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2016 was awarded jointly to Oliver Hart and Bengt Holmström \"for their contributions to contract theory\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "oliver-hart",
+      "name": "Oliver Hart",
+      "share": "1/2",
+      "motivation": "for their contributions to contract theory",
+      "born": {
+        "date": "1948-10-09",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Contracts play a fundamental role in society and the economy. They can protect against uncertainty and contribute to cooperation. Oliver Hart has developed theories on contracts. In the mid-1980s, he contributed to the theory of incomplete contracts. Since it is not possible to specify every eventuality in a contract, the right to make decisions under different circumstances should be assigned in an optimal manner. These analyses have been significant for, among other things, governance of companies and the design of laws and institutions."
+      },
+      "facts_source_id": "hart-facts",
+      "role": {
+        "summary": "Developed incomplete-contract theory, showing how allocating residual control rights can shape incentives when contracts cannot specify every contingency.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "hart-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "hart-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "bengt-holmstrom",
+      "name": "Bengt Holmström",
+      "share": "1/2",
+      "motivation": "for their contributions to contract theory",
+      "born": {
+        "date": "1949-04-18",
+        "country": "FI"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Contracts play a fundamental role in society and the economy by protecting against uncertainty and contribute to cooperation. Bengt Holmström has developed theories on contracts. At the end of the 1970s, he analyzed how a “principal”, for example, the owner of a company, should formulate an optimal contract for an “agent”, for example, the company's CEO, whose actions the principal cannot fully monitor. These analyses have been significant for, among other things, governance of companies and the design of laws and institutions."
+      },
+      "facts_source_id": "holmstrom-facts",
+      "role": {
+        "summary": "Established core results for optimal incentive contracts, including how performance measures can align an agent's incentives with a principal's interests.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "holmstrom-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "holmstrom-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "hart-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "oliver-hart"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/hart/facts/",
+          "path": "sources/hart-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "holmstrom-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "bengt-holmstrom"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/holmstrom/facts/",
+          "path": "sources/holmstrom-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-37.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Prize in Economic Sciences 2016 - Popular Science Background: Contract Theory",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2016-1.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Oliver Hart and Bengt Holmström: Contract Theory",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2016-1.pdf",
+          "path": "sources/advanced-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "hart-nobel-lecture",
+      "title": "Incomplete Contracts and Control",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "oliver-hart"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/hart/lecture/",
+          "path": "sources/hart-lecture_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "hart-lecture-slides",
+      "title": "Incomplete Contracts and Control",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "oliver-hart"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hart-lecture-slides.pdf",
+          "path": "sources/hart-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hart-lecture-transcript",
+      "title": "Incomplete Contracts and Control",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "oliver-hart"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hart-lecture.pdf",
+          "path": "sources/hart-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hart-banquet-speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "oliver-hart"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/hart/speech/",
+          "path": "sources/hart-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "holmstrom-nobel-lecture",
+      "title": "Pay for Performance and Beyond",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "bengt-holmstrom"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/holmstrom/lecture/",
+          "path": "sources/holmstrom-lecture_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "holmstrom-lecture-slides",
+      "title": "Pay for Performance and Beyond",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "bengt-holmstrom"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/holmstrom-lecture-slides.pdf",
+          "path": "sources/holmstrom-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "holmstrom-lecture-transcript",
+      "title": "Pay for Performance and Beyond",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "bengt-holmstrom"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/holmstrom-lecture.pdf",
+          "path": "sources/holmstrom-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Contract Theory",
+    "one_liner": "A framework for designing incentives and decision rights when people must cooperate despite conflicting interests and incomplete information.",
+    "tags": [
+      "contract-theory",
+      "incentives",
+      "incomplete-contracts",
+      "corporate-governance"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-db039b010dd3_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration of Holmström’s multitasking model, showing a manager climbing a stair-step bonus plan that rewards short-term results while a long-term objective lies above.",
+      "caption": "Holmström’s multitasking model shows that if a manager’s performance pay emphasises short-term cash flow, the manager’s actions may neglect the company’s long-term health.",
+      "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Complete Contracts: Paying for Performance",
+      "laureate_ids": [
+        "bengt-holmstrom"
+      ],
+      "tags": [
+        "principal-agent-model",
+        "incentive-contracts",
+        "performance-measures"
+      ],
+      "story": {
+        "question": {
+          "text": "How should a principal design a contract when an agent's actions cannot be fully observed and available performance measures are noisy?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Holmström formalized the trade-off between incentive provision and risk-sharing, including the informativeness principle for deciding which performance measures belong in pay-for-performance contracts.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "holmstrom-nobel-lecture",
+            "holmstrom-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "The resulting framework made incentive design central to organizational and personnel economics, with applications from executive compensation to public-service provision.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Incomplete Contracts and Control",
+      "laureate_ids": [
+        "oliver-hart"
+      ],
+      "tags": [
+        "incomplete-contracts",
+        "property-rights",
+        "decision-rights"
+      ],
+      "story": {
+        "question": {
+          "text": "How can incentives be designed when important future contingencies and performance cannot be fully specified or verified in a contract?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Hart's incomplete-contract approach showed how the allocation of ownership and residual decision rights determines bargaining power and incentives when explicit performance-based rewards are infeasible.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "hart-nobel-lecture",
+            "hart-lecture-transcript"
+          ]
+        },
+        "significance": {
+          "text": "It provided a widely used way to analyze firm boundaries, corporate governance, privatization and the organization of public services.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

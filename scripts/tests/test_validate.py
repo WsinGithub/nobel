@@ -87,6 +87,12 @@ class LectureTitleTests(unittest.TestCase):
         )
         self.assertEqual(title, "Current lecture title")
 
+    def test_extracts_legacy_video_title(self) -> None:
+        title = self.extract(
+            '<div class="qbank-video-title">Incomplete Contracts and Control</div>'
+        )
+        self.assertEqual(title, "Incomplete Contracts and Control")
+
 
 if __name__ == "__main__":
     unittest.main()
