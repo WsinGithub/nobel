@@ -6,10 +6,10 @@
     "clusters": "Controlled vocabulary terms are matched against canonical Summary, Facts Work, motivations, and contribution text."
   },
   "stats": {
-    "prizes": 28,
-    "laureates": 68,
-    "sources": 278,
-    "p0_slides": 26,
+    "prizes": 36,
+    "laureates": 90,
+    "sources": 394,
+    "p0_slides": 37,
     "year_min": 1912,
     "year_max": 2025
   },
@@ -8354,6 +8354,3398 @@
       "slides": []
     },
     {
+      "id": "chemistry/2019",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2019,
+      "title": "The Nobel Prize in Chemistry 2019",
+      "display": {
+        "label": "Lithium-Ion Batteries",
+        "one_liner": "Three advances turned lithium's energy density into the lightweight, rechargeable batteries that power portable electronics, electric vehicles, and renewable-energy storage.",
+        "tags": [
+          "lithium-ion-batteries",
+          "energy-storage",
+          "rechargeable-batteries"
+        ],
+        "figure": {
+          "src": "/prize-assets/chemistry-2019-popular-information-overview-image-99bd8afc49e1_2026-07-25.jpg",
+          "source_id": "popular-information",
+          "alt": "Diagram of a lithium-ion battery showing a petroleum-coke anode, cobalt-oxide cathode, electrolyte, lithium-ion and electron flow, and a 4-volt circuit.",
+          "caption": "Yoshino's battery pairs Goodenough's lithium-cobalt oxide cathode with a petroleum-coke anode; lithium ions flow between the electrodes for a long-lived rechargeable battery.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Chemistry 2019 was awarded jointly to John B. Goodenough, M. Stanley Whittingham and Akira Yoshino \"for the development of lithium-ion batteries\"",
+      "motivations": [
+        "for the development of lithium-ion batteries"
+      ],
+      "laureates": [
+        {
+          "id": "john-b-goodenough",
+          "name": "John B. Goodenough",
+          "share": "1/3",
+          "motivation": "for the development of lithium-ion batteries",
+          "born": {
+            "date": "1922-07-25",
+            "country": "DE"
+          },
+          "died": {
+            "date": "2023-06-25",
+            "country": "US"
+          },
+          "approx_award_age": 97,
+          "affiliations": [
+            {
+              "organization": "University of Texas",
+              "country": "US"
+            }
+          ],
+          "work": "Storing electrical energy in batteries is a key factor in solving the world's energy supply. The element lithium is useful in batteries since it willingly releases electrons. In 1980 John Goodenough developed a lithium battery with a cathode of cobalt oxide, which, at a molecular level, has spaces that can house lithium ions. This cathode gave a higher voltage than earlier batteries. Goodenough's contributions were crucial for the development of lithium-ion batteries, which are used in for example mobile phones and electric cars.",
+          "role": {
+            "summary": "Showed that a lithium-cobalt oxide cathode could deliver four volts, creating the high-voltage foundation for a much more powerful rechargeable battery.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "m-stanley-whittingham",
+          "name": "M. Stanley Whittingham",
+          "share": "1/3",
+          "motivation": "for the development of lithium-ion batteries",
+          "born": {
+            "date": "1941-12-22",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 78,
+          "affiliations": [
+            {
+              "organization": "Binghamton University, State University of New York",
+              "country": "US"
+            }
+          ],
+          "work": "Storing electrical energy in batteries is a key factor in solving the world's energy supply. The element lithium is useful in batteries since it willingly releases electrons. In the 1970s, Stanley Whittingham developed an innovative cathode in a lithium battery. This was made from titanium disulphide which, at a molecular level, has spaces that can house lithium ions. Whittingham's contributions were crucial for the development of lithium-ion batteries, which are used in for example mobile phones and electric cars.",
+          "role": {
+            "summary": "Built the first functional rechargeable lithium battery around a titanium disulphide cathode that could intercalate lithium ions.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "akira-yoshino",
+          "name": "Akira Yoshino",
+          "share": "1/3",
+          "motivation": "for the development of lithium-ion batteries",
+          "born": {
+            "date": "1948-01-30",
+            "country": "JP"
+          },
+          "died": null,
+          "approx_award_age": 71,
+          "affiliations": [
+            {
+              "organization": "Asahi Kasei Corporation",
+              "country": "JP"
+            },
+            {
+              "organization": "Meijo University",
+              "country": "JP"
+            }
+          ],
+          "work": "Storing electrical energy in batteries is a key factor in solving the world's energy supply. The element lithium is useful in batteries since it willingly releases electrons. In 1985 Akira Yoshino developed a battery with an anode of petroleum coke, a carbon material which, at a molecular level, has spaces that can house lithium ions. This was the first commercially viable lithium-ion battery. Such batteries are widely used in electrical equipment, for example mobile phones and electric cars.",
+          "role": {
+            "summary": "Used petroleum coke as a carbon anode with Goodenough's cathode to make the first commercially viable lithium-ion battery.",
+            "tags": [
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Whittingham discovers an extremely energy-dense material",
+          "laureate_ids": [
+            "m-stanley-whittingham"
+          ],
+          "story": {
+            "question": {
+              "text": "Could a lightweight rechargeable battery store enough energy for emerging electric vehicles and alternative-energy technologies?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Whittingham made an innovative lithium battery with a titanium disulphide cathode whose molecular spaces can intercalate lithium ions.",
+              "sources": [
+                "whittingham-facts",
+                "press-release",
+                "popular-information",
+                "whittingham-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "The first functional rechargeable lithium battery established the foundation on which later lithium-ion batteries were built.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "High voltages when lithium ions hide in cobalt oxide",
+          "laureate_ids": [
+            "john-b-goodenough"
+          ],
+          "story": {
+            "question": {
+              "text": "Could a metal oxide cathode raise the voltage beyond the earlier lithium battery?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Goodenough demonstrated in 1980 that cobalt oxide with intercalated lithium ions could produce four volts.",
+              "sources": [
+                "goodenough-facts",
+                "press-release",
+                "popular-information",
+                "goodenough-nobel-lecture",
+                "goodenough-nobel-lecture-slides"
+              ]
+            },
+            "significance": {
+              "text": "The high-voltage cathode was a decisive step toward powerful, high-capacity rechargeable batteries.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Yoshino builds the first commercially viable lithium-ion battery",
+          "laureate_ids": [
+            "akira-yoshino"
+          ],
+          "story": {
+            "question": {
+              "text": "Could the battery be made stable and practical without reactive pure lithium in its anode?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Yoshino paired Goodenough's lithium-cobalt oxide cathode with a petroleum-coke carbon anode that can intercalate lithium ions.",
+              "sources": [
+                "yoshino-facts",
+                "press-release",
+                "popular-information",
+                "yoshino-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "His 1985 battery was the first commercially viable lithium-ion battery: stable, lightweight, long-lived, and rechargeable hundreds of times.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/summary/"
+            }
+          ]
+        },
+        {
+          "id": "goodenough-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "john-b-goodenough"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/facts/"
+            }
+          ]
+        },
+        {
+          "id": "whittingham-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "m-stanley-whittingham"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/whittingham/facts/"
+            }
+          ]
+        },
+        {
+          "id": "yoshino-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "akira-yoshino"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/yoshino/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/press-chemistry-2019-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "They developed the world's most powerful battery",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/popular-chemistryprize2019.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Lithium-ion batteries",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/advanced-chemistryprize2019-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "goodenough-nobel-lecture",
+          "title": "The Pathway to Discovering Practical Cathode Materials for the Rechargeable Li + -ion Battery",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "john-b-goodenough"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "goodenough-nobel-lecture-slides",
+          "title": "The Pathway to Discovering Practical Cathode Materials for the Rechargeable Li + -ion Battery",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "john-b-goodenough"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/goodenough-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "goodenough-nobel-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "john-b-goodenough"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/goodenough-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "whittingham-nobel-lecture",
+          "title": "The Origins of the Lithium Battery",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "m-stanley-whittingham"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/whittingham/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "whittingham-nobel-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "m-stanley-whittingham"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/whittingham-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "yoshino-nobel-lecture",
+          "title": "Brief History and Future of the Lithium-Ion Battery",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "akira-yoshino"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2019/yoshino/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "yoshino-nobel-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "akira-yoshino"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/yoshino-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 1,
+      "slides": [
+        {
+          "id": "goodenough-nobel-lecture-slides",
+          "title": "The Pathway to Discovering Practical Cathode Materials for the Rechargeable Li + -ion Battery",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "john-b-goodenough"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/goodenough-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences/2019",
+      "category": "economic-sciences",
+      "category_label": "Economic Sciences",
+      "year": 2019,
+      "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2019",
+      "display": {
+        "label": "Evidence for Fighting Poverty",
+        "one_liner": "Field experiments transformed how development economics tests which interventions improve the lives of people in poverty.",
+        "tags": [
+          "development-economics",
+          "field-experiments",
+          "global-poverty"
+        ],
+        "figure": {
+          "src": "/prize-assets/economic-sciences-2019-popular-information-overview-image-ff5116578cd3_2026-07-25.jpg",
+          "source_id": "popular-information",
+          "alt": "Two contrasting agricultural scenes, each linked to a blue globe.",
+          "caption": "Much of the difference in productivity between low-income and high-income countries depends on differences in productivity within low-income countries.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2019 was awarded jointly to Abhijit Banerjee, Esther Duflo and Michael Kremer \"for their experimental approach to alleviating global poverty\"",
+      "motivations": [
+        "for their experimental approach to alleviating global poverty"
+      ],
+      "laureates": [
+        {
+          "id": "abhijit-banerjee",
+          "name": "Abhijit Banerjee",
+          "share": "1/3",
+          "motivation": "for their experimental approach to alleviating global poverty",
+          "born": {
+            "date": "1961-02-21",
+            "country": "IN"
+          },
+          "died": null,
+          "approx_award_age": 58,
+          "affiliations": [
+            {
+              "organization": "Massachusetts Institute of Technology (MIT)",
+              "country": "US"
+            }
+          ],
+          "work": "One of humanity’s most urgent issues is the reduction of global poverty, in all its forms. Abhijit Banerjee, Esther Duflo, and Michael Kremer have introduced a new approach to obtaining reliable answers about the best ways to fight global poverty. It involves dividing this issue into smaller, more manageable, questions. Since the mid-1990s, they have been able to test a range of interventions in different areas using field experiments, for example for improving educational outcomes or child health.",
+          "role": {
+            "summary": "Used field experiments to test practical poverty interventions, including approaches to improve education and child health.",
+            "tags": [
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "esther-duflo",
+          "name": "Esther Duflo",
+          "share": "1/3",
+          "motivation": "for their experimental approach to alleviating global poverty",
+          "born": {
+            "date": "1972-10-25",
+            "country": "FR"
+          },
+          "died": null,
+          "approx_award_age": 47,
+          "affiliations": [
+            {
+              "organization": "Massachusetts Institute of Technology (MIT)",
+              "country": "US"
+            }
+          ],
+          "work": "One of humanity’s most urgent issues is the reduction of global poverty, in all its forms. Abhijit Banerjee, Esther Duflo, and Michael Kremer have introduced a new approach to obtaining reliable answers about the best ways to fight global poverty. It involves dividing this issue into smaller, more manageable, questions. Since the mid-1990s, they have been able to test a range of interventions in different areas using field experiments, for example for improving educational outcomes or child health.",
+          "role": {
+            "summary": "Applied and advanced field experiments to identify effective policies for reducing poverty, notably in education and health.",
+            "tags": [
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "michael-kremer",
+          "name": "Michael Kremer",
+          "share": "1/3",
+          "motivation": "for their experimental approach to alleviating global poverty",
+          "born": {
+            "date": "1964-11-12",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 55,
+          "affiliations": [
+            {
+              "organization": "Harvard University",
+              "country": "US"
+            }
+          ],
+          "work": "One of humanity’s most urgent issues is the reduction of global poverty, in all its forms. Abhijit Banerjee, Esther Duflo, and Michael Kremer have introduced a new approach to obtaining reliable answers about the best ways to fight global poverty. It involves dividing this issue into smaller, more manageable, questions. Since the mid-1990s, they have been able to test a range of interventions in different areas using field experiments, for example for improving educational outcomes or child health.",
+          "role": {
+            "summary": "Demonstrated early how field experiments can evaluate interventions in education and health, helping establish the experimental approach in development economics.",
+            "tags": [
+              "empirical"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Field experiments for poverty alleviation",
+          "laureate_ids": [
+            "abhijit-banerjee",
+            "esther-duflo",
+            "michael-kremer"
+          ],
+          "tags": [
+            "field-experiments",
+            "development-economics",
+            "global-poverty"
+          ],
+          "story": {
+            "question": {
+              "text": "Which concrete interventions most effectively improve the lives of people living in poverty?",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "advanced-information"
+              ]
+            },
+            "advance": {
+              "text": "The laureates divided broad questions about poverty into smaller, answerable questions and tested interventions through carefully designed field experiments.",
+              "sources": [
+                "summary",
+                "press-release",
+                "popular-information",
+                "advanced-information"
+              ]
+            },
+            "significance": {
+              "text": "Their approach reshaped development economics and improved the practical ability to fight global poverty, including through effective education and preventive-health programmes.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "ceremony-speech"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/"
+            }
+          ]
+        },
+        {
+          "id": "banerjee-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "abhijit-banerjee"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/banerjee/facts/"
+            }
+          ]
+        },
+        {
+          "id": "duflo-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "esther-duflo"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/duflo/facts/"
+            }
+          ]
+        },
+        {
+          "id": "kremer-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "michael-kremer"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/kremer/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/press-economicsciences2019-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Research to help the world's poor",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/popular-economicsciencesprize2019-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "advanced-information",
+          "title": "Understanding development and poverty alleviation",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/advanced-economicsciencesprize2019.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ceremony-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "banerjee-nobel-lecture",
+          "title": "Field Experiments and the Practice of Economics",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "abhijit-banerjee"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/banerjee/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "banerjee-lecture-transcript",
+          "title": "Field Experiments and the Practice of Economics",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "abhijit-banerjee"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/banerjee-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "duflo-nobel-lecture",
+          "title": "Field Experiments and the Practice of Policy",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "esther-duflo"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/duflo/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "duflo-lecture-slides",
+          "title": "Field Experiments and the Practice of Policy",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "esther-duflo"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/duflo-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "duflo-lecture-transcript",
+          "title": "Field Experiments and the Practice of Policy",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "esther-duflo"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/duflo-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "kremer-nobel-lecture",
+          "title": "Experimentation, Innovation, and Economics",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "michael-kremer"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/kremer/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "kremer-lecture-transcript",
+          "title": "Experimentation, Innovation, and Economics",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "michael-kremer"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/kremer-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 1,
+      "slides": [
+        {
+          "id": "duflo-lecture-slides",
+          "title": "Field Experiments and the Practice of Policy",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "esther-duflo"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/duflo-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicine/2019",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 2019,
+      "title": "The Nobel Prize in Physiology or Medicine 2019",
+      "display": {
+        "label": "Cellular Oxygen Sensing",
+        "one_liner": "An oxygen-sensitive HIF–VHL mechanism switches gene activity to help cells adapt to low oxygen.",
+        "tags": [
+          "oxygen-sensing",
+          "hypoxia",
+          "gene-regulation"
+        ],
+        "figure": {
+          "src": "/prize-assets/medicine-2019-press-release-overview-image-d3da1f61c405_2026-07-25.jpg",
+          "source_id": "press-release",
+          "alt": "Diagram comparing how HIF-1α is controlled in normal oxygen and low oxygen conditions.",
+          "caption": "Oxygen-dependent hydroxylation lets VHL target HIF-1α for degradation; in hypoxia, HIF-1α remains active and regulates genes.",
+          "credit": "© The Nobel Committee for Physiology or Medicine. Illustrator: Mattias Karlén"
+        }
+      },
+      "statement": "The Nobel Prize in Physiology or Medicine 2019 was awarded jointly to William G. Kaelin Jr, Sir Peter J. Ratcliffe and Gregg L. Semenza \"for their discoveries of how cells sense and adapt to oxygen availability\"",
+      "motivations": [
+        "for their discoveries of how cells sense and adapt to oxygen availability"
+      ],
+      "laureates": [
+        {
+          "id": "william-g-kaelin-jr",
+          "name": "William G. Kaelin Jr",
+          "share": "1/3",
+          "motivation": "for their discoveries of how cells sense and adapt to oxygen availability",
+          "born": {
+            "date": "1957-11-23",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 62,
+          "affiliations": [
+            {
+              "organization": "Harvard Medical School",
+              "country": "US"
+            },
+            {
+              "organization": "Howard Hughes Medical Institute",
+              "country": "US"
+            },
+            {
+              "organization": "Dana-Farber Cancer Institute",
+              "country": "US"
+            },
+            {
+              "organization": "Brigham and Women's Hospital",
+              "country": "US"
+            }
+          ],
+          "work": "Animals need oxygen for the conversion of food into useful energy. The importance of oxygen has been understood for centuries, but how cells adapt to changes in levels of oxygen has long been unknown. William Kaelin, Peter Ratcliffe, and Gregg Semenza discovered how cells can sense and adapt to changing oxygen availability. During the 1990s they identified a molecular machinery that regulates the activity of genes in response to varying levels of oxygen. The discoveries may lead to new treatments of anemia, cancer and many other diseases.",
+          "role": {
+            "summary": "Showed how VHL controls hypoxia-regulated genes and, with Ratcliffe, identified oxygen-dependent HIF-1α hydroxylation.",
+            "tags": [
+              "empirical",
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "sir-peter-j-ratcliffe",
+          "name": "Sir Peter J. Ratcliffe",
+          "share": "1/3",
+          "motivation": "for their discoveries of how cells sense and adapt to oxygen availability",
+          "born": {
+            "date": "1954-05-14",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 65,
+          "affiliations": [
+            {
+              "organization": "University of Oxford",
+              "country": "GB"
+            },
+            {
+              "organization": "Francis Crick Institute",
+              "country": "GB"
+            }
+          ],
+          "work": "Animals need oxygen for the conversion of food into useful energy. The importance of oxygen has been understood for centuries, but how cells adapt to changes in levels of oxygen has long been unknown. William Kaelin, Peter Ratcliffe, and Gregg Semenza discovered how cells can sense and adapt to changing oxygen availability. During the 1990s they identified a molecular machinery that regulates the activity of genes in response to varying levels of oxygen. The discoveries may lead to new treatments of anemia, cancer and many other diseases.",
+          "role": {
+            "summary": "Established that oxygen sensing operates broadly across tissues and showed that VHL binds HIF-1α for oxygen-dependent degradation.",
+            "tags": [
+              "empirical",
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "gregg-l-semenza",
+          "name": "Gregg L. Semenza",
+          "share": "1/3",
+          "motivation": "for their discoveries of how cells sense and adapt to oxygen availability",
+          "born": {
+            "date": "1956-07-12",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 63,
+          "affiliations": [
+            {
+              "organization": "Johns Hopkins University",
+              "country": "US"
+            }
+          ],
+          "work": "Animals need oxygen for the conversion of food into useful energy. The importance of oxygen has been understood for centuries, but how cells adapt to changes in levels of oxygen has long been unknown. William Kaelin, Peter Ratcliffe, and Gregg Semenza discovered how cells can sense and adapt to changing oxygen availability. During the 1990s they identified a molecular machinery that regulates the activity of genes in response to varying levels of oxygen. The discoveries may lead to new treatments of anemia, cancer and many other diseases.",
+          "role": {
+            "summary": "Identified the hypoxia-inducible factor HIF and the genes encoding its components, revealing a cellular oxygen-response switch.",
+            "tags": [
+              "empirical",
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Hypoxia-inducible factor",
+          "laureate_ids": [
+            "gregg-l-semenza"
+          ],
+          "story": {
+            "question": {
+              "text": "How do cells detect low oxygen and activate an adaptive gene programme?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Semenza identified HIF and the genes encoding its components, revealing an oxygen-dependent transcriptional switch.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "HIF explained how oxygen availability can rapidly alter gene activity.",
+              "sources": [
+                "press-release"
+              ]
+            }
+          }
+        },
+        {
+          "title": "A general oxygen-sensing system",
+          "laureate_ids": [
+            "sir-peter-j-ratcliffe"
+          ],
+          "story": {
+            "question": {
+              "text": "Was oxygen-dependent gene regulation restricted to erythropoietin-producing kidney cells?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Ratcliffe showed the mechanism operates in virtually all tissues and linked VHL to HIF-1α degradation at normal oxygen levels.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Oxygen sensing became a general cellular mechanism rather than a specialised kidney response.",
+              "sources": [
+                "press-release"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Oxygen-dependent HIF control",
+          "laureate_ids": [
+            "william-g-kaelin-jr",
+            "sir-peter-j-ratcliffe"
+          ],
+          "story": {
+            "question": {
+              "text": "How do oxygen levels regulate VHL recognition of HIF-1α?",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Kaelin and Ratcliffe showed that oxygen-dependent prolyl hydroxylation permits VHL to bind HIF-1α and direct its degradation.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "This identified the molecular mechanism that couples oxygen levels to gene regulation.",
+              "sources": [
+                "press-release"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2019/summary/"
+            }
+          ]
+        },
+        {
+          "id": "kaelin-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "william-g-kaelin-jr"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2019/kaelin/facts/"
+            }
+          ]
+        },
+        {
+          "id": "ratcliffe-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "sir-peter-j-ratcliffe"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2019/ratcliffe/facts/"
+            }
+          ]
+        },
+        {
+          "id": "semenza-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "gregg-l-semenza"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2019/semenza/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2019/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/press-medicine2019.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "How cells sense and adapt to oxygen availability",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2019/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/advanced-medicineprize2019.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2019/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "william-g-kaelin-jr-nobel-lecture",
+          "title": "The von Hippel-Lindau Tumor Suppressor Gene: Insights into Oxygen Sensing and Cancer",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "william-g-kaelin-jr"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2019/kaelin/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "sir-peter-j-ratcliffe-nobel-lecture",
+          "title": "Elucidation of Oxygen Sensing Mechanisms in Human and Animal Cells",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "sir-peter-j-ratcliffe"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2019/ratcliffe/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "gregg-l-semenza-nobel-lecture",
+          "title": "Hypoxia-Inducible Factors in Physiology and Medicine",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "gregg-l-semenza"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2019/semenza/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "william-g-kaelin-jr-lecture-slides",
+          "title": "The von Hippel-Lindau Tumor Suppressor Gene: Insights into Oxygen Sensing and Cancer",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "william-g-kaelin-jr"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/kaelin-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "sir-peter-j-ratcliffe-lecture-slides",
+          "title": "Elucidation of Oxygen Sensing Mechanisms in Human and Animal Cells",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "sir-peter-j-ratcliffe"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/ratcliffe-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "gregg-l-semenza-lecture-slides",
+          "title": "Hypoxia-Inducible Factors in Physiology and Medicine",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "gregg-l-semenza"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/semenza-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "william-g-kaelin-jr-lecture-transcript",
+          "title": "The von Hippel-Lindau Tumor Suppressor Gene: Insights into Oxygen Sensing and Cancer",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "william-g-kaelin-jr"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/kaelin-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "sir-peter-j-ratcliffe-lecture-transcript",
+          "title": "Elucidation of Oxygen Sensing Mechanisms in Human and Animal Cells",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "sir-peter-j-ratcliffe"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/ratcliffe-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "gregg-l-semenza-lecture-transcript",
+          "title": "Hypoxia-Inducible Factors in Physiology and Medicine",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "gregg-l-semenza"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/semenza-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 3,
+      "slides": [
+        {
+          "id": "william-g-kaelin-jr-lecture-slides",
+          "title": "The von Hippel-Lindau Tumor Suppressor Gene: Insights into Oxygen Sensing and Cancer",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "william-g-kaelin-jr"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/kaelin-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "sir-peter-j-ratcliffe-lecture-slides",
+          "title": "Elucidation of Oxygen Sensing Mechanisms in Human and Animal Cells",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "sir-peter-j-ratcliffe"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/ratcliffe-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "gregg-l-semenza-lecture-slides",
+          "title": "Hypoxia-Inducible Factors in Physiology and Medicine",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "gregg-l-semenza"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/semenza-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics/2019",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 2019,
+      "title": "The Nobel Prize in Physics 2019",
+      "display": {
+        "label": "Cosmos and Other Worlds",
+        "one_liner": "A new physical cosmology and the first exoplanet around a solar-type star reshaped our place in the universe.",
+        "tags": [
+          "physical-cosmology",
+          "exoplanets",
+          "astronomy"
+        ],
+        "figure": {
+          "src": "/prize-assets/physics-2019-popular-information-overview-image_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "A person stands on a blue Earth-like sphere inside a dark circular universe scattered with stars and distant worlds.",
+          "caption": "New perspectives on the universe and Earth’s place in the cosmos.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Physics 2019 was awarded \"for contributions to our understanding of the evolution of the universe and Earth’s place in the cosmos\" with one half to James Peebles \"for theoretical discoveries in physical cosmology\", the other half jointly to Michel Mayor and Didier Queloz \"for the discovery of an exoplanet orbiting a solar-type star\"",
+      "motivations": [
+        "for theoretical discoveries in physical cosmology",
+        "for the discovery of an exoplanet orbiting a solar-type star"
+      ],
+      "laureates": [
+        {
+          "id": "james-peebles",
+          "name": "James Peebles",
+          "share": "1/2",
+          "motivation": "for theoretical discoveries in physical cosmology",
+          "born": {
+            "date": "1935-04-25",
+            "country": "CA"
+          },
+          "died": null,
+          "approx_award_age": 84,
+          "affiliations": [
+            {
+              "organization": "Princeton University",
+              "country": "US"
+            }
+          ],
+          "work": "Fundamental questions about the universe’s structure and history have always fascinated human beings. James Peebles’ theoretical framework, developed since the mid-1960s, is the basis of our contemporary ideas about the universe. The cosmic background radiation is a remaining trace of the formation of the universe. Using his theoretical tools and calculations, James Peebles was able to interpret these traces from the infancy of the universe and discover new physical processes. The results showed us a universe in which just five per cent of its content is known matter. The rest, 95 per cent, is unknown dark matter and dark energy.",
+          "role": {
+            "summary": "Established a theoretical framework for physical cosmology.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "michel-mayor",
+          "name": "Michel Mayor",
+          "share": "1/4",
+          "motivation": "for the discovery of an exoplanet orbiting a solar-type star",
+          "born": {
+            "date": "1942-01-12",
+            "country": "CH"
+          },
+          "died": null,
+          "approx_award_age": 77,
+          "affiliations": [
+            {
+              "organization": "University of Geneva",
+              "country": "CH"
+            }
+          ],
+          "work": "Fundamental questions about the universe’s structure and history have always fascinated human beings. In 1995, Michel Mayor and Didier Queloz announced the first discovery of a planet outside our solar system, an exoplanet, orbiting a solar-type star in our home galaxy, the Milky Way. Using custom-made instruments, they were able to see planet 51 Pegasi b, in the Pegasus constellation. Since then over 4,000 exoplanets have been found in the Milky Way. Eventually, we may find an answer to the eternal question of whether other life is out there.",
+          "role": {
+            "summary": "Co-discovered the first exoplanet orbiting a solar-type star.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "didier-queloz",
+          "name": "Didier Queloz",
+          "share": "1/4",
+          "motivation": "for the discovery of an exoplanet orbiting a solar-type star",
+          "born": {
+            "date": "1966-02-23",
+            "country": "CH"
+          },
+          "died": null,
+          "approx_award_age": 53,
+          "affiliations": [
+            {
+              "organization": "University of Geneva",
+              "country": "CH"
+            },
+            {
+              "organization": "University of Cambridge",
+              "country": "GB"
+            }
+          ],
+          "work": "Fundamental questions about the universe’s structure and history have always fascinated human beings. In 1995, Michel Mayor and Didier Queloz announced the first discovery of a planet outside our solar system, an exoplanet, orbiting a solar-type star in our home galaxy, the Milky Way. Using custom-made instruments, they were able to see planet 51 Pegasi b, in the Pegasus constellation. Since then over 4,000 exoplanets have since been found in the Milky Way. Eventually, we may find an answer to the eternal question of whether other life is out there.",
+          "role": {
+            "summary": "Co-discovered 51 Pegasi b and helped establish exoplanet detection as a field.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Physical cosmology",
+          "laureate_ids": [
+            "james-peebles"
+          ],
+          "tags": [
+            "conceptual"
+          ],
+          "story": {
+            "question": {
+              "text": "How did the universe evolve from its early state to the cosmos observed today?",
+              "sources": [
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "advance": {
+              "text": "Peebles developed a theoretical framework for interpreting cosmic background radiation and the universe’s matter and energy content.",
+              "sources": [
+                "peebles-facts",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "His work helped transform cosmology from speculation into a science grounded in observation.",
+              "sources": [
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        },
+        {
+          "title": "The first exoplanet around a solar-type star",
+          "laureate_ids": [
+            "michel-mayor",
+            "didier-queloz"
+          ],
+          "tags": [
+            "empirical",
+            "engineering"
+          ],
+          "story": {
+            "question": {
+              "text": "Could a planet be detected around a star like the Sun outside our solar system?",
+              "sources": [
+                "popular-information"
+              ]
+            },
+            "advance": {
+              "text": "Mayor and Queloz used precise measurements to discover 51 Pegasi b, the first known exoplanet orbiting a solar-type star.",
+              "sources": [
+                "mayor-facts",
+                "queloz-facts",
+                "popular-information"
+              ]
+            },
+            "significance": {
+              "text": "The discovery launched a revolution in exoplanet research and changed ideas about planetary systems.",
+              "sources": [
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/summary/"
+            }
+          ]
+        },
+        {
+          "id": "peebles-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "james-peebles"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/peebles/facts/"
+            }
+          ]
+        },
+        {
+          "id": "mayor-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "michel-mayor"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/mayor/facts/"
+            }
+          ]
+        },
+        {
+          "id": "queloz-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "didier-queloz"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/queloz/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/press-physics2019.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "New perspectives on our place in the universe",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/popular-physicsprize2019-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Physical cosmology and an exoplanet orbiting a solar-type star",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/advanced-physicsprize2019-3.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ceremony-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "peebles-nobel-lecture",
+          "title": "How Physical Cosmology Grew",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "james-peebles"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/peebles/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "peebles-lecture-transcript",
+          "title": "How Physical Cosmology Grew",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "james-peebles"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2024/02/peebles-lecture-2.pdf"
+            }
+          ]
+        },
+        {
+          "id": "mayor-nobel-lecture",
+          "title": "Plurality of Worlds in the Cosmos: A Dream of Antiquity, A Modern Reality of Astrophysics",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "michel-mayor"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/mayor/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "mayor-lecture-transcript",
+          "title": "Plurality of Worlds in the Cosmos: A Dream of Antiquity, A Modern Reality of Astrophysics",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "michel-mayor"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/mayor-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "queloz-nobel-lecture",
+          "title": "51 Pegasis b, and the Exoplanet Revolution",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "didier-queloz"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2019/queloz/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "queloz-lecture-transcript",
+          "title": "51 Pegasis b, and the Exoplanet Revolution",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "didier-queloz"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2019/10/queloz-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 0,
+      "slides": []
+    },
+    {
+      "id": "chemistry/2018",
+      "category": "chemistry",
+      "category_label": "Chemistry",
+      "year": 2018,
+      "title": "The Nobel Prize in Chemistry 2018",
+      "display": {
+        "label": "Directed Evolution",
+        "one_liner": "Harnessing genetic variation and selection to create improved enzymes and targeted antibody medicines.",
+        "tags": [
+          "directed-evolution",
+          "enzyme-engineering",
+          "phage-display",
+          "antibody-medicines"
+        ],
+        "figure": {
+          "src": "/prize-assets/chemistry-2018-popular-information-overview-image-8f6f9dde70b5_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Silhouettes progress from an ape to a scientist holding a laboratory flask, representing humans harnessing evolution in the laboratory.",
+          "caption": "The 2018 Chemistry laureates harnessed evolution and advanced it in their laboratories.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Chemistry 2018 was divided, one half awarded to Frances H. Arnold \"for the directed evolution of enzymes\", the other half jointly to George P. Smith and Sir Gregory P. Winter \"for the phage display of peptides and antibodies\"",
+      "motivations": [
+        "for the directed evolution of enzymes",
+        "for the phage display of peptides and antibodies"
+      ],
+      "laureates": [
+        {
+          "id": "frances-h-arnold",
+          "name": "Frances H. Arnold",
+          "share": "1/2",
+          "motivation": "for the directed evolution of enzymes",
+          "born": {
+            "date": "1956-07-25",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 62,
+          "affiliations": [
+            {
+              "organization": "California Institute of Technology (Caltech)",
+              "country": "US"
+            }
+          ],
+          "work": "Evolution – the adaption of species to different environments – has created an enormous diversity of life. Frances Arnold has used the same principles – genetic change and selection – to develop proteins that solve humankind’s chemical problems. In 1993, Arnold conducted the first directed evolution of enzymes, which are proteins that catalyze chemical reactions. The uses of her results include more environmentally friendly manufacturing of chemical substances, such as pharmaceuticals, and the production of renewable fuels.",
+          "role": {
+            "summary": "Pioneered directed evolution to create improved enzymes for chemical manufacturing and renewable fuels.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "george-p-smith",
+          "name": "George P. Smith",
+          "share": "1/4",
+          "motivation": "for the phage display of peptides and antibodies",
+          "born": {
+            "date": "1941-03-10",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 77,
+          "affiliations": [
+            {
+              "organization": "University of Missouri",
+              "country": "US"
+            }
+          ],
+          "work": "Evolution – the adaption of species to different environments – has created an enormous diversity of life. George Smith has used the same principles – genetic change and selection – to develop proteins that solve humankind’s chemical problems. In 1985, he developed an elegant method known as phage display, where a bacteriophage – a virus that infects bacteria with its genes – can be used to evolve new proteins. This method has led to new pharmaceuticals, for example.",
+          "role": {
+            "summary": "Developed phage display, linking displayed proteins to their genetic instructions so selected variants can be evolved.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "sir-gregory-p-winter",
+          "name": "Sir Gregory P. Winter",
+          "share": "1/4",
+          "motivation": "for the phage display of peptides and antibodies",
+          "born": {
+            "date": "1951-04-14",
+            "country": "GB"
+          },
+          "died": null,
+          "approx_award_age": 67,
+          "affiliations": [
+            {
+              "organization": "MRC Laboratory of Molecular Biology",
+              "country": "GB"
+            }
+          ],
+          "work": "Evolution – the adaptation of species to different environments –has created an enormous diversity of life. Gregory Winter has used the same principles – genetic change and selection – for the directed evolution of antibodies. Specifically, he used phage display, a method where a bacteriophage – a virus that infects bacteria with its genes – is used to evolve new proteins. Since 2002 this has led to new pharmaceuticals, such as medications to counteract autoimmune diseases like rheumatoid arthritis.",
+          "role": {
+            "summary": "Applied phage display to evolve antibodies into targeted medicines for autoimmune disease and other conditions.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Directed evolution of enzymes",
+          "laureate_ids": [
+            "frances-h-arnold"
+          ],
+          "story": {
+            "question": {
+              "text": "Can evolution's cycles of genetic change and selection be used to improve enzymes for chemical problems?",
+              "sources": [
+                "popular-information",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Arnold conducted the first directed evolution of enzymes, using repeated mutation and selection to develop improved biocatalysts.",
+              "sources": [
+                "arnold-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Directed evolution enables more environmentally friendly chemical manufacturing, pharmaceuticals and renewable fuels.",
+              "sources": [
+                "arnold-facts",
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Phage display of peptides and antibodies",
+          "laureate_ids": [
+            "george-p-smith",
+            "sir-gregory-p-winter"
+          ],
+          "story": {
+            "question": {
+              "text": "Can a bacteriophage connect a displayed protein to its gene so selected proteins can be identified and evolved?",
+              "sources": [
+                "popular-information",
+                "presentation-speech"
+              ]
+            },
+            "advance": {
+              "text": "Smith developed phage display, and Winter used it for the directed evolution of antibodies that bind selected targets.",
+              "sources": [
+                "smith-facts",
+                "winter-facts",
+                "press-release",
+                "popular-information",
+                "scientific-background"
+              ]
+            },
+            "significance": {
+              "text": "Phage display led to antibody medicines for autoimmune diseases and to treatments that can neutralise toxins and counteract cancer.",
+              "sources": [
+                "press-release",
+                "popular-information"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/summary/"
+            }
+          ]
+        },
+        {
+          "id": "arnold-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "frances-h-arnold"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/arnold/facts/"
+            }
+          ]
+        },
+        {
+          "id": "smith-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "george-p-smith"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/smith/facts/"
+            }
+          ]
+        },
+        {
+          "id": "winter-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "sir-gregory-p-winter"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/winter/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/press-release/"
+            }
+          ]
+        },
+        {
+          "id": "press-release-revolution-illustration",
+          "title": "(R)evolution",
+          "kind": "official-illustration",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/press-fig1-revolution.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "A (r)evolution in chemistry",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/popular-chemistryprize2018.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Directed evolution of enzymes and binding proteins",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/advanced-chemistryprize-2018.pdf"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "arnold-nobel-lecture",
+          "title": "Innovation by Evolution: Bringing New Chemistry to Life",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "frances-h-arnold"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/arnold/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "arnold-nobel-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "frances-h-arnold"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/arnold-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "smith-nobel-lecture",
+          "title": "Phage Display: Simple Evolution in a Petri Dish",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "george-p-smith"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/smith/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "smith-lecture-slides",
+          "title": "Phage Display: Simple Evolution in a Petri Dish",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "george-p-smith"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/smith-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "smith-nobel-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "george-p-smith"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/smith-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "winter-nobel-lecture",
+          "title": "Harnessing Evolution to Make Medicines",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "sir-gregory-p-winter"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/chemistry/2018/winter/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "winter-lecture-slides",
+          "title": "Harnessing Evolution to Make Medicines",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "sir-gregory-p-winter"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/winter-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "winter-nobel-lecture-transcript",
+          "title": null,
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "sir-gregory-p-winter"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/winter-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 2,
+      "slides": [
+        {
+          "id": "smith-lecture-slides",
+          "title": "Phage Display: Simple Evolution in a Petri Dish",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "george-p-smith"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/smith-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "winter-lecture-slides",
+          "title": "Harnessing Evolution to Make Medicines",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "sir-gregory-p-winter"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/winter-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences/2018",
+      "category": "economic-sciences",
+      "category_label": "Economic Sciences",
+      "year": 2018,
+      "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2018",
+      "display": {
+        "label": "Nature and Knowledge in Economic Growth",
+        "one_liner": "Models explain how innovation and climate change shape long-run economic growth and guide public policy.",
+        "tags": [
+          "economic-growth",
+          "technological-innovation",
+          "climate-change"
+        ],
+        "figure": {
+          "src": "/prize-assets/economic-sciences-2018-popular-information-overview-image-789c4881fac5_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Diagram showing how the work of Paul Romer and William D. Nordhaus builds on the Solow growth model.",
+          "caption": "The work of both Laureates builds upon the Solow growth model, which received the Prize in Economic Sciences in 1987.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2018 was divided equally between William D. Nordhaus \"for integrating climate change into long-run macroeconomic analysis\" and Paul M. Romer \"for integrating technological innovations into long-run macroeconomic analysis\"",
+      "motivations": [
+        "for integrating climate change into long-run macroeconomic analysis",
+        "for integrating technological innovations into long-run macroeconomic analysis"
+      ],
+      "laureates": [
+        {
+          "id": "william-d-nordhaus",
+          "name": "William D. Nordhaus",
+          "share": "1/2",
+          "motivation": "for integrating climate change into long-run macroeconomic analysis",
+          "born": {
+            "date": "1941-05-31",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 77,
+          "affiliations": [
+            {
+              "organization": "Yale University",
+              "country": "US"
+            }
+          ],
+          "work": "At its heart, economics deals with the management of scarce resources. Nature dictates the main constraints on economic growth and our knowledge determines how well we deal with these constraints. William Nordhaus’ findings deal with interactions between society, the economy and climate change. In the mid-1990s, he created a quantitative model that describes the global interplay between the economy and the climate. Nordhaus’ model is used to examine the consequences of climate policy interventions, for example carbon taxes.",
+          "role": {
+            "summary": "Developed integrated assessment models that quantify interactions between the economy and climate change to evaluate climate policies.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        },
+        {
+          "id": "paul-m-romer",
+          "name": "Paul M. Romer",
+          "share": "1/2",
+          "motivation": "for integrating technological innovations into long-run macroeconomic analysis",
+          "born": {
+            "date": "1955",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 63,
+          "affiliations": [
+            {
+              "organization": "NYU Stern School of Business",
+              "country": "US"
+            }
+          ],
+          "work": "At its heart, economics deals with the management of scarce resources. Nature dictates the main constraints on economic growth and our knowledge determines how well we deal with these constraints. Paul Romer has demonstrated how knowledge can function as a driver of long-term economic growth. He showed how economic forces govern the willingness of firms to produce new ideas. Romer’s central theory, which was published in 1990, explains how ideas are different to other goods and require specific conditions to thrive in a market.",
+          "role": {
+            "summary": "Developed endogenous-growth theory explaining how market incentives for creating ideas can sustain long-run growth.",
+            "tags": [
+              "conceptual"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Technological innovation",
+          "laureate_ids": [
+            "paul-m-romer"
+          ],
+          "tags": [
+            "endogenous-growth",
+            "technological-innovation",
+            "economic-growth"
+          ],
+          "story": {
+            "question": {
+              "text": "Why do countries have large, persistent differences in long-run economic growth?",
+              "sources": [
+                "popular-information",
+                "advanced-information"
+              ]
+            },
+            "advance": {
+              "text": "Romer opened the technological-change ‘black box’ by explaining how purposeful market activity creates non-rival ideas and how their rivalry and excludability shape growth.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "advanced-information"
+              ]
+            },
+            "significance": {
+              "text": "His theory established the foundation for research on endogenous growth and helps identify policies that foster technological development.",
+              "sources": [
+                "popular-information",
+                "advanced-information",
+                "ceremony-speech"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Climate change",
+          "laureate_ids": [
+            "william-d-nordhaus"
+          ],
+          "tags": [
+            "climate-change",
+            "integrated-assessment-models",
+            "climate-policy"
+          ],
+          "story": {
+            "question": {
+              "text": "How can the global economy and the climate be analysed together when each affects the other over time?",
+              "sources": [
+                "popular-information",
+                "advanced-information"
+              ]
+            },
+            "advance": {
+              "text": "Nordhaus pioneered integrated assessment models linking carbon circulation, climate, and economic growth to quantify alternative climate-policy paths.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "advanced-information"
+              ]
+            },
+            "significance": {
+              "text": "These models make it possible to evaluate climate policies, including carbon taxes, by comparing their economic and climate consequences.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "nordhaus-nobel-lecture"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/"
+            }
+          ]
+        },
+        {
+          "id": "nordhaus-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "william-d-nordhaus"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/nordhaus/facts/"
+            }
+          ]
+        },
+        {
+          "id": "romer-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "paul-m-romer"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/romer/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/press-economicsciences2018.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Integrating nature and knowledge into economics",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/popular-economicsciencesprize2018.pdf"
+            }
+          ]
+        },
+        {
+          "id": "advanced-information",
+          "title": "Economic growth, technological change, and climate change",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/advanced-economicsciencesprize2018.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ceremony-speech",
+          "title": null,
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "nordhaus-nobel-lecture",
+          "title": "Climate change: The Ultimate Challenge for Economics",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "william-d-nordhaus"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/nordhaus/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "nordhaus-lecture-slides",
+          "title": "Climate change: The Ultimate Challenge for Economics",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "william-d-nordhaus"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/nordhaus-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "nordhaus-lecture-transcript",
+          "title": "Climate change: The Ultimate Challenge for Economics",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "william-d-nordhaus"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/nordhaus-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "romer-nobel-lecture",
+          "title": "On the Possibility of Progress",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "paul-m-romer"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/romer/lecture/"
+            }
+          ]
+        }
+      ],
+      "slide_count": 1,
+      "slides": [
+        {
+          "id": "nordhaus-lecture-slides",
+          "title": "Climate change: The Ultimate Challenge for Economics",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "william-d-nordhaus"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/nordhaus-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicine/2018",
+      "category": "medicine",
+      "category_label": "Physiology or Medicine",
+      "year": 2018,
+      "title": "The Nobel Prize in Physiology or Medicine 2018",
+      "display": {
+        "label": "Immune Checkpoint Cancer Therapy",
+        "one_liner": "Blocking CTLA-4 and PD-1 releases immune-system brakes, enabling T cells to attack tumours.",
+        "tags": [
+          "cancer-immunotherapy",
+          "immune-checkpoints",
+          "t-cells"
+        ],
+        "figure": {
+          "src": "/prize-assets/medicine-2018-press-release-overview-image-861126fd7517_2026-07-26.jpg",
+          "source_id": "press-release",
+          "alt": "Diagram comparing CTLA-4 and PD-1 immune checkpoints, and how antibodies release their brakes so T cells can attack cancer cells.",
+          "caption": "Blocking CTLA-4 or PD-1 releases distinct immune-system brakes, allowing T cells to attack cancer cells.",
+          "credit": "© The Nobel Committee for Physiology or Medicine. Illustrator: Mattias Karlén"
+        }
+      },
+      "statement": "The Nobel Prize in Physiology or Medicine 2018 was awarded jointly to James P. Allison and Tasuku Honjo \"for their discovery of cancer therapy by inhibition of negative immune regulation\"",
+      "motivations": [
+        "for their discovery of cancer therapy by inhibition of negative immune regulation"
+      ],
+      "laureates": [
+        {
+          "id": "james-p-allison",
+          "name": "James P. Allison",
+          "share": "1/2",
+          "motivation": "for their discovery of cancer therapy by inhibition of negative immune regulation",
+          "born": {
+            "date": "1948-08-07",
+            "country": "US"
+          },
+          "died": null,
+          "approx_award_age": 70,
+          "affiliations": [
+            {
+              "organization": "Parker Institute for Cancer Immunotherapy",
+              "country": "US"
+            },
+            {
+              "organization": "University of Texas MD Anderson Cancer Center",
+              "country": "US"
+            }
+          ],
+          "work": "Cancer kills millions of people every year and is one of humanity’s greatest health challenges. By stimulating the inherent ability of our immune system to attack tumor cells James Allison and Tasuku Honjo have established an entirely new principle for cancer therapy. In 1994–1995, Allison studied a known protein that functions as a brake on the immune system. He realized the potential of releasing the brake and thereby unleashing our immune cells to attack tumors. He then developed this concept into a new approach for treating patients.",
+          "role": {
+            "summary": "Showed that blocking the CTLA-4 immune checkpoint can release T-cell anti-tumour activity, establishing a new cancer-therapy principle.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        },
+        {
+          "id": "tasuku-honjo",
+          "name": "Tasuku Honjo",
+          "share": "1/2",
+          "motivation": "for their discovery of cancer therapy by inhibition of negative immune regulation",
+          "born": {
+            "date": "1942-01-27",
+            "country": "JP"
+          },
+          "died": null,
+          "approx_award_age": 76,
+          "affiliations": [
+            {
+              "organization": "Kyoto University",
+              "country": "JP"
+            }
+          ],
+          "work": "Cancer kills millions of people every year and is one of humanity’s greatest health challenges. By stimulating the inherent ability of our immune system to attack tumor cells Tasuku Honjo and James Allison have established an entirely new principle for cancer therapy. In 1992, Honjo discovered a protein on immune cells and, after careful exploration of its function, eventually revealed that it operates as a brake on the immune system. Therapies based on his discovery proved to be strikingly effective in the fight against cancer.",
+          "role": {
+            "summary": "Identified PD-1 as an immune checkpoint and showed that inhibiting this brake can enable anti-tumour immune responses.",
+            "tags": [
+              "conceptual",
+              "empirical"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "CTLA-4 checkpoint blockade",
+          "laureate_ids": [
+            "james-p-allison"
+          ],
+          "tags": [
+            "conceptual",
+            "empirical"
+          ],
+          "story": {
+            "question": {
+              "text": "Could a negative regulator of T-cell activation be turned into a cancer treatment?",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "article"
+              ]
+            },
+            "advance": {
+              "text": "Allison showed that CTLA-4 acts as an immune-system brake and developed antibody blockade to release anti-tumour T-cell activity.",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "article"
+              ]
+            },
+            "significance": {
+              "text": "The work established immune checkpoint inhibition as a new principle for cancer therapy.",
+              "sources": [
+                "press-release",
+                "scientific-background"
+              ]
+            }
+          }
+        },
+        {
+          "title": "PD-1 checkpoint blockade",
+          "laureate_ids": [
+            "tasuku-honjo"
+          ],
+          "tags": [
+            "conceptual",
+            "empirical"
+          ],
+          "story": {
+            "question": {
+              "text": "How does PD-1 regulate immune-cell activity, and can its inhibition help the immune system attack cancer?",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "article"
+              ]
+            },
+            "advance": {
+              "text": "Honjo identified PD-1 as a negative immune regulator and showed that blocking this distinct checkpoint can trigger anti-tumour responses.",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "article"
+              ]
+            },
+            "significance": {
+              "text": "PD-1 inhibition opened a second effective checkpoint-therapy route, with responses across multiple cancer types.",
+              "sources": [
+                "press-release",
+                "scientific-background",
+                "article"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2018/summary/"
+            }
+          ]
+        },
+        {
+          "id": "allison-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "james-p-allison"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2018/allison/facts/"
+            }
+          ]
+        },
+        {
+          "id": "honjo-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "tasuku-honjo"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2018/honjo/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2018/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/press-medicine2018.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Discovery of cancer therapy by inhibition of negative immune regulation",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2018/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/advanced-medicineprize2018.pdf"
+            }
+          ]
+        },
+        {
+          "id": "article",
+          "title": "Unleashing the power of the immune system to fight cancer",
+          "kind": "article",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2018/article/"
+            }
+          ]
+        },
+        {
+          "id": "presentation-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2018/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "james-p-allison-nobel-lecture",
+          "title": "Immune Checkpoint Blockade in Cancer Therapy",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "james-p-allison"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2018/allison/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "tasuku-honjo-nobel-lecture",
+          "title": "Serendipities of Acquired Immunity",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "tasuku-honjo"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/medicine/2018/honjo/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "james-p-allison-lecture-slides",
+          "title": "Immune Checkpoint Blockade in Cancer Therapy",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "james-p-allison"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/allison-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "tasuku-honjo-lecture-slides",
+          "title": "Serendipities of Acquired Immunity",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "tasuku-honjo"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/honjo-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "james-p-allison-lecture-transcript",
+          "title": "Immune Checkpoint Blockade in Cancer Therapy",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "james-p-allison"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/allison-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "tasuku-honjo-lecture-transcript",
+          "title": "Serendipities of Acquired Immunity",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "tasuku-honjo"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/honjo-lecture.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 2,
+      "slides": [
+        {
+          "id": "james-p-allison-lecture-slides",
+          "title": "Immune Checkpoint Blockade in Cancer Therapy",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "james-p-allison"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/allison-lecture-slides.pdf"
+            }
+          ]
+        },
+        {
+          "id": "tasuku-honjo-lecture-slides",
+          "title": "Serendipities of Acquired Immunity",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "tasuku-honjo"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/honjo-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics/2018",
+      "category": "physics",
+      "category_label": "Physics",
+      "year": 2018,
+      "title": "The Nobel Prize in Physics 2018",
+      "display": {
+        "label": "Tools Made of Light",
+        "one_liner": "Optical tweezers and chirped pulse amplification turned laser light into precise tools for biology, medicine and research.",
+        "tags": [
+          "laser-physics",
+          "optical-tweezers",
+          "chirped-pulse-amplification"
+        ],
+        "figure": {
+          "src": "/prize-assets/physics-2018-popular-information-overview-image-9c734d38c092_2026-07-26.jpg",
+          "source_id": "popular-information",
+          "alt": "Diagram of chirped pulse amplification: a laser pulse is stretched, amplified, and compressed into an intense short pulse.",
+          "caption": "Chirped pulse amplification produces intense ultrashort laser pulses by stretching, amplifying and compressing a pulse.",
+          "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+        }
+      },
+      "statement": "The Nobel Prize in Physics 2018 was awarded \"for groundbreaking inventions in the field of laser physics\" with one half to Arthur Ashkin \"for the optical tweezers and their application to biological systems\", the other half jointly to Gérard Mourou and Donna Strickland \"for their method of generating high-intensity, ultra-short optical pulses\"",
+      "motivations": [
+        "for the optical tweezers and their application to biological systems",
+        "for their method of generating high-intensity, ultra-short optical pulses"
+      ],
+      "laureates": [
+        {
+          "id": "arthur-ashkin",
+          "name": "Arthur Ashkin",
+          "share": "1/2",
+          "motivation": "for the optical tweezers and their application to biological systems",
+          "born": {
+            "date": "1922-09-02",
+            "country": "US"
+          },
+          "died": {
+            "date": "2020-09-21",
+            "country": "US"
+          },
+          "approx_award_age": 96,
+          "affiliations": [
+            {
+              "organization": "Bell Laboratories",
+              "country": "US"
+            }
+          ],
+          "work": "The sharp beams of laser light have given us new opportunities for deepening our knowledge about the world and shaping it. Arthur Ashkin invented optical tweezers that grab particles, atoms, molecules, and living cells with their laser beam fingers. The tweezers use laser light to push small particles towards the center of the beam and to hold them there. In 1987, Ashkin succeeded in capturing living bacteria without harming them. Optical tweezers are now widely used to investigate biological systems.",
+          "role": {
+            "summary": "Invented optical tweezers and established their use for trapping and studying living biological systems.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "gerard-mourou",
+          "name": "Gérard Mourou",
+          "share": "1/4",
+          "motivation": "for their method of generating high-intensity, ultra-short optical pulses",
+          "born": {
+            "date": "1944-06-22",
+            "country": "FR"
+          },
+          "died": null,
+          "approx_award_age": 74,
+          "affiliations": [
+            {
+              "organization": "École Polytechnique",
+              "country": "FR"
+            },
+            {
+              "organization": "University of Michigan",
+              "country": "US"
+            }
+          ],
+          "work": "The sharp beams of laser light have given us new opportunities for deepening our knowledge about the world and shaping it. In 1985, Donna Strickland and Gérard Mourou succeeded in creating ultrashort high-intensity laser pulses without destroying the amplifying material. First they stretched the laser pulses in time to reduce their peak power, then amplified them, and finally compressed them. The intensity of the pulse then increases dramatically. Chirped pulse amplification has many uses, including corrective eye surgeries.",
+          "role": {
+            "summary": "Co-developed chirped pulse amplification, a method that permits the generation of ultrashort, high-intensity laser pulses.",
+            "tags": [
+              "conceptual",
+              "engineering"
+            ]
+          }
+        },
+        {
+          "id": "donna-strickland",
+          "name": "Donna Strickland",
+          "share": "1/4",
+          "motivation": "for their method of generating high-intensity, ultra-short optical pulses",
+          "born": {
+            "date": "1959-05-27",
+            "country": "CA"
+          },
+          "died": null,
+          "approx_award_age": 59,
+          "affiliations": [
+            {
+              "organization": "University of Waterloo",
+              "country": "CA"
+            }
+          ],
+          "work": "The sharp beams of laser light have given us new opportunities for deepening our knowledge about the world and shaping it. In 1985, Gérard Mourou and Donna Strickland succeeded in creating ultrashort high-intensity laser pulses without destroying the amplifying material. First they stretched the laser pulses in time to reduce their peak power, then amplified them, and finally compressed them. The intensity of the pulse then increases dramatically. Chirped pulse amplification has many uses, including corrective eye surgeries.",
+          "role": {
+            "summary": "Co-developed and demonstrated chirped pulse amplification for high-intensity ultrashort optical pulses.",
+            "tags": [
+              "empirical",
+              "engineering"
+            ]
+          }
+        }
+      ],
+      "contributions": [
+        {
+          "title": "Optical tweezers for biological systems",
+          "laureate_ids": [
+            "arthur-ashkin"
+          ],
+          "story": {
+            "question": {
+              "text": "How can tiny particles and living cells be held, examined and manipulated without damaging them?",
+              "sources": [
+                "popular-information",
+                "ashkin-facts"
+              ]
+            },
+            "advance": {
+              "text": "Ashkin invented optical tweezers, using a focused laser beam to push particles toward the beam centre and hold them in a light trap.",
+              "sources": [
+                "ashkin-facts",
+                "popular-information",
+                "ashkin-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "The technique enabled the observation and control of biological machinery and is widely used to investigate biological systems.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "ashkin-facts"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Chirped pulse amplification",
+          "laureate_ids": [
+            "gerard-mourou",
+            "donna-strickland"
+          ],
+          "story": {
+            "question": {
+              "text": "How can laser pulses be amplified to extreme peak intensity without destroying the amplifying material?",
+              "sources": [
+                "mourou-facts",
+                "strickland-facts",
+                "popular-information"
+              ]
+            },
+            "advance": {
+              "text": "Mourou and Strickland developed chirped pulse amplification: stretch a pulse to reduce its peak power, amplify it, then compress it so its intensity rises dramatically.",
+              "sources": [
+                "mourou-facts",
+                "strickland-facts",
+                "scientific-background",
+                "mourou-nobel-lecture",
+                "strickland-nobel-lecture"
+              ]
+            },
+            "significance": {
+              "text": "The method opened new research areas and broad industrial and medical applications, including corrective eye surgery.",
+              "sources": [
+                "press-release",
+                "popular-information",
+                "mourou-facts",
+                "strickland-facts"
+              ]
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "summary",
+          "title": null,
+          "kind": "summary",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/summary/"
+            }
+          ]
+        },
+        {
+          "id": "ashkin-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "arthur-ashkin"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/ashkin/facts/"
+            }
+          ]
+        },
+        {
+          "id": "mourou-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "gerard-mourou"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/mourou/facts/"
+            }
+          ]
+        },
+        {
+          "id": "strickland-facts",
+          "title": null,
+          "kind": "laureate-facts",
+          "laureate_ids": [
+            "donna-strickland"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/strickland/facts/"
+            }
+          ]
+        },
+        {
+          "id": "press-release",
+          "title": null,
+          "kind": "press-release",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/press-physics2018.pdf"
+            }
+          ]
+        },
+        {
+          "id": "popular-information",
+          "title": "Tools made of light",
+          "kind": "popular-information",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/popular-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/popular-physicsprize2018.pdf"
+            }
+          ]
+        },
+        {
+          "id": "scientific-background",
+          "title": "Groundbreaking inventions in laser physics",
+          "kind": "scientific-background",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/advanced-information/"
+            },
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/advanced-physicsprize2018.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ceremony-speech",
+          "title": "Award ceremony speech",
+          "kind": "presentation-speech",
+          "laureate_ids": [],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/ceremony-speech/"
+            }
+          ]
+        },
+        {
+          "id": "ashkin-nobel-lecture",
+          "title": "Optical Tweezers and their Application to Biological Systems",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "arthur-ashkin"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/ashkin/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "ashkin-lecture-transcript",
+          "title": "Optical Tweezers and their Application to Biological Systems",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "arthur-ashkin"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/ashkin-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "mourou-nobel-lecture",
+          "title": "Extreme Light Physics and Application",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "gerard-mourou"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/mourou/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "mourou-lecture-transcript",
+          "title": "Extreme Light Physics and Application",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "gerard-mourou"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/mourou-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "strickland-nobel-lecture",
+          "title": "Generating High-Intensity Ultrashort Optical Pulses",
+          "kind": "nobel-lecture",
+          "laureate_ids": [
+            "donna-strickland"
+          ],
+          "representations": [
+            {
+              "format": "html",
+              "language": "en",
+              "url": "https://www.nobelprize.org/prizes/physics/2018/strickland/lecture/"
+            }
+          ]
+        },
+        {
+          "id": "strickland-lecture-transcript",
+          "title": "Generating High-Intensity Ultrashort Optical Pulses",
+          "kind": "lecture-transcript",
+          "laureate_ids": [
+            "donna-strickland"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2018/10/strickland-lecture.pdf"
+            }
+          ]
+        },
+        {
+          "id": "strickland-lecture-slides",
+          "title": "Generating High-Intensity Ultrashort Optical Pulses",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "donna-strickland"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/03/strickland-lecture-slides.pdf"
+            }
+          ]
+        }
+      ],
+      "slide_count": 1,
+      "slides": [
+        {
+          "id": "strickland-lecture-slides",
+          "title": "Generating High-Intensity Ultrashort Optical Pulses",
+          "kind": "lecture-slides",
+          "laureate_ids": [
+            "donna-strickland"
+          ],
+          "representations": [
+            {
+              "format": "pdf",
+              "language": "en",
+              "url": "https://www.nobelprize.org/uploads/2025/03/strickland-lecture-slides.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "chemistry/2007",
       "category": "chemistry",
       "category_label": "Chemistry",
@@ -8886,28 +12278,28 @@
   "rankings": {
     "institutions": [
       {
+        "name": "Massachusetts Institute of Technology (MIT)",
+        "laureate_affiliations": 6,
+        "prize_count": 4
+      },
+      {
         "name": "University of California, Berkeley",
         "laureate_affiliations": 5,
         "prize_count": 5
       },
       {
-        "name": "Massachusetts Institute of Technology (MIT)",
+        "name": "Howard Hughes Medical Institute",
         "laureate_affiliations": 4,
-        "prize_count": 3
+        "prize_count": 4
+      },
+      {
+        "name": "Princeton University",
+        "laureate_affiliations": 4,
+        "prize_count": 4
       },
       {
         "name": "Stanford University",
         "laureate_affiliations": 4,
-        "prize_count": 3
-      },
-      {
-        "name": "Howard Hughes Medical Institute",
-        "laureate_affiliations": 3,
-        "prize_count": 3
-      },
-      {
-        "name": "Princeton University",
-        "laureate_affiliations": 3,
         "prize_count": 3
       },
       {
@@ -8919,6 +12311,26 @@
         "name": "Google DeepMind",
         "laureate_affiliations": 2,
         "prize_count": 1
+      },
+      {
+        "name": "Harvard Medical School",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "name": "Harvard University",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "name": "Kyoto University",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "name": "MRC Laboratory of Molecular Biology",
+        "laureate_affiliations": 2,
+        "prize_count": 2
       },
       {
         "name": "Scripps Research",
@@ -8936,7 +12348,52 @@
         "prize_count": 2
       },
       {
+        "name": "University of Geneva",
+        "laureate_affiliations": 2,
+        "prize_count": 1
+      },
+      {
+        "name": "University of Oxford",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "name": "Yale University",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "name": "École Polytechnique",
+        "laureate_affiliations": 2,
+        "prize_count": 2
+      },
+      {
+        "name": "Asahi Kasei Corporation",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Bell Laboratories",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Binghamton University, State University of New York",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Brigham and Women's Hospital",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Brown University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "California Institute of Technology (Caltech)",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -8951,7 +12408,17 @@
         "prize_count": 1
       },
       {
+        "name": "Dana-Farber Cancer Institute",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Eitan Berglas School of Economics, Tel Aviv University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Francis Crick Institute",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -8962,16 +12429,6 @@
       },
       {
         "name": "Google Quantum AI",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
-        "name": "Harvard Medical School",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
-        "name": "Harvard University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -9001,12 +12458,12 @@
         "prize_count": 1
       },
       {
-        "name": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik",
+        "name": "Johns Hopkins University",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
       {
-        "name": "Kyoto University",
+        "name": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -9027,11 +12484,6 @@
       },
       {
         "name": "Lund University",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
-        "name": "MRC Laboratory of Molecular Biology",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -9071,6 +12523,16 @@
         "prize_count": 1
       },
       {
+        "name": "Meijo University",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "NYU Stern School of Business",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Nancy University",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -9092,6 +12554,11 @@
       },
       {
         "name": "Okinawa Institute of Science and Technology",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "Parker Institute for Cancer Immunotherapy",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -9166,6 +12633,11 @@
         "prize_count": 1
       },
       {
+        "name": "University of Cambridge",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "University of Copenhagen",
         "laureate_affiliations": 1,
         "prize_count": 1
@@ -9176,12 +12648,27 @@
         "prize_count": 1
       },
       {
-        "name": "University of Oxford",
+        "name": "University of Michigan",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University of Missouri",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
       {
         "name": "University of Pennsylvania",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University of Texas",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
+        "name": "University of Texas MD Anderson Cancer Center",
         "laureate_affiliations": 1,
         "prize_count": 1
       },
@@ -9201,17 +12688,12 @@
         "prize_count": 1
       },
       {
+        "name": "University of Waterloo",
+        "laureate_affiliations": 1,
+        "prize_count": 1
+      },
+      {
         "name": "Washington University",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
-        "name": "Yale University",
-        "laureate_affiliations": 1,
-        "prize_count": 1
-      },
-      {
-        "name": "École Polytechnique",
         "laureate_affiliations": 1,
         "prize_count": 1
       }
@@ -9219,8 +12701,8 @@
     "countries": [
       {
         "code": "US",
-        "laureate_affiliations": 42,
-        "prize_count": 23
+        "laureate_affiliations": 57,
+        "prize_count": 31
       },
       {
         "code": "DE",
@@ -9229,28 +12711,28 @@
       },
       {
         "code": "GB",
+        "laureate_affiliations": 8,
+        "prize_count": 7
+      },
+      {
+        "code": "FR",
         "laureate_affiliations": 5,
         "prize_count": 4
       },
       {
-        "code": "FR",
-        "laureate_affiliations": 4,
-        "prize_count": 3
-      },
-      {
         "code": "JP",
-        "laureate_affiliations": 3,
-        "prize_count": 3
-      },
-      {
-        "code": "CA",
-        "laureate_affiliations": 2,
-        "prize_count": 2
+        "laureate_affiliations": 5,
+        "prize_count": 5
       },
       {
         "code": "CH",
-        "laureate_affiliations": 2,
-        "prize_count": 1
+        "laureate_affiliations": 4,
+        "prize_count": 2
+      },
+      {
+        "code": "CA",
+        "laureate_affiliations": 3,
+        "prize_count": 3
       },
       {
         "code": "AT",
@@ -9318,6 +12800,13 @@
         "age": 42
       },
       {
+        "prize_id": "economic-sciences/2019",
+        "category": "Economic Sciences",
+        "year": 2019,
+        "laureate": "Esther Duflo",
+        "age": 47
+      },
+      {
         "prize_id": "chemistry/2024",
         "category": "Chemistry",
         "year": 2024,
@@ -9332,21 +12821,28 @@
         "age": 52
       },
       {
-        "prize_id": "chemistry/2021",
-        "category": "Chemistry",
-        "year": 2021,
-        "laureate": "Benjamin List",
-        "age": 53
-      },
-      {
-        "prize_id": "chemistry/2021",
-        "category": "Chemistry",
-        "year": 2021,
-        "laureate": "David W.C. MacMillan",
+        "prize_id": "physics/2019",
+        "category": "Physics",
+        "year": 2019,
+        "laureate": "Didier Queloz",
         "age": 53
       }
     ],
     "oldest": [
+      {
+        "prize_id": "chemistry/2019",
+        "category": "Chemistry",
+        "year": 2019,
+        "laureate": "John B. Goodenough",
+        "age": 97
+      },
+      {
+        "prize_id": "physics/2018",
+        "category": "Physics",
+        "year": 2018,
+        "laureate": "Arthur Ashkin",
+        "age": 96
+      },
       {
         "prize_id": "physics/2024",
         "category": "Physics",
@@ -9388,20 +12884,6 @@
         "year": 2020,
         "laureate": "Harvey J. Alter",
         "age": 85
-      },
-      {
-        "prize_id": "physics/2025",
-        "category": "Physics",
-        "year": 2025,
-        "laureate": "John Clarke",
-        "age": 83
-      },
-      {
-        "prize_id": "economic-sciences/2020",
-        "category": "Economic Sciences",
-        "year": 2020,
-        "laureate": "Robert B. Wilson",
-        "age": 83
       }
     ],
     "age_method": "Approximate age = prize year − birth year."
@@ -9415,13 +12897,15 @@
       "prize_ids": [
         "chemistry/1912",
         "chemistry/2007",
+        "chemistry/2018",
         "chemistry/2021",
         "chemistry/2025"
       ],
-      "prize_count": 4,
+      "prize_count": 5,
       "prize_titles": [
         "Grignard Reagents · Catalytic Hydrogenation",
         "Surface Chemistry",
+        "Directed Evolution",
         "Asymmetric Organocatalysis",
         "Metal–Organic Frameworks (MOFs)"
       ],
@@ -9447,13 +12931,17 @@
       "kind": "field",
       "description": "Protein structure, design, prediction, and biological function.",
       "prize_ids": [
+        "chemistry/2018",
         "chemistry/2024",
+        "medicine/2018",
         "medicine/2023",
         "medicine/2024"
       ],
-      "prize_count": 3,
+      "prize_count": 5,
       "prize_titles": [
+        "Directed Evolution",
         "Protein Design · Structure Prediction",
+        "Immune Checkpoint Cancer Therapy",
         "Nucleoside-Modified mRNA Vaccines",
         "microRNA · Gene Regulation"
       ],
@@ -9483,18 +12971,22 @@
       "kind": "field",
       "description": "Immune regulation, antibodies, lymphocytes, and immune tolerance.",
       "prize_ids": [
+        "chemistry/2018",
         "chemistry/2020",
         "medicine/1984",
+        "medicine/2018",
         "medicine/2020",
         "medicine/2022",
         "medicine/2023",
         "medicine/2024",
         "medicine/2025"
       ],
-      "prize_count": 7,
+      "prize_count": 9,
       "prize_titles": [
+        "Directed Evolution",
         "CRISPR–Cas9 Genome Editing",
         "Immune-System Theory · Monoclonal Antibodies",
+        "Immune Checkpoint Cancer Therapy",
         "Discovery of Hepatitis C Virus",
         "Ancient Genomes and Human Evolution",
         "Nucleoside-Modified mRNA Vaccines",
@@ -9543,10 +13035,12 @@
       "kind": "economic-question",
       "description": "Technological progress, creative destruction, and sustained economic growth.",
       "prize_ids": [
+        "economic-sciences/2018",
         "economic-sciences/2025"
       ],
-      "prize_count": 1,
+      "prize_count": 2,
       "prize_titles": [
+        "Nature and Knowledge in Economic Growth",
         "Innovation-Driven Economic Growth"
       ],
       "children": []

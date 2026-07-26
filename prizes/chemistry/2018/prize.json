@@ -1,0 +1,490 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2018",
+  "category": "chemistry",
+  "year": 2018,
+  "title": "The Nobel Prize in Chemistry 2018",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2018 was divided, one half awarded to Frances H. Arnold \"for the directed evolution of enzymes\", the other half jointly to George P. Smith and Sir Gregory P. Winter \"for the phage display of peptides and antibodies\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "frances-h-arnold",
+      "name": "Frances H. Arnold",
+      "share": "1/2",
+      "motivation": "for the directed evolution of enzymes",
+      "born": {
+        "date": "1956-07-25",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "California Institute of Technology (Caltech)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Evolution – the adaption of species to different environments – has created an enormous diversity of life. Frances Arnold has used the same principles – genetic change and selection – to develop proteins that solve humankind’s chemical problems. In 1993, Arnold conducted the first directed evolution of enzymes, which are proteins that catalyze chemical reactions. The uses of her results include more environmentally friendly manufacturing of chemical substances, such as pharmaceuticals, and the production of renewable fuels."
+      },
+      "facts_source_id": "arnold-facts",
+      "role": {
+        "summary": "Pioneered directed evolution to create improved enzymes for chemical manufacturing and renewable fuels.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "arnold-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "arnold-nobel-lecture",
+          "arnold-nobel-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "george-p-smith",
+      "name": "George P. Smith",
+      "share": "1/4",
+      "motivation": "for the phage display of peptides and antibodies",
+      "born": {
+        "date": "1941-03-10",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Missouri",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Evolution – the adaption of species to different environments – has created an enormous diversity of life. George Smith has used the same principles – genetic change and selection – to develop proteins that solve humankind’s chemical problems. In 1985, he developed an elegant method known as phage display, where a bacteriophage – a virus that infects bacteria with its genes – can be used to evolve new proteins. This method has led to new pharmaceuticals, for example."
+      },
+      "facts_source_id": "smith-facts",
+      "role": {
+        "summary": "Developed phage display, linking displayed proteins to their genetic instructions so selected variants can be evolved.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "smith-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "smith-nobel-lecture",
+          "smith-lecture-slides",
+          "smith-nobel-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "sir-gregory-p-winter",
+      "name": "Sir Gregory P. Winter",
+      "share": "1/4",
+      "motivation": "for the phage display of peptides and antibodies",
+      "born": {
+        "date": "1951-04-14",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "MRC Laboratory of Molecular Biology",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Evolution – the adaptation of species to different environments –has created an enormous diversity of life. Gregory Winter has used the same principles – genetic change and selection – for the directed evolution of antibodies. Specifically, he used phage display, a method where a bacteriophage – a virus that infects bacteria with its genes – is used to evolve new proteins. Since 2002 this has led to new pharmaceuticals, such as medications to counteract autoimmune diseases like rheumatoid arthritis."
+      },
+      "facts_source_id": "winter-facts",
+      "role": {
+        "summary": "Applied phage display to evolve antibodies into targeted medicines for autoimmune disease and other conditions.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "winter-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "winter-nobel-lecture",
+          "winter-lecture-slides",
+          "winter-nobel-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "arnold-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "frances-h-arnold"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/arnold/facts/",
+          "path": "sources/arnold-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "smith-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "george-p-smith"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/smith/facts/",
+          "path": "sources/smith-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "winter-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-gregory-p-winter"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/winter/facts/",
+          "path": "sources/winter-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release-revolution-illustration",
+      "title": "(R)evolution",
+      "kind": "official-illustration",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/press-fig1-revolution.pdf",
+          "path": "sources/press-release-revolution-illustration_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "A (r)evolution in chemistry",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/popular-chemistryprize2018.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Directed evolution of enzymes and binding proteins",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-chemistryprize-2018.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "arnold-nobel-lecture",
+      "title": "Innovation by Evolution: Bringing New Chemistry to Life",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "frances-h-arnold"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/arnold/lecture/",
+          "path": "sources/arnold-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "arnold-nobel-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "frances-h-arnold"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/arnold-lecture.pdf",
+          "path": "sources/arnold-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "smith-nobel-lecture",
+      "title": "Phage Display: Simple Evolution in a Petri Dish",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "george-p-smith"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/smith/lecture/",
+          "path": "sources/smith-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "smith-lecture-slides",
+      "title": "Phage Display: Simple Evolution in a Petri Dish",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "george-p-smith"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/smith-lecture-slides.pdf",
+          "path": "sources/smith-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "smith-nobel-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "george-p-smith"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/smith-lecture.pdf",
+          "path": "sources/smith-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "winter-nobel-lecture",
+      "title": "Harnessing Evolution to Make Medicines",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-gregory-p-winter"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/winter/lecture/",
+          "path": "sources/winter-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "winter-lecture-slides",
+      "title": "Harnessing Evolution to Make Medicines",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-gregory-p-winter"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/winter-lecture-slides.pdf",
+          "path": "sources/winter-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "winter-nobel-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-gregory-p-winter"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/winter-lecture.pdf",
+          "path": "sources/winter-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Directed Evolution",
+    "one_liner": "Harnessing genetic variation and selection to create improved enzymes and targeted antibody medicines.",
+    "tags": [
+      "directed-evolution",
+      "enzyme-engineering",
+      "phage-display",
+      "antibody-medicines"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-8f6f9dde70b5_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Silhouettes progress from an ape to a scientist holding a laboratory flask, representing humans harnessing evolution in the laboratory.",
+      "caption": "The 2018 Chemistry laureates harnessed evolution and advanced it in their laboratories.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Directed evolution of enzymes",
+      "laureate_ids": [
+        "frances-h-arnold"
+      ],
+      "story": {
+        "question": {
+          "text": "Can evolution's cycles of genetic change and selection be used to improve enzymes for chemical problems?",
+          "sources": [
+            "popular-information",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Arnold conducted the first directed evolution of enzymes, using repeated mutation and selection to develop improved biocatalysts.",
+          "sources": [
+            "arnold-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Directed evolution enables more environmentally friendly chemical manufacturing, pharmaceuticals and renewable fuels.",
+          "sources": [
+            "arnold-facts",
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Phage display of peptides and antibodies",
+      "laureate_ids": [
+        "george-p-smith",
+        "sir-gregory-p-winter"
+      ],
+      "story": {
+        "question": {
+          "text": "Can a bacteriophage connect a displayed protein to its gene so selected proteins can be identified and evolved?",
+          "sources": [
+            "popular-information",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Smith developed phage display, and Winter used it for the directed evolution of antibodies that bind selected targets.",
+          "sources": [
+            "smith-facts",
+            "winter-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Phage display led to antibody medicines for autoimmune diseases and to treatments that can neutralise toxins and counteract cancer.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

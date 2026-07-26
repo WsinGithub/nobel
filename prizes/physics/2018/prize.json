@@ -1,0 +1,462 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2018",
+  "category": "physics",
+  "year": 2018,
+  "title": "The Nobel Prize in Physics 2018",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2018 was awarded \"for groundbreaking inventions in the field of laser physics\" with one half to Arthur Ashkin \"for the optical tweezers and their application to biological systems\", the other half jointly to Gérard Mourou and Donna Strickland \"for their method of generating high-intensity, ultra-short optical pulses\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "arthur-ashkin",
+      "name": "Arthur Ashkin",
+      "share": "1/2",
+      "motivation": "for the optical tweezers and their application to biological systems",
+      "born": {
+        "date": "1922-09-02",
+        "country": "US"
+      },
+      "died": {
+        "date": "2020-09-21",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Bell Laboratories",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The sharp beams of laser light have given us new opportunities for deepening our knowledge about the world and shaping it. Arthur Ashkin invented optical tweezers that grab particles, atoms, molecules, and living cells with their laser beam fingers. The tweezers use laser light to push small particles towards the center of the beam and to hold them there. In 1987, Ashkin succeeded in capturing living bacteria without harming them. Optical tweezers are now widely used to investigate biological systems."
+      },
+      "facts_source_id": "ashkin-facts",
+      "role": {
+        "summary": "Invented optical tweezers and established their use for trapping and studying living biological systems.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ashkin-facts",
+          "popular-information",
+          "ashkin-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "gerard-mourou",
+      "name": "Gérard Mourou",
+      "share": "1/4",
+      "motivation": "for their method of generating high-intensity, ultra-short optical pulses",
+      "born": {
+        "date": "1944-06-22",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "École Polytechnique",
+          "country": "FR"
+        },
+        {
+          "organization": "University of Michigan",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The sharp beams of laser light have given us new opportunities for deepening our knowledge about the world and shaping it. In 1985, Donna Strickland and Gérard Mourou succeeded in creating ultrashort high-intensity laser pulses without destroying the amplifying material. First they stretched the laser pulses in time to reduce their peak power, then amplified them, and finally compressed them. The intensity of the pulse then increases dramatically. Chirped pulse amplification has many uses, including corrective eye surgeries."
+      },
+      "facts_source_id": "mourou-facts",
+      "role": {
+        "summary": "Co-developed chirped pulse amplification, a method that permits the generation of ultrashort, high-intensity laser pulses.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "mourou-facts",
+          "popular-information",
+          "mourou-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "donna-strickland",
+      "name": "Donna Strickland",
+      "share": "1/4",
+      "motivation": "for their method of generating high-intensity, ultra-short optical pulses",
+      "born": {
+        "date": "1959-05-27",
+        "country": "CA"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Waterloo",
+          "country": "CA"
+        }
+      ],
+      "work": {
+        "official_text": "The sharp beams of laser light have given us new opportunities for deepening our knowledge about the world and shaping it. In 1985, Gérard Mourou and Donna Strickland succeeded in creating ultrashort high-intensity laser pulses without destroying the amplifying material. First they stretched the laser pulses in time to reduce their peak power, then amplified them, and finally compressed them. The intensity of the pulse then increases dramatically. Chirped pulse amplification has many uses, including corrective eye surgeries."
+      },
+      "facts_source_id": "strickland-facts",
+      "role": {
+        "summary": "Co-developed and demonstrated chirped pulse amplification for high-intensity ultrashort optical pulses.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "strickland-facts",
+          "popular-information",
+          "strickland-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "ashkin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "arthur-ashkin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/ashkin/facts/",
+          "path": "sources/ashkin-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "mourou-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "gerard-mourou"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/mourou/facts/",
+          "path": "sources/mourou-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "strickland-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "donna-strickland"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/strickland/facts/",
+          "path": "sources/strickland-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/press-physics2018.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Tools made of light",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/popular-physicsprize2018.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Groundbreaking inventions in laser physics",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-physicsprize2018.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "ashkin-nobel-lecture",
+      "title": "Optical Tweezers and their Application to Biological Systems",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "arthur-ashkin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/ashkin/lecture/",
+          "path": "sources/ashkin-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "ashkin-lecture-transcript",
+      "title": "Optical Tweezers and their Application to Biological Systems",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "arthur-ashkin"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/ashkin-lecture.pdf",
+          "path": "sources/ashkin-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mourou-nobel-lecture",
+      "title": "Extreme Light Physics and Application",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerard-mourou"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/mourou/lecture/",
+          "path": "sources/mourou-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "mourou-lecture-transcript",
+      "title": "Extreme Light Physics and Application",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerard-mourou"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/mourou-lecture.pdf",
+          "path": "sources/mourou-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "strickland-nobel-lecture",
+      "title": "Generating High-Intensity Ultrashort Optical Pulses",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "donna-strickland"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2018/strickland/lecture/",
+          "path": "sources/strickland-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "strickland-lecture-transcript",
+      "title": "Generating High-Intensity Ultrashort Optical Pulses",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "donna-strickland"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/strickland-lecture.pdf",
+          "path": "sources/strickland-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "strickland-lecture-slides",
+      "title": "Generating High-Intensity Ultrashort Optical Pulses",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "donna-strickland"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2025/03/strickland-lecture-slides.pdf",
+          "path": "sources/strickland-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Tools Made of Light",
+    "one_liner": "Optical tweezers and chirped pulse amplification turned laser light into precise tools for biology, medicine and research.",
+    "tags": [
+      "laser-physics",
+      "optical-tweezers",
+      "chirped-pulse-amplification"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-9c734d38c092_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram of chirped pulse amplification: a laser pulse is stretched, amplified, and compressed into an intense short pulse.",
+      "caption": "Chirped pulse amplification produces intense ultrashort laser pulses by stretching, amplifying and compressing a pulse.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Optical tweezers for biological systems",
+      "laureate_ids": [
+        "arthur-ashkin"
+      ],
+      "story": {
+        "question": {
+          "text": "How can tiny particles and living cells be held, examined and manipulated without damaging them?",
+          "sources": [
+            "popular-information",
+            "ashkin-facts"
+          ]
+        },
+        "advance": {
+          "text": "Ashkin invented optical tweezers, using a focused laser beam to push particles toward the beam centre and hold them in a light trap.",
+          "sources": [
+            "ashkin-facts",
+            "popular-information",
+            "ashkin-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The technique enabled the observation and control of biological machinery and is widely used to investigate biological systems.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "ashkin-facts"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Chirped pulse amplification",
+      "laureate_ids": [
+        "gerard-mourou",
+        "donna-strickland"
+      ],
+      "story": {
+        "question": {
+          "text": "How can laser pulses be amplified to extreme peak intensity without destroying the amplifying material?",
+          "sources": [
+            "mourou-facts",
+            "strickland-facts",
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Mourou and Strickland developed chirped pulse amplification: stretch a pulse to reduce its peak power, amplify it, then compress it so its intensity rises dramatically.",
+          "sources": [
+            "mourou-facts",
+            "strickland-facts",
+            "scientific-background",
+            "mourou-nobel-lecture",
+            "strickland-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The method opened new research areas and broad industrial and medical applications, including corrective eye surgery.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "mourou-facts",
+            "strickland-facts"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2019",
+  "category": "economic-sciences",
+  "year": 2019,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2019",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2019 was awarded jointly to Abhijit Banerjee, Esther Duflo and Michael Kremer \"for their experimental approach to alleviating global poverty\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "abhijit-banerjee",
+      "name": "Abhijit Banerjee",
+      "share": "1/3",
+      "motivation": "for their experimental approach to alleviating global poverty",
+      "born": {
+        "date": "1961-02-21",
+        "country": "IN"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One of humanity’s most urgent issues is the reduction of global poverty, in all its forms. Abhijit Banerjee, Esther Duflo, and Michael Kremer have introduced a new approach to obtaining reliable answers about the best ways to fight global poverty. It involves dividing this issue into smaller, more manageable, questions. Since the mid-1990s, they have been able to test a range of interventions in different areas using field experiments, for example for improving educational outcomes or child health."
+      },
+      "facts_source_id": "banerjee-facts",
+      "role": {
+        "summary": "Used field experiments to test practical poverty interventions, including approaches to improve education and child health.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "banerjee-facts",
+          "press-release",
+          "popular-information",
+          "advanced-information",
+          "banerjee-nobel-lecture",
+          "banerjee-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "esther-duflo",
+      "name": "Esther Duflo",
+      "share": "1/3",
+      "motivation": "for their experimental approach to alleviating global poverty",
+      "born": {
+        "date": "1972-10-25",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One of humanity’s most urgent issues is the reduction of global poverty, in all its forms. Abhijit Banerjee, Esther Duflo, and Michael Kremer have introduced a new approach to obtaining reliable answers about the best ways to fight global poverty. It involves dividing this issue into smaller, more manageable, questions. Since the mid-1990s, they have been able to test a range of interventions in different areas using field experiments, for example for improving educational outcomes or child health."
+      },
+      "facts_source_id": "duflo-facts",
+      "role": {
+        "summary": "Applied and advanced field experiments to identify effective policies for reducing poverty, notably in education and health.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "duflo-facts",
+          "press-release",
+          "popular-information",
+          "advanced-information",
+          "duflo-nobel-lecture",
+          "duflo-lecture-slides",
+          "duflo-lecture-transcript"
+        ]
+      }
+    },
+    {
+      "id": "michael-kremer",
+      "name": "Michael Kremer",
+      "share": "1/3",
+      "motivation": "for their experimental approach to alleviating global poverty",
+      "born": {
+        "date": "1964-11-12",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One of humanity’s most urgent issues is the reduction of global poverty, in all its forms. Abhijit Banerjee, Esther Duflo, and Michael Kremer have introduced a new approach to obtaining reliable answers about the best ways to fight global poverty. It involves dividing this issue into smaller, more manageable, questions. Since the mid-1990s, they have been able to test a range of interventions in different areas using field experiments, for example for improving educational outcomes or child health."
+      },
+      "facts_source_id": "kremer-facts",
+      "role": {
+        "summary": "Demonstrated early how field experiments can evaluate interventions in education and health, helping establish the experimental approach in development economics.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "kremer-facts",
+          "press-release",
+          "popular-information",
+          "advanced-information",
+          "kremer-nobel-lecture",
+          "kremer-lecture-transcript"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "banerjee-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "abhijit-banerjee"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/banerjee/facts/",
+          "path": "sources/banerjee-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "duflo-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "esther-duflo"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/duflo/facts/",
+          "path": "sources/duflo-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "kremer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "michael-kremer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/kremer/facts/",
+          "path": "sources/kremer-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/press-economicsciences2019-2.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Research to help the world's poor",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/popular-information/",
+          "path": "sources/popular-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/popular-economicsciencesprize2019-2.pdf",
+          "path": "sources/popular-information_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "advanced-information",
+      "title": "Understanding development and poverty alleviation",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/advanced-information/",
+          "path": "sources/advanced-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/advanced-economicsciencesprize2019.pdf",
+          "path": "sources/advanced-information_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "banerjee-nobel-lecture",
+      "title": "Field Experiments and the Practice of Economics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "abhijit-banerjee"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/banerjee/lecture/",
+          "path": "sources/banerjee-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "banerjee-lecture-transcript",
+      "title": "Field Experiments and the Practice of Economics",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "abhijit-banerjee"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/banerjee-lecture.pdf",
+          "path": "sources/banerjee-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "duflo-nobel-lecture",
+      "title": "Field Experiments and the Practice of Policy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "esther-duflo"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/duflo/lecture/",
+          "path": "sources/duflo-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "duflo-lecture-slides",
+      "title": "Field Experiments and the Practice of Policy",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "esther-duflo"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/duflo-lecture-slides.pdf",
+          "path": "sources/duflo-lecture-slides_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "duflo-lecture-transcript",
+      "title": "Field Experiments and the Practice of Policy",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "esther-duflo"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/duflo-lecture.pdf",
+          "path": "sources/duflo-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kremer-nobel-lecture",
+      "title": "Experimentation, Innovation, and Economics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-kremer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/kremer/lecture/",
+          "path": "sources/kremer-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "kremer-lecture-transcript",
+      "title": "Experimentation, Innovation, and Economics",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-kremer"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/kremer-lecture.pdf",
+          "path": "sources/kremer-lecture_2026-07-25.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Evidence for Fighting Poverty",
+    "one_liner": "Field experiments transformed how development economics tests which interventions improve the lives of people in poverty.",
+    "tags": [
+      "development-economics",
+      "field-experiments",
+      "global-poverty"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "advanced-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-ff5116578cd3_2026-07-25.jpg",
+      "source_id": "popular-information",
+      "alt": "Two contrasting agricultural scenes, each linked to a blue globe.",
+      "caption": "Much of the difference in productivity between low-income and high-income countries depends on differences in productivity within low-income countries.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Field experiments for poverty alleviation",
+      "laureate_ids": [
+        "abhijit-banerjee",
+        "esther-duflo",
+        "michael-kremer"
+      ],
+      "tags": [
+        "field-experiments",
+        "development-economics",
+        "global-poverty"
+      ],
+      "story": {
+        "question": {
+          "text": "Which concrete interventions most effectively improve the lives of people living in poverty?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "advanced-information"
+          ]
+        },
+        "advance": {
+          "text": "The laureates divided broad questions about poverty into smaller, answerable questions and tested interventions through carefully designed field experiments.",
+          "sources": [
+            "summary",
+            "press-release",
+            "popular-information",
+            "advanced-information"
+          ]
+        },
+        "significance": {
+          "text": "Their approach reshaped development economics and improved the practical ability to fight global poverty, including through effective education and preventive-health programmes.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

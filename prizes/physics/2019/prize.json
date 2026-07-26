@@ -1,0 +1,440 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2019",
+  "category": "physics",
+  "year": 2019,
+  "title": "The Nobel Prize in Physics 2019",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2019 was awarded \"for contributions to our understanding of the evolution of the universe and Earth’s place in the cosmos\" with one half to James Peebles \"for theoretical discoveries in physical cosmology\", the other half jointly to Michel Mayor and Didier Queloz \"for the discovery of an exoplanet orbiting a solar-type star\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-peebles",
+      "name": "James Peebles",
+      "share": "1/2",
+      "motivation": "for theoretical discoveries in physical cosmology",
+      "born": {
+        "date": "1935-04-25",
+        "country": "CA"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Fundamental questions about the universe’s structure and history have always fascinated human beings. James Peebles’ theoretical framework, developed since the mid-1960s, is the basis of our contemporary ideas about the universe. The cosmic background radiation is a remaining trace of the formation of the universe. Using his theoretical tools and calculations, James Peebles was able to interpret these traces from the infancy of the universe and discover new physical processes. The results showed us a universe in which just five per cent of its content is known matter. The rest, 95 per cent, is unknown dark matter and dark energy."
+      },
+      "facts_source_id": "peebles-facts",
+      "role": {
+        "summary": "Established a theoretical framework for physical cosmology.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "peebles-facts",
+          "popular-information",
+          "scientific-background",
+          "peebles-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "michel-mayor",
+      "name": "Michel Mayor",
+      "share": "1/4",
+      "motivation": "for the discovery of an exoplanet orbiting a solar-type star",
+      "born": {
+        "date": "1942-01-12",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Geneva",
+          "country": "CH"
+        }
+      ],
+      "work": {
+        "official_text": "Fundamental questions about the universe’s structure and history have always fascinated human beings. In 1995, Michel Mayor and Didier Queloz announced the first discovery of a planet outside our solar system, an exoplanet, orbiting a solar-type star in our home galaxy, the Milky Way. Using custom-made instruments, they were able to see planet 51 Pegasi b, in the Pegasus constellation. Since then over 4,000 exoplanets have been found in the Milky Way. Eventually, we may find an answer to the eternal question of whether other life is out there."
+      },
+      "facts_source_id": "mayor-facts",
+      "role": {
+        "summary": "Co-discovered the first exoplanet orbiting a solar-type star.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "mayor-facts",
+          "popular-information",
+          "mayor-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "didier-queloz",
+      "name": "Didier Queloz",
+      "share": "1/4",
+      "motivation": "for the discovery of an exoplanet orbiting a solar-type star",
+      "born": {
+        "date": "1966-02-23",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Geneva",
+          "country": "CH"
+        },
+        {
+          "organization": "University of Cambridge",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Fundamental questions about the universe’s structure and history have always fascinated human beings. In 1995, Michel Mayor and Didier Queloz announced the first discovery of a planet outside our solar system, an exoplanet, orbiting a solar-type star in our home galaxy, the Milky Way. Using custom-made instruments, they were able to see planet 51 Pegasi b, in the Pegasus constellation. Since then over 4,000 exoplanets have since been found in the Milky Way. Eventually, we may find an answer to the eternal question of whether other life is out there."
+      },
+      "facts_source_id": "queloz-facts",
+      "role": {
+        "summary": "Co-discovered 51 Pegasi b and helped establish exoplanet detection as a field.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "queloz-facts",
+          "popular-information",
+          "queloz-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "peebles-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "james-peebles"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/peebles/facts/",
+          "path": "sources/peebles-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "mayor-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "michel-mayor"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/mayor/facts/",
+          "path": "sources/mayor-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "queloz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "didier-queloz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/queloz/facts/",
+          "path": "sources/queloz-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/press-physics2019.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "title": "New perspectives on our place in the universe",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/popular-physicsprize2019-2.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "title": "Physical cosmology and an exoplanet orbiting a solar-type star",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/advanced-physicsprize2019-3.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "title": "Award ceremony speech",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "peebles-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "How Physical Cosmology Grew",
+      "laureate_ids": [
+        "james-peebles"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/peebles/lecture/",
+          "path": "sources/peebles-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "peebles-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "title": "How Physical Cosmology Grew",
+      "laureate_ids": [
+        "james-peebles"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/02/peebles-lecture-2.pdf",
+          "path": "sources/peebles-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mayor-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "Plurality of Worlds in the Cosmos: A Dream of Antiquity, A Modern Reality of Astrophysics",
+      "laureate_ids": [
+        "michel-mayor"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/mayor/lecture/",
+          "path": "sources/mayor-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "mayor-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "title": "Plurality of Worlds in the Cosmos: A Dream of Antiquity, A Modern Reality of Astrophysics",
+      "laureate_ids": [
+        "michel-mayor"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/mayor-lecture.pdf",
+          "path": "sources/mayor-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "queloz-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "51 Pegasis b, and the Exoplanet Revolution",
+      "laureate_ids": [
+        "didier-queloz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2019/queloz/lecture/",
+          "path": "sources/queloz-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "queloz-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "title": "51 Pegasis b, and the Exoplanet Revolution",
+      "laureate_ids": [
+        "didier-queloz"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/queloz-lecture.pdf",
+          "path": "sources/queloz-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cosmos and Other Worlds",
+    "one_liner": "A new physical cosmology and the first exoplanet around a solar-type star reshaped our place in the universe.",
+    "tags": [
+      "physical-cosmology",
+      "exoplanets",
+      "astronomy"
+    ],
+    "sources": [
+      "summary",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "A person stands on a blue Earth-like sphere inside a dark circular universe scattered with stars and distant worlds.",
+      "caption": "New perspectives on the universe and Earth’s place in the cosmos.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Physical cosmology",
+      "laureate_ids": [
+        "james-peebles"
+      ],
+      "tags": [
+        "conceptual"
+      ],
+      "story": {
+        "question": {
+          "text": "How did the universe evolve from its early state to the cosmos observed today?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Peebles developed a theoretical framework for interpreting cosmic background radiation and the universe’s matter and energy content.",
+          "sources": [
+            "peebles-facts",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "His work helped transform cosmology from speculation into a science grounded in observation.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    },
+    {
+      "title": "The first exoplanet around a solar-type star",
+      "laureate_ids": [
+        "michel-mayor",
+        "didier-queloz"
+      ],
+      "tags": [
+        "empirical",
+        "engineering"
+      ],
+      "story": {
+        "question": {
+          "text": "Could a planet be detected around a star like the Sun outside our solar system?",
+          "sources": [
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Mayor and Queloz used precise measurements to discover 51 Pegasi b, the first known exoplanet orbiting a solar-type star.",
+          "sources": [
+            "mayor-facts",
+            "queloz-facts",
+            "popular-information"
+          ]
+        },
+        "significance": {
+          "text": "The discovery launched a revolution in exoplanet research and changed ideas about planetary systems.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

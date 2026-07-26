@@ -21,6 +21,20 @@ an LLM to rediscover or transcribe those fields. Let the LLM normalize only
 genuinely ambiguous structure, such as separating an institution name from the
 location text embedded in an affiliation line.
 
+Use this acquisition order:
+
+1. Save Summary and all Facts snapshots.
+2. Run the target report and write exact P0.
+3. Save press release, popular information, scientific background,
+   presentation speech, laureate lecture pages, and linked official files when
+   available.
+4. Add P1 and the overview figure.
+5. Run the target report again.
+
+Try the repository's deterministic download path once. If NobelPrize.org
+returns 403, switch immediately to the in-app browser for that official page;
+do not spend repeated attempts on equivalent download commands.
+
 ## Research and enrich
 
 - Use NobelPrize.org as the authoritative source.
@@ -29,13 +43,29 @@ location text embedded in an affiliation line.
 - Keep HTML/PDF variants of the same material under one logical source.
 - Copy exact Summary/Facts wording and relationships from the target report;
   do not paraphrase P0.
-- Preserve official lecture-slide files when they exist. Do not invent
-  placeholders when they do not.
+- Treat lecture materials as high-value presentation references. Preserve them
+  in this order:
+
+  1. Slides or PPT files as `lecture-slides`.
+  2. Lecture PDFs, handouts, and transcripts as documents, including valuable
+     early document-form lectures.
+  3. Video as a link when it is the only format.
+
+  Classify every asset by its inspected format, not its link label. Do not add
+  placeholders.
 - Add P1 only after P0: compact display label/one-liner/tags, distinct laureate
   role summaries, and useful comparison contributions with source references.
+- Derive optional `contributions` from the official press release, popular
+  information, or scientific background structure. Follow official headings
+  and explicit groupings instead of inventing one record per laureate or a new
+  editorial decomposition. One contribution may reference several laureates
+  when the official account groups their work.
 - Use contribution modes `conceptual`, `empirical`, and `engineering` as
   non-exclusive descriptors.
 - Invoke `$nobel-select-overview-image` for the reader-facing overview figure.
+  Prefer one official figure that explains the whole prize. Inspect the leading
+  semantic candidate first and compare more candidates only when it is
+  ambiguous.
 
 Read the schema or research-priority documentation only when the target report
 does not settle an unfamiliar field. Edit only the intended prize plus
@@ -60,6 +90,30 @@ only when it retains unique unfinished files or research state.
 After every worker hands off, the coordinator checks the changed-path scope,
 resolves shared schema or script gaps once, and runs the corpus-wide gates.
 Do not let workers commit, publish, or modify shared files.
+
+The overview-image workflow may use the ignored
+`tmp/overview-images/<category>-<year>/` directory. The worker must remove that
+temporary directory before handoff; this is the only allowed target-external
+write.
+
+In a shared worktree, `curate-report` may return `review-required` solely
+because other workers have changes outside the target. Accept the target when
+`p0.proposal_complete` is true, `canonical_differences` is zero, and
+`validation.valid` is true; report the outside-target warning without trying
+to repair or inspect another worker's files.
+
+Use this compact worker prompt:
+
+```text
+Use $nobel-curate-prize for <category/year> in the shared Nobel repository.
+Own only prizes/<category>/<year>/** plus its ignored overview-image temp
+directory, which you must clean before handoff. Do not run Git, corpus-wide
+commands, Web builds, or deployment, and do not modify shared files. Complete
+official P0, official-source-grounded P1, all useful lecture materials with
+slides/PPT searched first, and a visually reviewed official overview figure.
+Finish with the target curate-report and report coverage, changed paths,
+unavailable assets, and blockers.
+```
 
 ## Finish
 

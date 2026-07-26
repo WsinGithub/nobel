@@ -1,0 +1,362 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2018",
+  "category": "economic-sciences",
+  "year": 2018,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2018",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2018 was divided equally between William D. Nordhaus \"for integrating climate change into long-run macroeconomic analysis\" and Paul M. Romer \"for integrating technological innovations into long-run macroeconomic analysis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "william-d-nordhaus",
+      "name": "William D. Nordhaus",
+      "share": "1/2",
+      "motivation": "for integrating climate change into long-run macroeconomic analysis",
+      "born": {
+        "date": "1941-05-31",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Yale University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "At its heart, economics deals with the management of scarce resources. Nature dictates the main constraints on economic growth and our knowledge determines how well we deal with these constraints. William Nordhaus’ findings deal with interactions between society, the economy and climate change. In the mid-1990s, he created a quantitative model that describes the global interplay between the economy and the climate. Nordhaus’ model is used to examine the consequences of climate policy interventions, for example carbon taxes."
+      },
+      "facts_source_id": "nordhaus-facts",
+      "role": {
+        "summary": "Developed integrated assessment models that quantify interactions between the economy and climate change to evaluate climate policies.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "nordhaus-facts",
+          "press-release",
+          "popular-information",
+          "advanced-information",
+          "nordhaus-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "paul-m-romer",
+      "name": "Paul M. Romer",
+      "share": "1/2",
+      "motivation": "for integrating technological innovations into long-run macroeconomic analysis",
+      "born": {
+        "date": "1955",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "NYU Stern School of Business",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "At its heart, economics deals with the management of scarce resources. Nature dictates the main constraints on economic growth and our knowledge determines how well we deal with these constraints. Paul Romer has demonstrated how knowledge can function as a driver of long-term economic growth. He showed how economic forces govern the willingness of firms to produce new ideas. Romer’s central theory, which was published in 1990, explains how ideas are different to other goods and require specific conditions to thrive in a market."
+      },
+      "facts_source_id": "romer-facts",
+      "role": {
+        "summary": "Developed endogenous-growth theory explaining how market incentives for creating ideas can sustain long-run growth.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "romer-facts",
+          "press-release",
+          "popular-information",
+          "advanced-information",
+          "romer-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "nordhaus-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "william-d-nordhaus"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/nordhaus/facts/",
+          "path": "sources/nordhaus-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "romer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-m-romer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/romer/facts/",
+          "path": "sources/romer-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/press-economicsciences2018.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Integrating nature and knowledge into economics",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/popular-economicsciencesprize2018.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "advanced-information",
+      "title": "Economic growth, technological change, and climate change",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-economicsciencesprize2018.pdf",
+          "path": "sources/advanced-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "nordhaus-nobel-lecture",
+      "title": "Climate change: The Ultimate Challenge for Economics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "william-d-nordhaus"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/nordhaus/lecture/",
+          "path": "sources/nordhaus-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "nordhaus-lecture-slides",
+      "title": "Climate change: The Ultimate Challenge for Economics",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "william-d-nordhaus"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/nordhaus-slides.pdf",
+          "path": "sources/nordhaus-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nordhaus-lecture-transcript",
+      "title": "Climate change: The Ultimate Challenge for Economics",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "william-d-nordhaus"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/nordhaus-lecture.pdf",
+          "path": "sources/nordhaus-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "romer-nobel-lecture",
+      "title": "On the Possibility of Progress",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-m-romer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/romer/lecture/",
+          "path": "sources/romer-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Nature and Knowledge in Economic Growth",
+    "one_liner": "Models explain how innovation and climate change shape long-run economic growth and guide public policy.",
+    "tags": [
+      "economic-growth",
+      "technological-innovation",
+      "climate-change"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "advanced-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-789c4881fac5_2026-07-26.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram showing how the work of Paul Romer and William D. Nordhaus builds on the Solow growth model.",
+      "caption": "The work of both Laureates builds upon the Solow growth model, which received the Prize in Economic Sciences in 1987.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Technological innovation",
+      "laureate_ids": [
+        "paul-m-romer"
+      ],
+      "tags": [
+        "endogenous-growth",
+        "technological-innovation",
+        "economic-growth"
+      ],
+      "story": {
+        "question": {
+          "text": "Why do countries have large, persistent differences in long-run economic growth?",
+          "sources": [
+            "popular-information",
+            "advanced-information"
+          ]
+        },
+        "advance": {
+          "text": "Romer opened the technological-change ‘black box’ by explaining how purposeful market activity creates non-rival ideas and how their rivalry and excludability shape growth.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "advanced-information"
+          ]
+        },
+        "significance": {
+          "text": "His theory established the foundation for research on endogenous growth and helps identify policies that foster technological development.",
+          "sources": [
+            "popular-information",
+            "advanced-information",
+            "ceremony-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Climate change",
+      "laureate_ids": [
+        "william-d-nordhaus"
+      ],
+      "tags": [
+        "climate-change",
+        "integrated-assessment-models",
+        "climate-policy"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the global economy and the climate be analysed together when each affects the other over time?",
+          "sources": [
+            "popular-information",
+            "advanced-information"
+          ]
+        },
+        "advance": {
+          "text": "Nordhaus pioneered integrated assessment models linking carbon circulation, climate, and economic growth to quantify alternative climate-policy paths.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "advanced-information"
+          ]
+        },
+        "significance": {
+          "text": "These models make it possible to evaluate climate policies, including carbon taxes, by comparing their economic and climate consequences.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "nordhaus-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}

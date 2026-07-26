@@ -1,0 +1,394 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2018",
+  "category": "medicine",
+  "year": 2018,
+  "title": "The Nobel Prize in Physiology or Medicine 2018",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2018 was awarded jointly to James P. Allison and Tasuku Honjo \"for their discovery of cancer therapy by inhibition of negative immune regulation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-p-allison",
+      "name": "James P. Allison",
+      "share": "1/2",
+      "motivation": "for their discovery of cancer therapy by inhibition of negative immune regulation",
+      "born": {
+        "date": "1948-08-07",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Parker Institute for Cancer Immunotherapy",
+          "country": "US"
+        },
+        {
+          "organization": "University of Texas MD Anderson Cancer Center",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Cancer kills millions of people every year and is one of humanity’s greatest health challenges. By stimulating the inherent ability of our immune system to attack tumor cells James Allison and Tasuku Honjo have established an entirely new principle for cancer therapy. In 1994–1995, Allison studied a known protein that functions as a brake on the immune system. He realized the potential of releasing the brake and thereby unleashing our immune cells to attack tumors. He then developed this concept into a new approach for treating patients."
+      },
+      "facts_source_id": "allison-facts",
+      "role": {
+        "summary": "Showed that blocking the CTLA-4 immune checkpoint can release T-cell anti-tumour activity, establishing a new cancer-therapy principle.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "allison-facts",
+          "press-release",
+          "scientific-background",
+          "article"
+        ]
+      }
+    },
+    {
+      "id": "tasuku-honjo",
+      "name": "Tasuku Honjo",
+      "share": "1/2",
+      "motivation": "for their discovery of cancer therapy by inhibition of negative immune regulation",
+      "born": {
+        "date": "1942-01-27",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Kyoto University",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "Cancer kills millions of people every year and is one of humanity’s greatest health challenges. By stimulating the inherent ability of our immune system to attack tumor cells Tasuku Honjo and James Allison have established an entirely new principle for cancer therapy. In 1992, Honjo discovered a protein on immune cells and, after careful exploration of its function, eventually revealed that it operates as a brake on the immune system. Therapies based on his discovery proved to be strikingly effective in the fight against cancer."
+      },
+      "facts_source_id": "honjo-facts",
+      "role": {
+        "summary": "Identified PD-1 as an immune checkpoint and showed that inhibiting this brake can enable anti-tumour immune responses.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "honjo-facts",
+          "press-release",
+          "scientific-background",
+          "article"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2018/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "allison-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "james-p-allison"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2018/allison/facts/",
+          "path": "sources/allison-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "honjo-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "tasuku-honjo"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2018/honjo/facts/",
+          "path": "sources/honjo-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2018/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/press-medicine2018.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Discovery of cancer therapy by inhibition of negative immune regulation",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2018/advanced-information/",
+          "path": "sources/advanced-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-medicineprize2018.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "article",
+      "title": "Unleashing the power of the immune system to fight cancer",
+      "kind": "article",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2018/article/",
+          "path": "sources/article_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2018/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "james-p-allison-nobel-lecture",
+      "title": "Immune Checkpoint Blockade in Cancer Therapy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-p-allison"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2018/allison/lecture/",
+          "path": "sources/allison-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "tasuku-honjo-nobel-lecture",
+      "title": "Serendipities of Acquired Immunity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "tasuku-honjo"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2018/honjo/lecture/",
+          "path": "sources/honjo-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "james-p-allison-lecture-slides",
+      "title": "Immune Checkpoint Blockade in Cancer Therapy",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "james-p-allison"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/allison-lecture-slides.pdf",
+          "path": "sources/allison-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tasuku-honjo-lecture-slides",
+      "title": "Serendipities of Acquired Immunity",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "tasuku-honjo"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/honjo-slides.pdf",
+          "path": "sources/honjo-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "james-p-allison-lecture-transcript",
+      "title": "Immune Checkpoint Blockade in Cancer Therapy",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-p-allison"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/allison-lecture.pdf",
+          "path": "sources/allison-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tasuku-honjo-lecture-transcript",
+      "title": "Serendipities of Acquired Immunity",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "tasuku-honjo"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/10/honjo-lecture.pdf",
+          "path": "sources/honjo-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Immune Checkpoint Cancer Therapy",
+    "one_liner": "Blocking CTLA-4 and PD-1 releases immune-system brakes, enabling T cells to attack tumours.",
+    "tags": [
+      "cancer-immunotherapy",
+      "immune-checkpoints",
+      "t-cells"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background",
+      "article"
+    ],
+    "figure": {
+      "path": "sources/press-release-overview-image-861126fd7517_2026-07-26.jpg",
+      "source_id": "press-release",
+      "alt": "Diagram comparing CTLA-4 and PD-1 immune checkpoints, and how antibodies release their brakes so T cells can attack cancer cells.",
+      "caption": "Blocking CTLA-4 or PD-1 releases distinct immune-system brakes, allowing T cells to attack cancer cells.",
+      "credit": "© The Nobel Committee for Physiology or Medicine. Illustrator: Mattias Karlén"
+    }
+  },
+  "contributions": [
+    {
+      "title": "CTLA-4 checkpoint blockade",
+      "laureate_ids": [
+        "james-p-allison"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical"
+      ],
+      "story": {
+        "question": {
+          "text": "Could a negative regulator of T-cell activation be turned into a cancer treatment?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "article"
+          ]
+        },
+        "advance": {
+          "text": "Allison showed that CTLA-4 acts as an immune-system brake and developed antibody blockade to release anti-tumour T-cell activity.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "article"
+          ]
+        },
+        "significance": {
+          "text": "The work established immune checkpoint inhibition as a new principle for cancer therapy.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "PD-1 checkpoint blockade",
+      "laureate_ids": [
+        "tasuku-honjo"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical"
+      ],
+      "story": {
+        "question": {
+          "text": "How does PD-1 regulate immune-cell activity, and can its inhibition help the immune system attack cancer?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "article"
+          ]
+        },
+        "advance": {
+          "text": "Honjo identified PD-1 as a negative immune regulator and showed that blocking this distinct checkpoint can trigger anti-tumour responses.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "article"
+          ]
+        },
+        "significance": {
+          "text": "PD-1 inhibition opened a second effective checkpoint-therapy route, with responses across multiple cancer types.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "article"
+          ]
+        }
+      }
+    }
+  ]
+}

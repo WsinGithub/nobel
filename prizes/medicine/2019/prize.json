@@ -1,0 +1,502 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2019",
+  "category": "medicine",
+  "year": 2019,
+  "title": "The Nobel Prize in Physiology or Medicine 2019",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2019 was awarded jointly to William G. Kaelin Jr, Sir Peter J. Ratcliffe and Gregg L. Semenza \"for their discoveries of how cells sense and adapt to oxygen availability\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "william-g-kaelin-jr",
+      "name": "William G. Kaelin Jr",
+      "share": "1/3",
+      "motivation": "for their discoveries of how cells sense and adapt to oxygen availability",
+      "born": {
+        "date": "1957-11-23",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard Medical School",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        },
+        {
+          "organization": "Dana-Farber Cancer Institute",
+          "country": "US"
+        },
+        {
+          "organization": "Brigham and Women's Hospital",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Animals need oxygen for the conversion of food into useful energy. The importance of oxygen has been understood for centuries, but how cells adapt to changes in levels of oxygen has long been unknown. William Kaelin, Peter Ratcliffe, and Gregg Semenza discovered how cells can sense and adapt to changing oxygen availability. During the 1990s they identified a molecular machinery that regulates the activity of genes in response to varying levels of oxygen. The discoveries may lead to new treatments of anemia, cancer and many other diseases."
+      },
+      "facts_source_id": "kaelin-facts",
+      "role": {
+        "summary": "Showed how VHL controls hypoxia-regulated genes and, with Ratcliffe, identified oxygen-dependent HIF-1α hydroxylation.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "kaelin-facts",
+          "press-release",
+          "scientific-background"
+        ]
+      }
+    },
+    {
+      "id": "sir-peter-j-ratcliffe",
+      "name": "Sir Peter J. Ratcliffe",
+      "share": "1/3",
+      "motivation": "for their discoveries of how cells sense and adapt to oxygen availability",
+      "born": {
+        "date": "1954-05-14",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Oxford",
+          "country": "GB"
+        },
+        {
+          "organization": "Francis Crick Institute",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Animals need oxygen for the conversion of food into useful energy. The importance of oxygen has been understood for centuries, but how cells adapt to changes in levels of oxygen has long been unknown. William Kaelin, Peter Ratcliffe, and Gregg Semenza discovered how cells can sense and adapt to changing oxygen availability. During the 1990s they identified a molecular machinery that regulates the activity of genes in response to varying levels of oxygen. The discoveries may lead to new treatments of anemia, cancer and many other diseases."
+      },
+      "facts_source_id": "ratcliffe-facts",
+      "role": {
+        "summary": "Established that oxygen sensing operates broadly across tissues and showed that VHL binds HIF-1α for oxygen-dependent degradation.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "ratcliffe-facts",
+          "press-release",
+          "scientific-background"
+        ]
+      }
+    },
+    {
+      "id": "gregg-l-semenza",
+      "name": "Gregg L. Semenza",
+      "share": "1/3",
+      "motivation": "for their discoveries of how cells sense and adapt to oxygen availability",
+      "born": {
+        "date": "1956-07-12",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Johns Hopkins University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Animals need oxygen for the conversion of food into useful energy. The importance of oxygen has been understood for centuries, but how cells adapt to changes in levels of oxygen has long been unknown. William Kaelin, Peter Ratcliffe, and Gregg Semenza discovered how cells can sense and adapt to changing oxygen availability. During the 1990s they identified a molecular machinery that regulates the activity of genes in response to varying levels of oxygen. The discoveries may lead to new treatments of anemia, cancer and many other diseases."
+      },
+      "facts_source_id": "semenza-facts",
+      "role": {
+        "summary": "Identified the hypoxia-inducible factor HIF and the genes encoding its components, revealing a cellular oxygen-response switch.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "semenza-facts",
+          "press-release",
+          "scientific-background"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2019/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "kaelin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "william-g-kaelin-jr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2019/kaelin/facts/",
+          "path": "sources/kaelin-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "ratcliffe-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-peter-j-ratcliffe"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2019/ratcliffe/facts/",
+          "path": "sources/ratcliffe-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "semenza-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "gregg-l-semenza"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2019/semenza/facts/",
+          "path": "sources/semenza-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2019/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/press-medicine2019.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "How cells sense and adapt to oxygen availability",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2019/advanced-information/",
+          "path": "sources/advanced-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/advanced-medicineprize2019.pdf",
+          "path": "sources/scientific-background_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2019/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "william-g-kaelin-jr-nobel-lecture",
+      "title": "The von Hippel-Lindau Tumor Suppressor Gene: Insights into Oxygen Sensing and Cancer",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "william-g-kaelin-jr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2019/kaelin/lecture/",
+          "path": "sources/kaelin-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "sir-peter-j-ratcliffe-nobel-lecture",
+      "title": "Elucidation of Oxygen Sensing Mechanisms in Human and Animal Cells",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-peter-j-ratcliffe"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2019/ratcliffe/lecture/",
+          "path": "sources/ratcliffe-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "gregg-l-semenza-nobel-lecture",
+      "title": "Hypoxia-Inducible Factors in Physiology and Medicine",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "gregg-l-semenza"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2019/semenza/lecture/",
+          "path": "sources/semenza-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "william-g-kaelin-jr-lecture-slides",
+      "title": "The von Hippel-Lindau Tumor Suppressor Gene: Insights into Oxygen Sensing and Cancer",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "william-g-kaelin-jr"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/kaelin-lecture-slides.pdf",
+          "path": "sources/kaelin-lecture-slides_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sir-peter-j-ratcliffe-lecture-slides",
+      "title": "Elucidation of Oxygen Sensing Mechanisms in Human and Animal Cells",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-peter-j-ratcliffe"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/ratcliffe-lecture-slides.pdf",
+          "path": "sources/ratcliffe-lecture-slides_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gregg-l-semenza-lecture-slides",
+      "title": "Hypoxia-Inducible Factors in Physiology and Medicine",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "gregg-l-semenza"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/semenza-lecture-slides.pdf",
+          "path": "sources/semenza-lecture-slides_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "william-g-kaelin-jr-lecture-transcript",
+      "title": "The von Hippel-Lindau Tumor Suppressor Gene: Insights into Oxygen Sensing and Cancer",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "william-g-kaelin-jr"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/kaelin-lecture.pdf",
+          "path": "sources/kaelin-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sir-peter-j-ratcliffe-lecture-transcript",
+      "title": "Elucidation of Oxygen Sensing Mechanisms in Human and Animal Cells",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-peter-j-ratcliffe"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/ratcliffe-lecture.pdf",
+          "path": "sources/ratcliffe-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gregg-l-semenza-lecture-transcript",
+      "title": "Hypoxia-Inducible Factors in Physiology and Medicine",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "gregg-l-semenza"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/semenza-lecture.pdf",
+          "path": "sources/semenza-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cellular Oxygen Sensing",
+    "one_liner": "An oxygen-sensitive HIF–VHL mechanism switches gene activity to help cells adapt to low oxygen.",
+    "tags": [
+      "oxygen-sensing",
+      "hypoxia",
+      "gene-regulation"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/press-release-overview-image-d3da1f61c405_2026-07-25.jpg",
+      "source_id": "press-release",
+      "alt": "Diagram comparing how HIF-1α is controlled in normal oxygen and low oxygen conditions.",
+      "caption": "Oxygen-dependent hydroxylation lets VHL target HIF-1α for degradation; in hypoxia, HIF-1α remains active and regulates genes.",
+      "credit": "© The Nobel Committee for Physiology or Medicine. Illustrator: Mattias Karlén"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Hypoxia-inducible factor",
+      "laureate_ids": [
+        "gregg-l-semenza"
+      ],
+      "story": {
+        "question": {
+          "text": "How do cells detect low oxygen and activate an adaptive gene programme?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Semenza identified HIF and the genes encoding its components, revealing an oxygen-dependent transcriptional switch.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "HIF explained how oxygen availability can rapidly alter gene activity.",
+          "sources": [
+            "press-release"
+          ]
+        }
+      }
+    },
+    {
+      "title": "A general oxygen-sensing system",
+      "laureate_ids": [
+        "sir-peter-j-ratcliffe"
+      ],
+      "story": {
+        "question": {
+          "text": "Was oxygen-dependent gene regulation restricted to erythropoietin-producing kidney cells?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Ratcliffe showed the mechanism operates in virtually all tissues and linked VHL to HIF-1α degradation at normal oxygen levels.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Oxygen sensing became a general cellular mechanism rather than a specialised kidney response.",
+          "sources": [
+            "press-release"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Oxygen-dependent HIF control",
+      "laureate_ids": [
+        "william-g-kaelin-jr",
+        "sir-peter-j-ratcliffe"
+      ],
+      "story": {
+        "question": {
+          "text": "How do oxygen levels regulate VHL recognition of HIF-1α?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Kaelin and Ratcliffe showed that oxygen-dependent prolyl hydroxylation permits VHL to bind HIF-1α and direct its degradation.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "This identified the molecular mechanism that couples oxygen levels to gene regulation.",
+          "sources": [
+            "press-release"
+          ]
+        }
+      }
+    }
+  ]
+}

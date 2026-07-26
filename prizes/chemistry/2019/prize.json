@@ -1,0 +1,498 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2019",
+  "category": "chemistry",
+  "year": 2019,
+  "title": "The Nobel Prize in Chemistry 2019",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2019 was awarded jointly to John B. Goodenough, M. Stanley Whittingham and Akira Yoshino \"for the development of lithium-ion batteries\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "john-b-goodenough",
+      "name": "John B. Goodenough",
+      "share": "1/3",
+      "motivation": "for the development of lithium-ion batteries",
+      "born": {
+        "date": "1922-07-25",
+        "country": "DE"
+      },
+      "died": {
+        "date": "2023-06-25",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Texas",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Storing electrical energy in batteries is a key factor in solving the world's energy supply. The element lithium is useful in batteries since it willingly releases electrons. In 1980 John Goodenough developed a lithium battery with a cathode of cobalt oxide, which, at a molecular level, has spaces that can house lithium ions. This cathode gave a higher voltage than earlier batteries. Goodenough's contributions were crucial for the development of lithium-ion batteries, which are used in for example mobile phones and electric cars."
+      },
+      "facts_source_id": "goodenough-facts",
+      "role": {
+        "summary": "Showed that a lithium-cobalt oxide cathode could deliver four volts, creating the high-voltage foundation for a much more powerful rechargeable battery.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "goodenough-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "goodenough-nobel-lecture",
+          "goodenough-nobel-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "m-stanley-whittingham",
+      "name": "M. Stanley Whittingham",
+      "share": "1/3",
+      "motivation": "for the development of lithium-ion batteries",
+      "born": {
+        "date": "1941-12-22",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Binghamton University, State University of New York",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Storing electrical energy in batteries is a key factor in solving the world's energy supply. The element lithium is useful in batteries since it willingly releases electrons. In the 1970s, Stanley Whittingham developed an innovative cathode in a lithium battery. This was made from titanium disulphide which, at a molecular level, has spaces that can house lithium ions. Whittingham's contributions were crucial for the development of lithium-ion batteries, which are used in for example mobile phones and electric cars."
+      },
+      "facts_source_id": "whittingham-facts",
+      "role": {
+        "summary": "Built the first functional rechargeable lithium battery around a titanium disulphide cathode that could intercalate lithium ions.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "whittingham-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "whittingham-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "akira-yoshino",
+      "name": "Akira Yoshino",
+      "share": "1/3",
+      "motivation": "for the development of lithium-ion batteries",
+      "born": {
+        "date": "1948-01-30",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Asahi Kasei Corporation",
+          "country": "JP"
+        },
+        {
+          "organization": "Meijo University",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "Storing electrical energy in batteries is a key factor in solving the world's energy supply. The element lithium is useful in batteries since it willingly releases electrons. In 1985 Akira Yoshino developed a battery with an anode of petroleum coke, a carbon material which, at a molecular level, has spaces that can house lithium ions. This was the first commercially viable lithium-ion battery. Such batteries are widely used in electrical equipment, for example mobile phones and electric cars."
+      },
+      "facts_source_id": "yoshino-facts",
+      "role": {
+        "summary": "Used petroleum coke as a carbon anode with Goodenough's cathode to make the first commercially viable lithium-ion battery.",
+        "tags": [
+          "engineering"
+        ],
+        "sources": [
+          "yoshino-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "yoshino-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/summary/",
+          "path": "sources/summary_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "goodenough-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-b-goodenough"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/facts/",
+          "path": "sources/goodenough-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "whittingham-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "m-stanley-whittingham"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/whittingham/facts/",
+          "path": "sources/whittingham-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "yoshino-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "akira-yoshino"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/yoshino/facts/",
+          "path": "sources/yoshino-facts_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/press-release/",
+          "path": "sources/press-release_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/press-chemistry-2019-2.pdf",
+          "path": "sources/press-release_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "They developed the world's most powerful battery",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+          "path": "sources/popular-information_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/popular-chemistryprize2019.pdf",
+          "path": "sources/popular-information_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Lithium-ion batteries",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-25.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/advanced-chemistryprize2019-2.pdf",
+          "path": "sources/scientific-background_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "goodenough-nobel-lecture",
+      "title": "The Pathway to Discovering Practical Cathode Materials for the Rechargeable Li + -ion Battery",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-b-goodenough"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/lecture/",
+          "path": "sources/goodenough-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "goodenough-nobel-lecture-slides",
+      "title": "The Pathway to Discovering Practical Cathode Materials for the Rechargeable Li + -ion Battery",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-b-goodenough"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/goodenough-lecture-slides.pdf",
+          "path": "sources/goodenough-nobel-lecture-slides_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "goodenough-nobel-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-b-goodenough"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/goodenough-lecture.pdf",
+          "path": "sources/goodenough-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "whittingham-nobel-lecture",
+      "title": "The Origins of the Lithium Battery",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "m-stanley-whittingham"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/whittingham/lecture/",
+          "path": "sources/whittingham-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "whittingham-nobel-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "m-stanley-whittingham"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/whittingham-lecture.pdf",
+          "path": "sources/whittingham-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yoshino-nobel-lecture",
+      "title": "Brief History and Future of the Lithium-Ion Battery",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "akira-yoshino"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/yoshino/lecture/",
+          "path": "sources/yoshino-nobel-lecture-page_2026-07-25.html"
+        }
+      ]
+    },
+    {
+      "id": "yoshino-nobel-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "akira-yoshino"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/10/yoshino-lecture.pdf",
+          "path": "sources/yoshino-nobel-lecture_2026-07-25.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Lithium-Ion Batteries",
+    "one_liner": "Three advances turned lithium's energy density into the lightweight, rechargeable batteries that power portable electronics, electric vehicles, and renewable-energy storage.",
+    "tags": [
+      "lithium-ion-batteries",
+      "energy-storage",
+      "rechargeable-batteries"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-99bd8afc49e1_2026-07-25.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram of a lithium-ion battery showing a petroleum-coke anode, cobalt-oxide cathode, electrolyte, lithium-ion and electron flow, and a 4-volt circuit.",
+      "caption": "Yoshino's battery pairs Goodenough's lithium-cobalt oxide cathode with a petroleum-coke anode; lithium ions flow between the electrodes for a long-lived rechargeable battery.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Whittingham discovers an extremely energy-dense material",
+      "laureate_ids": [
+        "m-stanley-whittingham"
+      ],
+      "story": {
+        "question": {
+          "text": "Could a lightweight rechargeable battery store enough energy for emerging electric vehicles and alternative-energy technologies?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Whittingham made an innovative lithium battery with a titanium disulphide cathode whose molecular spaces can intercalate lithium ions.",
+          "sources": [
+            "whittingham-facts",
+            "press-release",
+            "popular-information",
+            "whittingham-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The first functional rechargeable lithium battery established the foundation on which later lithium-ion batteries were built.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "High voltages when lithium ions hide in cobalt oxide",
+      "laureate_ids": [
+        "john-b-goodenough"
+      ],
+      "story": {
+        "question": {
+          "text": "Could a metal oxide cathode raise the voltage beyond the earlier lithium battery?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Goodenough demonstrated in 1980 that cobalt oxide with intercalated lithium ions could produce four volts.",
+          "sources": [
+            "goodenough-facts",
+            "press-release",
+            "popular-information",
+            "goodenough-nobel-lecture",
+            "goodenough-nobel-lecture-slides"
+          ]
+        },
+        "significance": {
+          "text": "The high-voltage cathode was a decisive step toward powerful, high-capacity rechargeable batteries.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Yoshino builds the first commercially viable lithium-ion battery",
+      "laureate_ids": [
+        "akira-yoshino"
+      ],
+      "story": {
+        "question": {
+          "text": "Could the battery be made stable and practical without reactive pure lithium in its anode?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Yoshino paired Goodenough's lithium-cobalt oxide cathode with a petroleum-coke carbon anode that can intercalate lithium ions.",
+          "sources": [
+            "yoshino-facts",
+            "press-release",
+            "popular-information",
+            "yoshino-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "His 1985 battery was the first commercially viable lithium-ion battery: stable, lightweight, long-lived, and rechargeable hundreds of times.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}
