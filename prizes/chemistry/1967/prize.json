@@ -1,0 +1,225 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1967",
+  "category": "chemistry",
+  "year": 1967,
+  "title": "The Nobel Prize in Chemistry 1967",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1967 was divided, one half awarded to Manfred Eigen, the other half jointly to Ronald George Wreyford Norrish and George Porter \"for their studies of extremely fast chemical reactions, effected by disturbing the equilibrium by means of very short pulses of energy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "manfred-eigen",
+      "name": "Manfred Eigen",
+      "share": "1/2",
+      "motivation": "for their studies of extremely fast chemical reactions, effected by disturbing the equilibrium by means of very short pulses of energy",
+      "born": { "date": "1927-05-09", "country": "DE" },
+      "died": { "date": "2019-02-06", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Max-Planck-Institut für Physikalische Chemie", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "During chemical reactions, atoms and molecules regroup and form new constellations. Chemical reactions are affected by heat and light, among other things. The sequence of events can proceed very quickly. In 1953 Manfred Eigen introduced high-frequency sound waves as a way of bringing about rapid chemical reactions and processes, such as the dissolving of a salt in a solvent. The speed of the reaction could be calculated based the sound waves’ energy. He also studied how electrical voltage affects chemical processes."
+      },
+      "facts_source_id": "eigen-facts",
+      "role": {
+        "summary": "Developed pulse-based relaxation methods to determine the rates of extremely fast chemical reactions.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["eigen-facts", "ceremony-speech", "eigen-nobel-lecture"]
+      }
+    },
+    {
+      "id": "ronald-g-w-norrish",
+      "name": "Ronald George Wreyford Norrish",
+      "share": "1/4",
+      "motivation": "for their studies of extremely fast chemical reactions, effected by disturbing the equilibrium by means of very short pulses of energy",
+      "born": { "date": "1897-11-09", "country": "GB" },
+      "died": { "date": "1978-06-07", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "Institute of Physical Chemistry", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "During chemical reactions, atoms and molecules regroup and form new constellations. Chemical reactions are affected by heat and light, among other things. The sequence of events can proceed very quickly. At the end of the 1940s, Ronald Norrish and George Porter built an extremely powerful lamp that emitted very short bursts of light. The light’s energy triggered reactions among the molecules or split them into parts that were inclined to react. By registering the light spectrums that are characteristic for different substances, the progress of the reaction could be monitored."
+      },
+      "facts_source_id": "norrish-facts",
+      "role": {
+        "summary": "Co-developed flash photolysis and kinetic spectroscopy for observing short-lived reaction products.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["norrish-facts", "ceremony-speech", "norrish-nobel-lecture"]
+      }
+    },
+    {
+      "id": "george-porter",
+      "name": "George Porter",
+      "share": "1/4",
+      "motivation": "for their studies of extremely fast chemical reactions, effected by disturbing the equilibrium by means of very short pulses of energy",
+      "born": { "date": "1920-12-06", "country": "GB" },
+      "died": { "date": "2002-08-31", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "Royal Institution of Great Britain", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "During chemical reactions, atoms and molecules regroup and form new constellations. Chemical reactions are affected by heat and light, among other things. The sequence of events can proceed very quickly. At the end of the 1940s, George Porter and Ronald Norrish built an extremely powerful lamp that emitted very short bursts of light. The light’s energy triggered reactions among the molecules or split them into parts that were inclined to react. By registering the light spectrums that are characteristic for different substances, the progress of the reaction could be monitored."
+      },
+      "facts_source_id": "porter-facts",
+      "role": {
+        "summary": "Co-developed flash photolysis to follow fast reactions spectroscopically after a brief light pulse.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["porter-facts", "ceremony-speech", "porter-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1967/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "eigen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["manfred-eigen"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1967/eigen/facts/", "path": "sources/eigen-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "norrish-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["ronald-g-w-norrish"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1967/norrish/facts/", "path": "sources/norrish-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "porter-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["george-porter"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1967/porter/facts/", "path": "sources/porter-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1967/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "eigen-nobel-lecture",
+      "title": "Immeasurably Fast Reactions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["manfred-eigen"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1967/eigen/lecture/", "path": "sources/eigen-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "eigen-lecture-document",
+      "title": "Immeasurably Fast Reactions",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["manfred-eigen"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/eigen-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "norrish-nobel-lecture",
+      "title": "Some Fast Reactions in Gases Studied by Flash Photolysis and Kinetic Spectroscopy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["ronald-g-w-norrish"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1967/norrish/lecture/", "path": "sources/norrish-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "norrish-lecture-document",
+      "title": "Some Fast Reactions in Gases Studied by Flash Photolysis and Kinetic Spectroscopy",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["ronald-g-w-norrish"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/norrish-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "porter-nobel-lecture",
+      "title": "Flash Photolysis and Some of Its Applications",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["george-porter"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1967/porter/lecture/", "path": "sources/porter-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "porter-lecture-document",
+      "title": "Flash Photolysis and Some of Its Applications",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["george-porter"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/porter-lecture-1.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Watching fast reactions",
+    "one_liner": "Eigen measured reaction rates with rapid pulses, while Norrish and Porter used flash photolysis to observe short-lived molecular states.",
+    "tags": ["chemical-kinetics", "reaction-rates", "relaxation-methods", "flash-photolysis", "spectroscopy"],
+    "sources": ["eigen-facts", "norrish-facts", "porter-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Relaxation methods for rapid reactions",
+      "laureate_ids": ["manfred-eigen"],
+      "tags": ["chemical-kinetics", "reaction-rates", "relaxation-methods"],
+      "story": {
+        "question": {
+          "text": "How can the actual rates of reactions that appear instantaneous, such as acid–alkali neutralization, be determined?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Eigen introduced high-frequency sound waves to disturb chemical equilibrium and used the pulse energy to calculate reaction speed; he also studied electrical-voltage effects on chemical processes.",
+          "sources": ["eigen-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The methods gave chemists a range of ways to follow rapid processes and filled a major gap in knowledge of reaction rates.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    },
+    {
+      "title": "Flash photolysis and kinetic spectroscopy",
+      "laureate_ids": ["ronald-g-w-norrish", "george-porter"],
+      "tags": ["chemical-kinetics", "flash-photolysis", "spectroscopy"],
+      "story": {
+        "question": {
+          "text": "How can activated molecules that react too quickly to accumulate be observed and identified?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Norrish and Porter built a powerful flash lamp whose brief light pulse activated or split molecules, then monitored the reaction by the characteristic spectra of the resulting substances.",
+          "sources": ["norrish-facts", "porter-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "Flash photolysis provided a powerful tool for studying molecular states and energy transfer in photochemical reactions.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1967",
+  "category": "medicine",
+  "year": 1967,
+  "title": "The Nobel Prize in Physiology or Medicine 1967",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1967 was awarded jointly to Ragnar Granit, Haldan Keffer Hartline and George Wald \"for their discoveries concerning the primary physiological and chemical visual processes in the eye\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "How the eye turns light into vision",
+    "one_liner": "Granit, Hartline and Wald revealed how retinal pigments, colour-sensitive cones and neural interactions convert light into visual signals.",
+    "tags": ["vision", "retina", "visual-pigments", "neurophysiology"],
+    "sources": ["ceremony-speech", "granit-facts", "hartline-facts", "wald-facts"]
+  },
+  "laureates": [
+    {
+      "id": "ragnar-granit",
+      "name": "Ragnar Granit",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the primary physiological and chemical visual processes in the eye",
+      "born": {"date": "1900-10-30", "country": "FI"},
+      "died": {"date": "1991-03-12", "country": "SE"},
+      "affiliations_at_award": [{"organization": "Karolinska Institutet", "country": "SE"}],
+      "work": {"official_text": "Our vision works by the light around us being captured by a large number of light-sensitive cells located in the retinas at the back of our eyes. After a series of nerve switches and conversions of chemical and electrical signals, this results in visual impressions. Using very sophisticated electrodes, Ragnar Granit was able to study the electrical impulses from the retina’s cells. In studies conducted from the 1930s to the 1950s, he demonstrated that there are different types of cones (the cells that enable color vision) and that these are sensitive to light of three different wavelengths."},
+      "role": {"summary": "Recorded retinal electrical responses and established that different cone types are tuned to three light wavelengths.", "tags": ["empirical"], "sources": ["granit-facts", "granit-lecture"]},
+      "facts_source_id": "granit-facts"
+    },
+    {
+      "id": "haldan-keffer-hartline",
+      "name": "Haldan Keffer Hartline",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the primary physiological and chemical visual processes in the eye",
+      "born": {"date": "1903-12-22", "country": "US"},
+      "died": {"date": "1983-03-17", "country": "US"},
+      "affiliations_at_award": [{"organization": "Rockefeller University", "country": "US"}],
+      "work": {"official_text": "Our vision functions because light from the surrounding world is captured by many light-sensitive cells in the retina at the back of the eye. A series of reconnections and transformations of chemical and electrical signals finally result in visual impressions. In studies of the horseshoe crab around 1950, Keffer Hartline analyzed how the primary signals from visual cells are processed in a network of nerve cells. Among other things, he showed that when a cell is stimulated, signals from surrounding cells are suppressed. This makes it easier to understand the concept of contrasts."},
+      "role": {"summary": "Showed how retinal neural interactions suppress neighbouring signals, clarifying the neural basis of visual contrast.", "tags": ["empirical"], "sources": ["hartline-facts", "hartline-lecture"]},
+      "facts_source_id": "hartline-facts"
+    },
+    {
+      "id": "george-wald",
+      "name": "George Wald",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the primary physiological and chemical visual processes in the eye",
+      "born": {"date": "1906-11-18", "country": "US"},
+      "died": {"date": "1997-04-12", "country": "US"},
+      "affiliations_at_award": [{"organization": "Harvard University", "country": "US"}],
+      "work": {"official_text": "Our vision functions because light from the surrounding world is captured by many light-sensitive cells in the retina at the back of the eye. George Wald found that vitamin A is an important component in rhodopsin, a light-sensitive substance in the retina, and explained in a series of studies from the 1930s to the 1960s how light causes rhodopsin to change form and be converted. This conversion gives rise to signals in a complicated network of nerve cells by which a number of reconnections and transformations occur before the signals eventually are transformed into visual impressions in the brain."},
+      "role": {"summary": "Identified visual pigments and explained the light-driven molecular change in rhodopsin that initiates visual excitation.", "tags": ["conceptual", "empirical"], "sources": ["wald-facts", "ceremony-speech", "wald-lecture"]},
+      "facts_source_id": "wald-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "primary-visual-processes-in-the-eye",
+      "title": "Primary visual processes in the eye",
+      "laureate_ids": ["ragnar-granit", "haldan-keffer-hartline", "george-wald"],
+      "tags": ["retina", "visual-pigments", "colour-vision", "neural-processing"],
+      "story": {
+        "question": {"text": "How does light captured by the retina become an organized visual signal?", "sources": ["ceremony-speech"]},
+        "advance": {"text": "Wald explained the light-triggered molecular change in visual pigment, Granit established distinct cone sensitivities, and Hartline showed how retinal interactions reshape the resulting signals.", "sources": ["ceremony-speech", "granit-facts", "hartline-facts", "wald-facts"]},
+        "significance": {"text": "Together these findings linked the chemistry of photoreception to colour coding and contrast-processing in the neural pathway to vision.", "sources": ["ceremony-speech", "granit-facts", "hartline-facts", "wald-facts"]}
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1967/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "granit-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["ragnar-granit"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1967/granit/facts/", "path": "sources/granit-facts_2026-07-27.html"}]},
+    {"id": "hartline-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["haldan-keffer-hartline"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1967/hartline/facts/", "path": "sources/hartline-facts_2026-07-27.html"}]},
+    {"id": "wald-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["george-wald"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1967/wald/facts/", "path": "sources/wald-facts_2026-07-27.html"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1967/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html"}]},
+    {"id": "granit-lecture", "title": "The Development of Retinal Neurophysiology", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["ragnar-granit"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1967/granit/lecture/", "path": "sources/granit-lecture_2026-07-27.html"}]},
+    {"id": "granit-lecture-document", "title": "The Development of Retinal Neurophysiology", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["ragnar-granit"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/granit-lecture.pdf", "path": "sources/granit-lecture_2026-07-27.pdf"}]},
+    {"id": "hartline-lecture", "title": "Visual Receptors and Retinal Interaction", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["haldan-keffer-hartline"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1967/hartline/lecture/", "path": "sources/hartline-lecture_2026-07-27.html"}]},
+    {"id": "hartline-lecture-document", "title": "Visual Receptors and Retinal Interaction", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["haldan-keffer-hartline"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hartline-lecture.pdf", "path": "sources/hartline-lecture_2026-07-27.pdf"}]},
+    {"id": "wald-lecture", "title": "The Molecular Basis of Visual Excitation", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["george-wald"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1967/wald/lecture/", "path": "sources/wald-lecture_2026-07-27.html"}]},
+    {"id": "wald-lecture-document", "title": "The Molecular Basis of Visual Excitation", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["george-wald"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/wald-lecture.pdf", "path": "sources/wald-lecture_2026-07-27.pdf"}]}
+  ]
+}
