@@ -325,10 +325,11 @@ def parse_life_event(path: Path, css_class: str, label: str) -> dict | None:
     result = {"date": parse_official_date(parts[0], label, path)}
     if len(parts) > 1:
         country_name = normalize_official_country_name(parts[-1])
-        result["country"] = country_code_for(
-            country_name,
-            str(path.relative_to(ROOT)),
-        )
+        if country_name != "N/A":
+            result["country"] = country_code_for(
+                country_name,
+                str(path.relative_to(ROOT)),
+            )
     return result
 
 

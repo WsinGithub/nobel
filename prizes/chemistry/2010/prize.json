@@ -1,0 +1,507 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2010",
+  "category": "chemistry",
+  "year": 2010,
+  "title": "The Nobel Prize in Chemistry 2010",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2010 was awarded jointly to Richard F. Heck, Ei-ichi Negishi and Akira Suzuki \"for palladium-catalyzed cross couplings in organic synthesis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "richard-f-heck",
+      "name": "Richard F. Heck",
+      "share": "1/3",
+      "motivation": "for palladium-catalyzed cross couplings in organic synthesis",
+      "born": {
+        "date": "1931-08-15",
+        "country": "US"
+      },
+      "died": {
+        "date": "2015-10-09",
+        "country": "PH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Delaware",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Nature is full of organic substances—a multitude of chemical compounds that contain the element carbon. Using chemical methods to combine or synthesize organic substances is important in both scientific and industrial contexts. At the end of the 1960s, Richard Heck began developing chemical reactions in which carbon atoms are bound together so that new compounds are created. The reactions create cross couplings between carbon atoms, with the metal palladium as a catalyst. Palladium facilitates the reaction without becoming incorporated in the final product."
+      },
+      "facts_source_id": "richard-f-heck-facts",
+      "role": {
+        "summary": "Developed palladium-catalyzed carbon-carbon coupling reactions that became the Heck reaction.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "richard-f-heck-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "heck-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "ei-ichi-negishi",
+      "name": "Ei-ichi Negishi",
+      "share": "1/3",
+      "motivation": "for palladium-catalyzed cross couplings in organic synthesis",
+      "born": {
+        "date": "1935-07-14",
+        "country": "CN"
+      },
+      "died": {
+        "date": "2021-06-06",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Purdue University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Nature is full of organic substances—a multitude of chemical compounds that contain the element carbon. Using chemical methods to combine or synthesize organic substances is important in both scientific and industrial contexts. At the mid 1970s, Ei-ichi Negishi began developing chemical reactions in which carbon atoms are bound together so that new compounds are created. The reactions create cross couplings between carbon atoms, with the metal palladium as a catalyst. Palladium facilitates the reaction without becoming incorporated in the final product."
+      },
+      "facts_source_id": "ei-ichi-negishi-facts",
+      "role": {
+        "summary": "Developed a palladium-catalyzed coupling variant that transfers carbon from zinc to form carbon-carbon bonds.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ei-ichi-negishi-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "negishi-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "akira-suzuki",
+      "name": "Akira Suzuki",
+      "share": "1/3",
+      "motivation": "for palladium-catalyzed cross couplings in organic synthesis",
+      "born": {
+        "date": "1930-09-12",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Hokkaido University",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "Nature is full of organic substances—a multitude of chemical compounds that contain the element carbon. Using chemical methods to combine or synthesize organic substances is important in both scientific and industrial contexts. At the end of the 1970s, Akira Suzuki began developing chemical reactions in which carbon atoms are bound together so that new compounds are created. The reactions create cross couplings between carbon atoms, with the metal palladium as a catalyst. Palladium facilitates the reaction without becoming incorporated in the final product."
+      },
+      "facts_source_id": "akira-suzuki-facts",
+      "role": {
+        "summary": "Developed a palladium-catalyzed coupling reaction using organoboron compounds, a mild and less toxic activator.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "akira-suzuki-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "suzuki-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "richard-f-heck-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-f-heck"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/heck/facts/",
+          "path": "sources/richard-f-heck-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ei-ichi-negishi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ei-ichi-negishi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/negishi/facts/",
+          "path": "sources/ei-ichi-negishi-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "akira-suzuki-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "akira-suzuki"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/suzuki/facts/",
+          "path": "sources/akira-suzuki-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Great art in a test tube",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-10.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "A Powerful Tool for Chemists",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2010-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Palladium-Catalyzed Cross Couplings in Organic Synthesis",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2010-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "heck-nobel-lecture",
+      "title": "Palladium Reactions for Organic Syntheses",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-f-heck"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/heck/lecture/",
+          "path": "sources/heck-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "heck-lecture-video",
+      "title": "Palladium Reactions for Organic Syntheses",
+      "kind": "lecture-video",
+      "priority": "P2",
+      "laureate_ids": [
+        "richard-f-heck"
+      ],
+      "representations": [
+        {
+          "format": "mp4",
+          "language": "en",
+          "url": "https://nobel-videocdn01.azureedge.net/video/lecture_2010_che_heck_01_496.mp4"
+        }
+      ]
+    },
+    {
+      "id": "heck-lecture-slides",
+      "title": "Palladium Reactions for Organic Syntheses",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-f-heck"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/heck-lecture-slides.pdf",
+          "path": "sources/heck-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "negishi-nobel-lecture",
+      "title": "Magical Power of Transition Metals: Past, Present, and Future",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ei-ichi-negishi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/negishi/lecture/",
+          "path": "sources/negishi-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "negishi-lecture-video",
+      "title": "Magical Power of Transition Metals: Past, Present, and Future",
+      "kind": "lecture-video",
+      "priority": "P2",
+      "laureate_ids": [
+        "ei-ichi-negishi"
+      ],
+      "representations": [
+        {
+          "format": "mp4",
+          "language": "en",
+          "url": "https://nobel-videocdn01.azureedge.net/video/lecture_2010_che_negishi_01_496.mp4"
+        }
+      ]
+    },
+    {
+      "id": "negishi-lecture-slides",
+      "title": "Magical Power of Transition Metals: Past, Present, and Future",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "ei-ichi-negishi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/negishi-lecture-slides.pdf",
+          "path": "sources/negishi-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "negishi-lecture-transcript",
+      "title": "Magical Power of Transition Metals: Past, Present, and Future",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "ei-ichi-negishi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/negishi_lecture.pdf",
+          "path": "sources/negishi-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "suzuki-nobel-lecture",
+      "title": "Cross-coupling Reactions of Organoboranes: An Easy Way for C-C Bonding",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "akira-suzuki"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2010/suzuki/lecture/",
+          "path": "sources/suzuki-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "suzuki-lecture-video",
+      "title": "Cross-coupling Reactions of Organoboranes: An Easy Way for C-C Bonding",
+      "kind": "lecture-video",
+      "priority": "P2",
+      "laureate_ids": [
+        "akira-suzuki"
+      ],
+      "representations": [
+        {
+          "format": "mp4",
+          "language": "en",
+          "url": "https://nobel-videocdn01.azureedge.net/video/lecture_2010_che_suzuki_01_496.mp4"
+        }
+      ]
+    },
+    {
+      "id": "suzuki-lecture-slides",
+      "title": "Cross-coupling Reactions of Organoboranes: An Easy Way for C-C Bonding",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "akira-suzuki"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/suzuki-lecture-slides.pdf",
+          "path": "sources/suzuki-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "suzuki-lecture-transcript",
+      "title": "Cross-coupling Reactions of Organoboranes: An Easy Way for C-C Bonding",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "akira-suzuki"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/suzuki_lecture.pdf",
+          "path": "sources/suzuki-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Palladium Cross-Coupling",
+    "one_liner": "Palladium-catalyzed reactions gave chemists a precise, efficient way to join carbon atoms while building complex molecules.",
+    "tags": [
+      "organic-chemistry",
+      "catalysis",
+      "carbon-carbon-bonds",
+      "chemical-synthesis"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-d4490d86003b_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram of palladium-catalyzed cross coupling: palladium brings carbon partners together, the carbon-carbon bond forms, and the catalyst is regenerated.",
+      "caption": "Palladium brings carbon partners together so that a carbon-carbon bond can form; the diagram illustrates the Negishi variant of cross coupling.",
+      "credit": "Illustration: Airi Iliste. © The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Palladium-catalyzed cross coupling as a precise carbon-carbon bond-forming tool",
+      "laureate_ids": [
+        "richard-f-heck",
+        "ei-ichi-negishi",
+        "akira-suzuki"
+      ],
+      "story": {
+        "question": {
+          "text": "How can chemists join carbon atoms selectively enough to build increasingly complex organic molecules without creating excessive unwanted by-products?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Heck, Negishi and Suzuki developed named palladium-catalyzed cross-coupling reactions in which carbon partners meet on palladium; their approaches use olefins, organozinc compounds and organoboron compounds, respectively.",
+          "sources": [
+            "richard-f-heck-facts",
+            "ei-ichi-negishi-facts",
+            "akira-suzuki-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The reactions made the construction of complex carbon-based molecules more precise and efficient, and are used in research and commercial production including pharmaceuticals and materials for electronics.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

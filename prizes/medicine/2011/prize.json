@@ -1,0 +1,488 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2011",
+  "category": "medicine",
+  "year": 2011,
+  "title": "The Nobel Prize in Physiology or Medicine 2011",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2011 was divided, one half jointly to Bruce A. Beutler and Jules A. Hoffmann \"for their discoveries concerning the activation of innate immunity\" and the other half to Ralph M. Steinman \"for his discovery of the dendritic cell and its role in adaptive immunity\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "bruce-a-beutler",
+      "name": "Bruce A. Beutler",
+      "share": "1/4",
+      "motivation": "for their discoveries concerning the activation of innate immunity",
+      "born": {
+        "date": "1957-12-29",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Texas Southwestern Medical Center at Dallas",
+          "country": "US"
+        },
+        {
+          "organization": "The Scripps Research Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "When bacteria, viruses and other microorganisms attack our bodies, our immune system goes to work. It has two lines of defence, the innate immunity and the adaptive immunity. Bruce Beutler and Jules Hoffman have contributed to our understanding of how so-called receptors detect microorganisms and activate our innate immunity. In 1998, by studying mice with mutations, Bruce Beutler found a gene which is active in the development of a receptor which binds lipopolysaccharide, a substance produced by several pathogenic bacteria."
+      },
+      "facts_source_id": "beutler-facts",
+      "role": {
+        "summary": "Identified the mammalian Toll-like receptor that senses bacterial lipopolysaccharide and activates innate immune responses.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "beutler-facts",
+          "press-release",
+          "scientific-background",
+          "beutler-nobel-lecture",
+          "beutler-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "jules-a-hoffmann",
+      "name": "Jules A. Hoffmann",
+      "share": "1/4",
+      "motivation": "for their discoveries concerning the activation of innate immunity",
+      "born": {
+        "date": "1941-08-02",
+        "country": "LU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Strasbourg",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "When bacteria, viruses and other microorganisms attack our bodies, our immune system goes to work. It has two lines of defence, the innate immunity and the adaptive immunity. Bruce Beutler and Jules Hoffmann have contributed to our understanding of how so-called receptors detect microorganisms and activate our innate immunity. In 1996, by studying fruit flies with mutations, Hoffmann showed that the so-called Toll-gene is active in the development of receptors which are crucial for the immune system of the fly."
+      },
+      "facts_source_id": "hoffmann-facts",
+      "role": {
+        "summary": "Showed that Toll-dependent receptors are crucial to the fruit fly's antimicrobial defence, establishing a paradigm for innate immunity.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "hoffmann-facts",
+          "press-release",
+          "scientific-background",
+          "hoffmann-nobel-lecture",
+          "hoffmann-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "ralph-m-steinman",
+      "name": "Ralph M. Steinman",
+      "share": "1/2",
+      "motivation": "for his discovery of the dendritic cell and its role in adaptive immunity",
+      "born": {
+        "date": "1943-01-14",
+        "country": "CA"
+      },
+      "died": {
+        "date": "2011-09-30",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Rockefeller University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "When bacteria, viruses and other microorganisms attack our bodies, our immune system goes to work. It has two lines of defence, the innate immunity and the adaptive immunity. Ralph Steinman discovered, in 1973, a new cell type that he called the dendritic cell. In cell culture experiments he demonstrated that dendritic cells can activate T-cells, a cell type that has a key role in adaptive immunity and develops an immunologic memory against many different substances."
+      },
+      "facts_source_id": "steinman-facts",
+      "role": {
+        "summary": "Discovered dendritic cells and established their exceptional capacity to activate and regulate adaptive immunity.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "steinman-facts",
+          "press-release",
+          "scientific-background",
+          "steinman-nobel-lecture",
+          "steinman-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "beutler-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "bruce-a-beutler"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/beutler/facts/",
+          "path": "sources/beutler-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hoffmann-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "jules-a-hoffmann"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/hoffmann/facts/",
+          "path": "sources/hoffmann-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "steinman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ralph-m-steinman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/steinman/facts/",
+          "path": "sources/steinman-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The 2011 Nobel Prize in Physiology or Medicine",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The gatekeepers of the immune system",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-medicineprize2011.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2013/06/advanced-medicineprize2011.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The 2011 Nobel Prize in Physiology or Medicine - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "beutler-nobel-lecture",
+      "title": "How Mammals Sense Infection: From Endotoxin to the Toll-like Receptors",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "bruce-a-beutler"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/beutler/lecture/",
+          "path": "sources/beutler-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "beutler-nobel-lecture-transcript",
+      "title": "How Mammals Sense Infection: From Endotoxin to the Toll-like Receptors",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": ["bruce-a-beutler"],
+      "representations": [{
+        "format": "pdf", "language": "en",
+        "url": "https://www.nobelprize.org/uploads/2018/06/beutler-lecture.pdf",
+        "path": "sources/beutler-nobel-lecture_2026-07-27.pdf"
+      }]
+    },
+    {
+      "id": "beutler-lecture-slides",
+      "title": "How Mammals Sense Infection: From Endotoxin to the Toll-like Receptors",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "bruce-a-beutler"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/beutler-lecture_slides.pdf",
+          "path": "sources/beutler-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hoffmann-nobel-lecture",
+      "title": "The Host Defense of Insects: A Paradigm for Innate Immunity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "jules-a-hoffmann"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/hoffmann/lecture/",
+          "path": "sources/hoffmann-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hoffmann-nobel-lecture-transcript",
+      "title": "The Host Defense of Insects: A Paradigm for Innate Immunity",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": ["jules-a-hoffmann"],
+      "representations": [{
+        "format": "pdf", "language": "en",
+        "url": "https://www.nobelprize.org/uploads/2018/06/hoffman-lecture-1.pdf",
+        "path": "sources/hoffmann-nobel-lecture_2026-07-27.pdf"
+      }]
+    },
+    {
+      "id": "hoffmann-lecture-slides",
+      "title": "The Host Defense of Insects: A Paradigm for Innate Immunity",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "jules-a-hoffmann"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hoffmann-lecture_slides.pdf",
+          "path": "sources/hoffmann-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "steinman-nobel-lecture",
+      "title": "Ralph Steinman and the Discovery of Dendritic Cells",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ralph-m-steinman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2011/steinman/lecture/",
+          "path": "sources/steinman-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "steinman-nobel-lecture-transcript",
+      "title": "Ralph Steinman and the Discovery of Dendritic Cells",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": ["ralph-m-steinman"],
+      "representations": [{
+        "format": "pdf", "language": "en",
+        "url": "https://www.nobelprize.org/uploads/2018/06/steinman_lecture.pdf",
+        "path": "sources/steinman-nobel-lecture_2026-07-27.pdf"
+      }]
+    },
+    {
+      "id": "steinman-lecture-slides",
+      "title": "Ralph Steinman and the Discovery of Dendritic Cells",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "ralph-m-steinman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/steinman-lecture_slides.pdf",
+          "path": "sources/steinman-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Immune System Gatekeepers",
+    "one_liner": "Discoveries of microbial sensors and dendritic cells explained how innate and adaptive immune responses are activated.",
+    "tags": [
+      "innate-immunity",
+      "adaptive-immunity",
+      "toll-like-receptors",
+      "dendritic-cells"
+    ],
+    "sources": [
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-4b24fcae28cf_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration showing innate immunity as a fast first response and adaptive immunity as a slower response with memory.",
+      "caption": "The immune system responds in two stages: innate immunity blocks infection first, then adaptive immunity eliminates pathogens and retains memory.",
+      "credit": "Illustration: Mattias Karlén. © The Nobel Committee for Physiology or Medicine, Karolinska Institutet"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Activation of innate immunity",
+      "laureate_ids": [
+        "bruce-a-beutler",
+        "jules-a-hoffmann"
+      ],
+      "story": {
+        "question": {
+          "text": "How do animals recognize invading microorganisms and trigger the first line of immune defence?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Hoffmann identified the role of Toll-dependent receptors in fruit-fly antimicrobial defence, and Beutler identified the mammalian Toll-like receptor that recognizes bacterial lipopolysaccharide.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "Their discoveries established key principles for activation of innate immunity and opened paths toward improved vaccines and treatments for infection and inflammatory disease.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      },
+      "tags": [
+        "innate-immunity",
+        "toll-like-receptors",
+        "microbial-recognition"
+      ]
+    },
+    {
+      "title": "Dendritic cells in adaptive immunity",
+      "laureate_ids": [
+        "ralph-m-steinman"
+      ],
+      "story": {
+        "question": {
+          "text": "Which cells initiate and direct adaptive immune responses after an antigen is encountered?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Steinman discovered dendritic cells and showed their exceptional capacity to activate T lymphocytes and direct adaptive immune responses.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The discovery provided a foundation for improved vaccines, therapeutic cancer vaccines, and approaches to inflammatory and autoimmune disease.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      },
+      "tags": [
+        "adaptive-immunity",
+        "dendritic-cells",
+        "t-cells"
+      ]
+    }
+  ]
+}

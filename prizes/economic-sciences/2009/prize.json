@@ -1,0 +1,428 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2009",
+  "category": "economic-sciences",
+  "year": 2009,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2009",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2009 was divided equally between Elinor Ostrom \"for her analysis of economic governance, especially the commons\" and Oliver E. Williamson \"for his analysis of economic governance, especially the boundaries of the firm\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "elinor-ostrom",
+      "name": "Elinor Ostrom",
+      "share": "1/2",
+      "motivation": "for her analysis of economic governance, especially the commons",
+      "born": {
+        "date": "1933-08-07",
+        "country": "US"
+      },
+      "died": {
+        "date": "2012-06-12",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Indiana University",
+          "country": "US"
+        },
+        {
+          "organization": "Arizona State University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "It was long unanimously held among economists that natural resources that were collectively used by their users would be over-exploited and destroyed in the long-term. Elinor Ostrom disproved this idea by conducting field studies on how people in small, local communities manage shared natural resources, such as pastures, fishing waters, and forests. She showed that when natural resources are jointly used by their users, in time, rules are established for how these are to be cared for and used in a way that is both economically and ecologically sustainable."
+      },
+      "facts_source_id": "ostrom-facts",
+      "role": {
+        "summary": "Used field studies to show how communities can devise and enforce durable rules for managing shared natural resources.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "ostrom-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "ostrom-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "oliver-e-williamson",
+      "name": "Oliver E. Williamson",
+      "share": "1/2",
+      "motivation": "for his analysis of economic governance, especially the boundaries of the firm",
+      "born": {
+        "date": "1932-09-27",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Financial transactions do not only occur on financial markets, but also within organizations—companies, associations, households, and public authorities. Financial analysis has most often focused on markets, whereas Oliver Williamson's research concentrates more on organizations. According to Williamson, markets and companies used different conflict resolution methods. In the early 1970s, Williamson proposed the theory that organizations are sometimes more efficient than markets because their conflicts are simple and cheaper to solve."
+      },
+      "facts_source_id": "williamson-facts",
+      "role": {
+        "summary": "Developed transaction-cost economics to explain when firms resolve conflicts more efficiently than market exchange.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "williamson-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "williamson-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ostrom-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "elinor-ostrom"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/",
+          "path": "sources/ostrom-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "williamson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "oliver-e-williamson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/williamson/facts/",
+          "path": "sources/williamson-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-7.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Economic governance: the organization of cooperation",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2009.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific Background: Economic Governance",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2009.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "kind": "illustrated-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/illustrated-information/",
+          "path": "sources/illustrated-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ostrom-nobel-lecture",
+      "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "elinor-ostrom"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
+          "path": "sources/ostrom-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ostrom-lecture-slides",
+      "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "elinor-ostrom"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ostrom-lecture-slides.pdf",
+          "path": "sources/ostrom-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ostrom-lecture-document",
+      "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "elinor-ostrom"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf",
+          "path": "sources/ostrom-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "williamson-nobel-lecture",
+      "title": "Transaction Cost Economics: The Natural Progression",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "oliver-e-williamson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/williamson/lecture/",
+          "path": "sources/williamson-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "williamson-lecture-slides",
+      "title": "Transaction Cost Economics: The Natural Progression",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "oliver-e-williamson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/williamson-lecture-slides.pdf",
+          "path": "sources/williamson-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "williamson-lecture-document",
+      "title": "Transaction Cost Economics: The Natural Progression",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "oliver-e-williamson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/williamson_lecture.pdf",
+          "path": "sources/williamson-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Economic Governance",
+    "one_liner": "How communities sustain shared resources and firms resolve conflicts when markets alone cannot organize cooperation.",
+    "tags": [
+      "institutional-economics",
+      "governance",
+      "transaction-costs"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "illustrated-information",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/overview-economic-governance_2026-07-27.jpg",
+      "source_id": "illustrated-information",
+      "alt": "A handshake links a green puzzle piece showing people cooperating with blue puzzle pieces showing a factory, representing governance through communities and firms.",
+      "caption": "Economic governance studies cooperation in shared resources and within firms.",
+      "credit": "© The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Governance of common resources",
+      "laureate_ids": [
+        "elinor-ostrom"
+      ],
+      "tags": [
+        "commons",
+        "collective-action",
+        "polycentric-governance"
+      ],
+      "story": {
+        "question": {
+          "text": "Can people who jointly use forests, fisheries and pastures avoid overuse without relying solely on private ownership or central control?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Ostrom's field studies showed that resource users can create, monitor and enforce rules that sustain shared natural resources economically and ecologically.",
+          "sources": [
+            "ostrom-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ostrom-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "Her work established that durable governance can be polycentric: local communities can develop effective institutions rather than facing a simple choice between market and state.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Transaction-cost economics and firm boundaries",
+      "laureate_ids": [
+        "oliver-e-williamson"
+      ],
+      "tags": [
+        "transaction-costs",
+        "firms",
+        "economic-governance"
+      ],
+      "story": {
+        "question": {
+          "text": "Why are some transactions organized through markets while others are brought within firms and other hierarchies?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Williamson developed a testable account of markets and hierarchies as alternative governance structures, explaining how firms can resolve conflicts more efficiently when transactions are complex and relationship-specific.",
+          "sources": [
+            "williamson-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "williamson-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The theory made the boundaries of the firm a central question in economic governance and informed the broader choice between centralized authority and voluntary agreements.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

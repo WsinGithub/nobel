@@ -61,6 +61,18 @@ class CountryMappingTests(unittest.TestCase):
             "LIGO/VIRGO Collaboration, ; Example University, City, USA",
         )
 
+    def test_life_event_omits_unavailable_country(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            path = Path(temp_dir) / "facts.html"
+            path.write_text(
+                '<p class="dead-date">Died: 23 September 2018, Hong Kong, N/A</p>',
+                encoding="utf-8",
+            )
+            self.assertEqual(
+                validate.parse_life_event(path, "dead-date", "Died"),
+                {"date": "2018-09-23"},
+            )
+
 
 class LectureTitleTests(unittest.TestCase):
     def extract(self, source: str) -> str:

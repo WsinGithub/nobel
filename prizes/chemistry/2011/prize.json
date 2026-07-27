@@ -1,0 +1,261 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2011",
+  "category": "chemistry",
+  "year": 2011,
+  "title": "The Nobel Prize in Chemistry 2011",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2011 was awarded to Dan Shechtman \"for the discovery of quasicrystals\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "dan-shechtman",
+      "name": "Dan Shechtman",
+      "share": "1/1",
+      "motivation": "for the discovery of quasicrystals",
+      "born": {
+        "date": "1941-01-24",
+        "country": "IL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Technion - Israel Institute of Technology",
+          "country": "IL"
+        }
+      ],
+      "work": {
+        "official_text": "In the majority of solid matter are crystals: atoms are organised in an ordered pattern. Physicists long believed that the structures of all crystals consisted of patterns that repeated over and over again. In 1982, when Dan Shechtman was studying what are known as diffraction patterns, which occur when x-rays are passed through the crystals, he discovered a regular diffraction pattern that did not match any periodically repeated structure. This showed that there are crystal structures that are mathematically regular, but that do not repeat themselves. These are called quasicrystals."
+      },
+      "facts_source_id": "shechtman-facts",
+      "role": {
+        "summary": "Observed an apparently forbidden diffraction pattern and established that a crystal can be mathematically ordered without periodic repetition.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "shechtman-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "shechtman-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2011/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "shechtman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "dan-shechtman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2011/shechtman/facts/",
+          "path": "sources/shechtman-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2011/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-15.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Crystals of golden proportions",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2011/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2011-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The Discovery of Quasicrystals",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2011/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2011-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2011/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "shechtman-nobel-lecture",
+      "title": "Quasi-Periodic Materials – A Paradigm Shift in Crystallography",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "dan-shechtman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2011/shechtman/lecture/",
+          "path": "sources/shechtman-nobel-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "shechtman-lecture-video",
+      "title": "Quasi-Periodic Materials - A Paradigm Shift in Crystallography",
+      "kind": "lecture-video",
+      "priority": "P1",
+      "laureate_ids": [
+        "dan-shechtman"
+      ],
+      "representations": [
+        {
+          "format": "mp4",
+          "language": "en",
+          "url": "https://nobel-videocdn01.azureedge.net/video/lecture_2011_che_shechtman_01_496.mp4"
+        }
+      ]
+    },
+    {
+      "id": "shechtman-lecture-slides",
+      "title": "Quasi-Periodic Materials – A Paradigm Shift in Crystallography",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "dan-shechtman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/shechtman-lecture_slides.pdf",
+          "path": "sources/shechtman-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Quasicrystals",
+    "one_liner": "A diffraction pattern revealed atomic order that is mathematically regular but never repeats periodically.",
+    "tags": [
+      "crystallography",
+      "diffraction",
+      "aperiodic-order",
+      "materials-science"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-abdbd1f3926b_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Dan Shechtman's tenfold diffraction pattern alongside a diagram showing how a diffraction grating scatters light into an interference pattern.",
+      "caption": "A tenfold diffraction pattern revealed that quasicrystals can be mathematically ordered without repeating periodically.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Showing that atomic order need not repeat",
+      "laureate_ids": [
+        "dan-shechtman"
+      ],
+      "story": {
+        "question": {
+          "text": "Can a solid have an ordered atomic arrangement even when its structure does not repeat periodically?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Shechtman observed a regular tenfold diffraction pattern in 1982 that could not arise from a periodically repeating crystal, providing the evidence for quasicrystals.",
+          "sources": [
+            "shechtman-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "shechtman-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The finding changed the scientific conception of crystalline order by establishing that mathematically ordered structures can be aperiodic, and it led to a broader definition of a crystal.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

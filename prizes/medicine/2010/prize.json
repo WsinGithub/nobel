@@ -1,0 +1,320 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2010",
+  "category": "medicine",
+  "year": 2010,
+  "title": "The Nobel Prize in Physiology or Medicine 2010",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2010 was awarded to Robert G. Edwards \"for the development of in vitro fertilization\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "In Vitro Fertilization",
+    "one_liner": "By maturing and fertilizing human oocytes outside the body, then enabling embryo transfer, Robert Edwards helped turn IVF into a treatment for infertility.",
+    "tags": [
+      "assisted-reproduction",
+      "embryology",
+      "infertility-treatment"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/scientific-background-overview-image-63d1cd2885b7_2026-07-27.jpg",
+      "source_id": "scientific-background",
+      "alt": "Diagram of the IVF process: an oocyte is retrieved from the ovary, fertilized with sperm in a culture dish, develops into an embryo, and is transferred to the uterus.",
+      "caption": "The IVF method developed by Edwards: retrieve a mature oocyte, fertilize it in vitro, culture the early embryo, and transfer it to the uterus.",
+      "credit": "© The Nobel Committee for Physiology or Medicine. Illustration: Mattias Karlén"
+    }
+  },
+  "laureates": [
+    {
+      "id": "robert-g-edwards",
+      "name": "Robert G. Edwards",
+      "share": "1/1",
+      "motivation": "for the development of in vitro fertilization",
+      "born": {
+        "date": "1925-09-27",
+        "country": "GB"
+      },
+      "died": {
+        "date": "2013-04-10",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Cambridge",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "For many people, having children occupies a central place in their lives, but not everyone can have children in a natural way. A woman’s Fallopian tubes may be blocked or there can be too few eggs or sperm cells. Robert Edwards saw a solution to this: removing an egg from the woman, allowing it to be fertilized in a test tube and then replacing it in the woman. He explained how eggs mature and how sperm is activated, and in cooperation with Patrick Steptoe, he found a method for removing eggs from the ovaries. In 1978 the first child was born as a result of in vitro fertilization."
+      },
+      "facts_source_id": "edwards-facts",
+      "role": {
+        "summary": "Established key human-oocyte maturation and fertilization conditions, then collaborated to translate IVF into infertility treatment.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "edwards-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2010/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "edwards-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-g-edwards"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2010/edwards/facts/",
+          "path": "sources/edwards-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "prize-announcement",
+      "title": "Prize announcement",
+      "kind": "prize-announcement",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2010/prize-announcement/",
+          "path": "sources/prize-announcement_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physiology or Medicine 2010",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2010/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-8.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Popular information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2010/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-medicineprize2010.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Human in vitro fertilization",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2010/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2010.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "title": "Illustrated information",
+      "kind": "illustrated-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2010/illustrated-information/",
+          "path": "sources/illustrated-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The 2010 Nobel Prize in Physiology or Medicine - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2010/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read",
+      "kind": "speedread",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2010/speedread/",
+          "path": "sources/speedread_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "robert-g-edwards-nobel-lecture",
+      "title": "Robert Edwards: Nobel Laureate in Physiology or Medicine",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-g-edwards"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2010/edwards/lecture/",
+          "path": "sources/edwards-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "robert-g-edwards-lecture-slides",
+      "title": "Robert Edwards: Nobel Laureate in Physiology or Medicine",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-g-edwards"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/edwards-lecture-slides.pdf",
+          "path": "sources/edwards-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "robert-g-edwards-lecture-transcript",
+      "title": "Nobel Lecture/Nobel Prize Symposium in Honour of Robert G. Edwards",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-g-edwards"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/edwards_lecture-1.pdf",
+          "path": "sources/edwards-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "title": "Human in vitro fertilization",
+      "laureate_ids": [
+        "robert-g-edwards"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical",
+        "engineering"
+      ],
+      "story": {
+        "question": {
+          "text": "How could human oocytes be matured and fertilized outside the body, then develop sufficiently for embryo transfer to treat infertility?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Edwards established conditions for human-oocyte maturation and in vitro fertilization, then worked with Patrick Steptoe to retrieve mature oocytes and support early embryo development for transfer.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The resulting IVF method made treatment possible for many forms of infertility and transformed reproductive medicine.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The birth of Louise Brown in 1978 demonstrated that the method could lead to a successful pregnancy and live birth.",
+            "sources": [
+              "edwards-facts",
+              "press-release",
+              "scientific-background"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2009",
+  "category": "physics",
+  "year": 2009,
+  "title": "The Nobel Prize in Physics 2009",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2009 was divided, one half awarded to Charles Kuen Kao \"for groundbreaking achievements concerning the transmission of light in fibers for optical communication\", the other half jointly to Willard S. Boyle and George E. Smith \"for the invention of an imaging semiconductor circuit - the CCD sensor\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "charles-k-kao",
+      "name": "Charles Kuen Kao",
+      "share": "1/2",
+      "motivation": "for groundbreaking achievements concerning the transmission of light in fibers for optical communication",
+      "born": {
+        "date": "1933-11-04",
+        "country": "CN"
+      },
+      "died": {
+        "date": "2018-09-23"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Standard Telecommunication Laboratories",
+          "country": "GB"
+        },
+        {
+          "organization": "Chinese University of Hong Kong",
+          "country": "CN"
+        }
+      ],
+      "work": {
+        "official_text": "The rapid transmission of signals over long distances is fundamental to the flow of information in our time. Since the 1930s thin filaments, or fibers, of glass have been used to see inside the body, but these long remained unusable for long-distance information transfer because too much light was lost along the way. In the 1960s Charles Kao presented a solution: fibers of very pure glass transported sufficient light. Together with laser technology, his solution has made telecommunication using optical fibers possible."
+      },
+      "facts_source_id": "kao-facts",
+      "role": {
+        "summary": "Showed that ultra-pure glass fibers could carry light far enough to make optical communications practical.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "kao-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "kao-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "willard-s-boyle",
+      "name": "Willard S. Boyle",
+      "share": "1/4",
+      "motivation": "for the invention of an imaging semiconductor circuit - the CCD sensor",
+      "born": {
+        "date": "1924-08-19",
+        "country": "CA"
+      },
+      "died": {
+        "date": "2011-05-07",
+        "country": "CA"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Bell Laboratories",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The ability to store images in a digital format is an important prerequisite for information technology. In 1969 Willard Boyle and George Smith sketched an electronic memory design, but their concept instead became the basis for a light sensitive charge coupled device, or CCD. In the sensor there is a grid of light sensitive cells that emit electrons when exposed to light, causing the cells to become electrically charged. When a voltage is applied to the cells, electrical signals are generated, which are used to build up a digital image. CCD was a breakthrough for digital camera technology."
+      },
+      "facts_source_id": "boyle-facts",
+      "role": {
+        "summary": "Co-invented the CCD, a semiconductor circuit that converts a light pattern into a digital image.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "boyle-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "boyle-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "george-e-smith",
+      "name": "George E. Smith",
+      "share": "1/4",
+      "motivation": "for the invention of an imaging semiconductor circuit - the CCD sensor",
+      "born": {
+        "date": "1930-05-10",
+        "country": "US"
+      },
+      "died": {
+        "date": "2025-05-28",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Bell Laboratories",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The ability to store images in a digital format is an important prerequisite for information technology. In 1969 George Smith and Willard Boyle sketched an electronic memory design, but their concept instead became the basis for a light sensitive charge coupled device, or CCD. In the sensor there is a grid of light sensitive cells that emit electrons when exposed to light, causing the cells to become electrically charged. When a voltage is applied to the cells, electrical signals are generated, which are used to build up a digital image. CCD was a breakthrough for digital camera technology."
+      },
+      "facts_source_id": "smith-facts",
+      "role": {
+        "summary": "Co-invented the CCD, a semiconductor circuit that converts a light pattern into a digital image.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "smith-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "smith-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kao-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "charles-k-kao"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/kao/facts/",
+          "path": "sources/kao-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "boyle-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "willard-s-boyle"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/boyle/facts/",
+          "path": "sources/boyle-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "smith-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "george-e-smith"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/smith/facts/",
+          "path": "sources/smith-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "prize-announcement",
+      "title": "The Nobel Prize in Physics 2009",
+      "kind": "prize-announcement",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/prize-announcement/",
+          "path": "sources/prize-announcement_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The 2009 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The masters of light",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2009-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Two Revolutionary Optical Technologies",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2009-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "title": "The masters of light",
+      "kind": "illustrated-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/illustrated-information/",
+          "path": "sources/illustrated-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Illuminating Information Sharing",
+      "kind": "speed-read",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/speedread/",
+          "path": "sources/speed-read_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kao-nobel-lecture",
+      "title": "Sand from Centuries Past: Send Future Voices Fast",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-k-kao"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/kao/lecture/",
+          "path": "sources/kao-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kao-lecture-slides",
+      "title": "Sand from Centuries Past: Send Future Voices Fast",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "charles-k-kao"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kao-lecture-slides.pdf",
+          "path": "sources/kao-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kao-lecture-document",
+      "title": "Sand from Centuries Past: Send Future Voices Fast",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-k-kao"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kao_lecture.pdf",
+          "path": "sources/kao-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "boyle-nobel-lecture",
+      "title": "CCD – an Extension of Man's Vision",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "willard-s-boyle"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/boyle/lecture/",
+          "path": "sources/boyle-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "boyle-lecture-document",
+      "title": "CCD – an Extension of Man's Vision",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "willard-s-boyle"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/boyle_lecture.pdf",
+          "path": "sources/boyle-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "smith-nobel-lecture",
+      "title": "The Invention and Early History of the CCD",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "george-e-smith"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2009/smith/lecture/",
+          "path": "sources/smith-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "smith-lecture-slides",
+      "title": "The Invention and Early History of the CCD",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "george-e-smith"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/smith-lecture-slides.pdf",
+          "path": "sources/smith-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "smith-lecture-document",
+      "title": "The Invention and Early History of the CCD",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "george-e-smith"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/smith_lecture.pdf",
+          "path": "sources/smith-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The Masters of Light",
+    "one_liner": "Optical fibers and CCD image sensors transformed the ways information can travel as light and be recorded digitally.",
+    "tags": [
+      "fiber-optics",
+      "optical-communications",
+      "ccd",
+      "digital-imaging"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "illustrated-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-figure1_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration of a globe connected by bright optical-fiber communication lines to phones, computers, television, and other communication devices.",
+      "caption": "Optic fibers made of glass make up the circulatory system of our communication society. There is enough fiber to encircle the globe more than 25 000 times.",
+      "credit": "© Airi Iliste/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Optical-fiber communication",
+      "laureate_ids": [
+        "charles-k-kao"
+      ],
+      "tags": [
+        "fiber-optics",
+        "optical-communications",
+        "glass-fibers"
+      ],
+      "story": {
+        "question": {
+          "text": "How could light carry information over long distances when early glass fibers lost too much light to be useful for communication?",
+          "sources": [
+            "kao-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Kao identified that sufficiently pure glass fibers could transmit enough light for long-distance communication, a result that became practical together with laser technology.",
+          "sources": [
+            "summary",
+            "kao-facts",
+            "press-release",
+            "popular-information",
+            "kao-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "Optical fibers became the high-capacity infrastructure for modern telephony and data communication.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "The CCD electronic eye",
+      "laureate_ids": [
+        "willard-s-boyle",
+        "george-e-smith"
+      ],
+      "tags": [
+        "ccd",
+        "image-sensors",
+        "digital-imaging"
+      ],
+      "story": {
+        "question": {
+          "text": "How could a semiconductor circuit record a light pattern efficiently enough to create a digital image?",
+          "sources": [
+            "boyle-facts",
+            "smith-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Boyle and Smith's 1969 electronic-memory design became the charge-coupled device, whose grid of light-sensitive cells converts light into electrical signals for a digital image.",
+          "sources": [
+            "summary",
+            "boyle-facts",
+            "smith-facts",
+            "press-release",
+            "popular-information",
+            "smith-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "CCD sensors enabled sensitive digital cameras and became important tools for photography, astronomy, television, and medical imaging.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

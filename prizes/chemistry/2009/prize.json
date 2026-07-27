@@ -1,0 +1,463 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2009",
+  "category": "chemistry",
+  "year": 2009,
+  "title": "The Nobel Prize in Chemistry 2009",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2009 was awarded jointly to Venkatraman Ramakrishnan, Thomas A. Steitz and Ada E. Yonath \"for studies of the structure and function of the ribosome\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "venkatraman-ramakrishnan",
+      "name": "Venkatraman Ramakrishnan",
+      "share": "1/3",
+      "motivation": "for studies of the structure and function of the ribosome",
+      "born": {
+        "date": "1952",
+        "country": "IN"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "MRC Laboratory of Molecular Biology",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "An organism's vital functions are managed by large, complex protein molecules produced in cells' ribosomes. There, genetic information from messenger RNA is translated into chains of amino acids that then build proteins. Using a method known as x-ray crystallography, Venkatraman Ramakrishnan and other researchers were able to collaborate to map the structure of ribosomes, made up of hundreds of thousands of atoms, in 2000. Among other applications, this has been important in the production of antibiotics."
+      },
+      "facts_source_id": "ramakrishnan-facts",
+      "role": {
+        "summary": "Determined small-ribosomal-subunit structures that explained the precision of genetic decoding.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "ramakrishnan-facts",
+          "popular-information",
+          "scientific-background",
+          "ramakrishnan-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "thomas-a-steitz",
+      "name": "Thomas A. Steitz",
+      "share": "1/3",
+      "motivation": "for studies of the structure and function of the ribosome",
+      "born": {
+        "date": "1940-08-23",
+        "country": "US"
+      },
+      "died": {
+        "date": "2018-08-23",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Yale University",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "An organism's vital functions are managed by large, complex protein molecules produced in cells' ribosomes. There, genetic information from messenger RNA is translated into chains of amino acids that then build proteins. Using a method known as x-ray crystallography, Thomas Steitz and other researchers were able to collaborate to map the structure of ribosomes, made up of hundreds of thousands of atoms, in 2000. Among other applications, this has been important in the production of antibiotics."
+      },
+      "facts_source_id": "steitz-facts",
+      "role": {
+        "summary": "Solved a key crystallographic problem, resolved the large subunit, and clarified peptide-bond formation.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "steitz-facts",
+          "popular-information",
+          "scientific-background",
+          "steitz-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "ada-e-yonath",
+      "name": "Ada E. Yonath",
+      "share": "1/3",
+      "motivation": "for studies of the structure and function of the ribosome",
+      "born": {
+        "date": "1939-06-22",
+        "country": "IL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Weizmann Institute of Science",
+          "country": "IL"
+        }
+      ],
+      "work": {
+        "official_text": "An organism's vital functions are managed by large, complex protein molecules produced in cells' ribosomes. There, genetic information from messenger RNA is translated into chains of amino acids that then build proteins. In the 1970s, Ada Yonath began a project that culminated in 2000 in her successful mapping (together with other researchers) of the structure of ribosomes, which consist of hundreds of thousands of atoms, using x-ray crystallography. Among other applications, this has been important in the production of antibiotics."
+      },
+      "facts_source_id": "yonath-facts",
+      "role": {
+        "summary": "Pioneered ribosome crystallography and established that its atomic structure could be mapped.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "yonath-facts",
+          "popular-information",
+          "scientific-background",
+          "yonath-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ramakrishnan-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "venkatraman-ramakrishnan"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/ramakrishnan/facts/",
+          "path": "sources/ramakrishnan-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "steitz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "thomas-a-steitz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/steitz/facts/",
+          "path": "sources/steitz-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "yonath-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ada-e-yonath"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/yonath/facts/",
+          "path": "sources/yonath-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The key to life at the atomic level",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2009.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Structure and Function of the Ribosome",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2009.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ramakrishnan-nobel-lecture",
+      "title": "Unraveling the Structure of the Ribosome",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "venkatraman-ramakrishnan"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/ramakrishnan/lecture/",
+          "path": "sources/ramakrishnan-nobel-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ramakrishnan-lecture-slides",
+      "title": "Unraveling the Structure of the Ribosome",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "venkatraman-ramakrishnan"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ramakrishnan-lecture-slides.pdf",
+          "path": "sources/ramakrishnan-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ramakrishnan-lecture-transcript",
+      "title": "Unraveling the Structure of the Ribosome",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "venkatraman-ramakrishnan"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf",
+          "path": "sources/ramakrishnan-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "steitz-nobel-lecture",
+      "title": "From the Structure and Function of the Ribosome to New Antibiotics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "thomas-a-steitz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/steitz/lecture/",
+          "path": "sources/steitz-nobel-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "steitz-lecture-slides",
+      "title": "From the Structure and Function of the Ribosome to New Antibiotics",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "thomas-a-steitz"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/steitz-lecture-slides.pdf",
+          "path": "sources/steitz-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "steitz-lecture-transcript",
+      "title": "From the Structure and Function of the Ribosome to New Antibiotics",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "thomas-a-steitz"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/steitz_lecture.pdf",
+          "path": "sources/steitz-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yonath-nobel-lecture",
+      "title": "Hibernating Bears, Antibiotics and the Evolving Ribosome",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ada-e-yonath"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/yonath/lecture/",
+          "path": "sources/yonath-nobel-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "yonath-lecture-slides",
+      "title": "Hibernating Bears, Antibiotics and the Evolving Ribosome",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "ada-e-yonath"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/yonath-lecture-slides.pdf",
+          "path": "sources/yonath-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yonath-lecture-transcript",
+      "title": "Hibernating Bears, Antibiotics and the Evolving Ribosome",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "ada-e-yonath"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/yonath_lecture.pdf",
+          "path": "sources/yonath-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Ribosome Structure",
+    "one_liner": "Atomic maps of the cell's protein factory revealed how genetic information is translated into proteins.",
+    "tags": [
+      "structural-biology",
+      "ribosome",
+      "x-ray-crystallography",
+      "antibiotics"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-42b2342a225f_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "X-ray structure of a bacterium ribosome, with orange RNA, blue small-subunit proteins, green large-subunit proteins, and a red antibiotic molecule.",
+      "caption": "An X-ray structure of a bacterium ribosome shows its RNA and protein subunits, with an antibiotic bound to the small subunit.",
+      "credit": "© Airi Iliste/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Mapping the ribosome at atomic resolution",
+      "laureate_ids": [
+        "venkatraman-ramakrishnan",
+        "thomas-a-steitz",
+        "ada-e-yonath"
+      ],
+      "story": {
+        "question": {
+          "text": "How does the ribosome translate genetic information into proteins at the atomic level?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Using x-ray crystallography, the laureates mapped the positions of the hundreds of thousands of atoms in the ribosome and revealed its structure and function at the atomic level.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The work illuminated a core process of life and provides structural knowledge used to develop antibiotics that target bacterial ribosomes.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

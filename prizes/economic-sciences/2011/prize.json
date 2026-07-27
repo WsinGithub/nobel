@@ -1,0 +1,387 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2011",
+  "category": "economic-sciences",
+  "year": 2011,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2011",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2011 was awarded jointly to Thomas J. Sargent and Christopher A. Sims \"for their empirical research on cause and effect in the macroeconomy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "thomas-j-sargent",
+      "name": "Thomas J. Sargent",
+      "share": "1/2",
+      "motivation": "for their empirical research on cause and effect in the macroeconomy",
+      "born": {
+        "date": "1943-07-19",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "New York University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "How is the economy affected by unexpected events and changes in economic policy? What effects do interest rate hikes and tax reductions have on the production of good and services, unemployment, inflation and investment? Thomas Sargent has developed methods for examining the relationship between policy and economics. For example, he has shown how the effects of the permanent restructuring of economic policy can be analysed and how households and businesses have adjusted their expectations to match economic development."
+      },
+      "facts_source_id": "sargent-facts",
+      "role": {
+        "summary": "Developed empirical methods for analysing systematic policy shifts while accounting for how households and businesses adjust their expectations.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "sargent-facts",
+          "popular-information",
+          "scientific-background",
+          "sargent-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "christopher-a-sims",
+      "name": "Christopher A. Sims",
+      "share": "1/2",
+      "motivation": "for their empirical research on cause and effect in the macroeconomy",
+      "born": {
+        "date": "1942-10-21",
+        "country": "US"
+      },
+      "died": {
+        "date": "2026-03-14",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "How is the economy affected by unexpected events and changes in economic policy? What effects do interest rate hikes and tax reductions have on the production of good and services, unemployment, inflation and investment? Christopher Sims has developed methods for examining the relationship between policy and economics. For example, he has developed a method for analysing how the economy is affected by increases in the price of oil and how the key interest rates of central banks affect inflation and economic growth."
+      },
+      "facts_source_id": "sims-facts",
+      "role": {
+        "summary": "Developed empirical methods for identifying unexpected shocks and tracing their effects through macroeconomic variables.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "sims-facts",
+          "popular-information",
+          "scientific-background",
+          "sims-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "sargent-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "thomas-j-sargent"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/sargent/facts/",
+          "path": "sources/sargent-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "sims-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "christopher-a-sims"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/sims/facts/",
+          "path": "sources/sims-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-17.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The art of distinguishing between cause and effect in the macroeconomy",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2011-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Empirical Macroeconomics",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2011-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sargent-nobel-lecture",
+      "title": "United States Then, Europe Now",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "thomas-j-sargent"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/sargent/lecture/",
+          "path": "sources/sargent-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "sargent-lecture-document",
+      "title": "United States Then, Europe Now",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "thomas-j-sargent"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2016/06/sargent-lecture.pdf",
+          "path": "sources/sargent-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sargent-lecture-slides",
+      "title": "United States Then, Europe Now",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "thomas-j-sargent"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/sargent-lecture_slides.pdf",
+          "path": "sources/sargent-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sims-nobel-lecture",
+      "title": "Statistical Modeling of Monetary Policy and its Effects",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "christopher-a-sims"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/sims/lecture/",
+          "path": "sources/sims-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "sims-lecture-document",
+      "title": "Statistical Modeling of Monetary Policy and its Effects",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "christopher-a-sims"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/sims_lecture.pdf",
+          "path": "sources/sims-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sims-lecture-slides",
+      "title": "Statistical Modeling of Monetary Policy and its Effects",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "christopher-a-sims"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/sims-lecture_slides.pdf",
+          "path": "sources/sims-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cause and Effect in Macroeconomics",
+    "one_liner": "Methods for separating systematic policy shifts and unexpected shocks from the economy's two-way relationships.",
+    "tags": [
+      "macroeconomics",
+      "economic-policy",
+      "causal-inference"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-8f4a9148bac4_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Investors and central-bank policymakers form expectations about each other's future decisions, illustrating a two-way relationship in macroeconomic policy.",
+      "caption": "Expectations link investors' choices and central-bank policy in both directions.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Analysis of systematic policy shifts",
+      "laureate_ids": [
+        "thomas-j-sargent"
+      ],
+      "story": {
+        "question": {
+          "text": "How can researchers assess the effects of a permanent change in economic policy when people adjust their expectations in response?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Sargent developed methods for analysing systematic policy shifts and the adjustment of household and business expectations to economic development.",
+          "sources": [
+            "sargent-facts",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "His approach made it possible to study policy changes whose effects cannot be inferred by treating expectations as fixed.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      },
+      "tags": [
+        "macroeconomics",
+        "economic-policy",
+        "expectations"
+      ]
+    },
+    {
+      "title": "Identification and propagation of macroeconomic shocks",
+      "laureate_ids": [
+        "christopher-a-sims"
+      ],
+      "story": {
+        "question": {
+          "text": "How can unexpected events and policy actions be distinguished from the economy's own response when cause and effect run in both directions?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Sims developed methods for examining how shocks, including oil-price changes and central-bank interest rates, affect macroeconomic variables over time.",
+          "sources": [
+            "sims-facts",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "These methods became a foundation for empirical analysis of how monetary and fiscal policy affect output, inflation, employment and investment.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      },
+      "tags": [
+        "macroeconomics",
+        "monetary-policy",
+        "time-series"
+      ]
+    }
+  ]
+}

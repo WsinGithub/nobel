@@ -1,0 +1,527 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2010",
+  "category": "economic-sciences",
+  "year": 2010,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2010",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2010 was awarded jointly to Peter A. Diamond, Dale T. Mortensen and Christopher A. Pissarides \"for their analysis of markets with search frictions\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "peter-a-diamond",
+      "name": "Peter A. Diamond",
+      "share": "1/3",
+      "motivation": "for their analysis of markets with search frictions",
+      "born": {
+        "date": "1940-04-29",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Peter Diamond was awarded the Prize in Economic Sciences for his work on a theoretical framework for search markets. The models developed by Diamond and his co-recipients Mortensen and Pissarides help us understand the way in which unemployment, job vacancies and wages are affected by regulation and economic policy. Diamond received his PhD from MIT in 1963 and has remained with the faculty since 1966."
+      },
+      "facts_source_id": "diamond-facts",
+      "role": {
+        "summary": "Developed the foundational theoretical framework for search markets and their policy-relevant outcomes.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "diamond-facts",
+          "popular-information",
+          "scientific-background",
+          "diamond-prize-lecture"
+        ]
+      }
+    },
+    {
+      "id": "dale-t-mortensen",
+      "name": "Dale T. Mortensen",
+      "share": "1/3",
+      "motivation": "for their analysis of markets with search frictions",
+      "born": {
+        "date": "1939-02-02",
+        "country": "US"
+      },
+      "died": {
+        "date": "2014-01-09",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Northwestern University",
+          "country": "US"
+        },
+        {
+          "organization": "Aarhus University",
+          "country": "DK"
+        }
+      ],
+      "work": {
+        "official_text": "When employers look for workers and job seekers look for work, they do not immediately find each other. The search process requires time and resources, and friction in the market result in less efficient outcomes. Dale Mortensen and Christopher Pissarides have developed theories for these types of markets and have applied them to the labor market. Their models help us understand how regulation and economic policies affect unemployment, job vacancies, and wages. These theories have also been applied in other areas, such as housing markets."
+      },
+      "facts_source_id": "mortensen-facts",
+      "role": {
+        "summary": "Co-developed search and matching theory for analysing unemployment, vacancies, wages, and labour-market policy.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "mortensen-facts",
+          "popular-information",
+          "scientific-background",
+          "mortensen-prize-lecture"
+        ]
+      }
+    },
+    {
+      "id": "christopher-a-pissarides",
+      "name": "Christopher A. Pissarides",
+      "share": "1/3",
+      "motivation": "for their analysis of markets with search frictions",
+      "born": {
+        "date": "1948-02-20",
+        "country": "CY"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "London School of Economics and Political Science",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "When employers look for workers and job seekers look for work, they do not immediately find each other. The search process requires time and resources, and friction in the market result in less efficient outcomes. Christopher Pissarides and Dale Mortensen have developed theories for these types of markets and have applied them to the labor market. Their models help us understand how regulation and economic policies affect unemployment, job vacancies, and wages. These theories have also been applied in other areas, such as housing markets."
+      },
+      "facts_source_id": "pissarides-facts",
+      "role": {
+        "summary": "Co-developed search and matching theory for analysing labour-market equilibrium and policy effects.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "pissarides-facts",
+          "popular-information",
+          "scientific-background",
+          "pissarides-prize-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "diamond-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "peter-a-diamond"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/diamond/facts/",
+          "path": "sources/diamond-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mortensen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "dale-t-mortensen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/mortensen/facts/",
+          "path": "sources/mortensen-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "pissarides-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "christopher-a-pissarides"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/pissarides/facts/",
+          "path": "sources/pissarides-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-12.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Markets with search costs",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2010.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Markets with Search Frictions",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2010.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "title": "Markets with frictions",
+      "kind": "illustrated-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/illustrated-information/",
+          "path": "sources/illustrated-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "diamond-prize-lecture",
+      "title": "Unemployment, Vacancies, Wages",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-a-diamond"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/diamond/lecture/",
+          "path": "sources/diamond-prize-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "diamond-lecture-document",
+      "title": "Unemployment, Vacancies, Wages",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-a-diamond"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/diamond-lecture.pdf",
+          "path": "sources/diamond-prize-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "diamond-lecture-slides",
+      "title": "Unemployment, Vacancies, Wages",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "peter-a-diamond"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/diamond-lecture-slides.pdf",
+          "path": "sources/diamond-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mortensen-prize-lecture",
+      "title": "Markets with Search Frictions and the DMP Model",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "dale-t-mortensen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/mortensen/lecture/",
+          "path": "sources/mortensen-prize-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mortensen-lecture-document",
+      "title": "Markets with Search Frictions and the DMP Model",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "dale-t-mortensen"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mortensen-lecture.pdf",
+          "path": "sources/mortensen-prize-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mortensen-lecture-slides",
+      "title": "Markets with Search Frictions and the DMP Model",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "dale-t-mortensen"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mortensen-lecture-slides.pdf",
+          "path": "sources/mortensen-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pissarides-prize-lecture",
+      "title": "Equilibrium in the Labour Market with Search Frictions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "christopher-a-pissarides"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/pissarides/lecture/",
+          "path": "sources/pissarides-prize-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "pissarides-lecture-document",
+      "title": "Equilibrium in the Labour Market with Search Frictions",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "christopher-a-pissarides"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/pissarides-lecture.pdf",
+          "path": "sources/pissarides-prize-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pissarides-lecture-slides",
+      "title": "Equilibrium in the Labour Market with Search Frictions",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "christopher-a-pissarides"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/pissarides-lecture-slides.pdf",
+          "path": "sources/pissarides-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Markets with Search Frictions",
+    "one_liner": "A framework for understanding how search, matching, and policy shape unemployment, vacancies, and wages.",
+    "tags": [
+      "labor-markets",
+      "search-theory",
+      "unemployment"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "illustrated-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-d70e50288d45_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "U.S. Beveridge curve plotting job vacancies against unemployment from 2000 to 2010.",
+      "caption": "The U.S. Beveridge curve, 2000–2010.",
+      "credit": "Source: U.S. Bureau of Labor Statistics."
+    }
+  },
+  "contributions": [
+    {
+      "title": "Theory of markets with search frictions",
+      "laureate_ids": [
+        "peter-a-diamond",
+        "dale-t-mortensen",
+        "christopher-a-pissarides"
+      ],
+      "story": {
+        "question": {
+          "text": "How do buyers and sellers, including job seekers and employers, find one another when searching takes time, resources, and may not yield a suitable match?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "The Laureates developed and extended a theoretical framework for markets with search frictions, showing how search and matching affect prices, wages, vacancies, and resource use.",
+          "sources": [
+            "diamond-facts",
+            "mortensen-facts",
+            "pissarides-facts",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The framework explains why unemployment and vacancies can coexist and provides tools for analysing regulation and economic policy in labour and other search markets.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      },
+      "tags": [
+        "search-theory",
+        "market-frictions",
+        "labor-markets"
+      ]
+    },
+    {
+      "title": "Search-and-matching model of the labour market",
+      "laureate_ids": [
+        "dale-t-mortensen",
+        "christopher-a-pissarides"
+      ],
+      "story": {
+        "question": {
+          "text": "How do job-seeker search, firms’ recruiting behaviour, and wage formation jointly determine unemployment and vacancies?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "illustrated-information"
+          ]
+        },
+        "advance": {
+          "text": "Mortensen and Pissarides developed and applied search theory to the labour market in the Diamond-Mortensen-Pissarides model.",
+          "sources": [
+            "mortensen-facts",
+            "pissarides-facts",
+            "popular-information",
+            "mortensen-prize-lecture",
+            "pissarides-prize-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The model became a widely used tool for analysing unemployment, wage formation, vacancies, and the effects of labour-market policies.",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      },
+      "tags": [
+        "dmp-model",
+        "unemployment",
+        "wage-formation"
+      ]
+    }
+  ]
+}

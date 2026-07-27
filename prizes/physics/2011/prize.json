@@ -1,0 +1,466 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2011",
+  "category": "physics",
+  "year": 2011,
+  "title": "The Nobel Prize in Physics 2011",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2011 was divided, one half awarded to Saul Perlmutter, the other half jointly to Brian P. Schmidt and Adam G. Riess \"for the discovery of the accelerating expansion of the Universe through observations of distant supernovae\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "saul-perlmutter",
+      "name": "Saul Perlmutter",
+      "share": "1/2",
+      "motivation": "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae",
+      "born": {
+        "date": "1959",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Lawrence Berkeley National Laboratory",
+          "country": "US"
+        },
+        {
+          "organization": "University of California",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The universe’s stars and galaxies are moving away from one another; the universe is expanding. Up until recently, the majority of astrophysicists believed that this expansion would eventually wane, due to the effect of opposing gravitational forces. Saul Perlmutter, Brian Schmidt, and Adam Riess studied exploding stars, called supernovae. Because the light emitted by stars appears weaker from a larger distance and takes on a reddish hue as it moves further from the observer, the researchers were able to determine how the supernovae moved. In 1998 they reached a surprising result: the universe is expanding at an ever-increasing rate."
+      },
+      "facts_source_id": "perlmutter-facts",
+      "role": {
+        "summary": "Led the Supernova Cosmology Project’s distant-supernova observations.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "saul-perlmutter-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "brian-p-schmidt",
+      "name": "Brian P. Schmidt",
+      "share": "1/4",
+      "motivation": "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae",
+      "born": {
+        "date": "1967-02-24",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Australian National University",
+          "country": "AU"
+        }
+      ],
+      "work": {
+        "official_text": "The universe’s stars and galaxies are moving away from one another; the universe is expanding. Up until recently, the majority of astrophysicists believed that this expansion would eventually wane, due to the effect of opposing gravitational forces. Saul Perlmutter, Brian Schmidt, and Adam Riess studied exploding stars, called supernovae. Because the light emitted by stars appears weaker from a larger distance and takes on a reddish hue as it moves further from the observer, the researchers were able to determine how the supernovae moved. In 1998 they reached a surprising result: the universe is expanding at an ever-increasing rate."
+      },
+      "facts_source_id": "schmidt-facts",
+      "role": {
+        "summary": "Led the High-z Supernova Search Team’s study of distant supernovae.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "brian-p-schmidt-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "adam-g-riess",
+      "name": "Adam G. Riess",
+      "share": "1/4",
+      "motivation": "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae",
+      "born": {
+        "date": "1969-12-16",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Johns Hopkins University",
+          "country": "US"
+        },
+        {
+          "organization": "Space Telescope Science Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The universe’s stars and galaxies are moving away from one another; the universe is expanding. Up until recently, the majority of astrophysicists believed that this expansion would eventually wane, due to the effect of opposing gravitational forces. Saul Perlmutter, Brian Schmidt, and Adam Riess studied exploding stars, called supernovae. Because the light emitted by stars appears weaker from a larger distance and takes on a reddish hue as it moves further from the observer, the researchers were able to determine how the supernovae moved. In 1998 they reached a surprising result: the universe is expanding at an ever-increasing rate."
+      },
+      "facts_source_id": "riess-facts",
+      "role": {
+        "summary": "Played a crucial role in the High-z Supernova Search Team’s accelerating-universe result.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "adam-g-riess-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "perlmutter-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "saul-perlmutter"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/perlmutter/facts/",
+          "path": "sources/perlmutter-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "schmidt-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "brian-p-schmidt"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/schmidt/facts/",
+          "path": "sources/schmidt-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "riess-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "adam-g-riess"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/riess/facts/",
+          "path": "sources/riess-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The 2011 Nobel Prize in Physics - Press release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-14.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Written in the stars",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2019/05/popular-physicsprize2011.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The Accelerating Universe",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2011-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Nobel Prize in Physics 2011 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "saul-perlmutter-nobel-lecture",
+      "title": "Measuring the Acceleration of the Cosmic Expansion Using Supernovae",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "saul-perlmutter"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/perlmutter/lecture/",
+          "path": "sources/perlmutter-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "saul-perlmutter-lecture-document",
+      "title": "Measuring the Acceleration of the Cosmic Expansion Using Supernovae",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "saul-perlmutter"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/perlmutter-lecture.pdf",
+          "path": "sources/perlmutter-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "saul-perlmutter-lecture-slides",
+      "title": "Measuring the Acceleration of the Cosmic Expansion Using Supernovae",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "saul-perlmutter"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/perlmutter-lecture_slides.pdf",
+          "path": "sources/perlmutter-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "brian-p-schmidt-nobel-lecture",
+      "title": "The Path to Measuring an Accelerating Universe",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "brian-p-schmidt"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/schmidt/lecture/",
+          "path": "sources/schmidt-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "brian-p-schmidt-lecture-document",
+      "title": "The Path to Measuring an Accelerating Universe",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "brian-p-schmidt"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/schmidt_lecture.pdf",
+          "path": "sources/schmidt-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "brian-p-schmidt-lecture-slides",
+      "title": "The Path to Measuring an Accelerating Universe",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "brian-p-schmidt"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/schmidt-lecture_slides.pdf",
+          "path": "sources/schmidt-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "adam-g-riess-nobel-lecture",
+      "title": "My Path to the Accelerating Universe",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "adam-g-riess"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2011/riess/lecture/",
+          "path": "sources/riess-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "adam-g-riess-lecture-document",
+      "title": "My Path to the Accelerating Universe",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "adam-g-riess"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/riess_lecture.pdf",
+          "path": "sources/riess-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "adam-g-riess-lecture-slides",
+      "title": "My Path to the Accelerating Universe",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "adam-g-riess"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/riess-lecture_slides.pdf",
+          "path": "sources/riess-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Accelerating Universe",
+    "one_liner": "Distant Type Ia supernovae revealed that the Universe’s expansion is speeding up.",
+    "tags": [
+      "cosmology",
+      "supernovae",
+      "dark-energy"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-55cb597bc0ad_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration of the Universe expanding from the Big Bang, first decelerating and then accelerating as dark energy becomes dominant.",
+      "caption": "The Universe’s expansion slowed at first and later began to accelerate as dark energy became dominant.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Acceleration of the Universe from distant Type Ia supernovae",
+      "laureate_ids": [
+        "saul-perlmutter",
+        "brian-p-schmidt",
+        "adam-g-riess"
+      ],
+      "story": {
+        "question": {
+          "text": "Would gravity slow the Universe’s expansion, and what is its ultimate fate?",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Two research teams used distant Type Ia supernovae as indicators of distance and recession, finding more than 50 whose light was weaker than expected for a slowing expansion.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Their 1998 result showed that the Universe is expanding at an ever-increasing rate and brought dark energy to the forefront of cosmology.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

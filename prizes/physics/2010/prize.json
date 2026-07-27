@@ -1,0 +1,200 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2010",
+  "category": "physics",
+  "year": 2010,
+  "title": "The Nobel Prize in Physics 2010",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2010 was awarded jointly to Andre Geim and Konstantin Novoselov \"for groundbreaking experiments regarding the two-dimensional material graphene\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "andre-geim",
+      "name": "Andre Geim",
+      "share": "1/2",
+      "motivation": "for groundbreaking experiments regarding the two-dimensional material graphene",
+      "born": {
+        "date": "1958-10-21",
+        "country": "RU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Manchester",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Carbon exists in several different natural forms. A material consisting of carbon atoms arranged in a hexagonal lattice and only one atom thick was long considered a purely theoretical construction. In 2004 Andre Geim and Konstantin Novoselov successfully produced this material, graphene, and mapped its properties: incredibly thin but still incredibly strong, good heat and electrical conductivity, almost entirely transparent yet very dense. Graphene creates new possibilities within materials technology and electronics."
+      },
+      "facts_source_id": "geim-facts",
+      "role": {
+        "summary": "Co-produced and characterized atom-thick graphene, opening a new class of two-dimensional materials.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["geim-facts", "popular-information", "scientific-background", "geim-nobel-lecture", "geim-lecture-slides"]
+      }
+    },
+    {
+      "id": "konstantin-novoselov",
+      "name": "Konstantin Novoselov",
+      "share": "1/2",
+      "motivation": "for groundbreaking experiments regarding the two-dimensional material graphene",
+      "born": {
+        "date": "1974-08-23",
+        "country": "RU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Manchester",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Carbon exists in several different natural forms. A material consisting of carbon atoms arranged in a hexagonal lattice and only one atom thick was long considered a purely theoretical construction. In 2004 Konstantin Novoselov and Andre Geim successfully produced this material, graphene, and mapped its properties: incredibly thin but still incredibly strong, good heat and electrical conductivity, almost entirely transparent yet very dense. Graphene creates new possibilities within materials technology and electronics."
+      },
+      "facts_source_id": "novoselov-facts",
+      "role": {
+        "summary": "Co-produced and characterized atom-thick graphene, establishing its distinctive electronic and material properties.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["novoselov-facts", "popular-information", "scientific-background", "novoselov-nobel-lecture", "novoselov-lecture-slides"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2010/summary/", "path": "sources/summary_2026-07-27.html"}]
+    },
+    {
+      "id": "geim-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["andre-geim"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2010/geim/facts/", "path": "sources/geim-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "novoselov-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["konstantin-novoselov"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2010/novoselov/facts/", "path": "sources/novoselov-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2010/press-release/", "path": "sources/press-release_2026-07-27.html"},
+        {"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/press-9.pdf", "path": "sources/press-release_2026-07-27.pdf"}
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Graphene – the perfect atomic lattice",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2010/popular-information/", "path": "sources/popular-information_2026-07-27.html"},
+        {"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2010.pdf", "path": "sources/popular-information_2026-07-27.pdf"}
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Graphene",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2010/advanced-information/", "path": "sources/advanced-information-page_2026-07-27.html"},
+        {"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2010.pdf", "path": "sources/scientific-background_2026-07-27.pdf"}
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "title": "Graphene – the perfect atomic lattice",
+      "kind": "illustrated-information",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2010/illustrated-information/", "path": "sources/illustrated-information_2026-07-27.html"}]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2010/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html"}]
+    },
+    {
+      "id": "geim-nobel-lecture",
+      "title": "Random Walk to Graphene",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["andre-geim"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2010/geim/lecture/", "path": "sources/geim-nobel-lecture-page_2026-07-27.html"}]
+    },
+    {
+      "id": "geim-lecture-text",
+      "title": "Random Walk to Graphene",
+      "kind": "nobel-lecture-text",
+      "priority": "P1",
+      "laureate_ids": ["andre-geim"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/geim_lecture.pdf", "path": "sources/geim-lecture_2026-07-27.pdf"}]
+    },
+    {
+      "id": "geim-lecture-slides",
+      "title": "Random Walk to Graphene",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": ["andre-geim"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/geim-lecture-slides.pdf", "path": "sources/geim-lecture-slides_2026-07-27.pdf"}]
+    },
+    {
+      "id": "novoselov-nobel-lecture",
+      "title": "Graphene: Materials in the Flatland",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["konstantin-novoselov"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2010/novoselov/lecture/", "path": "sources/novoselov-nobel-lecture-page_2026-07-27.html"}]
+    },
+    {
+      "id": "novoselov-lecture-text",
+      "title": "Graphene: Materials in the Flatland",
+      "kind": "nobel-lecture-text",
+      "priority": "P1",
+      "laureate_ids": ["konstantin-novoselov"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/novoselov_lecture.pdf", "path": "sources/novoselov-lecture_2026-07-27.pdf"}]
+    },
+    {
+      "id": "novoselov-lecture-slides",
+      "title": "Graphene: Materials in the Flatland",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": ["konstantin-novoselov"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/novoselov-lecture-slides.pdf", "path": "sources/novoselov-lecture-slides_2026-07-27.pdf"}]
+    }
+  ],
+  "display": {
+    "label": "Graphene",
+    "one_liner": "Experiments that isolated and characterized graphene, an atom-thick lattice of carbon.",
+    "tags": ["graphene", "two-dimensional-materials", "quantum-physics"],
+    "sources": ["summary", "popular-information", "scientific-background"],
+    "figure": {
+      "path": "sources/popular-information-overview-image-7a17cceaaf6c_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration of graphene",
+      "caption": "Figure 1. Graphene. The almost perfect web is only one atom thick. It consists of carbon atoms joined together in a hexagonal pattern similar to chicken wire.",
+      "credit": "Illustration: Jannik Meyer, Science vol 324, 15 May 2009"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Experiments with atom-thick graphene",
+      "laureate_ids": ["andre-geim", "konstantin-novoselov"],
+      "story": {
+        "question": {"text": "Could a stable, one-atom-thick crystalline material be isolated and studied at room temperature?", "sources": ["popular-information", "scientific-background"]},
+        "advance": {"text": "Geim and Novoselov used repeated adhesive-tape exfoliation of graphite, located thin flakes on oxidized silicon, and investigated the properties of graphene.", "sources": ["popular-information", "scientific-background", "presentation-speech"]},
+        "significance": {"text": "The experiments established graphene as a two-dimensional material with exceptional electronic, thermal, mechanical and optical properties, enabling fundamental tests and prospective applications.", "sources": ["press-release", "popular-information", "scientific-background"]}
+      }
+    }
+  ]
+}
