@@ -1,0 +1,546 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2013",
+  "category": "medicine",
+  "year": 2013,
+  "title": "The Nobel Prize in Physiology or Medicine 2013",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2013 was awarded jointly to James E. Rothman, Randy W. Schekman and Thomas C. Südhof \"for their discoveries of machinery regulating vesicle traffic, a major transport system in our cells\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-e-rothman",
+      "name": "James E. Rothman",
+      "share": "1/3",
+      "motivation": "for their discoveries of machinery regulating vesicle traffic, a major transport system in our cells",
+      "born": {
+        "date": "1950-11-03",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Yale University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The cells inside our bodies produce a host of different molecules that are sent to specific sites. During transport, many of these molecules are grouped together in tiny sac-like structures called vesicles. These vesicles help transport substances to different places inside the cell and send molecules from the cell’s surface as signals to other cells in the body. During the 1980s and 1990s, James Rothman showed how vesicles fuse with specific surfaces in the cell so that transports arrive at the correct destination."
+      },
+      "facts_source_id": "rothman-facts",
+      "role": {
+        "summary": "Established the membrane-fusion machinery that lets vesicles recognize and fuse with their correct target membranes.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "rothman-facts",
+          "press-release",
+          "scientific-background",
+          "rothman-nobel-lecture-page",
+          "rothman-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "randy-w-schekman",
+      "name": "Randy W. Schekman",
+      "share": "1/3",
+      "motivation": "for their discoveries of machinery regulating vesicle traffic, a major transport system in our cells",
+      "born": {
+        "date": "1948-12-30",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, Berkeley",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The cells inside our bodies produce a host of different molecules that are sent to specific sites. During transport, many of these molecules are grouped together in tiny sac-like structures called vesicles. These vesicles help transport substances to different places inside the cell and send molecules from the cell’s surface as signals to other cells in the body. During the 1970s, Randy Schekman studied yeast cells with malfunctions in this transportation system. He demonstrated that that the malfunctions were due to genetic defects and explained how different genes regulate different aspects of the transports."
+      },
+      "facts_source_id": "schekman-facts",
+      "role": {
+        "summary": "Used mutant yeast to identify genes and proteins that control cargo transport through the secretory pathway.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "schekman-facts",
+          "press-release",
+          "scientific-background",
+          "schekman-nobel-lecture-page",
+          "schekman-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "thomas-c-sudhof",
+      "name": "Thomas C. Südhof",
+      "share": "1/3",
+      "motivation": "for their discoveries of machinery regulating vesicle traffic, a major transport system in our cells",
+      "born": {
+        "date": "1955-12-22",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The cells inside our bodies produce a host of different molecules that are sent to specific sites. During transport, many of these molecules are grouped together in tiny sac-like structures called vesicles. These vesicles help transport substances to different places inside the cell and send molecules from the cell’s surface as signals to other cells in the body. By studying brain cells from mice, in the 1990s Thomas Südhof demonstrated how vesicles are held in place, ready to release signal-bearing molecules at the right moment."
+      },
+      "facts_source_id": "sudhof-facts",
+      "role": {
+        "summary": "Revealed how calcium-sensing molecular machinery triggers precisely timed vesicle fusion during neurotransmitter release.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "sudhof-facts",
+          "press-release",
+          "scientific-background",
+          "sudhof-nobel-lecture-page",
+          "sudhof-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "rothman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "james-e-rothman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/rothman/facts/",
+          "path": "sources/rothman-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "schekman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "randy-w-schekman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/schekman/facts/",
+          "path": "sources/schekman-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "sudhof-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "thomas-c-sudhof"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/sudhof/facts/",
+          "path": "sources/sudhof-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Machinery Regulating Vesicle Traffic, A Major Transport System in our Cells",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release-illustration",
+      "title": "Illustration of the 2013 Medicine Prize",
+      "kind": "press-release-illustration",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/med_image_press_eng-5.pdf",
+          "path": "sources/press-release-illustration_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rothman-lecture-slides",
+      "title": "The Principle of Membrane Fusion in the Cell",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "james-e-rothman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/rothman-lecture-slides.pdf",
+          "path": "sources/rothman-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "schekman-lecture-slides",
+      "title": "Genes and Proteins That Control the Secretory Pathway",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "randy-w-schekman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/schekman-lecture-slides.pdf",
+          "path": "sources/schekman-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sudhof-lecture-slides",
+      "title": "The Molecular Machine of Neurotransmitter Release",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "thomas-c-sudhof"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/sudhof-lecture-slides.pdf",
+          "path": "sources/sudhof-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rothman-nobel-lecture-page",
+      "title": "The Principle of Membrane Fusion in the Cell",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-e-rothman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/rothman/lecture/",
+          "path": "sources/rothman-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "schekman-nobel-lecture-page",
+      "title": "Genes and Proteins That Control the Secretory Pathway",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "randy-w-schekman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/schekman/lecture/",
+          "path": "sources/schekman-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "sudhof-nobel-lecture-page",
+      "title": "The Molecular Machine of Neurotransmitter Release",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "thomas-c-sudhof"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2013/sudhof/lecture/",
+          "path": "sources/sudhof-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "rothman-lecture-transcript",
+      "title": "Nobel lecture transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-e-rothman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/rothman-lecture.pdf",
+          "path": "sources/rothman-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "schekman-lecture-transcript",
+      "title": "Nobel lecture transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "randy-w-schekman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/schekman-lecture.pdf",
+          "path": "sources/schekman-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sudhof-lecture-transcript",
+      "title": "Nobel lecture transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "thomas-c-sudhof"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/sudhof-lecture.pdf",
+          "path": "sources/sudhof-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The Machinery of Vesicle Traffic",
+    "one_liner": "Genetic and biochemical discoveries revealed how vesicles carry cargo and fuse at the right place and time inside cells and at synapses.",
+    "tags": [
+      "cell-biology",
+      "vesicle-traffic",
+      "membrane-fusion",
+      "neurotransmission"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/press-release-illustration-overview_2026-07-27.png",
+      "source_id": "press-release-illustration",
+      "alt": "Official illustration of intracellular vesicle traffic, with diagrams of Schekman's secretory-pathway genes, Rothman's membrane-fusion machinery, and Südhof's calcium-triggered neurotransmitter release.",
+      "caption": "Three complementary discoveries explained how vesicles are routed, fuse with target membranes, and release their cargo on cue.",
+      "credit": "© 2013 The Nobel Committee for Physiology or Medicine. Illustration and layout: Mattias Karlén."
+    }
+  },
+  "contributions": [
+    {
+      "title": "Genes that control the secretory pathway",
+      "laureate_ids": [
+        "randy-w-schekman"
+      ],
+      "tags": [
+        "empirical",
+        "conceptual"
+      ],
+      "story": {
+        "question": {
+          "text": "Which cellular genes control the transport of cargo to different compartments and to the cell surface?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Using yeast cells with defective vesicle traffic, Schekman identified genes encoding key regulators of the secretory pathway.",
+          "sources": [
+            "schekman-facts",
+            "press-release",
+            "scientific-background",
+            "schekman-nobel-lecture-page"
+          ]
+        },
+        "significance": {
+          "text": "The work established a genetic framework for understanding how vesicles are directed to the correct cellular destination.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Specific fusion of vesicles with target membranes",
+      "laureate_ids": [
+        "james-e-rothman"
+      ],
+      "tags": [
+        "empirical",
+        "conceptual"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a transport vesicle fuse with its correct target membrane so its cargo reaches the right place?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Rothman identified a membrane-protein complex whose complementary components enable vesicles to dock and fuse with specific targets.",
+          "sources": [
+            "rothman-facts",
+            "press-release",
+            "scientific-background",
+            "rothman-nobel-lecture-page"
+          ]
+        },
+        "significance": {
+          "text": "This mechanism explained how cargo can be delivered with molecular specificity instead of being released at the wrong cellular address.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Calcium-triggered neurotransmitter release",
+      "laureate_ids": [
+        "thomas-c-sudhof"
+      ],
+      "tags": [
+        "empirical",
+        "conceptual"
+      ],
+      "story": {
+        "question": {
+          "text": "How is vesicle fusion timed so that nerve cells release signalling molecules when a neural signal arrives?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Südhof identified calcium-sensing machinery that triggers vesicle fusion and release of neurotransmitter cargo at the right moment.",
+          "sources": [
+            "sudhof-facts",
+            "press-release",
+            "scientific-background",
+            "sudhof-nobel-lecture-page"
+          ]
+        },
+        "significance": {
+          "text": "The findings explained how temporal precision in synaptic signalling is coupled to the shared vesicle-fusion machinery.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

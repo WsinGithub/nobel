@@ -1,0 +1,382 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2013",
+  "category": "physics",
+  "year": 2013,
+  "title": "The Nobel Prize in Physics 2013",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2013 was awarded jointly to François Englert and Peter W. Higgs \"for the theoretical discovery of a mechanism that contributes to our understanding of the origin of mass of subatomic particles, and which recently was confirmed through the discovery of the predicted fundamental particle, by the ATLAS and CMS experiments at CERN's Large Hadron Collider\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "francois-englert",
+      "name": "François Englert",
+      "share": "1/2",
+      "motivation": "for the theoretical discovery of a mechanism that contributes to our understanding of the origin of mass of subatomic particles, and which recently was confirmed through the discovery of the predicted fundamental particle, by the ATLAS and CMS experiments at CERN's Large Hadron Collider",
+      "born": {
+        "date": "1932-11-06",
+        "country": "BE"
+      },
+      "died": {
+        "date": "2026-06-18",
+        "country": "BE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Université Libre de Bruxelles",
+          "country": "BE"
+        }
+      ],
+      "work": {
+        "official_text": "According to modern physics, matter consists of a set of particles that act as building blocks. Between these particles lie forces that are mediated by another set of particles. A fundamental property of the majority of particles is that they have a mass. Independently of one another, in 1964 both Peter Higgs and the team of François Englert and Robert Brout proposed a theory about the existence of a particle that explains why other particles have a mass. In 2012, two experiments conducted at the CERN laboratory confirmed the existence of the Higgs particle."
+      },
+      "facts_source_id": "englert-facts",
+      "role": {
+        "summary": "With Robert Brout, independently proposed the mechanism through which elementary particles can acquire mass.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "englert-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "englert-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "peter-w-higgs",
+      "name": "Peter W. Higgs",
+      "share": "1/2",
+      "motivation": "for the theoretical discovery of a mechanism that contributes to our understanding of the origin of mass of subatomic particles, and which recently was confirmed through the discovery of the predicted fundamental particle, by the ATLAS and CMS experiments at CERN's Large Hadron Collider",
+      "born": {
+        "date": "1929-05-29",
+        "country": "GB"
+      },
+      "died": {
+        "date": "2024-04-08",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Edinburgh",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "According to modern physics, matter consists of a set of particles that act as building blocks. Between these particles lie forces that are mediated by another set of particles. A fundamental property of the majority of particles is that they have a mass. Independently of one another, in 1964 both Peter Higgs and the team of François Englert and Robert Brout proposed a theory about the existence of a particle that explains why other particles have a mass. In 2012, two experiments conducted at the CERN laboratory confirmed the existence of the Higgs particle."
+      },
+      "facts_source_id": "higgs-facts",
+      "role": {
+        "summary": "Independently proposed a mass-generating mechanism whose predicted scalar particle was later found at CERN.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "higgs-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "higgs-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "englert-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "francois-englert"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/englert/facts/",
+          "path": "sources/englert-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "higgs-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "peter-w-higgs"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/higgs/facts/",
+          "path": "sources/higgs-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "prize-announcement",
+      "title": "The Nobel Prize in Physics 2013",
+      "kind": "prize-announcement",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/prize-announcement/",
+          "path": "sources/prize-announcement_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The 2013 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-21.pdf",
+          "path": "sources/press-release_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Here, at last!",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2013.pdf",
+          "path": "sources/popular-information_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific Background: The BEH-Mechanism, Interactions with Short Range Forces and Scalar Particles",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2013-1.pdf",
+          "path": "sources/scientific-background_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "englert-nobel-lecture",
+      "title": "The BEH Mechanism and its Scalar Boson",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "francois-englert"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/englert/lecture/",
+          "path": "sources/englert-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "englert-lecture-slides",
+      "title": "The BEH Mechanism and its Scalar Boson",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "francois-englert"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/englert-lecture-slides.pdf",
+          "path": "sources/englert-lecture-slides_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "englert-lecture-document",
+      "title": "The BEH Mechanism and its Scalar Boson",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "francois-englert"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/englert-lecture.pdf",
+          "path": "sources/englert-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "higgs-nobel-lecture",
+      "title": "Evading the Goldstone Theorem",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-w-higgs"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/higgs/lecture/",
+          "path": "sources/higgs-nobel-lecture-page_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "higgs-lecture-document",
+      "title": "Evading the Goldstone Theorem",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-w-higgs"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/higgs-lecture.pdf",
+          "path": "sources/higgs-nobel-lecture_2026-07-26.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "How Particles Get Mass",
+    "one_liner": "A mechanism proposed in 1964 explained how elementary particles can acquire mass; the predicted Higgs particle was found at CERN in 2012.",
+    "tags": [
+      "higgs-mechanism",
+      "standard-model",
+      "particle-physics"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-3cd66c109ddd_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram showing the Higgs particle H as the final puzzle piece completing the Standard Model of particle physics.",
+      "caption": "The Higgs particle, H, completes the Standard Model of particle physics that describes building blocks of the universe.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Here, at last!",
+      "laureate_ids": [
+        "francois-englert",
+        "peter-w-higgs"
+      ],
+      "tags": [
+        "higgs-mechanism",
+        "electroweak-symmetry",
+        "standard-model"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the particles in the Standard Model acquire mass while preserving the theory's underlying structure?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "In 1964, François Englert with Robert Brout and Peter W. Higgs independently proposed a mechanism in which a field filling space gives elementary particles mass and implies a scalar particle.",
+          "sources": [
+            "summary",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The mechanism is a central part of the Standard Model because it accounts for how particles that form ordinary matter can have mass.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The ATLAS and CMS experiments at CERN's Large Hadron Collider reported a new particle in 2012, confirming the predicted fundamental particle central to the mechanism.",
+            "sources": [
+              "summary",
+              "press-release",
+              "popular-information",
+              "scientific-background"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

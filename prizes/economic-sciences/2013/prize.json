@@ -1,0 +1,448 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2013",
+  "category": "economic-sciences",
+  "year": 2013,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2013",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2013 was awarded jointly to Eugene F. Fama, Lars Peter Hansen and Robert J. Shiller \"for their empirical analysis of asset prices\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "eugene-f-fama",
+      "name": "Eugene F. Fama",
+      "share": "1/3",
+      "motivation": "for their empirical analysis of asset prices",
+      "born": {
+        "date": "1939-02-14",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "For many of us, the rise and fall of stock prices symbolizes economic development. In the 1960s, Eugene Fama demonstrated that stock price movements are impossible to predict in the short-term and that new information affects prices almost immediately, which means that the market is efficient. The impact of Fama's results has extended beyond the field of research. For example, Fama's results influenced the development of index funds."
+      },
+      "facts_source_id": "fama-facts",
+      "role": {
+        "summary": "Established empirical evidence that short-horizon asset-price changes incorporate new information rapidly, framing market efficiency and its implications for index investing.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "fama-facts",
+          "popular-information",
+          "scientific-background",
+          "fama-nobel-lecture",
+          "fama-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "lars-peter-hansen",
+      "name": "Lars Peter Hansen",
+      "share": "1/3",
+      "motivation": "for their empirical analysis of asset prices",
+      "born": {
+        "date": "1952-10-26",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "For many of us, the rise and fall of stock prices symbolizes economic development. Eugene Fama demonstrated that stock price movements are impossible to predict in the short-term, while Robert Shiller discovered that stock prices can be predicted over a longer period. In 1982, Lars Peter Hansen developed a statistical method for testing this type of theory. He demonstrated that Shiller's results could not be fully explained within the then-current models and Hansen's method is now used within all economics research."
+      },
+      "facts_source_id": "hansen-facts",
+      "role": {
+        "summary": "Developed a statistical method for testing asset-pricing theories, enabling evidence on risk and returns to be evaluated against economic models.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "hansen-facts",
+          "popular-information",
+          "scientific-background",
+          "hansen-nobel-lecture",
+          "hansen-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "robert-j-shiller",
+      "name": "Robert J. Shiller",
+      "share": "1/3",
+      "motivation": "for their empirical analysis of asset prices",
+      "born": {
+        "date": "1946-03-29",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Yale University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "For many of us, the rise and fall of stock prices symbolizes economic development. In the 1960s, Eugene Fama demonstrated that stock price movements are impossible to predict in the short-term. In the early 1980s, however, Robert Shiller discovered that stock prices can be predicted over a longer period, such as over the course of several years. In contrast to the dominant perception, stock prices fluctuated much more than corporate dividends. Shiller's conclusion was therefore that the market is inefficient."
+      },
+      "facts_source_id": "shiller-facts",
+      "role": {
+        "summary": "Documented long-horizon predictability and excess volatility in stock prices, showing that observed movements exceeded what subsequent dividends could explain.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "shiller-facts",
+          "popular-information",
+          "scientific-background",
+          "shiller-nobel-lecture",
+          "shiller-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fama-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "eugene-f-fama"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/fama/facts/",
+          "path": "sources/fama-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hansen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "lars-peter-hansen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/hansen/facts/",
+          "path": "sources/hansen-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "shiller-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-j-shiller"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/shiller/facts/",
+          "path": "sources/shiller-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-24.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Trendspotting in asset markets",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2013-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Understanding Asset Prices",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2013/10/advanced-economicsciences2013.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fama-nobel-lecture",
+      "title": "Two Pillars of Asset Pricing",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "eugene-f-fama"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/fama/lecture/",
+          "path": "sources/fama-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fama-lecture-slides",
+      "title": "Two Pillars of Asset Pricing",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "eugene-f-fama"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fama-lecture-slides.pdf",
+          "path": "sources/fama-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hansen-nobel-lecture",
+      "title": "Uncertainty Outside and Inside Economic Models",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "lars-peter-hansen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/hansen/lecture/",
+          "path": "sources/hansen-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hansen-lecture-slides",
+      "title": "Uncertainty Outside and Inside Economic Models",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "lars-peter-hansen"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hansen-lecture-slides.pdf",
+          "path": "sources/hansen-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shiller-nobel-lecture",
+      "title": "Speculative Asset Prices",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-j-shiller"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/shiller/lecture/",
+          "path": "sources/shiller-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "shiller-lecture-slides",
+      "title": "Speculative Asset Prices",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-j-shiller"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/shiller-lecture-slides.pdf",
+          "path": "sources/shiller-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fama-lecture-document",
+      "title": "Two Pillars of Asset Pricing",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "eugene-f-fama"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fama-lecture.pdf",
+          "path": "sources/fama-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hansen-lecture-document",
+      "title": "Uncertainty Outside and Inside Economic Models",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "lars-peter-hansen"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hansen-lecture.pdf",
+          "path": "sources/hansen-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shiller-lecture-document",
+      "title": "Speculative Asset Prices",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-j-shiller"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/shiller-lecture.pdf",
+          "path": "sources/shiller-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Asset-Price Predictability",
+    "one_liner": "Evidence showing why short-run price changes are hard to forecast, while long-run movements can reveal risk, valuation and market inefficiency.",
+    "tags": [
+      "financial-economics",
+      "asset-pricing",
+      "econometrics"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-b08d9ab24782_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "An illustration contrasts jagged short-term stock-price movements with the possibility of forecasting broad asset-price trends over longer horizons.",
+      "caption": "Short-run asset-price changes are hard to predict, but broader movements can be forecast over longer horizons.",
+      "credit": "Illustration: © Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Empirical analysis of asset prices",
+      "laureate_ids": [
+        "eugene-f-fama",
+        "lars-peter-hansen",
+        "robert-j-shiller"
+      ],
+      "story": {
+        "question": {
+          "text": "What can observed asset-price movements reveal about the predictability of returns, risk and the adequacy of economic models?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Fama established short-horizon unpredictability, Shiller documented long-horizon predictability and excess volatility, and Hansen supplied a statistical method for testing asset-pricing models against such evidence.",
+          "sources": [
+            "fama-facts",
+            "hansen-facts",
+            "shiller-facts",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Together their work provided foundations for understanding asset prices and for empirical research that connects prices, returns and risk to economic theory.",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

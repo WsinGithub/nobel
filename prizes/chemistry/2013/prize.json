@@ -1,0 +1,500 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2013",
+  "category": "chemistry",
+  "year": 2013,
+  "title": "The Nobel Prize in Chemistry 2013",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2013 was awarded jointly to Martin Karplus, Michael Levitt and Arieh Warshel \"for the development of multiscale models for complex chemical systems\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "martin-karplus",
+      "name": "Martin Karplus",
+      "share": "1/3",
+      "motivation": "for the development of multiscale models for complex chemical systems",
+      "born": {
+        "date": "1930-03-15",
+        "country": "AT"
+      },
+      "died": {
+        "date": "2024-12-28",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Université de Strasbourg",
+          "country": "FR"
+        },
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The world around us is made up of atoms that are joined together to form molecules. During chemical reactions atoms change places and new molecules are formed. To accurately predict the course of the reactions at the sites where the reaction occurs advanced calculations based on quantum mechanics are required. For other parts of the molecules, it is possible to use the less complicated calculations of classical mechanics. In the 1970s, Martin Karplus, Michael Levitt, and Arieh Warshel successfully developed methods that combined quantum and classical mechanics to calculate the courses of chemical reactions using computers."
+      },
+      "facts_source_id": "karplus-facts",
+      "role": {
+        "summary": "Developed quantum-mechanical models and, with Warshel, made them work alongside classical mechanics for chemically relevant simulations.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "karplus-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "karplus-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "michael-levitt",
+      "name": "Michael Levitt",
+      "share": "1/3",
+      "motivation": "for the development of multiscale models for complex chemical systems",
+      "born": {
+        "date": "1947-05-09",
+        "country": "ZA"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University School of Medicine",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The world around us is made up of atoms that are joined together to form molecules. During chemical reactions atoms change places and new molecules are formed. To accurately predict the course of the reactions at the sites where the reaction occurs advanced calculations based on quantum mechanics are required. For other parts of the molecules, it is possible to use the less complicated calculations of classical mechanics. In the 1970s, Michael Levitt, Martin Karplus, and Arieh Warshel successfully developed methods that combined quantum and classical mechanics to calculate the courses of chemical reactions using computers."
+      },
+      "facts_source_id": "levitt-facts",
+      "role": {
+        "summary": "Built classical models for large biological molecules and, with Warshel, extended multiscale modelling to enzymatic reactions.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "levitt-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "levitt-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "arieh-warshel",
+      "name": "Arieh Warshel",
+      "share": "1/3",
+      "motivation": "for the development of multiscale models for complex chemical systems",
+      "born": {
+        "date": "1940-11-20",
+        "country": "IL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Southern California",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The world around us is made up of atoms that are joined together to form molecules. During chemical reactions atoms change places and new molecules are formed. To accurately predict the course of the reactions at the sites where the reaction occurs advanced calculations based on quantum mechanics are required. For other parts of the molecules, it is possible to use the less complicated calculations of classical mechanics. In the 1970s, Arieh Warshel, Martin Karplus, and Michael Levitt successfully developed methods that combined quantum and classical mechanics to calculate the courses of chemical reactions using computers."
+      },
+      "facts_source_id": "warshel-facts",
+      "role": {
+        "summary": "Connected the classical and quantum approaches with Karplus and Levitt, making computer models applicable to enzymatic chemistry.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "warshel-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "warshel-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/summary/",
+          "path": "sources/summary_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "karplus-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "martin-karplus"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/karplus/facts/",
+          "path": "sources/karplus-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "levitt-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "michael-levitt"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/levitt/facts/",
+          "path": "sources/levitt-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "warshel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "arieh-warshel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/warshel/facts/",
+          "path": "sources/warshel-facts_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/press-release/",
+          "path": "sources/press-release_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Taking the experiment to cyberspace",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/popular-information/",
+          "path": "sources/popular-information_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2013-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Development of multiscale models for complex chemical systems",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/advanced-information/",
+          "path": "sources/scientific-background_2026-07-26.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2013-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "karplus-nobel-lecture",
+      "title": "Development of Multiscale Models for Complex Chemical Systems From H+H<sub>2</sub> to Biomolecules",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "martin-karplus"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/karplus/lecture/",
+          "path": "sources/karplus-nobel-lecture_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "karplus-lecture-slides",
+      "title": "Development of Multiscale Models for Complex Chemical Systems From H+H<sub>2</sub> to Biomolecules",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "martin-karplus"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/karplus-lecture-slides.pdf",
+          "path": "sources/karplus-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "karplus-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "martin-karplus"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/karplus-lecture.pdf",
+          "path": "sources/karplus-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "levitt-nobel-lecture",
+      "title": "Birth and Future of Multiscale Modeling for Macromolecular Systems",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-levitt"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/levitt/lecture/",
+          "path": "sources/levitt-nobel-lecture_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "levitt-lecture-slides",
+      "title": "Birth and Future of Multiscale Modeling for Macromolecular Systems",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "michael-levitt"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/levitt-lecture-slides.pdf",
+          "path": "sources/levitt-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "levitt-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-levitt"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/levitt-lecture.pdf",
+          "path": "sources/levitt-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "warshel-nobel-lecture",
+      "title": "Multiscale Modeling of Biological Functions: From Enzymes to Molecular Machines",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "arieh-warshel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2013/warshel/lecture/",
+          "path": "sources/warshel-nobel-lecture_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "warshel-lecture-slides",
+      "title": "Multiscale Modeling of Biological Functions: From Enzymes to Molecular Machines",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "arieh-warshel"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/warshel-lecture-slides.pdf",
+          "path": "sources/warshel-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "warshel-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "arieh-warshel"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/warshel-lecture.pdf",
+          "path": "sources/warshel-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Multiscale Molecular Models",
+    "one_liner": "Quantum mechanics and classical physics were combined to simulate chemical reactions in complex molecules.",
+    "tags": [
+      "molecular-modelling",
+      "quantum-mechanics",
+      "classical-mechanics",
+      "enzyme-simulation"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-4aede4a0c341_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration of a molecular system modeled at nested levels, with quantum mechanics at the center and classical approximations toward the outside.",
+      "caption": "Multiscale models concentrate quantum calculations at the reactive core and use classical approximations for the surrounding molecular system.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Making quantum and classical chemistry collaborate",
+      "laureate_ids": [
+        "martin-karplus",
+        "arieh-warshel"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a computer model the electron changes of a chemical reaction without having to apply expensive quantum calculations to every part of a large molecule?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Karplus and Warshel developed a model that used quantum physics for the chemically active part of a system and classical mechanics for the rest, creating a chemically relevant connection between the two approaches.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "karplus-nobel-lecture",
+            "warshel-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The combined approach made it practical to simulate chemical reactions in complex molecular environments rather than choosing between detailed but small quantum models and large but reaction-blind classical models.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Extending multiscale models to enzyme reactions",
+      "laureate_ids": [
+        "michael-levitt",
+        "arieh-warshel"
+      ],
+      "story": {
+        "question": {
+          "text": "How can simulations of biological macromolecules include both their large-scale structure and the chemical reaction at an enzyme's active site?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Levitt and Warshel developed a computerised model of an enzymatic reaction that combined classical and quantum methods and could be used for different kinds of molecules.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "levitt-nobel-lecture",
+            "warshel-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "These methods made computer simulation a practical complement to experiments for understanding and predicting chemical processes in large molecular systems.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
