@@ -1,0 +1,250 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1969",
+  "category": "economic-sciences",
+  "year": 1969,
+  "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1969",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1969 was awarded jointly to Ragnar Frisch and Jan Tinbergen \"for having developed and applied dynamic models for the analysis of economic processes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ragnar-frisch",
+      "name": "Ragnar Frisch",
+      "share": "1/2",
+      "motivation": "for having developed and applied dynamic models for the analysis of economic processes",
+      "born": {
+        "date": "1895-03-03",
+        "country": "NO"
+      },
+      "died": {
+        "date": "1973-01-31",
+        "country": "NO"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Oslo",
+          "country": "NO"
+        }
+      ],
+      "facts_source_id": "frisch-facts",
+      "work": {
+        "official_text": "Ragnar Frisch, along with Jan Tinbergen, pioneered development of mathematical formulations of economics. He coined the term econometrics for studies in which he used statistical methods to describe economic systems. He is best known for his contributions to dynamic economic modeling, and in 1933 he presented the first mathematical economic model that could describe fluctuations in the business cycle. His later work concerned models for economic planning."
+      },
+      "role": {
+        "summary": "Pioneered dynamic econometric models, statistical methods, and decision models for economic planning.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "frisch-facts",
+          "presentation-speech",
+          "frisch-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "jan-tinbergen",
+      "name": "Jan Tinbergen",
+      "share": "1/2",
+      "motivation": "for having developed and applied dynamic models for the analysis of economic processes",
+      "born": {
+        "date": "1903-04-12",
+        "country": "NL"
+      },
+      "died": {
+        "date": "1994-06-09",
+        "country": "NL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "The Netherlands School of Economics",
+          "country": "NL"
+        }
+      ],
+      "facts_source_id": "tinbergen-facts",
+      "work": {
+        "official_text": "Like Ragnar Frisch before him, Jan Tinbergen was a pioneer in changing economics from a science formulated in words to one based on mathematics. During the 1930s he developed the first macroeconomic model that described in detail variables from the entire economy and placed them in a mathematical relationship with one another. Previously this could only be done in general terms, but now it could be done with concrete numbers. Tinbergen used his knowledge of statistics to test models in order to choose those that were most suitable."
+      },
+      "role": {
+        "summary": "Built and statistically tested economy-wide econometric models for business cycles and economic policy.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "tinbergen-facts",
+          "presentation-speech",
+          "tinbergen-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1969/summary/",
+          "path": "sources/summary-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "frisch-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ragnar-frisch"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1969/frisch/facts/",
+          "path": "sources/frisch-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "tinbergen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "jan-tinbergen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1969/tinbergen/facts/",
+          "path": "sources/tinbergen-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1969/ceremony-speech/",
+          "path": "sources/presentation-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "frisch-nobel-lecture",
+      "title": "From Utopian Theory to Practical Applications: The Case of Econometrics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ragnar-frisch"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1969/frisch/lecture/",
+          "path": "sources/frisch-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "frisch-lecture-document",
+      "title": "From Utopian Theory to Practical Applications: The Case of Econometrics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "ragnar-frisch"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/frisch-lecture-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tinbergen-nobel-lecture",
+      "title": "The Use of Models: Experience and Prospects",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "jan-tinbergen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1969/tinbergen/lecture/",
+          "path": "sources/tinbergen-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Foundations of econometric modelling",
+    "one_liner": "Frisch and Tinbergen made dynamic economic models mathematically explicit and testable with statistical data.",
+    "tags": [
+      "econometrics",
+      "dynamic-models",
+      "macroeconomics",
+      "economic-planning"
+    ],
+    "sources": [
+      "frisch-facts",
+      "tinbergen-facts",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Dynamic, statistically testable models of economic processes",
+      "laureate_ids": [
+        "ragnar-frisch",
+        "jan-tinbergen"
+      ],
+      "tags": [
+        "econometrics",
+        "dynamic-models",
+        "statistical-testing",
+        "business-cycles",
+        "economic-planning"
+      ],
+      "story": {
+        "question": {
+          "text": "How can economic relationships, including cyclical fluctuations, be stated with enough precision to be quantified and tested?",
+          "sources": [
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Frisch developed dynamic mathematical models and statistical methods for economic systems, while Tinbergen applied economy-wide econometric models to quantify and test explanations of business cycles.",
+          "sources": [
+            "frisch-facts",
+            "tinbergen-facts",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "Their work made economic theory mathematically specified and empirically testable, providing a rational foundation for economic policy and planning.",
+          "sources": [
+            "presentation-speech",
+            "tinbergen-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}

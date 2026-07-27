@@ -1,0 +1,89 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1969",
+  "category": "physics",
+  "year": 1969,
+  "title": "The Nobel Prize in Physics 1969",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1969 was awarded to Murray Gell-Mann \"for his contributions and discoveries concerning the classification of elementary particles and their interactions\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "murray-gell-mann",
+      "name": "Murray Gell-Mann",
+      "share": "1/1",
+      "motivation": "for his contributions and discoveries concerning the classification of elementary particles and their interactions",
+      "born": { "date": "1929-09-15", "country": "US" },
+      "died": { "date": "2019-05-24", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "California Institute of Technology (Caltech)", "country": "US" }
+      ],
+      "work": {
+        "official_text": "During the 1950s and 1960s, new accelerators and apparatuses helped identify many new elementary particles. In theoretical works from the same period, Murray Gell-Mann classified particles and their interactions. He proposed that observed particles are in fact composite, that is, comprised of smaller building blocks called quarks. According to this theory, as-yet-undiscovered particles should exist. When these were later found in experiments, the theory was accepted."
+      },
+      "facts_source_id": "gell-mann-facts",
+      "role": {
+        "summary": "Developed symmetry-based classifications of strongly interacting particles and introduced the quark picture as their underlying building blocks.",
+        "tags": ["conceptual"],
+        "sources": ["gell-mann-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1969/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "gell-mann-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["murray-gell-mann"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1969/gell-mann/facts/", "path": "sources/gell-mann-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1969/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "gell-mann-nobel-lecture",
+      "title": "Symmetry and Currents in Particle Physics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["murray-gell-mann"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1969/gell-mann/lecture/", "path": "sources/gell-mann-nobel-lecture-page_2026-07-27.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Particle Classification and Quarks",
+    "one_liner": "Murray Gell-Mann organized strongly interacting particles by symmetry and proposed quarks as their smaller building blocks.",
+    "tags": ["particle-physics", "elementary-particles", "eightfold-way", "quarks", "symmetry"],
+    "sources": ["gell-mann-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Symmetry classification of strongly interacting particles",
+      "laureate_ids": ["murray-gell-mann"],
+      "tags": ["particle-physics", "elementary-particles", "eightfold-way", "strangeness", "quarks"],
+      "story": {
+        "question": { "text": "How could the growing number of strongly interacting particles and their interactions be organized by common physical principles?", "sources": ["gell-mann-facts", "ceremony-speech"] },
+        "advance": { "text": "Gell-Mann introduced classification rules based on conserved quantum properties, developed the Eightfold Way, and described strongly interacting particles as composites of quarks and antiquarks.", "sources": ["gell-mann-facts", "ceremony-speech"] },
+        "significance": { "text": "The scheme accounted for known particles, predicted missing members of multiplets, and became a fundamental framework for elementary-particle physics.", "sources": ["gell-mann-facts", "ceremony-speech"] }
+      }
+    }
+  ]
+}

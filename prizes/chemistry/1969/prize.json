@@ -1,0 +1,157 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1969",
+  "category": "chemistry",
+  "year": 1969,
+  "title": "The Nobel Prize in Chemistry 1969",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1969 was awarded jointly to Derek H. R. Barton and Odd Hassel \"for their contributions to the development of the concept of conformation and its application in chemistry\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "derek-h-r-barton",
+      "name": "Derek H. R. Barton",
+      "share": "1/2",
+      "motivation": "for their contributions to the development of the concept of conformation and its application in chemistry",
+      "born": { "date": "1918-09-08", "country": "GB" },
+      "died": { "date": "1998-03-16", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Imperial College", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "In nature organisms are composed of an enormously varied number of chemical compounds, with the element carbon as a common component. The binding energy between atoms in carbon compounds determines their structure, but the structures are not completely rigid. They are flexible to a certain degree. Consequently, molecules can assume different conformations, which has ramifications for their way of reacting with other substances. In the 1950s Derek Barton charted conformations for a number of substances with biological importance, such as bile acids, sex hormones, cortisone and cholesterol."
+      },
+      "facts_source_id": "barton-facts",
+      "role": {
+        "summary": "Generalized conformational analysis to biologically important, complex ring systems including steroids.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["barton-facts", "ceremony-speech", "barton-nobel-lecture"]
+      }
+    },
+    {
+      "id": "odd-hassel",
+      "name": "Odd Hassel",
+      "share": "1/2",
+      "motivation": "for their contributions to the development of the concept of conformation and its application in chemistry",
+      "born": { "date": "1897-05-17", "country": "NO" },
+      "died": { "date": "1981-05-11", "country": "NO" },
+      "affiliations_at_award": [
+        { "organization": "University of Oslo", "country": "NO" }
+      ],
+      "work": {
+        "official_text": "In nature organisms are composed of an enormously varied number of chemical compounds, with the element carbon as a common component. The binding energy between atoms in carbon compounds determines their structure, but the structures are not completely rigid. They are flexible to a certain degree. Consequently, molecules can assume different conformations, which has ramifications for their way of reacting with other substances. At the end of the 1940s, Odd Hassel published pioneering works about different conformations for ring-shaped molecules with six carbon atoms."
+      },
+      "facts_source_id": "hassel-facts",
+      "role": {
+        "summary": "Established experimentally grounded conformations of six-membered rings and extended the work to polycyclic systems.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["hassel-facts", "ceremony-speech", "hassel-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1969/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "barton-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["derek-h-r-barton"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1969/barton/facts/", "path": "sources/barton-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hassel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["odd-hassel"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1969/hassel/facts/", "path": "sources/hassel-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1969/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "barton-nobel-lecture",
+      "title": "The Principles of Conformational Analysis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["derek-h-r-barton"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1969/barton/lecture/", "path": "sources/barton-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "barton-lecture-document",
+      "title": "The Principles of Conformational Analysis",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["derek-h-r-barton"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/barton-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "hassel-nobel-lecture",
+      "title": "Structural Aspects of Interatomic Charge-Transfer Bonding",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["odd-hassel"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1969/hassel/lecture/", "path": "sources/hassel-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hassel-lecture-document",
+      "title": "Structural Aspects of Interatomic Charge-Transfer Bonding",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["odd-hassel"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hassel-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Conformational analysis",
+    "one_liner": "Hassel established how six-membered rings adopt distinct shapes, and Barton extended the analysis to complex biologically important molecules.",
+    "tags": ["organic-chemistry", "stereochemistry", "conformation", "cyclohexane", "steroids"],
+    "sources": ["summary", "barton-facts", "hassel-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Conformational analysis of carbon-ring molecules",
+      "laureate_ids": ["derek-h-r-barton", "odd-hassel"],
+      "tags": ["organic-chemistry", "stereochemistry", "conformation", "cyclohexane", "steroids"],
+      "story": {
+        "question": {
+          "text": "How do flexible carbon-ring molecules actually arrange themselves in three dimensions, and how does that shape affect their reactions?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Hassel established the conformations and substituent positions of six-membered rings; Barton generalized the resulting analysis to complex ring systems, including biologically important steroids.",
+          "sources": ["barton-facts", "hassel-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "Conformation became a way to explain and predict whether reactive groups are accessible and how molecules react.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
