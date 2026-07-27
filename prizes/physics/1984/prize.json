@@ -1,0 +1,166 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1984",
+  "category": "physics",
+  "year": 1984,
+  "title": "The Nobel Prize in Physics 1984",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1984 was awarded jointly to Carlo Rubbia and Simon van der Meer \"for their decisive contributions to the large project, which led to the discovery of the field particles W and Z, communicators of weak interaction\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "carlo-rubbia",
+      "name": "Carlo Rubbia",
+      "share": "1/2",
+      "motivation": "for their decisive contributions to the large project, which led to the discovery of the field particles W and Z, communicators of weak interaction",
+      "born": { "date": "1934-03-31", "country": "IT" },
+      "affiliations_at_award": [
+        { "organization": "CERN", "country": "CH" }
+      ],
+      "work": {
+        "official_text": "According to modern physics, four fundamental forces are at work in nature. Weak interaction, which, for example, causes beta decay in atomic nuclei, is one of these. In theory, these forces are conveyed by particles—the weak interaction by W and Z particles. Carlo Rubbia proposed and led experiments that, by allowing protons and antiprotons to collide at very high speeds, would prove the existence of these particles. In this way, the existence of W and Z particles was verified in 1983."
+      },
+      "facts_source_id": "rubbia-facts",
+      "role": {
+        "summary": "Proposed and led the proton-antiproton collision experiments that verified the W and Z particles in 1983.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["rubbia-facts", "press-release", "ceremony-speech", "rubbia-nobel-lecture"]
+      }
+    },
+    {
+      "id": "simon-van-der-meer",
+      "name": "Simon van der Meer",
+      "share": "1/2",
+      "motivation": "for their decisive contributions to the large project, which led to the discovery of the field particles W and Z, communicators of weak interaction",
+      "born": { "date": "1925-11-24", "country": "NL" },
+      "died": { "date": "2011-03-04", "country": "CH" },
+      "affiliations_at_award": [
+        { "organization": "CERN", "country": "CH" }
+      ],
+      "work": {
+        "official_text": "According to modern physics, there are four fundamental forces in nature. The weak interaction, responsible for e.g. the beta-decay of nuclei is one of them. According to the theory forces are mediated by particles: the weak interaction by the so called heavy bosons W, Z, about 100 times more massive than the proton. Simon van der Meer developed a method to accumulate a large number of energetic antiprotons in an accelerator ring. These were used in experiment where antiprotons and protons of high energy were brought to collide. In these experiments W and Z particles were discovered in 1983."
+      },
+      "facts_source_id": "meer-facts",
+      "role": {
+        "summary": "Developed stochastic cooling and antiproton accumulation, making the proton-antiproton collider experiment feasible.",
+        "tags": ["engineering", "empirical"],
+        "sources": ["meer-facts", "press-release", "ceremony-speech", "meer-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1984/summary/", "path": "sources/nobel-prize-physics-1984-summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "rubbia-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["carlo-rubbia"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1984/rubbia/facts/", "path": "sources/rubbia-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "meer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["simon-van-der-meer"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1984/meer/facts/", "path": "sources/meer-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1984 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1984/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1984/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "rubbia-nobel-lecture",
+      "title": "Experimental Observation of the Intermediate Vector Bosons W⁺, W⁻ and Z⁰",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["carlo-rubbia"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1984/rubbia/lecture/", "path": "sources/rubbia-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "rubbia-lecture-document",
+      "title": "Experimental Observation of the Intermediate Vector Bosons W⁺, W⁻ and Z⁰",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["carlo-rubbia"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/rubbia-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "meer-nobel-lecture",
+      "title": "Stochastic Cooling and the Accumulation of Antiprotons",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["simon-van-der-meer"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1984/meer/lecture/", "path": "sources/meer-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "meer-lecture-document",
+      "title": "Stochastic Cooling and the Accumulation of Antiprotons",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["simon-van-der-meer"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/meer-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "W and Z Bosons",
+    "one_liner": "A proton-antiproton collider and stochastic cooling made the first direct discoveries of the weak force’s W and Z particles possible.",
+    "tags": ["weak-interaction", "w-boson", "z-boson", "particle-accelerators", "stochastic-cooling", "cern"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "A proton-antiproton collider for producing W and Z particles",
+      "laureate_ids": ["carlo-rubbia"],
+      "tags": ["proton-antiproton-collider", "sps", "w-boson", "z-boson", "particle-detectors"],
+      "story": {
+        "question": { "text": "How could the hypothesized heavy W and Z particles be produced freely and detected convincingly?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Rubbia proposed converting CERN’s SPS into a storage ring for counter-circulating protons and antiprotons, and led experiments with detectors designed to identify the rare collision products.", "sources": ["rubbia-facts", "press-release", "ceremony-speech", "rubbia-nobel-lecture"] },
+        "significance": { "text": "The programme produced the direct evidence for W and Z particles announced in 1983, establishing the field particles that communicate the weak interaction.", "sources": ["rubbia-facts", "press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Stochastic cooling and antiproton accumulation",
+      "laureate_ids": ["simon-van-der-meer"],
+      "tags": ["stochastic-cooling", "antiprotons", "particle-accelerators", "beam-physics"],
+      "story": {
+        "question": { "text": "How could enough energetic antiprotons be densely packed and stored to make rare proton-antiproton collisions observable?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Van der Meer developed the method used to accumulate energetic antiprotons; stochastic cooling enabled an intense antiproton beam and made the collider project feasible.", "sources": ["meer-facts", "press-release", "ceremony-speech", "meer-nobel-lecture"] },
+        "significance": { "text": "Combining this invention with the SPS collider provided the collision rate needed for the W and Z discoveries.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

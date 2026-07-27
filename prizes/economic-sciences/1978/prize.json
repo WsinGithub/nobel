@@ -1,0 +1,192 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1978",
+  "category": "economic-sciences",
+  "year": 1978,
+  "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1978",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1978 was awarded to Herbert A. Simon \"for his pioneering research into the decision-making process within economic organizations\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "herbert-a-simon",
+      "name": "Herbert A. Simon",
+      "share": "1/1",
+      "motivation": "for his pioneering research into the decision-making process within economic organizations",
+      "born": {
+        "date": "1916-06-15",
+        "country": "US"
+      },
+      "died": {
+        "date": "2001-02-09",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Carnegie Mellon University",
+          "country": "US"
+        }
+      ],
+      "facts_source_id": "simon-facts",
+      "work": {
+        "official_text": "Herbert Simon combined different scientific disciplines and considered new factors in economic theories. Established economic theories held that enterprises and entrepreneurs all acted in completely rational ways, with the maximization of their own profit as their only goal. In contrast, Simon held that when making choices all people deviate from the strictly rational, and described companies as adaptable systems, with physical, personal, and social components. Through these perspectives, he was able to write about decision-making processes in modern society in an entirely new way."
+      },
+      "role": {
+        "summary": "Recast firms as adaptive organizations of boundedly rational decision-makers, linking economic theory to empirical organization research.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "simon-facts",
+          "press-release",
+          "presentation-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "simon-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "herbert-a-simon"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/simon/facts/",
+          "path": "sources/simon-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "simon-nobel-lecture",
+      "title": "Rational Decision-Making in Business Organizations",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "herbert-a-simon"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/simon/lecture/",
+          "path": "sources/simon-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "simon-nobel-lecture-document",
+      "title": "Rational Decision-Making in Business Organizations",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "herbert-a-simon"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Bounded rationality in organizations",
+    "one_liner": "Herbert A. Simon transformed the study of firms by explaining how real organizations make satisfactory decisions under limited knowledge and capacity.",
+    "tags": [
+      "organizational-economics",
+      "decision-making",
+      "bounded-rationality",
+      "theory-of-the-firm"
+    ],
+    "sources": [
+      "press-release",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Decision-making in economic organizations",
+      "laureate_ids": [
+        "herbert-a-simon"
+      ],
+      "tags": [
+        "organizational-economics",
+        "decision-making",
+        "bounded-rationality"
+      ],
+      "story": {
+        "question": {
+          "text": "How do firms make decisions when managers cannot know every consequence or calculate a single profit-maximizing choice?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Simon described the firm as an adaptive system of physical, personal and social components, and replaced the omniscient entrepreneur with cooperating decision-makers whose rational capacities are limited.",
+          "sources": [
+            "simon-facts",
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The account made satisfactory solutions, organizational structure and communication central to explaining planning, control and other decisions in business and public administration.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

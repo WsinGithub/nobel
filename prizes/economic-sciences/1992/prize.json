@@ -1,0 +1,55 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1992",
+  "category": "economic-sciences",
+  "year": 1992,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1992",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1992 was awarded to Gary S. Becker \"for having extended the domain of microeconomic analysis to a wide range of human behaviour and interaction, including nonmarket behaviour\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "gary-s-becker",
+      "name": "Gary S. Becker",
+      "share": "1/1",
+      "motivation": "for having extended the domain of microeconomic analysis to a wide range of human behaviour and interaction, including nonmarket behaviour",
+      "born": {"date": "1930-12-02", "country": "US"},
+      "died": {"date": "2014-05-03", "country": "US"},
+      "affiliations_at_award": [{"organization": "University of Chicago", "country": "US"}],
+      "work": {"official_text": "Gary Becker applied economic theories and approaches to areas that had previously only been addressed in sociology, demography, and criminology. Becker's starting point was that actors act rationally to maximize specific goals, like advantage or wealth. In the 1950s and 1960s he applied his models in several areas: investments in people's competence (or human capital), behavior in households and families, crime and punishment, and discrimination in labor and other markets."},
+      "facts_source_id": "becker-facts",
+      "role": {
+        "summary": "Extended rational-choice analysis to human capital, family activity, crime and discrimination beyond conventional market settings.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["becker-facts", "press-release", "presentation-speech", "becker-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1992/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "becker-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["gary-s-becker"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1992/becker/facts/", "path": "sources/becker-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "The Prize in Economics 1992", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1992/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "presentation-speech", "title": "The Prize in Economics 1992 - Presentation Speech", "kind": "presentation-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1992/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html"}]},
+    {"id": "becker-nobel-lecture", "title": "The Economic Way of Looking at Life", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["gary-s-becker"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1992/becker/lecture/", "path": "sources/becker-nobel-lecture-page_2026-07-27.html"}]},
+    {"id": "becker-lecture-document", "title": "The Economic Way of Looking at Life", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["gary-s-becker"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/becker-lecture.pdf"}]}
+  ],
+  "display": {
+    "label": "The economic approach to life",
+    "one_liner": "Rational-choice analysis applied to education, families, crime and discrimination as well as markets.",
+    "tags": ["microeconomics", "rational-choice", "human-capital", "family-economics"],
+    "sources": ["press-release", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Microeconomic analysis beyond markets",
+      "laureate_ids": ["gary-s-becker"],
+      "tags": ["microeconomics", "rational-choice", "nonmarket-behaviour"],
+      "story": {
+        "question": {"text": "How can economics analyse purposeful human behaviour in social settings traditionally treated outside market theory?", "sources": ["press-release", "presentation-speech"]},
+        "advance": {"text": "Becker extended a rational, optimizing approach across human capital, household and family activity, crime and punishment, and discrimination in labour and goods markets.", "sources": ["becker-facts", "press-release", "presentation-speech", "becker-nobel-lecture"]},
+        "significance": {"text": "The approach gave economists a common framework for studying nonmarket behaviour and opened new problems to economic analysis.", "sources": ["press-release", "presentation-speech"]}
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1994",
+  "category": "physics",
+  "year": 1994,
+  "title": "The Nobel Prize in Physics 1994",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1994 was awarded \"for pioneering contributions to the development of neutron scattering techniques for studies of condensed matter\" jointly with one half to Bertram N. Brockhouse \"for the development of neutron spectroscopy\" and with one half to Clifford G. Shull \"for the development of the neutron diffraction technique\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "bertram-n-brockhouse",
+      "name": "Bertram N. Brockhouse",
+      "share": "1/2",
+      "motivation": "for the development of neutron spectroscopy",
+      "born": { "date": "1918-07-15", "country": "CA" },
+      "died": { "date": "2003-10-13", "country": "CA" },
+      "affiliations_at_award": [{ "organization": "McMaster University", "country": "CA" }],
+      "work": { "official_text": "Atomic nuclei are composed of protons and neutrons. Bertram Brockhouse and Clifford Shull developed methods for investigating different materials with beams of neutrons created in a nuclear reactor. When neutron beams come in contact with a material, some of the neutron’s energy is converted into vibrations. The vibrations, known as phonons, correspond to fixed energy levels that form a spectrum. During the 1950s Bertram Brockhouse developed methods for using these spectrums to chart properties of different molecules and materials." },
+      "facts_source_id": "brockhouse-facts",
+      "role": {
+        "summary": "Developed neutron spectroscopy and the triple-axis spectrometer to measure energy changes from atomic and magnetic motions.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["press-release", "popular-information", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "clifford-g-shull",
+      "name": "Clifford G. Shull",
+      "share": "1/2",
+      "motivation": "for the development of the neutron diffraction technique",
+      "born": { "date": "1915-09-23", "country": "US" },
+      "died": { "date": "2001-03-31", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Massachusetts Institute of Technology (MIT)", "country": "US" }],
+      "work": { "official_text": "Atomic nuclei are composed of protons and neutrons. Clifford Shull and Bertram Brockhouse developed methods for investigating different materials with beams of neutrons created in a nuclear reactor. According to principles of quantum mechanics, neutrons and other particles can be described as a wave movement, and neutron radiation that passes a regular atomic structure gives rise to diffraction patterns. In 1946 Shull developed methods to make use of this to determine the structure of different molecules and materials." },
+      "facts_source_id": "shull-facts",
+      "role": {
+        "summary": "Developed neutron diffraction methods that determined atomic and magnetic structures from elastically scattered neutrons.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["press-release", "popular-information", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1994/summary/", "path": "sources/nobel-prize-physics-1994-summary_2026-07-27.html" }] },
+    { "id": "brockhouse-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["bertram-n-brockhouse"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1994/brockhouse/facts/", "path": "sources/brockhouse-facts_2026-07-27.html" }] },
+    { "id": "shull-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["clifford-g-shull"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1994/shull/facts/", "path": "sources/shull-facts_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1994 Nobel Prize in Physics", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1994/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "popular-information", "title": "The Nobel Prize in Physics 1994", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/uncategorized/the-nobel-prize-in-physics-1994/", "path": "sources/popular-information_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1994/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "brockhouse-nobel-lecture", "title": "Slow Neutron Spectroscopy and the Grand Atlas of the Physical World", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["bertram-n-brockhouse"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1994/brockhouse/lecture/", "path": "sources/brockhouse-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "brockhouse-lecture-document", "title": "Slow Neutron Spectroscopy and the Grand Atlas of the Physical World", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["bertram-n-brockhouse"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/brockhouse-lecture.pdf" }] },
+    { "id": "shull-nobel-lecture", "title": "Early Development of Neutron Scattering", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["clifford-g-shull"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1994/shull/lecture/", "path": "sources/shull-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "shull-lecture-document", "title": "Early Development of Neutron Scattering", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["clifford-g-shull"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/shull-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Neutron Scattering for Matter",
+    "one_liner": "Elastic and inelastic neutron scattering revealed where atoms are and how they move in condensed matter.",
+    "tags": ["neutron-scattering", "condensed-matter", "neutron-diffraction", "neutron-spectroscopy"],
+    "sources": ["summary", "press-release", "popular-information", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Neutron diffraction for atomic and magnetic structure",
+      "laureate_ids": ["clifford-g-shull"],
+      "tags": ["neutron-diffraction", "elastic-scattering", "magnetic-structure"],
+      "story": {
+        "question": { "text": "How can the positions of atoms, including light elements, and magnetic arrangements in a material be determined when X-ray methods are inadequate?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Shull developed neutron diffraction from elastically scattered neutrons, using diffraction patterns to determine atomic structure and magnetic order.", "sources": ["press-release", "popular-information", "ceremony-speech"] },
+        "significance": { "text": "The technique opened a major field for locating hydrogen and investigating magnetic materials, and became a core method for studying condensed matter.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Neutron spectroscopy for atomic dynamics",
+      "laureate_ids": ["bertram-n-brockhouse"],
+      "tags": ["neutron-spectroscopy", "inelastic-scattering", "triple-axis-spectrometer"],
+      "story": {
+        "question": { "text": "How can the motions and energy-carrying excitations of atoms in solids, liquids, and magnetic materials be measured?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Brockhouse developed inelastic neutron-scattering methods and the triple-axis spectrometer to analyse energy changes, including phonons and magnons.", "sources": ["press-release", "popular-information", "ceremony-speech"] },
+        "significance": { "text": "Neutron spectroscopy made atomic vibrations, diffusion, magnetic fluctuations, and time-dependent structural correlations accessible to condensed-matter research.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1983",
+  "category": "chemistry",
+  "year": 1983,
+  "title": "The Nobel Prize in Chemistry 1983",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1983 was awarded to Henry Taube \"for his work on the mechanisms of electron transfer reactions, especially in metal complexes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "henry-taube",
+      "name": "Henry Taube",
+      "share": "1/1",
+      "motivation": "for his work on the mechanisms of electron transfer reactions, especially in metal complexes",
+      "born": { "date": "1915-11-30", "country": "CA" },
+      "died": { "date": "2005-11-16", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Stanford University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Most atoms can absorb or emit electrons and become electrically charged ions. Several metals can form ions with different charges. For example, chromium and cobalt can emit two or three electrons. In a water solution metallic ions can link up with other ions and molecules and form complexes. In these complexes, electrons can change from a metallic atom of one type to another. Around 1950 Henry Taube showed that this does not happen through a direct transition; instead a molecule serves as a bridge between the metallic atoms."
+      },
+      "facts_source_id": "taube-facts",
+      "role": {
+        "summary": "Established experimentally and conceptually how bridging ligands mediate electron transfer between metal complexes.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["taube-facts", "press-release", "ceremony-speech", "taube-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1983/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "taube-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["henry-taube"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1983/taube/facts/", "path": "sources/taube-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1983 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1983/press-release/", "path": "sources/press-release_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1983/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "taube-nobel-lecture",
+      "title": "Electron Transfer between Metal Complexes – Retrospective",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["henry-taube"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1983/taube/lecture/", "path": "sources/taube-nobel-lecture_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "taube-lecture-document",
+      "title": "Electron Transfer between Metal Complexes – Retrospective",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["henry-taube"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/taube-lecture.pdf", "path": "sources/taube-lecture_2026-07-27.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "How electrons cross between metal complexes",
+    "one_liner": "Henry Taube revealed that electron transfer between metal ions can proceed through a molecular bridge, transforming the study of coordination-reaction mechanisms.",
+    "tags": ["coordination-chemistry", "electron-transfer", "metal-complexes", "bridging-ligands"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Bridged electron transfer in metal complexes",
+      "laureate_ids": ["henry-taube"],
+      "tags": ["coordination-chemistry", "electron-transfer", "metal-complexes", "bridging-ligands"],
+      "story": {
+        "question": {
+          "text": "How does an electron move between metal ions in complexes rather than passing directly between the metal centres?",
+          "sources": ["taube-facts", "press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Using chemically marked ligands and a series of metal-complex reactions, Taube showed that a ligand can form a bridge between the metal ions before electron transfer occurs; he then examined the effects of changing and lengthening that bridge.",
+          "sources": ["press-release", "ceremony-speech", "taube-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The work made structural prerequisites for electron transfer experimentally accessible and provided concepts that the Academy noted were increasingly useful in biochemistry, including processes associated with respiration.",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "validation": [
+          {
+            "text": "The press release records that Taube demonstrated the bridge mechanism in many cases and traced electron transfer over greater metal-ion separations and within pre-formed bridged complexes.",
+            "sources": ["press-release"]
+          }
+        ]
+      }
+    }
+  ]
+}

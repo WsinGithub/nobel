@@ -1,0 +1,357 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2001",
+  "category": "economic-sciences",
+  "year": 2001,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2001",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2001 was awarded jointly to George A. Akerlof, A. Michael Spence and Joseph E. Stiglitz \"for their analyses of markets with asymmetric information\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "george-a-akerlof",
+      "name": "George A. Akerlof",
+      "share": "1/3",
+      "motivation": "for their analyses of markets with asymmetric information",
+      "born": {
+        "date": "1940-06-17",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, Berkeley",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "George Akerlof’s research often draws from other disciplines, such as psychology, anthropology and sociology. He played an important part in the development of behavioral economics. His study of markets with asymmetric information concentrated on those in which the sellers of a product have more information than buyers about the product’s quality, using the example of a secondhand car market."
+      },
+      "facts_source_id": "akerlof-facts",
+      "role": {
+        "summary": "Showed how private information about product quality can produce adverse selection and undermine markets.",
+        "tags": ["conceptual"],
+        "sources": ["akerlof-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "akerlof-nobel-lecture"]
+      }
+    },
+    {
+      "id": "a-michael-spence",
+      "name": "A. Michael Spence",
+      "share": "1/3",
+      "motivation": "for their analyses of markets with asymmetric information",
+      "born": {
+        "date": "1943-11-07",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Through his research on markets with asymmetric information, Michael Spence developed the theory of “signaling” to show how better-informed individuals in the market communicate their information to the less well informed to avoid the problems with adverse selection. His own research emphasized education as a productivity signal in job markets, while subsequent research has suggested many other implications, e.g., how firms may use dividends to signal their profitability to agents in the stock market."
+      },
+      "facts_source_id": "spence-facts",
+      "role": {
+        "summary": "Developed signaling theory to explain how informed parties can credibly communicate private information.",
+        "tags": ["conceptual"],
+        "sources": ["spence-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "spence-nobel-lecture"]
+      }
+    },
+    {
+      "id": "joseph-e-stiglitz",
+      "name": "Joseph E. Stiglitz",
+      "share": "1/3",
+      "motivation": "for their analyses of markets with asymmetric information",
+      "born": {
+        "date": "1943-02-09",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Columbia University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Joseph Stigliltz’s research concentrated on what could be done by ill-informed individuals and operators to improve their position in a market with asymmetric information. He found that they could extract information indirectly through screening and self-selection. This point was illustrated through his study of the insurance market, where the screening performed by insurance companies divides customers into risk classes."
+      },
+      "facts_source_id": "stiglitz-facts",
+      "role": {
+        "summary": "Developed screening and self-selection analysis for the less-informed side of markets.",
+        "tags": ["conceptual"],
+        "sources": ["stiglitz-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "stiglitz-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "akerlof-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["george-a-akerlof"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/facts/",
+          "path": "sources/akerlof-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "spence-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["a-michael-spence"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/spence/facts/",
+          "path": "sources/spence-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "stiglitz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["joseph-e-stiglitz"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/stiglitz/facts/",
+          "path": "sources/stiglitz-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Markets with Asymmetric Information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Markets with Asymmetric Information",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/advanced-information/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2001-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 2001",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "akerlof-nobel-lecture",
+      "title": "Behavioral Macroeconomics and Macroeconomic Behavior",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["george-a-akerlof"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/lecture/",
+          "path": "sources/akerlof-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "akerlof-lecture-document",
+      "title": "Behavioral Macroeconomics and Macroeconomic Behavior",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["george-a-akerlof"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/akerlof-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "spence-nobel-lecture",
+      "title": "Signaling in Retrospect and the Informational Structure of Markets",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["a-michael-spence"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/spence/lecture/",
+          "path": "sources/spence-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "spence-lecture-document",
+      "title": "Signaling in Retrospect and the Informational Structure of Markets",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["a-michael-spence"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "stiglitz-nobel-lecture",
+      "title": "Information and the Change in the Paradigm in Economics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["joseph-e-stiglitz"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/stiglitz/lecture/",
+          "path": "sources/stiglitz-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "stiglitz-lecture-document",
+      "title": "Information and the Change in the Paradigm in Economics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["joseph-e-stiglitz"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/stiglitz-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Markets with asymmetric information",
+    "one_liner": "Akerlof, Spence and Stiglitz established how unevenly distributed information creates adverse selection, signaling and screening in markets.",
+    "tags": ["information-economics", "asymmetric-information", "adverse-selection", "signaling", "screening"],
+    "sources": ["summary", "press-release", "popular-information", "scientific-background", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Adverse selection in quality markets",
+      "laureate_ids": ["george-a-akerlof"],
+      "tags": ["asymmetric-information", "adverse-selection", "market-quality"],
+      "story": {
+        "question": {
+          "text": "What happens when sellers know more than buyers about the quality of what is being sold?",
+          "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Akerlof showed how buyers’ rational concern about hidden quality can lower the price they offer and drive high-quality goods out of a market.",
+          "sources": ["akerlof-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "akerlof-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The analysis made adverse selection a central explanation for market failure in settings including used goods, credit and insurance.",
+          "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "title": "Signaling private information",
+      "laureate_ids": ["a-michael-spence"],
+      "tags": ["asymmetric-information", "signaling", "labor-markets"],
+      "story": {
+        "question": {
+          "text": "How can better-informed participants credibly communicate information that the other side cannot observe directly?",
+          "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Spence developed signaling theory, using education in job markets to show how informed individuals can distinguish themselves when signals are sufficiently costly.",
+          "sources": ["spence-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "spence-nobel-lecture"]
+        },
+        "significance": {
+          "text": "Signaling explained how information can be transmitted in markets and became a general tool for analysing education, finance and other institutions.",
+          "sources": ["spence-facts", "press-release", "popular-information", "scientific-background", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "title": "Screening and self-selection",
+      "laureate_ids": ["joseph-e-stiglitz"],
+      "tags": ["asymmetric-information", "screening", "self-selection", "insurance"],
+      "story": {
+        "question": {
+          "text": "How can the less-informed side of a market obtain information and improve its position?",
+          "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Stiglitz analysed screening and self-selection, including how insurance companies can offer contracts that sort customers into risk classes.",
+          "sources": ["stiglitz-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "stiglitz-nobel-lecture"]
+        },
+        "significance": {
+          "text": "Screening theory explained how contracts and market design can mitigate information problems when one side is less informed.",
+          "sources": ["stiglitz-facts", "press-release", "popular-information", "scientific-background", "presentation-speech"]
+        }
+      }
+    }
+  ]
+}

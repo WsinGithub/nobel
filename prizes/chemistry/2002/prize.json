@@ -1,0 +1,474 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2002",
+  "category": "chemistry",
+  "year": 2002,
+  "title": "The Nobel Prize in Chemistry 2002",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2002 was awarded \"for the development of methods for identification and structure analyses of biological macromolecules\" with one half jointly to John B. Fenn and Koichi Tanaka \"for their development of soft desorption ionisation methods for mass spectrometric analyses of biological macromolecules\" and the other half to Kurt Wüthrich \"for his development of nuclear magnetic resonance spectroscopy for determining the three-dimensional structure of biological macromolecules in solution\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "john-b-fenn",
+      "name": "John B. Fenn",
+      "share": "1/4",
+      "motivation": "for their development of soft desorption ionisation methods for mass spectrometric analyses of biological macromolecules",
+      "born": {
+        "date": "1917-06-15",
+        "country": "US"
+      },
+      "died": {
+        "date": "2010-12-10",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Virginia Commonwealth University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "When electrically charged molecules—ions—are accelerated by an electrical field, their speed depends on the ion’s charge and weight. By measuring the time it takes for the ions to pass a certain distance, the incidence of different molecules in a test can be determined. It was impossible, however, to use this technique on large molecules, such as proteins, before large ions could be produced in gaseous form. In 1988 John Fenn showed that when a test sample is sprayed with an electrical field, small charged drops are formed, and when the water evaporates, ions in gaseous form remain."
+      },
+      "facts_source_id": "fenn-facts",
+      "role": {
+        "summary": "Developed electrospray ionisation to transfer intact biological macromolecules into gaseous ions for mass-spectrometric analysis.",
+        "tags": [
+          "engineering",
+          "empirical"
+        ],
+        "sources": [
+          "fenn-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "ceremony-speech",
+          "fenn-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "koichi-tanaka",
+      "name": "Koichi Tanaka",
+      "share": "1/4",
+      "motivation": "for their development of soft desorption ionisation methods for mass spectrometric analyses of biological macromolecules",
+      "born": {
+        "date": "1959-08-03",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Shimadzu Corp.",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "When electrically charged molecules—ions—are accelerated by an electrical field, their speed depends on the ion’s charge and weight. By measuring the time it takes for the ions to pass a certain distance, the incidence of different molecules in a test can be determined. It was impossible, however, to use this technique on large molecules, such as proteins, before large ions could be produced in gaseous form. In 1987 Koichiro Tanaka showed that laser pulses could blast apart protein molecules so that ions in gaseous form are produced."
+      },
+      "facts_source_id": "tanaka-facts",
+      "role": {
+        "summary": "Developed soft laser desorption to produce gaseous ions from biological macromolecules for mass-spectrometric analysis.",
+        "tags": [
+          "engineering",
+          "empirical"
+        ],
+        "sources": [
+          "tanaka-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "ceremony-speech",
+          "tanaka-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "kurt-wuthrich",
+      "name": "Kurt Wüthrich",
+      "share": "1/2",
+      "motivation": "for his development of nuclear magnetic resonance spectroscopy for determining the three-dimensional structure of biological macromolecules in solution",
+      "born": {
+        "date": "1938-10-04",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology)",
+          "country": "CH"
+        },
+        {
+          "organization": "The Scripps Research Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The protons and neutrons in an atomic nucleus act like tiny, spinning magnets. This causes atoms and molecules to adopt certain positions in a magnetic field. This alignment, however, can be disrupted by radio waves with specific frequencies that vary for different atoms. These resonance frequencies are also affected by the atoms' chemical environment. Thus, the phenomenon can be exploited to determine the compositions and structures of different molecules. In the 1980s, Kurt Wüthrich developed a method for mapping the structure of large biological molecules."
+      },
+      "facts_source_id": "wuthrich-facts",
+      "role": {
+        "summary": "Developed NMR methods for assigning signals and determining the three-dimensional structures of biological macromolecules in solution.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "wuthrich-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "ceremony-speech",
+          "wuthrich-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fenn-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-b-fenn"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/fenn/facts/",
+          "path": "sources/fenn-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "tanaka-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "koichi-tanaka"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/tanaka/facts/",
+          "path": "sources/tanaka-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "wuthrich-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "kurt-wuthrich"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/wuthrich/facts/",
+          "path": "sources/wuthrich-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Chemistry 2002",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/chempub2highen.pdf",
+          "path": "sources/popular-information-complete-image_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Mass Spectrometry (MS) and Nuclear Magnetic Resonance (NMR) Applied to Biological Macromolecules",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2002-1.pdf",
+          "path": "sources/advanced-chemistryprize2002_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "award-ceremony-video",
+      "title": "The Nobel Prize Award Ceremony 2002",
+      "kind": "award-ceremony-video",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/award-video/",
+          "path": "sources/award-video_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fenn-nobel-lecture",
+      "title": "Electrospray Wings for Molecular Elephants",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-b-fenn"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/fenn/lecture/",
+          "path": "sources/fenn-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fenn-lecture-document",
+      "title": "Electrospray Wings for Molecular Elephants",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-b-fenn"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fenn-lecture.pdf",
+          "path": "sources/fenn-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tanaka-nobel-lecture",
+      "title": "The Origin of Macromolecule Ionization by Laser Irradiation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "koichi-tanaka"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/tanaka/lecture/",
+          "path": "sources/tanaka-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "tanaka-lecture-document",
+      "title": "The Origin of Macromolecule Ionization by Laser Irradiation",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "koichi-tanaka"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/tanaka-lecture.pdf",
+          "path": "sources/tanaka-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "wuthrich-nobel-lecture",
+      "title": "NMR Studies of Structure and Function of Biological Macromolecules",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "kurt-wuthrich"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/wuthrich/lecture/",
+          "path": "sources/wuthrich-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "wuthrich-lecture-document",
+      "title": "NMR Studies of Structure and Function of Biological Macromolecules",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "kurt-wuthrich"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/wutrich-lecture.pdf",
+          "path": "sources/wuthrich-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Macromolecular Analysis",
+    "one_liner": "New mass-spectrometric and NMR methods made it possible to identify biological macromolecules and determine protein structures in solution.",
+    "tags": [
+      "mass-spectrometry",
+      "nmr-spectroscopy",
+      "biological-macromolecules"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "soft-desorption-ionisation-mass-spectrometry",
+      "title": "Soft desorption ionisation for mass spectrometry",
+      "laureate_ids": [
+        "john-b-fenn",
+        "koichi-tanaka"
+      ],
+      "tags": [
+        "mass-spectrometry",
+        "electrospray-ionisation",
+        "soft-laser-desorption"
+      ],
+      "story": {
+        "question": {
+          "text": "How can mass spectrometry, which previously identified only relatively small molecules, be extended to biological macromolecules such as proteins?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Fenn's electrospray ionisation and Tanaka's soft laser desorption provided different ways to release biological macromolecules as gaseous ions whose masses could be measured by mass spectrometry.",
+          "sources": [
+            "fenn-facts",
+            "tanaka-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The methods made rapid and simple identification of proteins in samples possible and opened applications in pharmaceutical development, food control, and early disease diagnosis.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "id": "nmr-structures-in-solution",
+      "title": "NMR structures of biological macromolecules in solution",
+      "laureate_ids": [
+        "kurt-wuthrich"
+      ],
+      "tags": [
+        "nmr-spectroscopy",
+        "protein-structure",
+        "solution-structure"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the three-dimensional structures and dynamics of large biological molecules be determined while the proteins remain in solution?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Wüthrich developed a general method for systematic assignment of NMR signals and principles for determining distances between fixed points in a protein, enabling calculation of its three-dimensional structure.",
+          "sources": [
+            "wuthrich-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "NMR could then study proteins in solution, an environment similar to the living cell, helping researchers understand protein function and support new pharmaceutical development.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

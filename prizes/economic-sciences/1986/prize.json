@@ -1,0 +1,138 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1986",
+  "category": "economic-sciences",
+  "year": 1986,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1986",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1986 was awarded to James M. Buchanan Jr. \"for his development of the contractual and constitutional bases for the theory of economic and political decision-making\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-m-buchanan-jr",
+      "name": "James M. Buchanan Jr.",
+      "share": "1/1",
+      "motivation": "for his development of the contractual and constitutional bases for the theory of economic and political decision-making",
+      "born": { "date": "1919-10-03", "country": "US" },
+      "died": { "date": "2013-01-09", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Center for Study of Public Choice", "country": "US" }
+      ],
+      "work": {
+        "official_text": "James Buchanan was awarded the Economic Sciences Prize for his contributions to the theory of political decision-making and public economics. Traditional economic theory explains in great detail how consumers make decisions regarding purchase of goods, choice of work, product investments etc. In a series of studies, Buchanan has developed a corresponding theory of decision-making in the public sector. His best-known work is Calculus of Consent (1962), written in collaboration with Gordon Tullock."
+      },
+      "facts_source_id": "buchanan-facts",
+      "role": {
+        "summary": "Developed public-choice analysis of political decision-making and constitutional rules, treating politics as an exchange among individuals.",
+        "tags": ["conceptual"],
+        "sources": ["buchanan-facts", "press-release", "presentation-speech", "buchanan-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "buchanan-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["james-m-buchanan-jr"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/buchanan/facts/", "path": "sources/buchanan-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1986",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/press-release/", "path": "sources/press-release_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1986 – Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "buchanan-nobel-lecture",
+      "title": "The Constitution of Economic Policy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["james-m-buchanan-jr"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/buchanan/lecture/", "path": "sources/buchanan-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "buchanan-lecture-document",
+      "title": "The Constitution of Economic Policy",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["james-m-buchanan-jr"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/buchanan-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "buchanan-banquet-speech",
+      "title": "James M. Buchanan Jr. – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["james-m-buchanan-jr"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/buchanan/speech/", "path": "sources/buchanan-banquet-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "buchanan-notes-on-nobelity",
+      "title": "Notes on Nobelity",
+      "kind": "article",
+      "priority": "P1",
+      "laureate_ids": ["james-m-buchanan-jr"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/buchanan/article/", "path": "sources/buchanan-notes-on-nobelity_2026-07-27.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Public choice and constitutional rules",
+    "one_liner": "Buchanan extended economic analysis to political decision-making and made constitutional rules central to assessing public policy.",
+    "tags": ["public-choice", "constitutional-economics", "political-economy", "collective-decision-making"],
+    "sources": ["press-release", "presentation-speech", "buchanan-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "title": "Public choice as political decision-making",
+      "laureate_ids": ["james-m-buchanan-jr"],
+      "tags": ["public-choice", "political-economy", "collective-decision-making"],
+      "story": {
+        "question": { "text": "How can economic analysis explain decision-making in the public sector rather than only choices by consumers and firms?", "sources": ["buchanan-facts", "press-release", "presentation-speech"] },
+        "advance": { "text": "Buchanan developed a corresponding theory of public-sector decision-making, extending microeconomic analysis to political systems, public administration and interest organizations.", "sources": ["buchanan-facts", "press-release", "presentation-speech"] },
+        "significance": { "text": "Public Choice supplied a coherent account of political processes that treats their participants and institutional setting as objects of economic analysis.", "sources": ["press-release", "presentation-speech", "buchanan-notes-on-nobelity"] }
+      }
+    },
+    {
+      "title": "Contractarian and constitutional foundations",
+      "laureate_ids": ["james-m-buchanan-jr"],
+      "tags": ["constitutional-economics", "politics-as-exchange", "public-finance", "decision-rules"],
+      "story": {
+        "question": { "text": "Which constitutional rules can make collective tax and expenditure decisions mutually acceptable while limiting losses imposed by political majorities?", "sources": ["press-release", "presentation-speech", "buchanan-nobel-lecture"] },
+        "advance": { "text": "Buchanan recast political decision-making as exchange and developed a constitutional perspective in which decision rules balance unanimity’s costs against losses as its requirement is relaxed.", "sources": ["press-release", "presentation-speech", "buchanan-nobel-lecture"] },
+        "significance": { "text": "The approach shifts attention from steering individual policy outcomes to the rules of the game and the possibility of constitutional reform.", "sources": ["press-release", "presentation-speech", "buchanan-nobel-lecture"] }
+      }
+    }
+  ]
+}

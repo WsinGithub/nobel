@@ -1,0 +1,295 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1997",
+  "category": "economic-sciences",
+  "year": 1997,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1997",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1997 was awarded jointly to Robert C. Merton and Myron S. Scholes \"for a new method to determine the value of derivatives\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-c-merton",
+      "name": "Robert C. Merton",
+      "share": "1/2",
+      "motivation": "for a new method to determine the value of derivatives",
+      "born": {
+        "date": "1944-07-31",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Robert Merton is known for his work on finance theory and risk management and especially for his contribution to assessing the value of stock options and other derivatives. Merton used his background in mathematics to generalize the Black-Scholes formula, created by Myron Scholes and Fischer Black. By altering the formula, Merton allowed it to apply to other financial matters, such as mortgages and student loans."
+      },
+      "facts_source_id": "merton-facts",
+      "role": {
+        "summary": "Extended option-pricing theory and applied it to a broad range of financial contracts and decisions.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "merton-facts",
+          "press-release",
+          "scientific-background",
+          "presentation-speech",
+          "merton-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "myron-s-scholes",
+      "name": "Myron S. Scholes",
+      "share": "1/2",
+      "motivation": "for a new method to determine the value of derivatives",
+      "born": {
+        "date": "1941-07-01",
+        "country": "CA"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Long Term Capital Management",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Myron Scholes is known for his work with colleague Fischer Black on the Black-Scholes option valuation formula, which made options trading more accessible by giving investors a benchmark for valuing. Scholes shared the Economic Sciences Prize with Robert Merton, who generalized the Black-Scholes formula to make it apply to other areas of finance. (Black died in 1995 and was ineligible for the Economic Sciences Prize.)"
+      },
+      "facts_source_id": "scholes-facts",
+      "role": {
+        "summary": "Co-developed the option-valuation formula that established a practical benchmark for valuing derivatives.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "scholes-facts",
+          "press-release",
+          "scientific-background",
+          "presentation-speech",
+          "scholes-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "merton-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-c-merton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/merton/facts/",
+          "path": "sources/merton-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scholes-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "myron-s-scholes"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/scholes/facts/",
+          "path": "sources/scholes-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Additional background material on the Bank of Sweden Prize in Economic Sciences in Memory of Alfred Nobel 1997",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/advanced-information/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "merton-nobel-lecture",
+      "title": "Applications of Option-Pricing Theory: Twenty-Five Years Later",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-c-merton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/merton/lecture/",
+          "path": "sources/merton-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "merton-lecture-document",
+      "title": "Applications of Option-Pricing Theory: Twenty-Five Years Later",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-c-merton"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/merton-lecture.pdf",
+          "path": "sources/merton-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scholes-nobel-lecture",
+      "title": "Derivatives in a Dynamic Environment",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "myron-s-scholes"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/scholes/lecture/",
+          "path": "sources/scholes-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scholes-lecture-document",
+      "title": "Derivatives in a Dynamic Environment",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "myron-s-scholes"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/scholes-lecture.pdf",
+          "path": "sources/scholes-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Option pricing",
+    "one_liner": "A method for valuing derivatives that linked financial theory to a practical benchmark for options and related contracts.",
+    "tags": [
+      "financial-economics",
+      "derivatives",
+      "option-pricing"
+    ],
+    "sources": [
+      "press-release",
+      "scientific-background",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Option valuation and derivative pricing",
+      "laureate_ids": [
+        "robert-c-merton",
+        "myron-s-scholes"
+      ],
+      "tags": [
+        "financial-economics",
+        "derivatives",
+        "option-pricing",
+        "black-scholes"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the value of an option or another derivative contract be determined from the risks and opportunities it represents?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Scholes and Fischer Black developed the Black-Scholes option valuation formula, and Merton generalized the method so that option-pricing theory could be applied to other financial matters.",
+          "sources": [
+            "merton-facts",
+            "scholes-facts",
+            "press-release",
+            "scientific-background",
+            "presentation-speech",
+            "merton-nobel-lecture",
+            "scholes-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The method made the pricing of derivatives scientifically tractable and supplied a benchmark used in markets and in applications including corporate liabilities, investment evaluation, guarantees and insurance contracts.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

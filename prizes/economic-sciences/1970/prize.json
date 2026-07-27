@@ -1,0 +1,180 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1970",
+  "category": "economic-sciences",
+  "year": 1970,
+  "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1970",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1970 was awarded to Paul A. Samuelson \"for the scientific work through which he has developed static and dynamic economic theory and actively contributed to raising the level of analysis in economic science\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "paul-a-samuelson",
+      "name": "Paul A. Samuelson",
+      "share": "1/1",
+      "motivation": "for the scientific work through which he has developed static and dynamic economic theory and actively contributed to raising the level of analysis in economic science",
+      "born": {
+        "date": "1915-05-15",
+        "country": "US"
+      },
+      "died": {
+        "date": "2009-12-13",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "facts_source_id": "samuelson-facts",
+      "work": {
+        "official_text": "Where Ragnar Frisch and Jan Tinbergen had earlier focused on statistics and empirical data, Paul Samuelson devoted his time to theoretical methods and analysis of economics. He formalized economics research using mathematics and his work influences practically all branches of modern economics. He saw himself as the last generalist among increasingly specialized economists and was one of the foremost innovators in the New Keynesian school, which incorporated Keynes' ideas with market theories."
+      },
+      "role": {
+        "summary": "Formalized economic analysis with mathematical methods across dynamic, consumption, equilibrium, trade, and capital theory.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "samuelson-facts",
+          "presentation-speech",
+          "samuelson-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1970/summary/",
+          "path": "sources/summary-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "samuelson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-a-samuelson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1970/samuelson/facts/",
+          "path": "sources/samuelson-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1970/ceremony-speech/",
+          "path": "sources/presentation-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "samuelson-nobel-lecture",
+      "title": "Maximum Principles in Analytical Economics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-a-samuelson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1970/samuelson/lecture/",
+          "path": "sources/samuelson-nobel-lecture-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "samuelson-lecture-document",
+      "title": "Maximum Principles in Analytical Economics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-a-samuelson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/samuelson-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Mathematical foundations of modern economics",
+    "one_liner": "Samuelson used maximization and mathematical analysis to connect dynamic, consumption, equilibrium, trade, and capital theory.",
+    "tags": [
+      "mathematical-economics",
+      "dynamic-analysis",
+      "general-equilibrium",
+      "capital-theory"
+    ],
+    "sources": [
+      "samuelson-facts",
+      "presentation-speech",
+      "samuelson-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "A unified mathematical approach to economic analysis",
+      "laureate_ids": [
+        "paul-a-samuelson"
+      ],
+      "tags": [
+        "mathematical-economics",
+        "maximization",
+        "dynamic-analysis",
+        "consumption-theory",
+        "general-equilibrium",
+        "capital-theory"
+      ],
+      "story": {
+        "question": {
+          "text": "How can economic theory analyze equilibrium, adjustment over time, consumption, trade, and capital with a coherent set of analytical tools?",
+          "sources": [
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Samuelson systematically applied maximization and mathematical methods, developing results in dynamic stability, revealed preference and index numbers, general equilibrium and trade, and capital theory.",
+          "sources": [
+            "presentation-speech",
+            "samuelson-facts",
+            "samuelson-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "This formalization raised the general analytical and methodological level of economics and helped establish a common framework across much of modern economic theory.",
+          "sources": [
+            "samuelson-facts",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1994",
+  "category": "medicine",
+  "year": 1994,
+  "title": "The Nobel Prize in Physiology or Medicine 1994",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1994 was awarded jointly to Alfred G. Gilman and Martin Rodbell \"for their discovery of G-proteins and the role of these proteins in signal transduction in cells\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "alfred-g-gilman",
+      "name": "Alfred G. Gilman",
+      "share": "1/2",
+      "motivation": "for their discovery of G-proteins and the role of these proteins in signal transduction in cells",
+      "born": {
+        "date": "1941-07-01",
+        "country": "US"
+      },
+      "died": {
+        "date": "2015-12-23",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Texas Southwestern Medical Center at Dallas",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In order for an organism to function, signals are conveyed within and between the body’s various organs and cells through electrical currents and special molecules. Alfred Gilman and Martin Rodbell showed how the signal transfer through the cell wall happens. Around 1970 Rodbell demonstrated that the signal transfer occurs in three steps—reception, transfer and reinforcement—and that guanosine triphosphate is a driving force in the transfer. In 1980 Gilman discovered that molecules involved in the transfer are a type of protein that reacts with GTP—G proteins."
+      },
+      "facts_source_id": "gilman-facts",
+      "role": {
+        "summary": "Identified and purified the G-protein transducer, using genetic and biochemical approaches to show its timed-switch role in cell signalling.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "press-release",
+          "presentation-speech",
+          "gilman-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "martin-rodbell",
+      "name": "Martin Rodbell",
+      "share": "1/2",
+      "motivation": "for their discovery of G-proteins and the role of these proteins in signal transduction in cells",
+      "born": {
+        "date": "1925-12-01",
+        "country": "US"
+      },
+      "died": {
+        "date": "1998-12-07",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "National Institute of Environmental Health Sciences",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In order for an organism to function, signals are conveyed within and between the body’s various organs and cells through electrical currents and special molecules. Martin Rodbell and Alfred Gilman showed how the signal transfer through the cell wall happens. Around 1970 Rodbell demonstrated that the signal transfer occurs in three steps—reception, transfer and reinforcement—and that guanosine triphosphate is a driving force in the transfer. In 1980 Gilman discovered that molecules involved in the transfer are a type of protein that reacts with GTP—G proteins."
+      },
+      "facts_source_id": "rodbell-facts",
+      "role": {
+        "summary": "Established the receptor–transducer–amplifier framework for membrane signalling and showed that the transducer is driven by GTP.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "press-release",
+          "presentation-speech",
+          "rodbell-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1994/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gilman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "alfred-g-gilman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1994/gilman/facts/",
+          "path": "sources/gilman-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "rodbell-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "martin-rodbell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1994/rodbell/facts/",
+          "path": "sources/rodbell-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1994/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1994/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gilman-nobel-lecture",
+      "title": "G Proteins and Regulation of Adenylyl Cyclase",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "alfred-g-gilman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1994/gilman/lecture/",
+          "path": "sources/gilman-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gilman-lecture-document",
+      "title": "G Proteins and Regulation of Adenylyl Cyclase",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "alfred-g-gilman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/gilman-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rodbell-nobel-lecture",
+      "title": "Signal Transduction: Evolution of an Idea",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "martin-rodbell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1994/rodbell/lecture/",
+          "path": "sources/rodbell-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "rodbell-lecture-document",
+      "title": "Signal Transduction: Evolution of an Idea",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "martin-rodbell"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/rodbell-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "G Proteins in Cell Signalling",
+    "one_liner": "The discovery of the GTP-driven molecular switches that relay signals across cell membranes.",
+    "tags": [
+      "g-proteins",
+      "signal-transduction",
+      "cell-signalling"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "A three-part pathway for transmembrane signals",
+      "laureate_ids": [
+        "martin-rodbell"
+      ],
+      "story": {
+        "question": {
+          "text": "How does a chemical signal outside a cell cause a specific action inside it?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Rodbell’s experiments described membrane signal transduction as cooperative action by a receptor/discriminator, a GTP-driven transducer and an amplifier that generates a second messenger.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The transducer linked recognition of an extracellular signal to amplification of an intracellular one, establishing a functional account of membrane signalling.",
+          "sources": [
+            "press-release"
+          ]
+        }
+      }
+    },
+    {
+      "title": "The molecular identity of the GTP-driven transducer",
+      "laureate_ids": [
+        "alfred-g-gilman"
+      ],
+      "story": {
+        "question": {
+          "text": "What was the chemical entity responsible for the transducer function in the membrane signalling pathway?",
+          "sources": [
+            "press-release"
+          ]
+        },
+        "advance": {
+          "text": "Using genetically altered leukemia cells and biochemical purification, Gilman and collaborators identified a protein that restored the missing transducer function; this G protein acted as a timed switch.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "Identifying the G protein made the transducer experimentally accessible and helped explain how cells regulate the duration and diversity of responses to incoming signals.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

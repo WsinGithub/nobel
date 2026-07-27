@@ -1,0 +1,218 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1986",
+  "category": "chemistry",
+  "year": 1986,
+  "title": "The Nobel Prize in Chemistry 1986",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1986 was awarded jointly to Dudley R. Herschbach, Yuan T. Lee and John C. Polanyi \"for their contributions concerning the dynamics of chemical elementary processes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "dudley-r-herschbach",
+      "name": "Dudley R. Herschbach",
+      "share": "1/3",
+      "motivation": "for their contributions concerning the dynamics of chemical elementary processes",
+      "born": { "date": "1932-06-18", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Harvard University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Chemical reactions in which molecules comprised of atoms collide and form new compounds represent one of nature’s fundamental processes. At the end of the 1960s Dudley Herschbach and Yuan Lee began developing methods to carefully study the dynamics of chemical reactions. Beams of molecules with fixed amounts of energy were made to cross one another so that chemical reactions arose where the beams intersected. By measuring the movement, mass and energy of the molecules produced, the reactions can be mapped."
+      },
+      "facts_source_id": "herschbach-facts",
+      "role": {
+        "summary": "Developed crossed molecular-beam methods and used them to resolve fundamental reaction pathways, including direct and long-lived processes.",
+        "tags": ["empirical", "engineering", "conceptual"],
+        "sources": ["herschbach-facts", "press-release", "ceremony-speech", "herschbach-nobel-lecture"]
+      }
+    },
+    {
+      "id": "yuan-t-lee",
+      "name": "Yuan T. Lee",
+      "share": "1/3",
+      "motivation": "for their contributions concerning the dynamics of chemical elementary processes",
+      "born": { "date": "1936-11-19", "country": "TW" },
+      "affiliations_at_award": [
+        { "organization": "University of California", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Chemical reactions in which molecules comprised of atoms collide and form new compounds represent one of nature’s fundamental processes. At the end of the 1960s Yuan Lee and Dudley Herschbach began developing methods to carefully study the dynamics of chemical reactions. Beams of molecules with fixed amounts of energy were made to cross one another so that chemical reactions arose where the beams intersected. By measuring the movement, mass and energy of the molecules produced, the reactions can be mapped."
+      },
+      "facts_source_id": "lee-facts",
+      "role": {
+        "summary": "Extended crossed molecular-beam experiments to general and chemically important reactions involving larger molecules.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["lee-facts", "press-release", "ceremony-speech", "lee-nobel-lecture"]
+      }
+    },
+    {
+      "id": "john-c-polanyi",
+      "name": "John C. Polanyi",
+      "share": "1/3",
+      "motivation": "for their contributions concerning the dynamics of chemical elementary processes",
+      "born": { "date": "1929-01-23", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "University of Toronto", "country": "CA" }
+      ],
+      "work": {
+        "official_text": "Chemical reactions in which molecules comprised of atoms collide and form new compounds represent one of nature’s fundamental processes. At the end of the 1950s John Polanyi began developing methods to carefully study the dynamics of chemical reactions. During chemical reactions, the newly formed molecules are sometimes infused with energy that then is emitted in the form of infrared light. By measuring this very weak radiation, the quantum mechanical energy state of the molecules can be determined and the reaction mapped."
+      },
+      "facts_source_id": "polanyi-facts",
+      "role": {
+        "summary": "Developed infrared chemiluminescence measurements that revealed product quantum states and energy disposal in reactions.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["polanyi-facts", "press-release", "ceremony-speech", "polanyi-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1986/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "herschbach-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["dudley-r-herschbach"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1986/herschbach/facts/", "path": "sources/herschbach-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "lee-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["yuan-t-lee"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1986/lee/facts/", "path": "sources/lee-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "polanyi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["john-c-polanyi"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1986/polanyi/facts/", "path": "sources/polanyi-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1986 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1986/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1986/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "herschbach-nobel-lecture",
+      "title": "Molecular Dynamics of Elementary Chemical Reactions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["dudley-r-herschbach"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1986/herschbach/lecture/", "path": "sources/herschbach-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "lee-nobel-lecture",
+      "title": "Molecular Beam Studies of Elementary Chemical Processes",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["yuan-t-lee"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1986/lee/lecture/", "path": "sources/lee-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "polanyi-nobel-lecture",
+      "title": "Some Concepts in Reaction Dynamics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["john-c-polanyi"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1986/polanyi/lecture/", "path": "sources/polanyi-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "herschbach-lecture-document",
+      "title": "Molecular Dynamics of Elementary Chemical Reactions",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["dudley-r-herschbach"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/herschbach-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "lee-lecture-document",
+      "title": "Molecular Beam Studies of Elementary Chemical Processes",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["yuan-t-lee"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/lee-lecture-1.pdf" }
+      ]
+    },
+    {
+      "id": "polanyi-lecture-document",
+      "title": "Some Concepts in Reaction Dynamics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["john-c-polanyi"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/polanyi-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Reaction dynamics",
+    "one_liner": "Crossed molecular beams and infrared chemiluminescence made individual chemical collisions measurable, revealing how reaction products carry away energy and momentum.",
+    "tags": ["reaction-dynamics", "molecular-beams", "infrared-chemiluminescence", "chemical-kinetics"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Experimental methods for reaction dynamics",
+      "laureate_ids": ["dudley-r-herschbach", "yuan-t-lee", "john-c-polanyi"],
+      "tags": ["reaction-dynamics", "molecular-beams", "infrared-chemiluminescence", "energy-disposal"],
+      "story": {
+        "question": {
+          "text": "How can the detailed outcome of an elementary chemical collision be observed when ordinary gas- and liquid-phase collisions have random directions and energies?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Herschbach developed crossed molecular beams and clarified basic direct and long-lived reaction dynamics; Lee extended the technique to general, larger and chemically important systems; Polanyi developed infrared chemiluminescence to measure and analyse the weak infrared emission from newly formed molecules.",
+          "sources": ["press-release", "herschbach-facts", "lee-facts", "polanyi-facts"]
+        },
+        "significance": {
+          "text": "Together these approaches made reaction dynamics a field able to map products’ motion, mass, energy and quantum states, improving detailed understanding of chemical reactions with implications for combustion and atmospheric chemistry.",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "validation": [
+          {
+            "text": "The press release reports that subsequent studies, including Lee’s, showed that long-lived reaction behaviour is of broad importance and that experiments on larger systems confirmed the generality of early results.",
+            "sources": ["press-release"]
+          }
+        ]
+      }
+    }
+  ]
+}

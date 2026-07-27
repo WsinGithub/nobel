@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1970",
+  "category": "chemistry",
+  "year": 1970,
+  "title": "The Nobel Prize in Chemistry 1970",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1970 was awarded to Luis F. Leloir \"for his discovery of sugar nucleotides and their role in the biosynthesis of carbohydrates\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "luis-f-leloir",
+      "name": "Luis F. Leloir",
+      "share": "1/1",
+      "motivation": "for his discovery of sugar nucleotides and their role in the biosynthesis of carbohydrates",
+      "born": { "date": "1906-09-06", "country": "FR" },
+      "died": { "date": "1987-12-02", "country": "AR" },
+      "affiliations_at_award": [
+        { "organization": "Institute for Biochemical Research", "country": "AR" }
+      ],
+      "work": {
+        "official_text": "Carbohydrates, including sugars and starches, are of paramount importance to the life processes of organisms. Luis Leloir demonstrated that nucleotides—molecules that also constitute the building blocks of DNA molecules—are crucial when carbohydrates are generated and converted. In 1949 Leloir discovered that one type of sugar’s conversion to another depends on a molecule that consists of a nucleotide and a type of sugar. He later showed that the generation of carbohydrates is not an inversion of metabolism, as had been assumed previously, but processes with other steps."
+      },
+      "facts_source_id": "leloir-facts",
+      "role": {
+        "summary": "Identified sugar nucleotides as activated intermediates and used them to establish how carbohydrates are synthesized and transformed.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["leloir-facts", "ceremony-speech", "leloir-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1970/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "leloir-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["luis-f-leloir"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1970/leloir/facts/", "path": "sources/leloir-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1970/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "leloir-nobel-lecture",
+      "title": "Two Decades of Research on the Biosynthesis of Saccharides",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["luis-f-leloir"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1970/leloir/lecture/", "path": "sources/leloir-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "leloir-lecture-document",
+      "title": "Two Decades of Research on the Biosynthesis of Saccharides",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["luis-f-leloir"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/leloir-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Sugar nucleotides in carbohydrate synthesis",
+    "one_liner": "Leloir showed that sugars are activated as sugar nucleotides, revealing how organisms build and convert carbohydrates.",
+    "tags": ["biochemistry", "carbohydrates", "sugar-nucleotides", "biosynthesis"],
+    "sources": ["summary", "leloir-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Sugar nucleotides as activated intermediates in carbohydrate biosynthesis",
+      "laureate_ids": ["luis-f-leloir"],
+      "tags": ["biochemistry", "carbohydrates", "sugar-nucleotides", "glycogen"],
+      "story": {
+        "question": {
+          "text": "How do organisms transform simple sugars and assemble larger carbohydrate molecules rather than merely break them down?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Leloir isolated the first sugar nucleotide in a sugar-conversion reaction and showed that the transformation occurs through the corresponding sugar nucleotides; he later established that carbohydrate synthesis proceeds by transfer of sugar moieties from these activated compounds.",
+          "sources": ["leloir-facts", "ceremony-speech", "leloir-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The work opened a broad route to understanding carbohydrate metabolism and showed that biosynthesis uses processes distinct from biological breakdown.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

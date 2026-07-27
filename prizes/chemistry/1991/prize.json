@@ -1,0 +1,146 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1991",
+  "category": "chemistry",
+  "year": 1991,
+  "title": "The Nobel Prize in Chemistry 1991",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1991 was awarded to Richard R. Ernst \"for his contributions to the development of the methodology of high resolution nuclear magnetic resonance (NMR) spectroscopy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "richard-r-ernst",
+      "name": "Richard R. Ernst",
+      "share": "1/1",
+      "motivation": "for his contributions to the development of the methodology of high resolution nuclear magnetic resonance (NMR) spectroscopy",
+      "born": { "date": "1933-08-14", "country": "CH" },
+      "died": { "date": "2021-06-04", "country": "CH" },
+      "affiliations_at_award": [
+        { "organization": "Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology)", "country": "CH" }
+      ],
+      "work": {
+        "official_text": "Protons and neutrons in the atomic nucleus behave like small spinning magnets. Accordingly, atoms and molecules assume a certain orientation in a magnetic field. This can be dislodged, however, by radio waves of certain frequencies that are characteristic for different atoms. Known as resonance frequencies, these are also affected by the atoms’ chemical surroundings. As a result, the phenomenon can be utilized to determine the composition and structure of various molecules. To accomplish this, Richard Ernst developed highly sensitive and high resolution methods in the 1960s and 1970s."
+      },
+      "facts_source_id": "ernst-facts",
+      "role": {
+        "summary": "Developed Fourier-transform and multidimensional NMR methods that made weak, overlapping molecular signals measurable and interpretable.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["ernst-facts", "press-release", "ceremony-speech", "illustrated-information"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1991/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ernst-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["richard-r-ernst"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1991/ernst/facts/", "path": "sources/ernst-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1991 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1991/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "title": "Illustrated Presentation: Illustrated information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/uncategorized/the-nobel-prize-in-chemistry-1991", "path": "sources/illustrated-information-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1991/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ernst-banquet-speech",
+      "title": "Richard R. Ernst – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["richard-r-ernst"],
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1991/ernst/speech/", "path": "sources/banquet-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ernst-photo-gallery",
+      "title": "Richard R. Ernst – Photo gallery",
+      "kind": "photo-gallery",
+      "priority": "P1",
+      "laureate_ids": ["richard-r-ernst"],
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1991/ernst/photo-gallery/", "path": "sources/ernst-photo-gallery-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ernst-nobel-lecture",
+      "title": "Nuclear Magnetic Resonance Fourier Transform Spectroscopy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["richard-r-ernst"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1991/ernst/lecture/", "path": "sources/ernst-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ernst-lecture-document",
+      "title": "Nuclear Magnetic Resonance Fourier Transform Spectroscopy",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["richard-r-ernst"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ernst-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "High-resolution NMR methodology",
+    "one_liner": "Fourier-transform and multidimensional NMR made molecular structures and interactions legible from fast, sensitive radio-frequency measurements.",
+    "tags": ["nmr-spectroscopy", "fourier-transform", "multidimensional-spectroscopy"],
+    "sources": ["summary", "press-release", "illustrated-information", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Fourier-transform and multidimensional NMR",
+      "laureate_ids": ["richard-r-ernst"],
+      "tags": ["nmr-spectroscopy", "fourier-transform", "two-dimensional-nmr"],
+      "story": {
+        "question": {
+          "text": "How could NMR become sensitive and resolved enough to identify molecular structure and interactions when conventional spectra were slow, weak, and overlapping?",
+          "sources": ["ernst-facts", "press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Ernst developed Fourier-transform pulse methods and, with co-workers, demonstrated two-dimensional NMR experiments that spread spectral information across additional frequency dimensions.",
+          "sources": ["press-release", "illustrated-information", "ceremony-speech", "ernst-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The methods made weak signals and complex molecular spectra practical to analyse, expanded NMR across chemistry, and enabled the structural-biology applications described by the Academy.",
+          "sources": ["press-release", "ceremony-speech", "illustrated-information"]
+        }
+      }
+    }
+  ]
+}

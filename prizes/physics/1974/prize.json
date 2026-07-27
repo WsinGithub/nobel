@@ -1,0 +1,194 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1974",
+  "category": "physics",
+  "year": 1974,
+  "title": "The Nobel Prize in Physics 1974",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1974 was awarded jointly to Sir Martin Ryle and Antony Hewish \"for their pioneering research in radio astrophysics: Ryle for his observations and inventions, in particular of the aperture synthesis technique, and Hewish for his decisive role in the discovery of pulsars\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "martin-ryle",
+      "name": "Sir Martin Ryle",
+      "share": "1/2",
+      "motivation": "for their pioneering research in radio astrophysics: Ryle for his observations and inventions, in particular of the aperture synthesis technique, and Hewish for his decisive role in the discovery of pulsars",
+      "born": { "date": "1918-09-27", "country": "GB" },
+      "died": { "date": "1984-10-14", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Cambridge", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Stars and other astronomical objects emit not only visible light, but also radio waves. In the 1940s Martin Ryle developed a telescope designed to capture radio waves and methods for reading and processing the data received. By connecting a number of telescopes several kilometers from one another, he created the equivalent of a telescope as large as the entire surface between the individual telescopes. This paved the way for a precise mapping of stars and galaxies and a clearer picture of the universe’s evolution."
+      },
+      "facts_source_id": "ryle-facts",
+      "role": {
+        "summary": "Developed radio-telescope instruments and aperture synthesis for highly accurate maps of cosmic radio sources.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["ryle-facts", "press-release", "ceremony-speech", "speed-read"]
+      }
+    },
+    {
+      "id": "antony-hewish",
+      "name": "Antony Hewish",
+      "share": "1/2",
+      "motivation": "for their pioneering research in radio astrophysics: Ryle for his observations and inventions, in particular of the aperture synthesis technique, and Hewish for his decisive role in the discovery of pulsars",
+      "born": { "date": "1924-05-11", "country": "GB" },
+      "died": { "date": "2021-09-13" },
+      "affiliations_at_award": [
+        { "organization": "University of Cambridge", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Stars and other astronomical objects emit not only visible light, but also radio waves. In 1967 Antony Hewish and Jocelyn Bell discovered a previously unknown source of radiation that emitted radio waves in the form of pulses at intervals that were extremely regular. It turned out that this type of astronomical object, which became known as pulsars, has a core consisting of an extremely compact star, a neutron star. Their discovery allowed scientists to prove these stars exist."
+      },
+      "facts_source_id": "hewish-facts",
+      "role": {
+        "summary": "Played the decisive experimental role in discovering pulsars and connecting their pulses to neutron stars.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["hewish-facts", "press-release", "ceremony-speech", "speed-read"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1974/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ryle-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["martin-ryle"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1974/ryle/facts/", "path": "sources/ryle-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hewish-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["antony-hewish"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1974/hewish/facts/", "path": "sources/hewish-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1974 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1974/press-release/", "path": "sources/press-release_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1974/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Radio stars",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1974/speedread/", "path": "sources/speed-read_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ryle-nobel-lecture",
+      "title": "Radio Telescopes of Large Resolving Power",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["martin-ryle"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1974/ryle/lecture/", "path": "sources/ryle-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ryle-lecture-document",
+      "title": "Radio Telescopes of Large Resolving Power",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["martin-ryle"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ryle-lecture.pdf", "path": "sources/ryle-lecture_2026-07-27.pdf" }
+      ]
+    },
+    {
+      "id": "hewish-nobel-lecture",
+      "title": "Pulsars and High Density Physics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["antony-hewish"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1974/hewish/lecture/", "path": "sources/hewish-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hewish-lecture-document",
+      "title": "Pulsars and High Density Physics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["antony-hewish"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hewish-lecture.pdf", "path": "sources/hewish-lecture_2026-07-27.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Radio Stars and Pulsars",
+    "one_liner": "Radio-telescope techniques made detailed cosmic mapping possible and revealed pulsars as neutron stars.",
+    "tags": ["radio-astronomy", "aperture-synthesis", "pulsars", "neutron-stars", "astrophysics"],
+    "sources": ["summary", "press-release", "ceremony-speech", "speed-read"]
+  },
+  "contributions": [
+    {
+      "title": "Aperture synthesis for radio astronomy",
+      "laureate_ids": ["martin-ryle"],
+      "tags": ["radio-astronomy", "aperture-synthesis", "radio-telescopes", "cosmology"],
+      "story": {
+        "question": {
+          "text": "How can astronomers obtain the sensitivity and angular resolution needed to distinguish remote cosmic radio sources without building an impossibly large single telescope?",
+          "sources": ["press-release", "ceremony-speech", "speed-read"]
+        },
+        "advance": {
+          "text": "Ryle developed aperture synthesis: signals from movable small aerials were combined, with the Earth’s rotation changing their positions relative to the sky, to achieve the precision of an enormous telescope.",
+          "sources": ["ryle-facts", "press-release", "ceremony-speech", "speed-read"]
+        },
+        "significance": {
+          "text": "The technique enabled uniquely detailed maps of stars and galaxies and supplied crucial observations for understanding the universe’s evolution.",
+          "sources": ["ryle-facts", "press-release", "ceremony-speech"]
+        }
+      }
+    },
+    {
+      "title": "Discovery of pulsars",
+      "laureate_ids": ["antony-hewish"],
+      "tags": ["pulsars", "neutron-stars", "radio-astronomy", "extreme-matter"],
+      "story": {
+        "question": {
+          "text": "What could explain a previously unknown cosmic radio source that emitted extremely regular pulses?",
+          "sources": ["press-release", "ceremony-speech", "speed-read"]
+        },
+        "advance": {
+          "text": "Hewish and Jocelyn Bell found the regular radio pulses in 1967; the source class was named pulsars, and its compact core was identified as a neutron star.",
+          "sources": ["hewish-facts", "press-release", "ceremony-speech", "speed-read"]
+        },
+        "significance": {
+          "text": "Pulsars established the existence of neutron stars and opened ways to study matter and magnetic fields under extreme physical conditions.",
+          "sources": ["hewish-facts", "press-release", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

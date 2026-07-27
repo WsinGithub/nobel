@@ -1,0 +1,184 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1975",
+  "category": "medicine",
+  "year": 1975,
+  "title": "The Nobel Prize in Physiology or Medicine 1975",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1975 was awarded jointly to David Baltimore, Renato Dulbecco and Howard Martin Temin \"for their discoveries concerning the interaction between tumour viruses and the genetic material of the cell\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "david-baltimore",
+      "name": "David Baltimore",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the interaction between tumour viruses and the genetic material of the cell",
+      "born": {"date": "1938-03-07", "country": "US"},
+      "died": {"date": "2025-09-06", "country": "US"},
+      "affiliations_at_award": [
+        {"organization": "Massachusetts Institute of Technology (MIT)", "country": "US"}
+      ],
+      "work": {
+        "official_text": "After Renato Dulbecco discovered that tumor viruses operate by incorporating their DNA into the DNA of host cells, David Baltimore and Howard Temin –independently of one another–discovered that viruses with genomes consisting of RNA can also be inserted into host cells' DNA. This takes place through an enzyme known as reverse transcriptase. The discovery that the information in RNA can be transferred to DNA meant that the generally accepted rule that genetic information was only transferred in one direction–from DNA to RNA, to protein–had to be modified."
+      },
+      "facts_source_id": "david-baltimore-facts",
+      "role": {
+        "summary": "Independently discovered the RNA-to-DNA enzyme reverse transcriptase and showed how RNA tumour viruses can be copied into DNA.",
+        "tags": ["empirical"],
+        "sources": ["david-baltimore-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "renato-dulbecco",
+      "name": "Renato Dulbecco",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the interaction between tumour viruses and the genetic material of the cell",
+      "born": {"date": "1914-02-22", "country": "IT"},
+      "died": {"date": "2012-02-19", "country": "US"},
+      "affiliations_at_award": [
+        {"organization": "Imperial Cancer Research Fund Laboratory", "country": "GB"}
+      ],
+      "work": {
+        "official_text": "In 1910, Peyton Rous demonstrated that certain viruses can cause cancer, although it would be some time before the processes behind this were understood. Renato Dulbecco and his colleagues proved during the 1950s that genetic material from the virus is incorporated into the host organism's genes. The genes of the infected cells, which were partly constructed by the virus, could cause abnormal growth within the organism. Dulbecco's studies concentrated on tumor viruses with DNA as the genetic material, but ultimately also proved to be fundamental to the discovery related to viruses with RNA as the genetic material."
+      },
+      "facts_source_id": "renato-dulbecco-facts",
+      "role": {
+        "summary": "Showed that DNA tumour-virus genetic material becomes integrated into the genetic material of transformed cells.",
+        "tags": ["empirical"],
+        "sources": ["renato-dulbecco-facts", "press-release", "ceremony-speech", "renato-dulbecco-lecture"]
+      }
+    },
+    {
+      "id": "howard-m-temin",
+      "name": "Howard Martin Temin",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the interaction between tumour viruses and the genetic material of the cell",
+      "born": {"date": "1934-12-10", "country": "US"},
+      "died": {"date": "1994-02-09", "country": "US"},
+      "affiliations_at_award": [
+        {"organization": "University of Wisconsin", "country": "US"}
+      ],
+      "work": {
+        "official_text": "After Renato Dulbecco discovered that tumor viruses operate by incorporating their DNA into the DNA of host cells, Howard Temin and David Baltimore–independently of one another–discovered that viruses with genomes consisting of RNA can also be inserted into host cells' DNA. This takes place through an enzyme known as reverse transcriptase. The discovery that the information in RNA can be transferred to DNA meant that the generally accepted rule that genetic information was only transferred in one direction–from DNA to RNA, to protein–had to be modified."
+      },
+      "facts_source_id": "howard-m-temin-facts",
+      "role": {
+        "summary": "Proposed the DNA provirus hypothesis and independently discovered reverse transcriptase in RNA tumour viruses.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["howard-m-temin-facts", "press-release", "ceremony-speech", "howard-m-temin-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1975/summary/", "path": "sources/summary_2026-07-27.html"}]
+    },
+    {
+      "id": "david-baltimore-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["david-baltimore"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1975/baltimore/facts/", "path": "sources/baltimore-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "renato-dulbecco-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["renato-dulbecco"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1975/dulbecco/facts/", "path": "sources/dulbecco-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "howard-m-temin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["howard-m-temin"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1975/temin/facts/", "path": "sources/temin-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physiology or Medicine 1975",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1975/press-release/", "path": "sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1975/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html"}]
+    },
+    {
+      "id": "david-baltimore-lecture",
+      "title": "Viruses, Polymerases and Cancer",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["david-baltimore"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1975/baltimore/lecture/", "path": "sources/baltimore-lecture-page_2026-07-27.html"}]
+    },
+    {
+      "id": "david-baltimore-lecture-document",
+      "title": "Viruses, Polymerases and Cancer",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["david-baltimore"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/baltimore-lecture.pdf", "path": "sources/baltimore-lecture-document_2026-07-27.pdf"}]
+    },
+    {
+      "id": "renato-dulbecco-lecture",
+      "title": "From the Molecular Biology of Oncogenic DNA Viruses to Cancer",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["renato-dulbecco"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1975/dulbecco/lecture/", "path": "sources/dulbecco-lecture-page_2026-07-27.html"}]
+    },
+    {
+      "id": "howard-m-temin-lecture",
+      "title": "The DNA Provirus Hypothesis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["howard-m-temin"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1975/temin/lecture/", "path": "sources/temin-lecture-page_2026-07-27.html"}]
+    },
+    {
+      "id": "howard-m-temin-lecture-document",
+      "title": "The DNA Provirus Hypothesis",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["howard-m-temin"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/temin-lecture.pdf", "path": "sources/temin-lecture-document_2026-07-27.pdf"}]
+    }
+  ],
+  "display": {
+    "label": "Tumour Viruses and Genetic Information",
+    "one_liner": "Experiments with DNA and RNA tumour viruses revealed viral integration into cells and the RNA-to-DNA step of reverse transcription.",
+    "tags": ["viral-oncogenesis", "reverse-transcription", "provirus", "molecular-biology"],
+    "sources": ["press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Integration of DNA tumour viruses into cells",
+      "laureate_ids": ["renato-dulbecco"],
+      "tags": ["dna-tumour-viruses", "viral-integration", "cell-transformation"],
+      "story": {
+        "question": {"text": "Does a DNA tumour virus disappear after transforming a cell, or does its genetic material persist in the cell's hereditary material?", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Dulbecco and colleagues showed that DNA from a tumour virus is built into the genetic material of transformed cells, so virus-derived hereditary properties pass with cell growth.", "sources": ["renato-dulbecco-facts", "press-release", "ceremony-speech", "renato-dulbecco-lecture"]},
+        "significance": {"text": "The finding explained how virus-induced transformation can persist and supplied the mechanism later extended to RNA tumour viruses.", "sources": ["renato-dulbecco-facts", "press-release", "ceremony-speech"]}
+      }
+    },
+    {
+      "title": "Reverse transcription by RNA tumour viruses",
+      "laureate_ids": ["david-baltimore", "howard-m-temin"],
+      "tags": ["rna-tumour-viruses", "reverse-transcriptase", "provirus"],
+      "story": {
+        "question": {"text": "How could the genetic information of an RNA tumour virus become a heritable part of a transformed cell?", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Temin proposed a DNA provirus intermediate, and Temin and Baltimore independently found the enzyme reverse transcriptase, which makes a DNA copy from viral RNA.", "sources": ["david-baltimore-facts", "howard-m-temin-facts", "press-release", "ceremony-speech", "david-baltimore-lecture", "howard-m-temin-lecture"]},
+        "significance": {"text": "RNA-to-DNA information transfer revised the one-way account of genetic information and extended the integration mechanism to RNA tumour viruses.", "sources": ["david-baltimore-facts", "howard-m-temin-facts", "press-release", "ceremony-speech"]}
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1996",
+  "category": "physics",
+  "year": 1996,
+  "title": "The Nobel Prize in Physics 1996",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1996 was awarded jointly to David M. Lee, Douglas D. Osheroff and Robert C. Richardson \"for their discovery of superfluidity in helium-3\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "david-m-lee",
+      "name": "David M. Lee",
+      "share": "1/3",
+      "motivation": "for their discovery of superfluidity in helium-3",
+      "born": { "date": "1931-01-20", "country": "US" },
+      "died": { "date": "2018-08-15", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Cornell University", "country": "US" }],
+      "work": { "official_text": "When certain substances are cooled to extremely low temperatures, they become superfluid, flowing without any friction. This applies to helium-4, the most common form of helium, but for a long time the superfluidity of helium-3 was in dispute. The different types of helium are described by different quantum mechanical rules and equations under which helium-4 has a whole-number spin while helium-3 has a half-number spin. In 1972 David Lee, Douglas Osheroff, and Robert Richardson verified that helium-3 also becomes superfluid at extremely low temperatures." },
+      "facts_source_id": "lee-facts",
+      "role": {
+        "summary": "As a senior Cornell researcher, co-developed the low-temperature investigation and helped establish the pressure anomalies as phase transitions in helium-3.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["press-release", "scientific-background", "presentation-speech"]
+      }
+    },
+    {
+      "id": "douglas-d-osheroff",
+      "name": "Douglas D. Osheroff",
+      "share": "1/3",
+      "motivation": "for their discovery of superfluidity in helium-3",
+      "born": { "date": "1945-08-01", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Stanford University", "country": "US" }],
+      "work": { "official_text": "When certain substances are cooled to extremely low temperatures, they become superfluid, flowing without any friction. This applies to helium-4, the most common form of helium, but for a long time the superfluidity of helium-3 was in dispute. The different types of helium are described by different quantum mechanical rules and equations under which helium-4 has a whole-number spin while helium-3 has a half-number spin. In 1972 Douglas Osheroff, David Lee and Robert Richardson verified that helium-3 also becomes superfluid at extremely low temperatures." },
+      "facts_source_id": "osheroff-facts",
+      "role": {
+        "summary": "As the graduate researcher in the Cornell team, recognised small pressure-curve anomalies and helped turn them into evidence for new helium-3 phases.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["press-release", "scientific-background", "osheroff-nobel-lecture"]
+      }
+    },
+    {
+      "id": "robert-c-richardson",
+      "name": "Robert C. Richardson",
+      "share": "1/3",
+      "motivation": "for their discovery of superfluidity in helium-3",
+      "born": { "date": "1937-06-26", "country": "US" },
+      "died": { "date": "2013-02-19", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Cornell University", "country": "US" }],
+      "work": { "official_text": "When certain substances are cooled to extremely low temperatures, they become superfluid, flowing without any friction. This applies to helium-4, the most common form of helium, but for a long time the superfluidity of helium-3 was in dispute. The different types of helium are described by different quantum mechanical rules and equations under which helium-4 has a whole-number spin while helium-3 has a half-number spin. In 1972 Robert Richardson, David Lee, and Douglas Osheroff verified that helium-3 also becomes superfluid at extremely low temperatures." },
+      "facts_source_id": "richardson-facts",
+      "role": {
+        "summary": "As a senior Cornell researcher, co-developed the low-temperature measurements and helped establish the phase transitions as superfluid helium-3.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["press-release", "scientific-background", "richardson-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1996/summary/", "path": "sources/nobel-prize-physics-1996-summary-browser-text_2026-07-27.html" }] },
+    { "id": "lee-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["david-m-lee"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1996/lee/facts/", "path": "sources/lee-facts-browser-text_2026-07-27.html" }] },
+    { "id": "osheroff-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["douglas-d-osheroff"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1996/osheroff/facts/", "path": "sources/osheroff-facts-browser-text_2026-07-27.html" }] },
+    { "id": "richardson-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["robert-c-richardson"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1996/richardson/facts/", "path": "sources/richardson-facts-browser-text_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1996 Nobel Prize in Physics", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1996/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }] },
+    { "id": "popular-information", "title": "The Nobel Prize in Physics 1996", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/uncategorized/the-nobel-prize-in-physics-1996/", "path": "sources/popular-information-browser-text_2026-07-27.html" }] },
+    { "id": "scientific-background", "title": "Additional background material on the Nobel Prize in Physics 1996", "kind": "scientific-background", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1996/advanced-information/", "path": "sources/advanced-information-browser-text_2026-07-27.html" }] },
+    { "id": "presentation-speech", "title": "Award ceremony speech", "kind": "presentation-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1996/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }] },
+    { "id": "lee-nobel-lecture", "title": "The Extraordinary Phases of Liquid 3He", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["david-m-lee"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1996/lee/lecture/", "path": "sources/lee-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "lee-lecture-document", "title": "The Extraordinary Phases of Liquid 3He", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["david-m-lee"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/lee-lecture-2.pdf" }] },
+    { "id": "osheroff-nobel-lecture", "title": "Superfluidity in 3He: Discovery and Understandning", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["douglas-d-osheroff"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1996/osheroff/lecture/", "path": "sources/osheroff-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "osheroff-lecture-document", "title": "Superfluidity in 3He: Discovery and Understandning", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["douglas-d-osheroff"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/osheroff-lecture.pdf" }] },
+    { "id": "richardson-nobel-lecture", "title": "The Pomeranchuk Effect", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["robert-c-richardson"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1996/richardson/lecture/", "path": "sources/richardson-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "richardson-lecture-document", "title": "The Pomeranchuk Effect", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["robert-c-richardson"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/richardson-lecture-1.pdf" }] }
+  ],
+  "display": {
+    "label": "Superfluid Helium-3",
+    "one_liner": "The three researchers revealed that helium-3 can flow without friction, making quantum behavior visible in a macroscopic liquid.",
+    "tags": ["superfluidity", "helium-3", "low-temperature-physics", "quantum-matter"],
+    "sources": ["summary", "press-release", "scientific-background", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Discovery of superfluidity in helium-3",
+      "laureate_ids": ["david-m-lee", "douglas-d-osheroff", "robert-c-richardson"],
+      "tags": ["superfluidity", "helium-3", "low-temperature-physics", "quantum-matter"],
+      "story": {
+        "question": { "text": "Could helium-3, whose atoms follow different quantum rules from helium-4, become superfluid at extremely low temperatures?", "sources": ["press-release", "scientific-background"] },
+        "advance": { "text": "While investigating a possible magnetic transition in solid helium-3, the Cornell team used a purpose-built low-temperature apparatus to measure pressure changes and recognised small anomalies as real phase transitions; they verified superfluidity in helium-3 in 1972.", "sources": ["press-release", "scientific-background", "osheroff-nobel-lecture", "richardson-nobel-lecture"] },
+        "significance": { "text": "The discovery showed that quantum laws can govern macroscopic matter, supports the very-low-temperature scale, informs understanding of warm superconductors, and has served as a model for vortex formation related to cosmic-string theory.", "sources": ["press-release", "presentation-speech"] }
+      }
+    }
+  ]
+}

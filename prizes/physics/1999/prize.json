@@ -1,0 +1,297 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1999",
+  "category": "physics",
+  "year": 1999,
+  "title": "The Nobel Prize in Physics 1999",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1999 was awarded jointly to Gerardus 't Hooft and Martinus J.G. Veltman \"for elucidating the quantum structure of electroweak interactions in physics\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "gerardus-t-hooft",
+      "name": "Gerardus 't Hooft",
+      "share": "1/2",
+      "motivation": "for elucidating the quantum structure of electroweak interactions in physics",
+      "born": {
+        "date": "1946-07-05",
+        "country": "NL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Utrecht University",
+          "country": "NL"
+        }
+      ],
+      "work": {
+        "official_text": "According to modern physics, four fundamental forces exist in nature. Electromagnetic interaction is one of these. The weak interaction—responsible, for example, for the beta decay of nuclei—is another. In the 1960s, a unified theory was formulated for these two forces: the electroweak interaction. However, certain problems still remained to be solved. In the early 1970s, Gerardus t'Hooft and Martinus Veltman formulated and tested a mathematical theory that further explained the electroweak interaction."
+      },
+      "facts_source_id": "thooft-facts",
+      "role": {
+        "summary": "Developed the proof that the broken-symmetry electroweak theory can be consistently renormalised.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "press-release",
+          "scientific-background",
+          "presentation-speech"
+        ]
+      }
+    },
+    {
+      "id": "martinus-j-g-veltman",
+      "name": "Martinus J.G. Veltman",
+      "share": "1/2",
+      "motivation": "for elucidating the quantum structure of electroweak interactions in physics",
+      "born": {
+        "date": "1931-06-27",
+        "country": "NL"
+      },
+      "died": {
+        "date": "2021-01-04",
+        "country": "NL"
+      },
+      "work": {
+        "official_text": "According to modern physics, four fundamental forces exist in nature. Electromagnetic interaction is one of these. The weak interaction—responsible, for example, for the beta decay of nuclei—is another. In the 1960s, a unified theory was formulated for these two forces: the electroweak interaction. However, certain problems still remained to be solved. In the early 1970s, Martinus Veltman and Gerardus t'Hooft formulated and tested a mathematical theory that further explained the electroweak interaction."
+      },
+      "facts_source_id": "veltman-facts",
+      "role": {
+        "summary": "Co-developed the calculational framework that made precise quantum predictions from the electroweak theory possible.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "press-release",
+          "scientific-background",
+          "presentation-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1999/summary/",
+          "path": "sources/nobel-prize-physics-1999-summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "thooft-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "gerardus-t-hooft"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1999/thooft/facts/",
+          "path": "sources/thooft-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "veltman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "martinus-j-g-veltman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1999/veltman/facts/",
+          "path": "sources/veltman-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1999 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1999/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "title": "The Nobel Prize in Physics 1999",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1999/illustrated-information/",
+          "path": "sources/illustrated-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Additional background material on the Nobel Prize in Physics 1999",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1999/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1999/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "thooft-nobel-lecture",
+      "title": "A Confrontation with Infinity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerardus-t-hooft"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1999/thooft/lecture/",
+          "path": "sources/thooft-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "thooft-lecture-document",
+      "title": "A Confrontation with Infinity",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerardus-t-hooft"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/thooft-lecture.pdf",
+          "path": "sources/thooft-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "veltman-nobel-lecture",
+      "title": "From Weak Interactions to Gravitation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "martinus-j-g-veltman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1999/veltman/lecture/",
+          "path": "sources/veltman-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "veltman-lecture-document",
+      "title": "From Weak Interactions to Gravitation",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "martinus-j-g-veltman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/veltman-lecture.pdf",
+          "path": "sources/veltman-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Electroweak Theory Made Calculable",
+    "one_liner": "Their work put the electroweak theory on a sound mathematical footing for precise quantum predictions.",
+    "tags": [
+      "electroweak-interactions",
+      "quantum-field-theory",
+      "standard-model"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "illustrated-information"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "A calculable quantum theory of electroweak interactions",
+      "laureate_ids": [
+        "gerardus-t-hooft",
+        "martinus-j-g-veltman"
+      ],
+      "tags": [
+        "electroweak-interactions",
+        "renormalization",
+        "quantum-field-theory"
+      ],
+      "story": {
+        "question": {
+          "text": "Could the theory unifying electromagnetic and weak interactions be used for detailed quantum calculations?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "‘t Hooft and Veltman established a mathematical framework for non-abelian gauge theories that made quantum corrections calculable.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The resulting theoretical machinery enabled precise predictions, including the top-quark mass from LEP measurements before the particle was directly observed.",
+          "sources": [
+            "press-release",
+            "illustrated-information",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1988",
+  "category": "medicine",
+  "year": 1988,
+  "title": "The Nobel Prize in Physiology or Medicine 1988",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1988 was awarded jointly to Sir James W. Black, Gertrude B. Elion and George H. Hitchings \"for their discoveries of important principles for drug treatment\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-james-w-black",
+      "name": "Sir James W. Black",
+      "share": "1/3",
+      "motivation": "for their discoveries of important principles for drug treatment",
+      "born": { "date": "1924-06-14", "country": "GB" },
+      "died": { "date": "2010-03-21" },
+      "affiliations_at_award": [
+        { "organization": "London University, King's College Hospital Medical School", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Many of the body's processes are controlled by substances known as hormones. These are absorbed by the cells of receptors on the cell’s surface. The hormone adrenaline causes the heart to pump harder and blood pressure to rise. At the beginning of the 1960s, James Black developed the drug propranolol, which is a beta-blocker that has a calming effect on the heart by blocking the receptor for adrenaline. At the beginning of the 1970s he developed the drug Cimetidine that suppresses the formation of gastric acid and is used to fight ulcers."
+      },
+      "facts_source_id": "black-facts",
+      "role": {
+        "summary": "Turned receptor hypotheses into selective beta- and H2-receptor antagonists that established new therapeutic strategies.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["black-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "gertrude-b-elion",
+      "name": "Gertrude B. Elion",
+      "share": "1/3",
+      "motivation": "for their discoveries of important principles for drug treatment",
+      "born": { "date": "1918-01-23", "country": "US" },
+      "died": { "date": "1999-02-21", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Wellcome Research Laboratories", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Gertrude Elion's research revolutionized both the development of new pharmaceuticals and the field of medicine in general. Previously, pharmaceuticals had primarily been produced from natural substances. During the 1950s, Elion, together with George Hitchings, developed a systematic method for producing drugs based on knowledge of biochemistry and diseases. One of the first drugs produced by the pair was for leukemia and helped many children with the disease to survive. Other drugs they created have been used to fight malaria, infections, and gout, as well as help with organ transplantations."
+      },
+      "facts_source_id": "elion-facts",
+      "role": {
+        "summary": "Co-developed a systematic, biochemistry-led programme that produced selective antimetabolite therapies.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["elion-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "george-h-hitchings",
+      "name": "George H. Hitchings",
+      "share": "1/3",
+      "motivation": "for their discoveries of important principles for drug treatment",
+      "born": { "date": "1905-04-18", "country": "US" },
+      "died": { "date": "1998-02-27", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Wellcome Research Laboratories", "country": "US" }
+      ],
+      "work": {
+        "official_text": "George Hitchings and Gertrude Elion's research revolutionized both the development of new pharmaceuticals and the field of medicine in general. Previously, pharmaceuticals had primarily been produced from natural substances. During the 1950s, Hitchings and Elion, developed a systematic method for producing drugs based on knowledge of biochemistry and diseases. One of the first drugs produced by the pair was for leukemia and helped many children with the disease to survive. Other drugs they created have been used to fight malaria, infections, and gout, as well as help with organ transplantations."
+      },
+      "facts_source_id": "hitchings-facts",
+      "role": {
+        "summary": "Co-developed selective inhibitors from nucleic-acid metabolism and carried the programme into multiple drug classes.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["hitchings-facts", "press-release", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1988/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "black-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["sir-james-w-black"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1988/black/facts/", "path": "sources/black-facts_2026-07-27.html" }] },
+    { "id": "elion-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["gertrude-b-elion"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1988/elion/facts/", "path": "sources/elion-facts_2026-07-27.html" }] },
+    { "id": "hitchings-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["george-h-hitchings"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1988/hitchings/facts/", "path": "sources/hitchings-facts_2026-07-27.html" }] },
+    { "id": "press-release", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1988/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1988/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "black-nobel-lecture", "title": "Drugs from Emasculated Hormones: The Principles of Syntopic Antagonism", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["sir-james-w-black"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1988/black/lecture/", "path": "sources/black-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "black-nobel-lecture-document", "title": "Drugs from Emasculated Hormones: The Principles of Syntopic Antagonism", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["sir-james-w-black"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/black-lecture.pdf" }] },
+    { "id": "elion-nobel-lecture", "title": "The Purine Path to Chemotherapy", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["gertrude-b-elion"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1988/elion/lecture/", "path": "sources/elion-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "elion-nobel-lecture-document", "title": "The Purine Path to Chemotherapy", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["gertrude-b-elion"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/elion-lecture.pdf" }] },
+    { "id": "hitchings-nobel-lecture", "title": "Selective Inhibitors of Dihydrofolate Reductase", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["george-h-hitchings"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1988/hitchings/lecture/", "path": "sources/hitchings-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "hitchings-nobel-lecture-document", "title": "Selective Inhibitors of Dihydrofolate Reductase", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["george-h-hitchings"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hitchings-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Principles for Drug Treatment",
+    "one_liner": "Receptor-selective drugs and antimetabolites established a rational route from biochemical insight to therapies.",
+    "tags": ["pharmacology", "drug-development", "receptors", "antimetabolites"],
+    "sources": ["press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "receptor-selective-drugs",
+      "title": "Receptor-selective drugs",
+      "laureate_ids": ["sir-james-w-black"],
+      "tags": ["receptors", "beta-blockers", "h2-antagonists"],
+      "story": {
+        "question": { "text": "Could selective receptor blockade change treatment by reducing the heart's oxygen demand or gastric-acid secretion?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Black developed clinically useful beta-receptor antagonists, including propranolol, and then characterized H2 receptors and developed cimetidine.", "sources": ["black-facts", "press-release"] },
+        "significance": { "text": "The official accounts describe new treatment principles for coronary heart disease, hypertension and peptic ulcer, with clinical trials supporting propranolol's use.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "id": "selective-antimetabolite-therapies",
+      "title": "Selective antimetabolite therapies",
+      "laureate_ids": ["gertrude-b-elion", "george-h-hitchings"],
+      "tags": ["nucleic-acid-metabolism", "antimetabolites", "chemotherapy"],
+      "story": {
+        "question": { "text": "Could differences in nucleic-acid metabolism between normal cells and cancer cells or noxious organisms be used for selective treatment?", "sources": ["press-release"] },
+        "advance": { "text": "Elion and Hitchings developed a systematic approach to drugs that block nucleic-acid synthesis selectively, yielding therapies including 6-mercaptopurine, pyrimethamine, azathioprine, allopurinol and acyclovir.", "sources": ["elion-facts", "hitchings-facts", "press-release"] },
+        "significance": { "text": "The Nobel Assembly linked the programme to treatments for leukemia, transplantation rejection, gout, malaria and bacterial and viral infections.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

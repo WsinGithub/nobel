@@ -1,0 +1,68 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1990",
+  "category": "economic-sciences",
+  "year": 1990,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1990",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1990 was awarded jointly to Harry M. Markowitz, Merton H. Miller and William F. Sharpe \"for their pioneering work in the theory of financial economics\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "harry-m-markowitz",
+      "name": "Harry M. Markowitz",
+      "share": "1/3",
+      "motivation": "for their pioneering work in the theory of financial economics",
+      "born": { "date": "1927-08-24", "country": "US" },
+      "died": { "date": "2023-06-22", "country": "US" },
+      "affiliations_at_award": [{ "organization": "City University of New York", "country": "US" }],
+      "work": { "official_text": "The contribution for which Harry Markowitz received the Economic Sciences Prize was first published in the essay Portfolio Selection (1952), and later in his book Portfolio Selection: Efficient Diversification (1959). The theory of portfolio selection was originally normative for investment managers, i.e., a theory for optimal investment of wealth in assets which differ in regard to their expected return and risk. His theory evolved into a foundation for further research in financial economics." },
+      "facts_source_id": "markowitz-facts",
+      "role": { "summary": "Developed portfolio choice as a tractable mean-variance problem in which diversification changes the risk of the whole portfolio.", "tags": ["conceptual", "engineering"], "sources": ["markowitz-facts", "press-release", "presentation-speech", "markowitz-nobel-lecture"] }
+    },
+    {
+      "id": "merton-h-miller",
+      "name": "Merton H. Miller",
+      "share": "1/3",
+      "motivation": "for their pioneering work in the theory of financial economics",
+      "born": { "date": "1923-05-16", "country": "US" },
+      "died": { "date": "2000-06-03", "country": "US" },
+      "affiliations_at_award": [{ "organization": "University of Chicago", "country": "US" }],
+      "work": { "official_text": "Merton Miller collaborated with his colleague Franco Modigliani (Economic Sciences Prize 1985) on the paper The Cost of Capital, Corporate Finance and the Theory of Investment. The Modigliani-Miller theorem explains the relationship between a company’s capital asset structure and dividend policy and its market value and cost of capital. The theorem demonstrates that how a manufacturing company funds its activities is less important than the profitability of those activities." },
+      "facts_source_id": "miller-facts",
+      "role": { "summary": "Established, with Franco Modigliani, a benchmark theory linking corporate financing and payout choices to firm value and the cost of capital.", "tags": ["conceptual"], "sources": ["miller-facts", "press-release", "presentation-speech", "miller-nobel-lecture"] }
+    },
+    {
+      "id": "william-f-sharpe",
+      "name": "William F. Sharpe",
+      "share": "1/3",
+      "motivation": "for their pioneering work in the theory of financial economics",
+      "born": { "date": "1934-06-16", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Stanford University", "country": "US" }],
+      "work": { "official_text": "William Sharpe developed the Capital Asset Pricing Model, a theory of price formation for financial assets. The model shows how the expected return on an asset is related to its contribution to the risk of the market portfolio, and it became a central tool in the analysis of financial markets and investment decisions." },
+      "facts_source_id": "sharpe-facts",
+      "role": { "summary": "Developed the Capital Asset Pricing Model, connecting an asset’s market risk to its expected return in equilibrium.", "tags": ["conceptual"], "sources": ["sharpe-facts", "press-release", "presentation-speech", "sharpe-nobel-lecture"] }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "markowitz-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["harry-m-markowitz"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/markowitz/facts/", "path": "sources/markowitz-facts_2026-07-27.html" }] },
+    { "id": "miller-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["merton-h-miller"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/miller/facts/", "path": "sources/miller-facts_2026-07-27.html" }] },
+    { "id": "sharpe-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["william-f-sharpe"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/sharpe/facts/", "path": "sources/sharpe-facts_2026-07-27.html" }] },
+    { "id": "press-release", "kind": "press-release", "priority": "P1", "title": "The Prize in Economics 1990", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "presentation-speech", "kind": "presentation-speech", "priority": "P1", "title": "The Prize in Economics 1990 - Presentation Speech", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html" }] },
+    { "id": "markowitz-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "Foundations of Portfolio Theory", "laureate_ids": ["harry-m-markowitz"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/markowitz/lecture/", "path": "sources/markowitz-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "markowitz-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "Foundations of Portfolio Theory", "laureate_ids": ["harry-m-markowitz"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/markowitz-lecture.pdf" }] },
+    { "id": "miller-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "Leverage", "laureate_ids": ["merton-h-miller"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/miller/lecture/", "path": "sources/miller-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "miller-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "Leverage", "laureate_ids": ["merton-h-miller"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/miller-lecture.pdf" }] },
+    { "id": "sharpe-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "Capital Asset Prices", "laureate_ids": ["william-f-sharpe"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/sharpe/lecture/", "path": "sources/sharpe-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "sharpe-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "Capital Asset Prices with and without Negative Holding", "laureate_ids": ["william-f-sharpe"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/sharpe-lecture.pdf" }] }
+  ],
+  "display": { "label": "Foundations of financial economics", "one_liner": "Portfolio choice, asset pricing and corporate-finance theory made risk, return and firm value analytically connected.", "tags": ["financial-economics", "portfolio-theory", "asset-pricing", "corporate-finance"], "sources": ["press-release", "presentation-speech"] },
+  "contributions": [
+    { "title": "Portfolio choice under uncertainty", "laureate_ids": ["harry-m-markowitz"], "tags": ["portfolio-theory", "diversification", "mean-variance-analysis"], "story": { "question": { "text": "How can an investor choose among many assets that differ in expected return and risk?", "sources": ["press-release", "presentation-speech"] }, "advance": { "text": "Markowitz reduced portfolio choice to an expected-return and variance trade-off, with covariance showing how diversification changes aggregate risk.", "sources": ["press-release", "presentation-speech", "markowitz-nobel-lecture"] }, "significance": { "text": "The operational theory of portfolio selection became a foundation for further financial economics research.", "sources": ["markowitz-facts", "press-release"] } } },
+    { "title": "Market pricing of financial risk", "laureate_ids": ["william-f-sharpe"], "tags": ["capital-asset-pricing-model", "asset-pricing", "beta"], "story": { "question": { "text": "How are financial-asset prices and returns determined when investors can share risk through capital markets?", "sources": ["press-release", "presentation-speech"] }, "advance": { "text": "Sharpe developed the Capital Asset Pricing Model, relating expected return to an asset’s contribution to market risk.", "sources": ["press-release", "presentation-speech", "sharpe-nobel-lecture"] }, "significance": { "text": "CAPM and beta values became standard tools for financial-market analysis and investment decisions.", "sources": ["presentation-speech", "press-release"] } } },
+    { "title": "Capital structure, dividends and firm value", "laureate_ids": ["merton-h-miller"], "tags": ["corporate-finance", "capital-structure", "dividends"], "story": { "question": { "text": "How do a firm’s financing mix and dividend policy relate to its market value and cost of capital?", "sources": ["press-release", "presentation-speech"] }, "advance": { "text": "Miller’s corporate-finance theory showed benchmark conditions under which capital structure and dividend policy do not determine market value.", "sources": ["miller-facts", "press-release", "presentation-speech"] }, "significance": { "text": "The theory identifies taxes and other market imperfections as the reasons financing or payout policy can affect firm value.", "sources": ["press-release", "presentation-speech"] } } }
+  ]
+}

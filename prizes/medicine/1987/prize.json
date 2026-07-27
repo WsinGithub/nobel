@@ -1,0 +1,60 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1987",
+  "category": "medicine",
+  "year": 1987,
+  "title": "The Nobel Prize in Physiology or Medicine 1987",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1987 was awarded to Susumu Tonegawa \"for his discovery of the genetic principle for generation of antibody diversity\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "susumu-tonegawa",
+      "name": "Susumu Tonegawa",
+      "share": "1/1",
+      "motivation": "for his discovery of the genetic principle for generation of antibody diversity",
+      "born": { "date": "1939-09-05", "country": "JP" },
+      "affiliations_at_award": [
+        { "organization": "Massachusetts Institute of Technology (MIT)", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The immune system includes antibodies that neutralize substances foreign to the body and microorganisms. Antibodies are formed in a type of white blood cell, B lymphocytes. Antibodies are proteins, and their production is governed by genes. There are hundreds of millions of different antibodies, which vastly outnumber the combined total of human genes. In 1976 Susumu Tonegawa showed how this is possible through the redistribution of genes in a cell during its development into an antibody-producing B lymphocyte."
+      },
+      "facts_source_id": "tonegawa-facts",
+      "role": {
+        "summary": "Used molecular experiments to show that antibody-gene segments are rearranged during B-cell development, resolving the genetic basis of antibody diversity.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["tonegawa-facts", "press-release", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1987/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "tonegawa-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["susumu-tonegawa"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1987/tonegawa/facts/", "path": "sources/tonegawa-facts_2026-07-27.html" }] },
+    { "id": "press-release", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1987/press-release/4/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "popular-information", "title": "Speed read: Assembly instructions for antibodies", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1987/speedread/", "path": "sources/speedread_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1987/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "tonegawa-nobel-lecture", "title": "Somatic Generation of Immune Diversity", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["susumu-tonegawa"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1987/tonegawa/lecture/", "path": "sources/tonegawa-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "tonegawa-lecture-document", "title": "Somatic Generation of Immune Diversity", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["susumu-tonegawa"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/tonegawa-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Genetic Assembly of Antibodies",
+    "one_liner": "Antibody genes are rearranged as B cells develop, allowing a limited genome to generate enormous immune diversity.",
+    "tags": ["immunology", "antibodies", "gene-rearrangement", "b-cells"],
+    "sources": ["press-release", "popular-information", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "somatic-generation-of-antibody-diversity",
+      "title": "Somatic generation of antibody diversity",
+      "laureate_ids": ["susumu-tonegawa"],
+      "tags": ["immunology", "antibodies", "gene-rearrangement", "b-cells"],
+      "story": {
+        "question": { "text": "How could a genome with far fewer genes than possible antibodies produce the immense diversity needed for immune defence?", "sources": ["press-release", "popular-information", "ceremony-speech"] },
+        "advance": { "text": "Tonegawa showed that immunoglobulin gene segments are redistributed and recombined as cells develop into antibody-producing B lymphocytes, creating unique antibody genes from combinations of segments.", "sources": ["tonegawa-facts", "press-release", "popular-information", "ceremony-speech"] },
+        "significance": { "text": "The official accounts explain that this genetic mechanism accounts for antibody diversity and expanded understanding of immune defence, with implications for vaccination and the control of unwanted immune reactions.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

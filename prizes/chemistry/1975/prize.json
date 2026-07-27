@@ -1,0 +1,185 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1975",
+  "category": "chemistry",
+  "year": 1975,
+  "title": "The Nobel Prize in Chemistry 1975",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1975 was divided equally between John Warcup Cornforth \"for his work on the stereochemistry of enzyme\u002dcatalyzed reactions\" and Vladimir Prelog \"for his research into the stereochemistry of organic molecules and reactions\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "john-warcup-cornforth",
+      "name": "John Warcup Cornforth",
+      "share": "1/2",
+      "motivation": "for his work on the stereochemistry of enzyme\u002dcatalyzed reactions",
+      "born": { "date": "1917-09-07", "country": "AU" },
+      "died": { "date": "2013-12-08" },
+      "affiliations_at_award": [
+        { "organization": "University of Sussex", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Enzymes are substances that are active in biochemical processes but that are not incorporated into the final product. John Cornforth investigated the structure and transformation of various molecules in such processes, including how an enzyme replaces a certain hydrogen atom in a reacting molecule and what consequences this has. To study this, from the mid-1950s he made use of various isotopes of hydrogen—hydrogen atoms with different weights that also react at different speeds. On the basis of his results, he was able to produce several substances of biological importance."
+      },
+      "facts_source_id": "cornforth-facts-browser-text-facts",
+      "role": {
+        "summary": "Used isotopic tracers to reveal the three-dimensional course of enzyme-catalyzed reactions and synthesize biologically important compounds.",
+        "tags": ["empirical"],
+        "sources": ["cornforth-facts-browser-text-facts", "press-release", "cornforth-nobel-lecture"]
+      }
+    },
+    {
+      "id": "vladimir-prelog",
+      "name": "Vladimir Prelog",
+      "share": "1/2",
+      "motivation": "for his research into the stereochemistry of organic molecules and reactions",
+      "born": { "date": "1906-07-23", "country": "BA" },
+      "died": { "date": "1998-01-07", "country": "CH" },
+      "affiliations_at_award": [
+        { "organization": "Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology)", "country": "CH" }
+      ],
+      "work": {
+        "official_text": "Nature is full of organic substances—chemical compounds that contain the element carbon and that can be transformed in a multitude of different chemical reactions. At the end of the 1940s, Vladimir Prelog began researching the connection between the structures of organic molecules and how they react. His studies included ring-shaped molecules of medium size and how reactions can arise when different parts of the molecule come in contact with one another. He also studied substances that occur in two different reversed forms and how they react."
+      },
+      "facts_source_id": "prelog-facts-browser-text-facts",
+      "role": {
+        "summary": "Established how molecular shape and chirality govern the behavior and reactions of organic molecules.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["prelog-facts-browser-text-facts", "press-release", "prelog-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1975/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "cornforth-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["john-warcup-cornforth"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1975/cornforth/facts/", "path": "sources/cornforth-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "prelog-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["vladimir-prelog"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1975/prelog/facts/", "path": "sources/prelog-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1975 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1975/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1975/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "cornforth-nobel-lecture",
+      "title": "Asymmetry and Enzyme Action",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["john-warcup-cornforth"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1975/cornforth/lecture/", "path": "sources/cornforth-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "cornforth-lecture-document",
+      "title": "Asymmetry and Enzyme Action",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["john-warcup-cornforth"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/cornforth-lecture.pdf", "path": "sources/cornforth-lecture_2026-07-27.pdf" }
+      ]
+    },
+    {
+      "id": "prelog-nobel-lecture",
+      "title": "Chirality in Chemistry",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["vladimir-prelog"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1975/prelog/lecture/", "path": "sources/prelog-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "prelog-lecture-document",
+      "title": "Chirality in Chemistry",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["vladimir-prelog"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/prelog-lecture.pdf", "path": "sources/prelog-lecture_2026-07-27.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Stereochemistry of molecules and enzymes",
+    "one_liner": "The prize connected three-dimensional molecular structure with enzyme action and organic reaction behavior.",
+    "tags": ["stereochemistry", "enzymes", "organic-chemistry"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Stereochemical pathways of enzyme reactions",
+      "laureate_ids": ["john-warcup-cornforth"],
+      "tags": ["enzyme-mechanisms", "isotope-tracing", "stereochemistry"],
+      "story": {
+        "question": {
+          "text": "How do enzymes distinguish chemically similar positions and control the three-dimensional outcome of biochemical reactions?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Cornforth used hydrogen isotopes to trace which atoms enzymes replaced and thereby resolved the stereochemical course of important biochemical transformations.",
+          "sources": ["cornforth-facts-browser-text-facts", "cornforth-nobel-lecture", "press-release"]
+        },
+        "significance": {
+          "text": "The work connected enzyme action to molecular geometry and enabled controlled synthesis of biologically important substances.",
+          "sources": ["cornforth-facts-browser-text-facts", "ceremony-speech"]
+        }
+      }
+    },
+    {
+      "title": "Three-dimensional rules for organic molecules and reactions",
+      "laureate_ids": ["vladimir-prelog"],
+      "tags": ["chirality", "molecular-structure", "organic-reactions"],
+      "story": {
+        "question": {
+          "text": "How does the three-dimensional arrangement of atoms determine the identity and reactivity of organic molecules?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Prelog established systematic relationships between molecular structure and reaction behavior, including medium-sized rings and reversed chiral forms.",
+          "sources": ["prelog-facts-browser-text-facts", "prelog-nobel-lecture", "press-release"]
+        },
+        "significance": {
+          "text": "His work supplied organic chemistry with a rigorous language and framework for reasoning about chirality and stereochemical reactions.",
+          "sources": ["prelog-facts-browser-text-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

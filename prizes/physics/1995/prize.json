@@ -1,0 +1,256 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1995",
+  "category": "physics",
+  "year": 1995,
+  "title": "The Nobel Prize in Physics 1995",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1995 was awarded \"for pioneering experimental contributions to lepton physics\" jointly with one half to Martin L. Perl \"for the discovery of the tau lepton\" and with one half to Frederick Reines \"for the detection of the neutrino\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "martin-l-perl",
+      "name": "Martin L. Perl",
+      "share": "1/2",
+      "motivation": "for the discovery of the tau lepton",
+      "born": { "date": "1927-06-24", "country": "US" },
+      "died": { "date": "2014-09-30", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Stanford University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "According to modern physics, everything in the universe is composed of small building blocks—particles that can be arranged in a model with different families. Many particles do not exist in nature, but can be created in experiments where they quickly disintegrate into other particles, leaving trails behind them. In a series of experiments from 1974 to 1977 in which electrons and positrons were made to collide, Martin Perl discovered a new particle—the tau particle. The discovery meant that there was an additional family of particles alongside two previously known families."
+      },
+      "facts_source_id": "perl-facts-browser-text-facts",
+      "role": {
+        "summary": "Led collider experiments that identified the tau lepton and established a new lepton family.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["perl-facts-browser-text-facts", "press-release", "scientific-background", "perl-nobel-lecture"]
+      }
+    },
+    {
+      "id": "frederick-reines",
+      "name": "Frederick Reines",
+      "share": "1/2",
+      "motivation": "for the detection of the neutrino",
+      "born": { "date": "1918-03-16", "country": "US" },
+      "died": { "date": "1998-08-26", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California", "country": "US" }
+      ],
+      "work": {
+        "official_text": "During the beta decay of a nucleus, a neutron is converted to a proton and an electron is produced. In studying the electron’s velocity, it was clear that this decay violated energy-conversation and other laws. It was thus proposed that an additional particle—a neutrino—was formed during beta decay. In the early 1950s, Frederick Reines passed radiation from a nuclear reactor through a water tank and discovered reactions that proved the neutrino’s existence."
+      },
+      "facts_source_id": "reines-facts-browser-text-facts",
+      "role": {
+        "summary": "Co-developed reactor experiments that directly detected the electron antineutrino and founded experimental neutrino physics.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["reines-facts-browser-text-facts", "press-release", "scientific-background", "presentation-speech", "reines-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1995/summary/",
+          "path": "sources/nobel-prize-physics-1995-summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "perl-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["martin-l-perl"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1995/perl/facts/",
+          "path": "sources/perl-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "reines-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["frederick-reines"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1995/reines/facts/",
+          "path": "sources/reines-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1995 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1995/press-release/",
+          "path": "sources/press-release-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Physics 1995",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1995/9828-the-nobel-prize-in-physics-1995/",
+          "path": "sources/popular-information-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Additional background material on the Nobel Prize in Physics 1995",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1995/advanced-information/",
+          "path": "sources/scientific-background-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1995/ceremony-speech/",
+          "path": "sources/presentation-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "perl-nobel-lecture",
+      "title": "Reflections on the Discovery of the Tau Lepton",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["martin-l-perl"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1995/perl/lecture/",
+          "path": "sources/perl-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "perl-lecture-document",
+      "title": "Reflections on the Discovery of the Tau Lepton",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["martin-l-perl"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/perl-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "reines-nobel-lecture",
+      "title": "The Neutrino: From Poltergeist to Particle",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["frederick-reines"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1995/reines/lecture/",
+          "path": "sources/reines-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "reines-lecture-document",
+      "title": "The Neutrino: From Poltergeist to Particle",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["frederick-reines"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/reines-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Experimental Lepton Discoveries",
+    "one_liner": "Collider and reactor experiments established the tau lepton and the neutrino as fundamental particles.",
+    "tags": ["lepton-physics", "tau-lepton", "neutrino", "particle-physics"],
+    "sources": ["summary", "press-release", "popular-information", "scientific-background", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Discovery of the tau lepton",
+      "laureate_ids": ["martin-l-perl"],
+      "tags": ["tau-lepton", "electron-positron-collisions", "lepton-families"],
+      "story": {
+        "question": {
+          "text": "Could electron-positron collisions reveal a previously unknown charged lepton?",
+          "sources": ["press-release", "scientific-background"]
+        },
+        "advance": {
+          "text": "Perl and colleagues used a series of 1974–1977 experiments at SLAC to establish the tau, a lepton far heavier than the electron.",
+          "sources": ["press-release", "scientific-background", "perl-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The tau was the first sign of a third family of fundamental building blocks and strengthened the experimental basis for the standard model’s family structure.",
+          "sources": ["press-release", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "title": "Detection of the neutrino",
+      "laureate_ids": ["frederick-reines"],
+      "tags": ["neutrino", "reactor-experiment", "particle-detection"],
+      "story": {
+        "question": {
+          "text": "How could an experimentally elusive particle proposed to preserve energy conservation be detected directly?",
+          "sources": ["press-release", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Reines and Clyde L. Cowan, Jr. devised reactor experiments in the 1950s that demonstrated the electron antineutrino’s existence.",
+          "sources": ["press-release", "scientific-background", "reines-nobel-lecture"]
+        },
+        "significance": {
+          "text": "Their first observation opened the way to neutrino physics and modern low-energy neutrino experiments once considered impossible.",
+          "sources": ["press-release", "scientific-background", "presentation-speech"]
+        }
+      }
+    }
+  ]
+}

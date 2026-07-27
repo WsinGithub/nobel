@@ -1,0 +1,112 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1993",
+  "category": "chemistry",
+  "year": 1993,
+  "title": "The Nobel Prize in Chemistry 1993",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1993 was awarded \"for contributions to the developments of methods within DNA-based chemistry\" jointly with one half to Kary B. Mullis \"for his invention of the polymerase chain reaction (PCR) method\" and with one half to Michael Smith \"for his fundamental contributions to the establishment of oligonucleotide-based, site-directed mutagenesis and its development for protein studies\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "kary-b-mullis",
+      "name": "Kary B. Mullis",
+      "share": "1/2",
+      "motivation": "for his invention of the polymerase chain reaction (PCR) method.",
+      "born": { "date": "1944-12-28", "country": "US" },
+      "died": { "date": "2019-08-07", "country": "US" },
+      "work": {
+        "official_text": "An organism's genome is stored inside DNA molecules, but analyzing this genetic information requires quite a large amount of DNA. In 1985, Kary Mullis invented the process known as polymerase chain reaction (PCR), in which a small amount of DNA can be copied in large quantities over a short period of time. By applying heat, the DNA molecule's two strands are separated and the DNA building blocks that have been added are bonded to each strand. With the help of the enzyme DNA polymerase, new DNA chains are formed and the process can then be repeated. PCR has been of major importance in both medical research and forensic science."
+      },
+      "facts_source_id": "mullis-facts",
+      "role": {
+        "summary": "Conceived PCR as a repeatable, enzyme-driven method for exponential DNA amplification.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["mullis-facts", "press-release", "ceremony-speech", "mullis-nobel-lecture"]
+      }
+    },
+    {
+      "id": "michael-smith",
+      "name": "Michael Smith",
+      "share": "1/2",
+      "motivation": "for his fundamental contributions to the establishment of oligonucleotide-based, site-directed mutagenesis and its development for protein studies",
+      "born": { "date": "1932-04-26", "country": "GB" },
+      "died": { "date": "2000-10-04", "country": "CA" },
+      "affiliations_at_award": [
+        { "organization": "University of British Columbia", "country": "CA" }
+      ],
+      "work": {
+        "official_text": "From a DNA molecule, an organism's genetic code is transferred to RNA, after which it is converted during protein formation. Around 1980, Michael Smith developed a method by which combined DNA building blocks could be artificially bonded with DNA molecules that were then inserted into an organism where they were copied. The result was an artificial mutation; the genetic code was altered so that specific amino acids in the proteins were replaced. The opportunities this method provides to tailor proteins have been of major importance in both research and industry."
+      },
+      "facts_source_id": "smith-facts",
+      "role": {
+        "summary": "Established oligonucleotide-directed methods for deliberately changing specified DNA positions and protein residues.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["smith-facts", "press-release", "ceremony-speech", "smith-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary", "kind": "summary", "priority": "P0",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1993/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "mullis-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["kary-b-mullis"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1993/mullis/facts/", "path": "sources/mullis-facts-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "smith-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["michael-smith"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1993/smith/facts/", "path": "sources/smith-facts-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "press-release", "title": "Press release: The 1993 Nobel Prize in Chemistry", "kind": "press-release", "priority": "P1",
+      "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/chemistry/1993/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1",
+      "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/chemistry/1993/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "mullis-nobel-lecture", "title": "The Polymerase Chain Reaction", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["kary-b-mullis"],
+      "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/chemistry/1993/mullis/lecture/", "path": "sources/mullis-nobel-lecture-page-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "smith-nobel-lecture", "title": "Synthetic DNA and Biology", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["michael-smith"],
+      "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/chemistry/1993/smith/lecture/", "path": "sources/smith-nobel-lecture-page-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "smith-lecture-document", "title": "Synthetic DNA and Biology", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["michael-smith"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/smith-lecture-1.pdf" }]
+    }
+  ],
+  "display": {
+    "label": "Methods for Reading and Rewriting DNA",
+    "one_liner": "PCR made selected DNA sequences rapidly amplifiable, while site-directed mutagenesis made specified protein changes experimentally designable.",
+    "tags": ["dna-based-chemistry", "polymerase-chain-reaction", "site-directed-mutagenesis", "biotechnology"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Polymerase chain reaction for rapid DNA amplification",
+      "laureate_ids": ["kary-b-mullis"],
+      "tags": ["dna-amplification", "pcr", "molecular-biology"],
+      "story": {
+        "question": { "text": "How can a chosen DNA segment be amplified from complex genetic material without relying on cellular copying machinery?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "PCR uses two sequence-matched oligonucleotides, DNA polymerase and repeated heating cycles to double the chosen segment in each cycle, producing millions of copies within hours.", "sources": ["press-release", "mullis-facts", "mullis-nobel-lecture"] },
+        "significance": { "text": "The method made DNA analysis and sequencing more efficient and enabled applications from medical diagnostics to fossil and forensic DNA analysis.", "sources": ["press-release", "ceremony-speech", "mullis-facts"] }
+      }
+    },
+    {
+      "title": "Oligonucleotide-based site-directed mutagenesis for protein studies",
+      "laureate_ids": ["michael-smith"],
+      "tags": ["site-directed-mutagenesis", "protein-design", "oligonucleotides"],
+      "story": {
+        "question": { "text": "How can a known DNA sequence be changed at specified positions so the corresponding protein residues can be tested deliberately?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Smith’s oligonucleotide-based method introduced specified DNA changes, allowing selected amino acids in proteins to be replaced rather than depending on random mutations.", "sources": ["press-release", "smith-facts", "smith-nobel-lecture"] },
+        "significance": { "text": "It transformed the study of protein structure and function and opened routes to proteins with new properties in research, medicine and biotechnology.", "sources": ["press-release", "ceremony-speech", "smith-facts"] }
+      }
+    }
+  ]
+}

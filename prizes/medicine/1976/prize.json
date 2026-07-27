@@ -1,0 +1,90 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1976",
+  "category": "medicine",
+  "year": 1976,
+  "title": "The Nobel Prize in Physiology or Medicine 1976",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1976 was awarded jointly to Baruch S. Blumberg and D. Carleton Gajdusek \"for their discoveries concerning new mechanisms for the origin and dissemination of infectious diseases\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "New mechanisms of infectious disease",
+    "one_liner": "Blumberg revealed hepatitis B persistence and transmission, while Gajdusek showed that kuru was caused by an unconventional slow infectious agent.",
+    "tags": ["infectious-disease", "hepatitis-b", "slow-infections"],
+    "sources": ["press-release"]
+  },
+  "laureates": [
+    {
+      "id": "baruch-s-blumberg",
+      "name": "Baruch S. Blumberg",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning new mechanisms for the origin and dissemination of infectious diseases",
+      "born": {"date": "1925-07-28", "country": "US"},
+      "died": {"date": "2011-04-05", "country": "US"},
+      "affiliations_at_award": [{"organization": "The Institute for Cancer Research", "country": "US"}],
+      "work": {
+        "official_text": "Jaundice stems from inflammation in the liver and is a symptom of different types of hepatitis. At the end of the 1960s Baruch Blumberg unexpectedly discovered an infectious agent for hepatitis B while researching blood proteins from people in different parts of the world. He demonstrated that the infectious agent was linked with a virus of a previously unknown type. The virus can be carried by people who do not become sick from it. These discoveries made possible both vaccines and tests to prevent spreading of the disease through blood transfusions."
+      },
+      "role": {
+        "summary": "Identified Australia antigen as the surface marker of hepatitis B, enabling studies of persistent infection and prevention.",
+        "tags": ["empirical"],
+        "sources": ["press-release"]
+      },
+      "facts_source_id": "blumberg-facts"
+    },
+    {
+      "id": "d-carleton-gajdusek",
+      "name": "D. Carleton Gajdusek",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning new mechanisms for the origin and dissemination of infectious diseases",
+      "born": {"date": "1923-09-09", "country": "US"},
+      "died": {"date": "2008-12-12", "country": "NO"},
+      "affiliations_at_award": [{"organization": "National Institutes of Health", "country": "US"}],
+      "work": {
+        "official_text": "Creutzfeldt-Jakob disease and related illnesses among people and animals involves the degeneration of brain cells. Carleton Gajdusek studied kuru, a rare disease, among the Fore people of New Guinea. Gadjusek arrived at the conclusion that kuru was spread through the ritualistic eating of deceased relatives. He succeeded in transmitting the infection to chimpanzees in the 1960s. The long period, often several years, between exposure to the infection and contraction of the disease indicated that it involved a previously unknown type of infectious agent."
+      },
+      "role": {
+        "summary": "Demonstrated transmission of kuru to chimpanzees, establishing a previously unknown kind of slow infectious agent in humans.",
+        "tags": ["empirical"],
+        "sources": ["press-release"]
+      },
+      "facts_source_id": "gajdusek-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "hepatitis-b-persistence-and-prevention",
+      "title": "Hepatitis B persistence and prevention",
+      "laureate_ids": ["baruch-s-blumberg"],
+      "tags": ["hepatitis-b", "persistent-infection", "blood-safety"],
+      "story": {
+        "question": {"text": "Why can some hepatitis infections persist and continue to spread after acute illness has passed?", "sources": ["press-release"]},
+        "advance": {"text": "Blumberg's Australia-antigen work identified a hepatitis B surface marker and revealed carrier states, variants, and routes of spread.", "sources": ["press-release"]},
+        "significance": {"text": "The marker made blood-donor screening, targeted immunoglobulin, and the development of a hepatitis B vaccine possible.", "sources": ["press-release"]}
+      }
+    },
+    {
+      "id": "slow-infectious-agents-in-kuru",
+      "title": "Slow infectious agents in kuru and related disease",
+      "laureate_ids": ["d-carleton-gajdusek"],
+      "tags": ["kuru", "slow-infections", "neurodegeneration"],
+      "story": {
+        "question": {"text": "Could a fatal brain disease without fever or inflammation nonetheless have an infectious cause?", "sources": ["press-release"]},
+        "advance": {"text": "Gajdusek transmitted kuru to chimpanzees and connected its epidemiology to ritual cannibalism, despite incubation periods of years.", "sources": ["press-release"]},
+        "significance": {"text": "The work expanded the concept of infectious disease to include unconventional agents behind slow progressive brain disorders.", "sources": ["press-release"]}
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1976/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "blumberg-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["baruch-s-blumberg"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1976/blumberg/facts/", "path": "sources/blumberg-facts_2026-07-27.html"}]},
+    {"id": "gajdusek-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["d-carleton-gajdusek"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1976/gajdusek/facts/", "path": "sources/gajdusek-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "Press release", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1976/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1976/ceremony-speech/"}]},
+    {"id": "blumberg-lecture", "title": "Australia Antigen and the Biology of Hepatitis B", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["baruch-s-blumberg"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1976/blumberg/lecture/", "path": "sources/blumberg-lecture-page_2026-07-27.html"}]},
+    {"id": "blumberg-lecture-document", "title": "Australia Antigen and the Biology of Hepatitis B", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["baruch-s-blumberg"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/blumberg-lecture.pdf"}]},
+    {"id": "gajdusek-lecture", "title": "Unconventional Viruses and the Origin and Disappearance of Kuru", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["d-carleton-gajdusek"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1976/gajdusek/lecture/", "path": "sources/gajdusek-lecture-page_2026-07-27.html"}]},
+    {"id": "gajdusek-lecture-document", "title": "Unconventional Viruses and the Origin and Disappearance of Kuru", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["d-carleton-gajdusek"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/gajdusek-lecture.pdf"}]}
+  ]
+}

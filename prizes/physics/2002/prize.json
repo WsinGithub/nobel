@@ -1,0 +1,115 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2002",
+  "category": "physics",
+  "year": 2002,
+  "title": "The Nobel Prize in Physics 2002",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2002 was divided, one half jointly to Raymond Davis Jr. and Masatoshi Koshiba \"for pioneering contributions to astrophysics, in particular for the detection of cosmic neutrinos\" and the other half to Riccardo Giacconi \"for pioneering contributions to astrophysics, which have led to the discovery of cosmic X-ray sources\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "raymond-davis-jr",
+      "name": "Raymond Davis Jr.",
+      "share": "1/4",
+      "motivation": "for pioneering contributions to astrophysics, in particular for the detection of cosmic neutrinos",
+      "born": { "date": "1914-10-14", "country": "US" },
+      "died": { "date": "2006-05-31", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of Pennsylvania", "country": "US" }
+      ],
+      "work": {
+        "official_text": "In certain nuclear reactions (such as when protons combine to form helium nuclei) elusive particles called neutrinos are created. Raymond Davies wanted to detect neutrinos in radiation from space to confirm the theory that this kind of nuclear reaction is the source of the sun’s energy. Beginning in the 1960s, he placed a large tank containing a chlorine-rich liquid inside a mine. In rare cases, a neutrino interacted with a chlorine atom to form an argon atom. By counting these argon atoms, neutrinos from space could be detected."
+      },
+      "facts_source_id": "davis-facts",
+      "role": {
+        "summary": "Developed the chlorine detector and long-running underground experiment that established solar-neutrino detection.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["davis-facts", "press-release", "popular-information", "ceremony-speech", "davis-nobel-lecture"]
+      }
+    },
+    {
+      "id": "masatoshi-koshiba",
+      "name": "Masatoshi Koshiba",
+      "share": "1/4",
+      "motivation": "for pioneering contributions to astrophysics, in particular for the detection of cosmic neutrinos",
+      "born": { "date": "1926-09-19", "country": "JP" },
+      "died": { "date": "2020-11-12", "country": "JP" },
+      "affiliations_at_award": [
+        { "organization": "University of Tokyo", "country": "JP" }
+      ],
+      "work": {
+        "official_text": "Certain nuclear reactions, including those where hydrogen atoms combine with helium, form elusive particles called neutrinos. By proving the existence of neutrinos in cosmic radiation, Raymond Davis showed that the sun's energy originates from such nuclear reactions. From 1980, Masatoshi Koshiba provided further proof of this through measurements taken inside an enormous water tank within a mine. In rare cases, neutrinos react with atomic nuclei in water, creating an electron and thus a flash of light that can be detected."
+      },
+      "facts_source_id": "koshiba-facts",
+      "role": {
+        "summary": "Led the water-Cherenkov measurements that confirmed solar-neutrino origin and observed the SN 1987A burst.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["koshiba-facts", "press-release", "popular-information", "ceremony-speech", "koshiba-nobel-lecture"]
+      }
+    },
+    {
+      "id": "riccardo-giacconi",
+      "name": "Riccardo Giacconi",
+      "share": "1/2",
+      "motivation": "for pioneering contributions to astrophysics, which have led to the discovery of cosmic X-ray sources",
+      "born": { "date": "1931-10-06", "country": "IT" },
+      "died": { "date": "2018-12-16", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Associated Universities Inc.", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Stars and galaxies emit not only visible light, but also X-rays. However, the X-rays dissipate as they pass through the earth’s atmosphere, so X-rays from the cosmos have to be studied by means of telescopes in satellites. Beginning in the 1960s, Riccardo Giacconi made several pivotal contributions to the development of such telescopes. With the telescopes, he discovered X-ray sources outside our own solar system, cosmic background radiation with X-ray wavelengths as well as X-ray sources that probably contain black holes."
+      },
+      "facts_source_id": "giacconi-facts",
+      "role": {
+        "summary": "Built the rocket, satellite, and telescope capabilities that opened observation of cosmic X-ray sources.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["giacconi-facts", "press-release", "popular-information", "ceremony-speech", "giacconi-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "davis-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["raymond-davis-jr"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/davis/facts/", "path": "sources/davis-facts_2026-07-27.html" }] },
+    { "id": "koshiba-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["masatoshi-koshiba"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/koshiba/facts/", "path": "sources/koshiba-facts_2026-07-27.html" }] },
+    { "id": "giacconi-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["riccardo-giacconi"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/giacconi/facts/", "path": "sources/giacconi-facts_2026-07-27.html" }] },
+    { "id": "press-release", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "popular-information", "title": "Information for the Public", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/popular-information/", "path": "sources/popular-information_2026-07-27.html" }] },
+    { "id": "scientific-background", "title": "Neutrino Astronomy", "kind": "scientific-background", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/advanced-information/", "path": "sources/advanced-information-page_2026-07-27.html" }, { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2002-1.pdf" }] },
+    { "id": "ceremony-speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "davis-nobel-lecture", "title": "A Half-Century with Solar Neutrinos", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["raymond-davis-jr"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/davis/lecture/", "path": "sources/davis-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "davis-lecture-document", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["raymond-davis-jr"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/davis-lecture.pdf" }] },
+    { "id": "koshiba-nobel-lecture", "title": "Birth of Neutrino Astrophysics", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["masatoshi-koshiba"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/koshiba/lecture/", "path": "sources/koshiba-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "koshiba-lecture-document", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["masatoshi-koshiba"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/koshiba-lecture.pdf" }] },
+    { "id": "giacconi-nobel-lecture", "title": "The Dawn of X-Ray Astronomy", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["riccardo-giacconi"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2002/giacconi/lecture/", "path": "sources/giacconi-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "giacconi-lecture-document", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["riccardo-giacconi"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/giacconi-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "New Windows on the Universe",
+    "one_liner": "Underground neutrino detectors and spaceborne X-ray instruments opened complementary ways to observe the universe.",
+    "tags": ["astrophysics", "neutrinos", "x-ray-astronomy", "observational-physics"],
+    "sources": ["summary", "press-release", "popular-information", "scientific-background", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Cosmic neutrinos from the Sun and supernovae",
+      "laureate_ids": ["raymond-davis-jr", "masatoshi-koshiba"],
+      "story": {
+        "question": { "text": "Can the faint neutrinos created by nuclear reactions in stars be detected on Earth and used to study their sources?", "sources": ["press-release", "popular-information", "ceremony-speech"] },
+        "advance": { "text": "Davis developed an underground chlorine detector for solar neutrinos; Koshiba’s Kamiokande water-Cherenkov measurements confirmed their solar direction and detected neutrinos from SN 1987A.", "sources": ["popular-information", "ceremony-speech", "davis-nobel-lecture", "koshiba-nobel-lecture"] },
+        "significance": { "text": "Their instruments established neutrino astronomy and created a new observational route to stellar fusion, supernovae, and neutrino properties.", "sources": ["press-release", "popular-information", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Cosmic X-ray sources beyond Earth’s atmosphere",
+      "laureate_ids": ["riccardo-giacconi"],
+      "story": {
+        "question": { "text": "How can the universe be studied at X-ray wavelengths when Earth’s atmosphere absorbs that radiation?", "sources": ["press-release", "popular-information", "ceremony-speech"] },
+        "advance": { "text": "Giacconi developed rocket and satellite instruments and X-ray telescopes that discovered extrasolar X-ray sources, X-ray background radiation, and sources associated with black holes.", "sources": ["giacconi-facts", "popular-information", "ceremony-speech", "giacconi-nobel-lecture"] },
+        "significance": { "text": "These capabilities founded X-ray astronomy and revealed compact, rapidly evolving high-energy objects across the universe.", "sources": ["press-release", "popular-information", "ceremony-speech"] }
+      }
+    }
+  ]
+}

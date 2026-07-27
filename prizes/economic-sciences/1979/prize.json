@@ -1,0 +1,281 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1979",
+  "category": "economic-sciences",
+  "year": 1979,
+  "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1979",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1979 was awarded jointly to Theodore W. Schultz and Sir Arthur Lewis \"for their pioneering research into economic development research with particular consideration of the problems of developing countries\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "theodore-w-schultz",
+      "name": "Theodore W. Schultz",
+      "share": "1/2",
+      "motivation": "for their pioneering research into economic development research with particular consideration of the problems of developing countries",
+      "born": {
+        "date": "1902-04-30",
+        "country": "US"
+      },
+      "died": {
+        "date": "1998-02-26",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "facts_source_id": "schultz-facts",
+      "work": {
+        "official_text": "The main characteristic of Theodore Schultz’s studies is that he treated agricultural economy as an integral part of the entire economy. His analytical interest was focused on the imbalance between relative poverty and underdevelopment in agriculture compared with the higher productivity and higher income levels in industry and other urban economic activities."
+      },
+      "role": {
+        "summary": "Treated agricultural development, human resources and productivity as integral parts of the whole economy.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "schultz-facts",
+          "press-release",
+          "schultz-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "sir-arthur-lewis",
+      "name": "Sir Arthur Lewis",
+      "share": "1/2",
+      "motivation": "for their pioneering research into economic development research with particular consideration of the problems of developing countries",
+      "born": {
+        "date": "1915-01-23",
+        "country": "LC"
+      },
+      "died": {
+        "date": "1991-06-15",
+        "country": "BB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "facts_source_id": "lewis-facts",
+      "work": {
+        "official_text": "Arthur Lewis was a leading figure and pioneer in the field of economic development. Lewis created two theoretical explanatory models designed to describe and explain the intrinsic problems of underdevelopment. The first model is based on the dual nature of a developing economy. Lewis’s other basic models relates to the determination of the terms of trade between developing and developed countries."
+      },
+      "role": {
+        "summary": "Explained underdevelopment through dual-economy and trade models, informed by empirical study of development.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "lewis-facts",
+          "press-release",
+          "lewis-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "schultz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "theodore-w-schultz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/schultz/facts/",
+          "path": "sources/schultz-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lewis-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-arthur-lewis"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/lewis/facts/",
+          "path": "sources/lewis-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/ceremony-speech/"
+        }
+      ]
+    },
+    {
+      "id": "schultz-nobel-lecture",
+      "title": "The Economics of Being Poor",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "theodore-w-schultz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/schultz/lecture/",
+          "path": "sources/schultz-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lewis-nobel-lecture",
+      "title": "The Slowing Down of the Engine of Growth",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-arthur-lewis"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/lewis/lecture/",
+          "path": "sources/lewis-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Economics of development",
+    "one_liner": "Schultz and Lewis explained how agricultural productivity, human resources, dual economies and trade shape development.",
+    "tags": [
+      "development-economics",
+      "agriculture",
+      "human-capital",
+      "dual-economy",
+      "international-trade"
+    ],
+    "sources": [
+      "press-release",
+      "schultz-nobel-lecture",
+      "lewis-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Agriculture, human resources and development",
+      "laureate_ids": [
+        "theodore-w-schultz"
+      ],
+      "tags": [
+        "agriculture",
+        "human-capital",
+        "development-economics"
+      ],
+      "story": {
+        "question": {
+          "text": "Why do poor agricultural economies remain underproductive, and what can raise their development potential?",
+          "sources": [
+            "press-release",
+            "schultz-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Schultz analyzed agriculture within the entire economy and emphasized the productivity effects of education, research and improved human resources.",
+          "sources": [
+            "press-release",
+            "schultz-facts",
+            "schultz-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The work made human capital and agricultural transformation central to development economics.",
+          "sources": [
+            "press-release",
+            "schultz-nobel-lecture"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Dual economies and development through trade",
+      "laureate_ids": [
+        "sir-arthur-lewis"
+      ],
+      "tags": [
+        "dual-economy",
+        "development-economics",
+        "international-trade"
+      ],
+      "story": {
+        "question": {
+          "text": "How do structural divisions and trade conditions sustain poverty in developing economies?",
+          "sources": [
+            "press-release",
+            "lewis-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Lewis developed models of a dual economy and of trade terms between developing and developed countries.",
+          "sources": [
+            "press-release",
+            "lewis-facts",
+            "lewis-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "These models framed analysis of labour transfer, industrialization and international economic links in development.",
+          "sources": [
+            "press-release",
+            "lewis-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}

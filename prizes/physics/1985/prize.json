@@ -1,0 +1,116 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1985",
+  "category": "physics",
+  "year": 1985,
+  "title": "The Nobel Prize in Physics 1985",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1985 was awarded to Klaus von Klitzing \"for the discovery of the quantized Hall effect\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "klaus-von-klitzing",
+      "name": "Klaus von Klitzing",
+      "share": "1/1",
+      "motivation": "for the discovery of the quantized Hall effect",
+      "born": { "date": "1943-06-28", "country": "PL" },
+      "affiliations_at_award": [
+        { "organization": "Max-Planck-Institut für Festkörperforschung", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "If an electrical current flows lengthwise through a metal band and a magnetic field is placed against the surface of the band at a right angle, a charge arises diagonally in the band. Known as the Hall effect, it comes about because the movement of the electrons is deflected by the magnetic field. In 1980, Klaus von Klitzing discovered the quantum Hall effect in an interface between a metal and a semiconductor in a very clean material. In this effect, changes in the magnetic field result in changes in what is known as Hall conductance that vary in steps of whole-number multiples of a constant."
+      },
+      "facts_source_id": "klitzing-facts",
+      "role": {
+        "summary": "Experimentally established quantized Hall-conductance plateaux with exceptional precision in a two-dimensional semiconductor system.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["press-release", "ceremony-speech", "klitzing-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1985/summary/", "path": "sources/nobel-prize-physics-1985-summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "klitzing-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["klaus-von-klitzing"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1985/klitzing/facts/", "path": "sources/klitzing-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1985 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1985/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1985/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "klitzing-nobel-lecture",
+      "title": "The Quantized Hall Effect",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["klaus-von-klitzing"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1985/klitzing/lecture/", "path": "sources/klitzing-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "klitzing-lecture-document",
+      "title": "The Quantized Hall Effect",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["klaus-von-klitzing"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/klitzing-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The Quantized Hall Effect",
+    "one_liner": "Exceptionally precise conductance plateaux in a two-dimensional electron system made quantum physics a standard for electrical resistance.",
+    "tags": ["quantum-hall-effect", "two-dimensional-electron-systems", "semiconductor-physics", "electrical-resistance-standard"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Quantized Hall conductance in two-dimensional electron systems",
+      "laureate_ids": ["klaus-von-klitzing"],
+      "tags": ["quantum-hall-effect", "hall-conductance", "two-dimensional-electron-systems", "electrical-resistance-standard"],
+      "story": {
+        "question": {
+          "text": "Does Hall conductivity in a two-dimensional electron system change continuously with magnetic field, or can it take universal quantized values?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "In a high-mobility semiconductor sample at very low temperature and high magnetic field, von Klitzing observed step-like Hall-conductance plateaux whose values followed integer multiples of e²/h with exceptional precision.",
+          "sources": ["press-release", "ceremony-speech", "klitzing-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The discovery opened a major research field in quantum physics and supplied an exceptionally precise basis for an international electrical-resistance standard and measurements of fundamental constants.",
+          "sources": ["press-release", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1998",
+  "category": "chemistry",
+  "year": 1998,
+  "title": "The Nobel Prize in Chemistry 1998",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1998 was divided equally between Walter Kohn \"for his development of the density-functional theory\" and John A. Pople \"for his development of computational methods in quantum chemistry\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "walter-kohn",
+      "name": "Walter Kohn",
+      "share": "1/2",
+      "motivation": "for his development of the density-functional theory",
+      "born": { "date": "1923-03-09", "country": "AT" },
+      "died": { "date": "2016-04-19", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California, Santa Barbara", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The structures of molecules and the way they react with one another depends on the movement of electrons and their distribution in space, which is determined by the laws of quantum mechanics. However, quantum mechanics requires very complicated calculations for complex systems such as molecules. In 1964 Walter Kohn laid the foundation for a theory that stated it was not necessary to account for every electron’s movement. Instead, one could look at the average density of electrons in the space. This presented new opportunities for calculations involving chemical structures and reactions."
+      },
+      "facts_source_id": "kohn-facts",
+      "role": {
+        "summary": "Developed the density-functional approach that makes molecular electronic-structure calculations tractable through electron density.",
+        "tags": ["conceptual"],
+        "sources": ["press-release", "presentation-speech"]
+      }
+    },
+    {
+      "id": "john-a-pople",
+      "name": "John A. Pople",
+      "share": "1/2",
+      "motivation": "for his development of computational methods in quantum chemistry",
+      "born": { "date": "1925-10-31", "country": "GB" },
+      "died": { "date": "2004-03-15", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Northwestern University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The structures of molecules and the way they react with one another depends on the movement of electrons and their distribution in space, which is determined by the laws of quantum mechanics. However, quantum mechanics requires very complicated calculations for complex systems such as molecules. At the end of the 1960s, John Pople provided vital input on the use of computers for such calculations, including the Gaussian computer program he developed. Using various experimental data, the program can provide descriptions of molecules’ properties and the course of reactions."
+      },
+      "facts_source_id": "pople-facts",
+      "role": {
+        "summary": "Developed practical quantum-chemical methods and the GAUSSIAN program that made them widely usable.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["press-release", "presentation-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1998/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "kohn-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["walter-kohn"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1998/kohn/facts/", "path": "sources/kohn-facts_2026-07-27.html" }] },
+    { "id": "pople-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["john-a-pople"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1998/pople/facts/", "path": "sources/pople-facts_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1998 Nobel Prize in Chemistry", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1998/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "popular-information", "title": "The Nobel Prize in Chemistry 1998", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1998/8814-the-nobel-prize-in-chemistry-1998-1998/", "path": "sources/popular-information_2026-07-27.html" }] },
+    { "id": "scientific-background", "title": "Additional background material on the Nobel Prize in Chemistry 1998", "kind": "scientific-background", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1998/advanced-information/", "path": "sources/scientific-background-page_2026-07-27.html" }, { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize1998.pdf" }] },
+    { "id": "presentation-speech", "title": "Award ceremony speech", "kind": "presentation-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1998/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html" }] },
+    { "id": "kohn-nobel-lecture", "title": "Electronic Structure of Matter – Wave Functions and Density Functionals", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["walter-kohn"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1998/kohn/lecture/", "path": "sources/kohn-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "kohn-lecture-document", "title": "Electronic Structure of Matter – Wave Functions and Density Functionals", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["walter-kohn"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/kohn-lecture.pdf" }] },
+    { "id": "pople-nobel-lecture", "title": "Quantum Chemical Models", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["john-a-pople"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1998/pople/lecture/", "path": "sources/pople-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "pople-lecture-document", "title": "Quantum Chemical Models", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["john-a-pople"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/pople-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Computational Quantum Chemistry",
+    "one_liner": "Density-functional theory and practical quantum-chemical methods made molecular calculations broadly usable.",
+    "tags": ["density-functional-theory", "quantum-chemistry", "computational-chemistry"],
+    "sources": ["press-release", "popular-information", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Density-functional theory for molecular calculations",
+      "laureate_ids": ["walter-kohn"],
+      "tags": ["density-functional-theory", "electron-density", "quantum-chemistry"],
+      "story": {
+        "question": { "text": "How can quantum mechanics describe molecules when tracking every electron makes the calculations prohibitively complex?", "sources": ["kohn-facts", "press-release"] },
+        "advance": { "text": "Kohn developed a density-functional approach in which the average electron density provides a computationally simpler route to molecular energies and structures.", "sources": ["press-release", "presentation-speech"] },
+        "significance": { "text": "The method made calculations on larger molecules practicable and became a versatile tool for chemical applications, including studying reaction mechanisms.", "sources": ["press-release", "presentation-speech"] }
+      }
+    },
+    {
+      "title": "Practical quantum-chemical models and GAUSSIAN",
+      "laureate_ids": ["john-a-pople"],
+      "tags": ["quantum-chemistry", "computational-methods", "gaussian"],
+      "story": {
+        "question": { "text": "How can quantum-mechanical calculations provide usable descriptions of molecular properties and chemical reactions?", "sources": ["pople-facts", "press-release"] },
+        "advance": { "text": "Pople developed quantum-chemical methodology and the GAUSSIAN program, making theoretical calculations accessible to researchers.", "sources": ["press-release", "presentation-speech"] },
+        "significance": { "text": "The resulting models supplied a broadly used framework for studying molecular properties and reactions alongside experiments.", "sources": ["press-release", "popular-information"] }
+      }
+    }
+  ]
+}

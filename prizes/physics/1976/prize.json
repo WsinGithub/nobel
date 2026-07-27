@@ -1,0 +1,165 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1976",
+  "category": "physics",
+  "year": 1976,
+  "title": "The Nobel Prize in Physics 1976",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1976 was awarded jointly to Burton Richter and Samuel Chao Chung Ting \"for their pioneering work in the discovery of a heavy elementary particle of a new kind\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "burton-richter",
+      "name": "Burton Richter",
+      "share": "1/2",
+      "motivation": "for their pioneering work in the discovery of a heavy elementary particle of a new kind",
+      "born": { "date": "1931-03-22", "country": "US" },
+      "died": { "date": "2018-07-18", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Stanford Linear Accelerator Center", "country": "US" }
+      ],
+      "work": {
+        "official_text": "By about 1970, a large number of elementary particles had been identified. Most of these comprised two or three quarks. In 1974, using high-energy particle collisions, Burton Richter and Samuel Ting, independently of each other, discovered a new heavy particle, known as J/psi, proving experimentally the existence of a fourth quark, later named “charm.”"
+      },
+      "facts_source_id": "richter-facts-browser-text-facts",
+      "role": {
+        "summary": "Led the Stanford electron-positron collision experiment that observed the psi particle, independently identifying J/psi.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["richter-facts-browser-text-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "samuel-chao-chung-ting",
+      "name": "Samuel Chao Chung Ting",
+      "share": "1/2",
+      "motivation": "for their pioneering work in the discovery of a heavy elementary particle of a new kind",
+      "born": { "date": "1936-01-27", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Massachusetts Institute of Technology (MIT)", "country": "US" }
+      ],
+      "work": {
+        "official_text": "By about 1970, a large number of elementary particles had been identified. Most of these comprised two or three quarks. In 1974, using high-energy particle collisions, Samuel Ting and Burton Richter, independently of each other, discovered a new heavy particle, known as J/psi, proving experimentally the existence of a fourth quark, later named “charm.”"
+      },
+      "facts_source_id": "ting-facts-browser-text-facts",
+      "role": {
+        "summary": "Led the Brookhaven proton-beam experiment that observed the J particle, independently identifying J/psi.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["ting-facts-browser-text-facts", "press-release", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1976/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "richter-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["burton-richter"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1976/richter/facts/", "path": "sources/richter-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ting-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["samuel-chao-chung-ting"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1976/ting/facts/", "path": "sources/ting-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1976 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1976/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1976/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "richter-nobel-lecture",
+      "title": "From the Psi to Charm – The Experiments of 1975 and 1976",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["burton-richter"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1976/richter/lecture/", "path": "sources/richter-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "richter-lecture-document",
+      "title": "From the Psi to Charm – The Experiments of 1975 and 1976",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["burton-richter"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/richter-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "ting-nobel-lecture",
+      "title": "The Discovery of the J Particle: A Personal Recollection",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["samuel-chao-chung-ting"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1976/ting/lecture/", "path": "sources/ting-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ting-lecture-document",
+      "title": "The Discovery of the J Particle: A Personal Recollection",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["samuel-chao-chung-ting"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ting-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The J/psi Discovery",
+    "one_liner": "Independent accelerator experiments revealed J/psi, opening a new particle family and establishing the charm quark.",
+    "tags": ["j-psi", "charm-quark", "particle-physics", "accelerator-physics"],
+    "sources": ["summary", "press-release", "richter-facts-browser-text-facts", "ting-facts-browser-text-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Independent discovery of the J/psi particle",
+      "laureate_ids": ["burton-richter", "samuel-chao-chung-ting"],
+      "tags": ["j-psi", "charm-quark", "particle-physics", "accelerator-physics"],
+      "story": {
+        "question": {
+          "text": "Could high-energy collision experiments reveal a previously unknown heavy elementary particle?",
+          "sources": ["press-release"]
+        },
+        "advance": {
+          "text": "Richter’s electron-positron storage-ring experiment and Ting’s proton-on-beryllium experiment independently found the same heavy particle in 1974, called psi at Stanford and J at Brookhaven.",
+          "sources": ["press-release", "ceremony-speech", "richter-facts-browser-text-facts", "ting-facts-browser-text-facts"]
+        },
+        "significance": {
+          "text": "The J/psi discovery opened a new particle family; the Facts pages identify it as experimental proof of a fourth quark, later named charm.",
+          "sources": ["press-release", "richter-facts-browser-text-facts", "ting-facts-browser-text-facts"]
+        }
+      }
+    }
+  ]
+}

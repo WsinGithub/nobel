@@ -1,0 +1,143 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1991",
+  "category": "medicine",
+  "year": 1991,
+  "title": "The Nobel Prize in Physiology or Medicine 1991",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1991 was awarded jointly to Erwin Neher and Bert Sakmann \"for their discoveries concerning the function of single ion channels in cells\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "erwin-neher",
+      "name": "Erwin Neher",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning the function of single ion channels in cells",
+      "born": { "date": "1944-03-20", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Max-Planck-Institut für Biophysikalische Chemie", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "One of the fundamental processes of life is the transit of charged atoms—ions—through the surface layer of cells that make up organisms. Among other things, this transit is of crucial importance for the transfer of signals in nerves and muscles so that the body functions. Around 1980 Erwin Neher and Bert Sakmann developed a method for measuring the extremely weak currents involved in ion transits. These results confirmed that the transit occurs through ion channels—molecules on the surface of cells that under certain conditions allow ions to pass through."
+      },
+      "facts_source_id": "neher-facts",
+      "role": {
+        "summary": "Co-developed the single-channel recording method and extended its electrical measurements to vesicle fusion and secretory processes.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["press-release", "presentation-speech", "neher-nobel-lecture"]
+      }
+    },
+    {
+      "id": "bert-sakmann",
+      "name": "Bert Sakmann",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning the function of single ion channels in cells",
+      "born": { "date": "1942-06-12", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Max-Planck-Institut für medizinische Forschung", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "One of the fundamental processes of life is the transit of charged atoms—ions—through the surface layer of cells that make up organisms. Among other things, this transit is of crucial importance for the transfer of signals in nerves and muscles so that the body functions. Around 1980 Bert Sakmann and Erwin Neher developed a method for measuring the extremely weak currents involved in ion transits. These results confirmed that the transit occurs through ion channels—molecules on the surface of cells that under certain conditions allow ions to pass through."
+      },
+      "facts_source_id": "sakmann-facts",
+      "role": {
+        "summary": "Co-developed single-channel measurements and elucidated how channel molecular parts determine ion selectivity and function.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["press-release", "presentation-speech", "sakmann-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1991/summary/", "path": "sources/summary_2026-07-27.html" }]
+    },
+    {
+      "id": "neher-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["erwin-neher"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1991/neher/facts/", "path": "sources/neher-facts_2026-07-27.html" }]
+    },
+    {
+      "id": "sakmann-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["bert-sakmann"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1991/sakmann/facts/", "path": "sources/sakmann-facts_2026-07-27.html" }]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1991/press-release/", "path": "sources/press-release_2026-07-27.html" }]
+    },
+    {
+      "id": "speed-read",
+      "title": "Recording channels",
+      "kind": "speed-read",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1991/speedread/", "path": "sources/speed-read_2026-07-27.html" }]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1991/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }]
+    },
+    {
+      "id": "neher-nobel-lecture",
+      "title": "Ion Channels for Communication Between and Within Cells",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["erwin-neher"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1991/neher/lecture/", "path": "sources/neher-nobel-lecture-page_2026-07-27.html" }]
+    },
+    {
+      "id": "neher-lecture-document",
+      "title": "Ion Channels for Communication Between and Within Cells",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["erwin-neher"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/neher-lecture.pdf" }]
+    },
+    {
+      "id": "sakmann-nobel-lecture",
+      "title": "Elementary Steps in Synaptic Transmission Revealed by Currents through Single Ion Channels",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["bert-sakmann"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1991/sakmann/lecture/", "path": "sources/sakmann-nobel-lecture-page_2026-07-27.html" }]
+    },
+    {
+      "id": "sakmann-lecture-document",
+      "title": "Elementary Steps in Synaptic Transmission Revealed by Currents through Single Ion Channels",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["bert-sakmann"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/sakmann-lecture.pdf" }]
+    }
+  ],
+  "display": {
+    "label": "Single Ion Channels",
+    "one_liner": "Patch-clamp recording made the opening and closing of individual ion channels directly measurable.",
+    "tags": ["ion-channels", "patch-clamp", "cell-signalling"],
+    "sources": ["press-release", "speed-read", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Direct recording of single ion channels",
+      "laureate_ids": ["erwin-neher", "bert-sakmann"],
+      "story": {
+        "question": { "text": "How could the extraordinarily small currents through individual membrane ion channels be measured while the channels remained embedded in a cell membrane?", "sources": ["press-release", "speed-read"] },
+        "advance": { "text": "Neher and Sakmann developed a glass-micropipette patch-clamp method that formed a tight seal with a small membrane patch and recorded the minute current when a single channel opened or closed.", "sources": ["press-release", "speed-read", "presentation-speech"] },
+        "significance": { "text": "The method conclusively established the existence and function of individual ion channels, made their selectivity and regulation experimentally accessible, and became a widely used tool for studying cellular signalling and disease mechanisms.", "sources": ["press-release", "speed-read", "presentation-speech"] }
+      },
+      "tags": ["ion-channels", "patch-clamp", "electrophysiology"]
+    }
+  ]
+}

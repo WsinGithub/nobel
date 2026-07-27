@@ -1,0 +1,103 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1989",
+  "category": "physics",
+  "year": 1989,
+  "title": "The Nobel Prize in Physics 1989",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1989 was divided, one half awarded to Norman F. Ramsey \"for the invention of the separated oscillatory fields method and its use in the hydrogen maser and other atomic clocks\", the other half jointly to Hans G. Dehmelt and Wolfgang Paul \"for the development of the ion trap technique\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "norman-f-ramsey",
+      "name": "Norman F. Ramsey",
+      "share": "1/2",
+      "motivation": "for the invention of the separated oscillatory fields method and its use in the hydrogen maser and other atomic clocks",
+      "born": { "date": "1915-08-27", "country": "US" },
+      "died": { "date": "2011-11-04", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Harvard University", "country": "US" }],
+      "work": { "official_text": "According to the laws of quantum mechanics, atoms can have only fixed energy levels. When there are transitions among different energy levels, electromagnetic radiation with certain frequencies is emitted or absorbed. After Isaac Isidor Rabi developed a method to determine these frequencies by passing a beam of atoms through a magnetic and electromagnetic field, Norman Ramsey refined the method in 1949 through the interference of two electromagnetic fields. This improved precision and became the basis for the atomic clock." },
+      "facts_source_id": "ramsey-facts",
+      "role": {
+        "summary": "Invented separated-field resonance and helped develop the hydrogen maser for exceptionally stable atomic-frequency measurements.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "hans-g-dehmelt",
+      "name": "Hans G. Dehmelt",
+      "share": "1/4",
+      "motivation": "for the development of the ion trap technique",
+      "born": { "date": "1922-09-09", "country": "DE" },
+      "died": { "date": "2017-03-07", "country": "US" },
+      "affiliations_at_award": [{ "organization": "University of Washington", "country": "US" }],
+      "work": { "official_text": "The properties of atoms are determined by laws of quantum mechanics that say they can have only fixed energy levels and that electromagnetic radiation with certain frequencies is emitted or absorbed when there are transitions among different energy levels. Opportunities to study the properties and spectrums of atoms are improved if individual atoms can be isolated under constant conditions for longer periods. In the 1950s Hans Dehmelt developed a method for using magnetic fields to capture charged atoms—ions—in a trap." },
+      "facts_source_id": "dehmelt-facts",
+      "role": {
+        "summary": "Refined ion-trap spectroscopy to confine and measure individual electrons and ions with extreme precision.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "wolfgang-paul",
+      "name": "Wolfgang Paul",
+      "share": "1/4",
+      "motivation": "for the development of the ion trap technique",
+      "born": { "date": "1913-08-10", "country": "DE" },
+      "died": { "date": "1993-12-07", "country": "DE" },
+      "affiliations_at_award": [{ "organization": "University of Bonn", "country": "DE" }],
+      "work": { "official_text": "The properties of atoms are determined by laws of quantum mechanics that say they can have only fixed energy levels and that electromagnetic radiation with certain frequencies is emitted or absorbed when there are transitions among different energy levels. Opportunities to study the properties and spectrums of atoms are improved if individual atoms can be isolated under constant conditions for longer periods. In the 1950s Wolfgang Paul developed a method for using electrical currents and electromagnetic fields to capture charged atoms—ions—in a trap." },
+      "facts_source_id": "paul-facts",
+      "role": {
+        "summary": "Introduced electromagnetic trapping methods that made long, controlled observation of charged particles possible.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["press-release", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1989/summary/", "path": "sources/nobel-prize-physics-1989-summary_2026-07-27.html" }] },
+    { "id": "ramsey-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["norman-f-ramsey"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1989/ramsey/facts/", "path": "sources/ramsey-facts_2026-07-27.html" }] },
+    { "id": "dehmelt-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["hans-g-dehmelt"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1989/dehmelt/facts/", "path": "sources/dehmelt-facts_2026-07-27.html" }] },
+    { "id": "paul-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["wolfgang-paul"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1989/paul/facts/", "path": "sources/paul-facts_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1989 Nobel Prize in Physics", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1989/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1989/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "ramsey-nobel-lecture", "title": "Experiments with Separated Oscillatory Fields and Hydrogen Masers", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["norman-f-ramsey"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1989/ramsey/lecture/", "path": "sources/ramsey-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "ramsey-lecture-document", "title": "Experiments with Separated Oscillatory Fields and Hydrogen Masers", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["norman-f-ramsey"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ramsey-lecture.pdf" }] },
+    { "id": "dehmelt-nobel-lecture", "title": "Experiments with an Isolated Subatomic Particle at Rest", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["hans-g-dehmelt"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1989/dehmelt/lecture/", "path": "sources/dehmelt-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "dehmelt-lecture-document", "title": "Experiments with an Isolated Subatomic Particle at Rest", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["hans-g-dehmelt"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/dehmelt-lecture.pdf" }] },
+    { "id": "paul-nobel-lecture", "title": "Electromagnetic Traps for Charged and Neutral Particles", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["wolfgang-paul"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1989/paul/lecture/", "path": "sources/paul-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "paul-lecture-document", "title": "Electromagnetic Traps for Charged and Neutral Particles", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["wolfgang-paul"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/paul-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Atomic Precision Spectroscopy",
+    "one_liner": "Separated-field resonance, hydrogen masers and ion traps made remarkably precise measurements of atoms and particles possible.",
+    "tags": ["atomic-physics", "precision-measurement", "atomic-clocks", "ion-traps"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Separated oscillatory fields and the hydrogen maser",
+      "laureate_ids": ["norman-f-ramsey"],
+      "tags": ["atomic-resonance", "atomic-clocks", "hydrogen-maser", "precision-spectroscopy"],
+      "story": {
+        "question": { "text": "How can atomic transition frequencies be measured much more sharply than a single oscillating field permits?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Ramsey introduced two separated oscillatory fields, producing a sharp interference pattern independent of magnetic-field homogeneity; with collaborators he also developed the hydrogen maser as a highly stable frequency source.", "sources": ["press-release", "ceremony-speech"] },
+        "significance": { "text": "The methods underpin cesium atomic clocks and enabled exceptionally precise frequency comparisons used in tests of relativity and measurements such as continental drift.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Ion trapping and single-particle spectroscopy",
+      "laureate_ids": ["hans-g-dehmelt", "wolfgang-paul"],
+      "tags": ["ion-traps", "single-particle-physics", "quantum-electrodynamics", "precision-spectroscopy"],
+      "story": {
+        "question": { "text": "How can a single charged particle be kept under constant conditions long enough for precision spectroscopy?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Paul developed electromagnetic trapping methods, and Dehmelt refined ion-trap spectroscopy to observe and cool individual electrons and later single ions.", "sources": ["press-release", "ceremony-speech"] },
+        "significance": { "text": "The resulting measurements delivered stringent tests of quantum electrodynamics and opened routes to improved atomic clocks and single-ion spectroscopy.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

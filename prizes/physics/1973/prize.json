@@ -1,0 +1,391 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1973",
+  "category": "physics",
+  "year": 1973,
+  "title": "The Nobel Prize in Physics 1973",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1973 was divided, one half jointly to Leo Esaki and Ivar Giaever \"for their experimental discoveries regarding tunneling phenomena in semiconductors and superconductors, respectively\" and the other half to Brian David Josephson \"for his theoretical predictions of the properties of a supercurrent through a tunnel barrier, in particular those phenomena which are generally known as the Josephson effects\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "leo-esaki",
+      "name": "Leo Esaki",
+      "share": "1/4",
+      "motivation": "for their experimental discoveries regarding tunneling phenomena in semiconductors and superconductors, respectively",
+      "born": {
+        "date": "1925-03-12",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "IBM Thomas J. Watson Research Center",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In quantum physics matter is described as both waves and particles. One result of this is the tunneling phenomenon, which means that particles can pass through barriers that they should not be able to squeeze through according to classic physics. Through a seemingly simple experiment in 1958, Leo Esaki demonstrated a previously unknown type of tunneling in semiconductor material, material that is a cross between electrical conductors and insulators. The discovery is utilized in semiconductors known as tunnel diodes. It also led to further research on semiconductors."
+      },
+      "facts_source_id": "esaki-facts-browser-text-facts",
+      "role": {
+        "summary": "Experimentally established semiconductor tunnelling and the tunnel diode that opened the field to further research.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "esaki-facts-browser-text-facts",
+          "press-release",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "ivar-giaever",
+      "name": "Ivar Giaever",
+      "share": "1/4",
+      "motivation": "for their experimental discoveries regarding tunneling phenomena in semiconductors and superconductors, respectively",
+      "born": {
+        "date": "1929-04-05",
+        "country": "NO"
+      },
+      "died": {
+        "date": "2025-06-20",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "General Electric Company",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In quantum physics matter is described as both waves and particles. One result of this is the tunneling phenomenon, which means that particles can pass through barriers that they should not be able to squeeze through according to classic physics. In 1960 Ivar Giaever demonstrated a tunnel effect through a thin layer of oxide placed between metal in normal or superconducting conditions. Superconducting means that certain materials completely lack electrical resistance at low temperatures. Giaver’s discovery contributed to knowledge about the phenomenon in several ways."
+      },
+      "facts_source_id": "giaever-facts-browser-text-facts",
+      "role": {
+        "summary": "Used oxide-barrier tunnelling experiments to probe superconductors and their energy gap with high precision.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "giaever-facts-browser-text-facts",
+          "press-release",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "brian-david-josephson",
+      "name": "Brian David Josephson",
+      "share": "1/2",
+      "motivation": "for his theoretical predictions of the properties of a supercurrent through a tunnel barrier, in particular those phenomena which are generally known as the Josephson effects",
+      "born": {
+        "date": "1940-01-04",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Cambridge",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "In quantum physics matter is described as both waves and particles. One result of this is the tunneling phenomenon, which means that particles can pass through barriers that they should not be able to squeeze through according to classic physics. In 1962 Brian Josephson predicted unexpected results with superconductors, material that at low temperatures lacks electrical resistance. Without superimposed voltage, a current can result between two superconductors that are separated by a thin insulator. If a rectified voltage is added, on the other hand, an alternating current can result."
+      },
+      "facts_source_id": "josephson-facts-browser-text-facts",
+      "role": {
+        "summary": "Predicted the tunnelling supercurrents and voltage-dependent effects now known as the Josephson effects.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "josephson-facts-browser-text-facts",
+          "press-release",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1973/summary/",
+          "path": "sources/nobel-prize-physics-1973-summary-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "esaki-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "leo-esaki"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1973/esaki/facts/",
+          "path": "sources/esaki-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "giaever-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ivar-giaever"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1973/giaever/facts/",
+          "path": "sources/giaever-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "josephson-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "brian-david-josephson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1973/josephson/facts/",
+          "path": "sources/josephson-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1973 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1973/press-release/",
+          "path": "sources/press-release-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1973/ceremony-speech/",
+          "path": "sources/ceremony-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "esaki-nobel-lecture",
+      "title": "Long Journey into Tunnelling",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "leo-esaki"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1973/esaki/lecture/",
+          "path": "sources/esaki-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "esaki-lecture-document",
+      "title": "Long Journey into Tunnelling",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "leo-esaki"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/esaki-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "giaever-nobel-lecture",
+      "title": "Electron Tunneling and Superconductivity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ivar-giaever"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1973/giaever/lecture/",
+          "path": "sources/giaever-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "giaever-lecture-document",
+      "title": "Electron Tunneling and Superconductivity",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "ivar-giaever"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/giaever-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "josephson-nobel-lecture",
+      "title": "The Discovery of Tunnelling Supercurrents",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "brian-david-josephson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1973/josephson/lecture/",
+          "path": "sources/josephson-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "josephson-lecture-document",
+      "title": "The Discovery of Tunnelling Supercurrents",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "brian-david-josephson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/josephson-lecture_new.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Tunnelling in Solids and the Josephson Effects",
+    "one_liner": "Experiments and theory revealed how electrons and supercurrents can cross thin barriers, enabling semiconductor devices and precision quantum measurements.",
+    "tags": [
+      "quantum-tunnelling",
+      "semiconductors",
+      "superconductivity",
+      "josephson-effects"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Experimental tunnelling in semiconductors and superconductors",
+      "laureate_ids": [
+        "leo-esaki",
+        "ivar-giaever"
+      ],
+      "tags": [
+        "quantum-tunnelling",
+        "semiconductors",
+        "superconductivity",
+        "tunnel-diodes"
+      ],
+      "story": {
+        "question": {
+          "text": "Could tunnelling in solids be experimentally established and used to investigate semiconductor and superconducting materials after earlier theory and experiments had conflicted?",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Esaki demonstrated a new tunnelling phenomenon in a semiconductor in 1958, while Giaever demonstrated tunnelling through an oxide barrier between metals in normal or superconducting states in 1960.",
+          "sources": [
+            "esaki-facts-browser-text-facts",
+            "giaever-facts-browser-text-facts",
+            "press-release"
+          ]
+        },
+        "significance": {
+          "text": "Their work opened a broad research field, enabled tunnel diodes and made tunnelling a precise spectroscopic method for studying the superconducting energy gap.",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "The Josephson effects",
+      "laureate_ids": [
+        "brian-david-josephson"
+      ],
+      "tags": [
+        "josephson-effects",
+        "superconductivity",
+        "supercurrents",
+        "quantum-interferometry"
+      ],
+      "story": {
+        "question": {
+          "text": "What new behaviour follows when supercurrent passes through a tunnel barrier between two superconductors?",
+          "sources": [
+            "josephson-facts-browser-text-facts",
+            "press-release"
+          ]
+        },
+        "advance": {
+          "text": "Josephson predicted a supercurrent at zero applied voltage and a high-frequency alternating current when a constant voltage is applied across the barrier.",
+          "sources": [
+            "josephson-facts-browser-text-facts",
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The predictions led to quantum interferometry, more accurate voltage measurement and exceptionally sensitive precision-measurement instruments.",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

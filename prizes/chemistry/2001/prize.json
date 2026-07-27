@@ -1,0 +1,453 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2001",
+  "category": "chemistry",
+  "year": 2001,
+  "title": "The Nobel Prize in Chemistry 2001",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2001 was divided, one half jointly to William S. Knowles and Ryoji Noyori \"for their work on chirally catalysed hydrogenation reactions\" and the other half to K. Barry Sharpless \"for his work on chirally catalysed oxidation reactions\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "william-s-knowles",
+      "name": "William S. Knowles",
+      "share": "1/4",
+      "motivation": "for their work on chirally catalysed hydrogenation reactions",
+      "born": {
+        "date": "1917-06-01",
+        "country": "US"
+      },
+      "died": {
+        "date": "2012-06-13",
+        "country": "US"
+      },
+      "work": {
+        "official_text": "Many molecules appear in two different reversed forms that have different chemical and biological effects. Through special catalysts—substances that facilitate chemical reactions without being consumed in them—it is possible to bring about a process in which only one of the reversed forms is produced. In 1968 William Knowles discovered that certain metals had this effect during hydrogenation—reactions in which hydrogen gas is added to a chemical compound. Among other things, this enabled production of L-dopa medication to treat Parkinson’s disease."
+      },
+      "facts_source_id": "knowles-facts",
+      "role": {
+        "summary": "Demonstrated that chiral metal catalysts could drive asymmetric hydrogenation and applied the approach to L-dOPA synthesis.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "knowles-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "knowles-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "ryoji-noyori",
+      "name": "Ryoji Noyori",
+      "share": "1/4",
+      "motivation": "for their work on chirally catalysed hydrogenation reactions",
+      "born": {
+        "date": "1938-09-03",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Nagoya University",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "Many molecules appear in two different reversed forms that have different chemical and biological effects. Through special catalysts—substances that facilitate chemical reactions without being consumed in them—it is possible to bring about a process in which only one of the reversed forms is produced. In 1968 Ryoji Noyori developed methods for using catalysts with these properties during hydrogenation—reactions in which hydrogen gas is added to a chemical compound. Among other things, this has enabled production of various types of medication."
+      },
+      "facts_source_id": "noyori-facts",
+      "role": {
+        "summary": "Developed highly selective and broadly useful asymmetric hydrogenation catalysts for chemical synthesis.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "noyori-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "noyori-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "k-barry-sharpless",
+      "name": "K. Barry Sharpless",
+      "share": "1/2",
+      "motivation": "for his work on chirally catalysed oxidation reactions",
+      "born": {
+        "date": "1941-04-28",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "The Scripps Research Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Many molecules appear in two different reversed forms that have different chemical and biological effects. Through special catalysts—substances that facilitate chemical reactions without being consumed in them—it is possible to bring about a process in which only one of the reversed forms is produced. In the 1970s Barry Sharpless began developing methods for using catalysts with such properties during oxidation reactions—reactions in which electrons are emitted. Among other things, this has enabled production of various types of medication."
+      },
+      "facts_source_id": "sharpless-facts",
+      "role": {
+        "summary": "Created chiral catalytic oxidation methods that made complex molecules accessible in selectively configured forms.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "sharpless-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "sharpless-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "knowles-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "william-s-knowles"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/knowles/facts/",
+          "path": "sources/knowles-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "noyori-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ryoji-noyori"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/noyori/facts/",
+          "path": "sources/noyori-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "sharpless-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "k-barry-sharpless"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/sharpless/facts/",
+          "path": "sources/sharpless-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The 2001 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Chemistry 2001 - Popular information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Chirally Catalysed Hydrogenation and Oxidation Reactions",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2001-1.pdf",
+          "path": "sources/advanced-chemistryprize2001_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "knowles-nobel-lecture",
+      "title": "Asymmetric Hydrogenations",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "william-s-knowles"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/knowles/lecture/",
+          "path": "sources/knowles-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "knowles-lecture-document",
+      "title": "Asymmetric Hydrogenations",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "william-s-knowles"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/knowles-lecture.pdf",
+          "path": "sources/knowles-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "noyori-nobel-lecture",
+      "title": "Asymmetric Catalysis: Science and Technology",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ryoji-noyori"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/noyori/lecture/",
+          "path": "sources/noyori-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "noyori-lecture-document",
+      "title": "Asymmetric Catalysis: Science and Opportunities",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "ryoji-noyori"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/noyori-lecture.pdf",
+          "path": "sources/noyori-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sharpless-nobel-lecture",
+      "title": "The Search for New Chemical Reactivity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "k-barry-sharpless"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2001/sharpless/lecture/",
+          "path": "sources/sharpless-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "sharpless-lecture-document",
+      "title": "Searching for New Reactivity",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "k-barry-sharpless"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/sharpless-lecture.pdf",
+          "path": "sources/sharpless-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Chiral Catalysis",
+    "one_liner": "Chiral catalysts make it possible to produce one desired mirror-image form of a molecule for research and medicine.",
+    "tags": [
+      "chiral-catalysis",
+      "asymmetric-synthesis",
+      "hydrogenation",
+      "oxidation"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "asymmetric-hydrogenation",
+      "title": "Chirally catalysed hydrogenation creates one desired mirror-image form",
+      "laureate_ids": [
+        "william-s-knowles",
+        "ryoji-noyori"
+      ],
+      "tags": [
+        "chiral-catalysis",
+        "asymmetric-hydrogenation",
+        "drug-synthesis"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a reaction make just one of two mirror-image molecular forms when the two forms can have different biological effects?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Knowles demonstrated chirally catalysed hydrogenation and applied it to L-dOPA; Noyori developed more selective and general hydrogenation catalysts.",
+          "sources": [
+            "knowles-facts",
+            "noyori-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "knowles-nobel-lecture",
+            "noyori-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The methods enabled efficient production of single-enantiomer compounds, including medicines such as L-dOPA and industrially important pharmaceuticals.",
+          "sources": [
+            "knowles-facts",
+            "noyori-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "id": "asymmetric-oxidation",
+      "title": "Chirally catalysed oxidation expands selective molecular construction",
+      "laureate_ids": [
+        "k-barry-sharpless"
+      ],
+      "tags": [
+        "chiral-catalysis",
+        "asymmetric-oxidation",
+        "complex-molecules"
+      ],
+      "story": {
+        "question": {
+          "text": "How can oxidation reactions be directed to build complex molecules in a chosen chiral form?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Sharpless developed chiral catalytic epoxidation and dihydroxylation reactions for selectively constructing complex molecules.",
+          "sources": [
+            "sharpless-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "sharpless-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "These oxidation methods gave chemistry broad new practical routes to complex compounds, including medicines.",
+          "sources": [
+            "sharpless-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Official assets check — 2026-07-27
+
+- Both official Nobel Lecture pages expose a PDF lecture document (Doherty: 1.32 MB; Zinkernagel: 1.07 MB). Direct document download was not attempted after NobelPrize.org returned 403 to ordinary retrieval; Doherty's direct official PDF URL was found in official search results and is retained link-only in the canonical record. The Zinkernagel page did not expose its direct PDF URL in accessible official search text, so its document remains represented by the saved lecture page only.
+- No official slide deck, PPT, or PPTX was identified on either 1996 lecture page. The pages label their file as “Read the Nobel Lecture” PDF, so no `lecture-slides` source or placeholder was created.
+- The saved 1996 prize navigation exposes press release, Speed read, and award ceremony speech. It does not expose a separate official popular-information or scientific-background / advanced-information page. The Speed read is retained as the available popular explanatory material; no absent-page placeholder is created.
+- The press-release figure is scientifically apt (killer T cell simultaneous recognition of virus antigen and self histocompatibility antigen), but accessible official search text provides only “Image: Figure” and a legend, not a complete credit. It is rejected as the overview figure.

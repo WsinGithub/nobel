@@ -1,0 +1,430 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2000",
+  "category": "physics",
+  "year": 2000,
+  "title": "The Nobel Prize in Physics 2000",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2000 was awarded \"for basic work on information and communication technology\" with one half jointly to Zhores I. Alferov and Herbert Kroemer \"for developing semiconductor heterostructures used in high-speed- and opto-electronics\" and the other half to Jack S. Kilby \"for his part in the invention of the integrated circuit\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "zhores-i-alferov",
+      "name": "Zhores I. Alferov",
+      "share": "1/4",
+      "motivation": "for developing semiconductor heterostructures used in high-speed- and opto-electronics",
+      "born": {
+        "date": "1930-03-15",
+        "country": "BY"
+      },
+      "died": {
+        "date": "2019-03-01",
+        "country": "RU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "A.F. Ioffe Physico-Technical Institute",
+          "country": "RU"
+        }
+      ],
+      "work": {
+        "official_text": "Semiconductors, materials with properties between those of electrical conductors and insulators, are the basis for most electronic components. Some components use heterostructures, in which semiconductor materials lie in thin sheets. In 1963, at the same time as but independently of Herbert Kroemer, Zhores Alferov built a heterostructure that acted as a laser. Semiconductor lasers have since become important for the transmission of signals in optical fibers and for storage and reading of data."
+      },
+      "facts_source_id": "alferov-facts",
+      "role": {
+        "summary": "Developed heterostructure lasers that enabled optical-fibre signal transmission and data-storage applications.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "alferov-facts",
+          "popular-information",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "herbert-kroemer",
+      "name": "Herbert Kroemer",
+      "share": "1/4",
+      "motivation": "for developing semiconductor heterostructures used in high-speed- and opto-electronics",
+      "born": {
+        "date": "1928-08-25",
+        "country": "DE"
+      },
+      "died": {
+        "date": "2024-03-08"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, Santa Barbara",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Semiconductors, materials with properties between those of electrical conductors and insulators, are the basis for most electronic components. Some components use heterostructures, in which semiconductor materials lie in thin sheets. In 1957 Herbert Kroemer developed a proposal for a transistor built on heterostructures, and in 1963, at the same time as but independently of Zhores Alferov, Kroemer also built a heterostructure that acted as a laser. These components have since become important in telecommunications, for example."
+      },
+      "facts_source_id": "kroemer-facts",
+      "role": {
+        "summary": "Formulated the heterostructure-transistor proposal and co-developed the heterostructure laser concept.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "kroemer-facts",
+          "popular-information",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "jack-s-kilby",
+      "name": "Jack S. Kilby",
+      "share": "1/2",
+      "motivation": "for his part in the invention of the integrated circuit",
+      "born": {
+        "date": "1923-11-08",
+        "country": "US"
+      },
+      "died": {
+        "date": "2005-06-20",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Texas Instruments",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The discovery of the small electronic component, the transistor, created new opportunities to amplify and control electrical signals. New materials were used and transistors gradually became smaller. Independently of one another, in 1959 Jack Kilby and Robert Noyce showed that many transistors, resistors, and capacitors could be grouped on a single board of semiconductor material. The integrated circuit, or microchip, came to be a vital component in computers and other electronic equipment."
+      },
+      "facts_source_id": "kilby-facts",
+      "role": {
+        "summary": "Built the first integrated circuit, establishing the chip as a practical electronic component.",
+        "tags": [
+          "engineering"
+        ],
+        "sources": [
+          "kilby-facts",
+          "popular-information",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "alferov-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "zhores-i-alferov"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/alferov/facts/",
+          "path": "sources/alferov-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kroemer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "herbert-kroemer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/kroemer/facts/",
+          "path": "sources/kroemer-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kilby-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "jack-s-kilby"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/kilby/facts/",
+          "path": "sources/kilby-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Physics 2000",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Advanced information on the Nobel Prize in Physics 2000",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/advanced-information/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2000.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "alferov-nobel-lecture",
+      "title": "Double Heterostructure Concept and its Applications in Physics, Electronics and Technology",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "zhores-i-alferov"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/alferov/lecture/",
+          "path": "sources/alferov-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "alferov-lecture-document",
+      "title": "Double Heterostructure Concept and its Applications in Physics, Electronics and Technology",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "zhores-i-alferov"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/alferov-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kroemer-nobel-lecture",
+      "title": "Quasi-Electric Fields and Band Offsets: Teaching Electrons New Tricks",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "herbert-kroemer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/kroemer/lecture/",
+          "path": "sources/kroemer-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kroemer-lecture-document",
+      "title": "Quasi-Electric Fields and Band Offsets: Teaching Electrons New Tricks",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "herbert-kroemer"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kroemer-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kilby-nobel-lecture",
+      "title": "Turning Potential into Reality: The Invention of the Integrated Circuit",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "jack-s-kilby"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2000/kilby/lecture/",
+          "path": "sources/kilby-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kilby-lecture-document",
+      "title": "Turning Potential into Reality: The Invention of the Integrated Circuit",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "jack-s-kilby"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kilby-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The foundations of information technology",
+    "one_liner": "Heterostructures made fast electronic and optical devices possible, while the integrated circuit made dense electronic systems practical.",
+    "tags": [
+      "information-technology",
+      "semiconductor-heterostructures",
+      "integrated-circuits"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Semiconductor heterostructures for high-speed and opto-electronics",
+      "laureate_ids": [
+        "zhores-i-alferov",
+        "herbert-kroemer"
+      ],
+      "tags": [
+        "semiconductor-heterostructures",
+        "optoelectronics",
+        "high-speed-electronics"
+      ],
+      "story": {
+        "question": {
+          "text": "How can semiconductor devices be designed to provide faster signal amplification and efficient light generation for communications?",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "The laureates developed heterostructure approaches in which semiconductor layers with different band gaps confine charge carriers and light; these approaches enabled high-speed transistors and semiconductor lasers.",
+          "sources": [
+            "alferov-facts",
+            "kroemer-facts",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Heterostructure devices became central to optical-fibre communication, optical data storage, mobile and satellite communications, and other optoelectronic technologies.",
+          "sources": [
+            "alferov-facts",
+            "popular-information",
+            "ceremony-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "The integrated circuit",
+      "laureate_ids": [
+        "jack-s-kilby"
+      ],
+      "tags": [
+        "integrated-circuits",
+        "microelectronics",
+        "information-technology"
+      ],
+      "story": {
+        "question": {
+          "text": "How could electronic systems avoid the time-consuming and error-prone assembly of large numbers of discrete components?",
+          "sources": [
+            "ceremony-speech",
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Kilby demonstrated that transistors, resistors and capacitors could be grouped on a single semiconductor board, producing the integrated circuit or microchip.",
+          "sources": [
+            "kilby-facts",
+            "popular-information",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The chip became a vital component in computers and other electronic equipment and helped drive the rapid development of modern information technology.",
+          "sources": [
+            "kilby-facts",
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

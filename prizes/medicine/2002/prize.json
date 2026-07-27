@@ -1,0 +1,151 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2002",
+  "category": "medicine",
+  "year": 2002,
+  "title": "The Nobel Prize in Physiology or Medicine 2002",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2002 was awarded jointly to Sydney Brenner, H. Robert Horvitz and John E. Sulston \"for their discoveries concerning genetic regulation of organ development and programmed cell death\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sydney-brenner",
+      "name": "Sydney Brenner",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning genetic regulation of organ development and programmed cell death",
+      "born": {
+        "date": "1927-01-13",
+        "country": "ZA"
+      },
+      "died": {
+        "date": "2019-04-05",
+        "country": "SG"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "The Molecular Sciences Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "At the beginning of an organism's life, the number of cells it contains increases rapidly. New cells are formed throughout its lifetime, but cells also die in order to maintain a balance in the number of cells in existence. This process is regulated by genes and is called programmed cell death. Groundbreaking in the understanding of this phenomenon were studies on the development of the small roundworm Caenorhabditis elegans, conducted by Sydney Brenner in the mid-1970s. Brenner's work made it possible to link genetic analysis to cell division and organ formation."
+      },
+      "facts_source_id": "brenner-facts",
+      "role": {
+        "summary": "Established Caenorhabditis elegans as a genetically tractable model for connecting mutations to cell division, differentiation and organ formation.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["brenner-facts", "press-release", "ceremony-speech", "brenner-nobel-lecture"]
+      }
+    },
+    {
+      "id": "h-robert-horvitz",
+      "name": "H. Robert Horvitz",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning genetic regulation of organ development and programmed cell death",
+      "born": {
+        "date": "1947-05-08",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "At the beginning of an organism's life, the number of cells it contains increases rapidly. New cells are formed throughout its lifetime, but cells also die in order to maintain a balance in the number of cells in existence. This process is regulated by genes and is called programmed cell death. Through his studies of the roundworm Caenorhabditis elegans, in 1986, Robert Horvitz identified two of the genes needed for programmed cell death to occur. He later showed that another gene protects against cell death, and also identified genes that regulate how dead cells are removed."
+      },
+      "facts_source_id": "horvitz-facts",
+      "role": {
+        "summary": "Identified and characterized genes that execute, prevent and clear programmed cell death in C. elegans.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["horvitz-facts", "press-release", "ceremony-speech", "horvitz-nobel-lecture"]
+      }
+    },
+    {
+      "id": "john-e-sulston",
+      "name": "John E. Sulston",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning genetic regulation of organ development and programmed cell death",
+      "born": {
+        "date": "1942-03-27",
+        "country": "GB"
+      },
+      "died": {
+        "date": "2018-03-06",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "The Wellcome Trust Sanger Institute",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "At the beginning of an organism's life, the number of cells it contains increases rapidly. New cells are formed throughout its lifetime, but cells also die in order to maintain a balance in the number of cells in existence. This process is regulated by genes and is called programmed cell death. In 1976, John Sulston described in detail how the cells of the roundworm Caenorhabditis elegans divided and matured, and showed that certain cells' deaths were a part of the organism's normal development. He also discovered that the first mutation in a gene that is active in the cell-death process."
+      },
+      "facts_source_id": "sulston-facts",
+      "role": {
+        "summary": "Mapped invariant C. elegans cell lineages and showed that programmed cell deaths are a normal, genetically accessible part of development.",
+        "tags": ["empirical"],
+        "sources": ["sulston-facts", "press-release", "ceremony-speech", "sulston-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2002/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "brenner-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["sydney-brenner"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2002/brenner/facts/", "path": "sources/brenner-facts_2026-07-27.html"}]},
+    {"id": "horvitz-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["h-robert-horvitz"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2002/horvitz/facts/", "path": "sources/horvitz-facts_2026-07-27.html"}]},
+    {"id": "sulston-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["john-e-sulston"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2002/sulston/facts/", "path": "sources/sulston-facts_2026-07-27.html"}]},
+    {"id": "press-release", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2002/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "ceremony-speech", "kind": "presentation-speech", "priority": "P1", "title": "Award ceremony speech", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2002/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html"}]},
+    {"id": "brenner-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "Nature's Gift to Science", "laureate_ids": ["sydney-brenner"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2002/brenner/lecture/", "path": "sources/brenner-lecture-page_2026-07-27.html"}]},
+    {"id": "horvitz-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "Worms, Life and Death", "laureate_ids": ["h-robert-horvitz"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2002/horvitz/lecture/", "path": "sources/horvitz-lecture-page_2026-07-27.html"}]},
+    {"id": "sulston-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "C. elegans: The Cell Lineage and Beyond", "laureate_ids": ["john-e-sulston"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2002/sulston/lecture/", "path": "sources/sulston-lecture-page_2026-07-27.html"}]},
+    {"id": "brenner-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "Nature's Gift to Science", "laureate_ids": ["sydney-brenner"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/brenner-lecture.pdf"}]},
+    {"id": "horvitz-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "Worms, Life and Death", "laureate_ids": ["h-robert-horvitz"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/horvitz-lecture.pdf"}]},
+    {"id": "sulston-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "C. elegans: The Cell Lineage and Beyond", "laureate_ids": ["john-e-sulston"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/sulston-lecture.pdf"}]}
+  ],
+  "display": {
+    "label": "Genes That Guide Development and Cell Death",
+    "one_liner": "Studies of C. elegans revealed how genes direct organ development and a programmed cellular death process shared with higher species.",
+    "tags": ["caenorhabditis-elegans", "development", "programmed-cell-death"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "c-elegans-as-a-genetic-model-for-development",
+      "title": "A genetic model for multicellular development",
+      "laureate_ids": ["sydney-brenner"],
+      "tags": ["caenorhabditis-elegans", "development", "genetics"],
+      "story": {
+        "question": {"text": "How can the genetic control of cell differentiation and organ development be studied in a multicellular organism simple enough for individual cells and mutations to be followed?", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Brenner established C. elegans as a genetically amenable, transparent multicellular model and linked induced mutations to cell division, differentiation and organ development.", "sources": ["brenner-facts", "press-release", "ceremony-speech", "brenner-nobel-lecture"]},
+        "significance": {"text": "The model system made it possible to trace development from fertilized egg to adult and provided the experimental foundation for the prize's later genetic discoveries.", "sources": ["press-release", "ceremony-speech"]}
+      }
+    },
+    {
+      "id": "cell-lineage-reveals-programmed-death-in-development",
+      "title": "Cell lineage reveals programmed death during development",
+      "laureate_ids": ["john-e-sulston"],
+      "tags": ["cell-lineage", "programmed-cell-death", "caenorhabditis-elegans"],
+      "story": {
+        "question": {"text": "Do individual cells follow a reproducible developmental program, including a normal pattern of cell deaths?", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Sulston mapped cell divisions and differentiation in C. elegans, showed that specific cells reproducibly die during normal development, and identified a mutation in the cell-death process.", "sources": ["sulston-facts", "press-release", "ceremony-speech", "sulston-nobel-lecture"]},
+        "significance": {"text": "His cell lineage made programmed cell death observable in a living organism and opened it to genetic analysis.", "sources": ["press-release", "ceremony-speech"]}
+      }
+    },
+    {
+      "id": "genes-that-execute-and-prevent-cell-death",
+      "title": "Genes that execute and prevent programmed cell death",
+      "laureate_ids": ["h-robert-horvitz"],
+      "tags": ["programmed-cell-death", "death-genes", "caenorhabditis-elegans"],
+      "story": {
+        "question": {"text": "Is programmed cell death controlled by specific genes, and how do those genes interact?", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Horvitz identified ced-3 and ced-4 as genes needed to execute cell death, showed that ced-9 protects against it, and identified genes that direct removal of dead cells.", "sources": ["horvitz-facts", "press-release", "ceremony-speech", "horvitz-nobel-lecture"]},
+        "significance": {"text": "The work established a genetic cell-death program and helped reveal related, evolutionarily conserved pathways in humans.", "sources": ["press-release", "ceremony-speech"]}
+      }
+    }
+  ]
+}

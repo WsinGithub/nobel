@@ -1,0 +1,140 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1990",
+  "category": "medicine",
+  "year": 1990,
+  "title": "The Nobel Prize in Physiology or Medicine 1990",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1990 was awarded jointly to Joseph E. Murray and E. Donnall Thomas \"for their discoveries concerning organ and cell transplantation in the treatment of human disease\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "joseph-e-murray",
+      "name": "Joseph E. Murray",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning organ and cell transplantation in the treatment of human disease",
+      "born": { "date": "1919-04-01", "country": "US" },
+      "died": { "date": "2012-11-26", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Brigham and Women's Hospital", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The human body has many different organs with different tasks. If an organ is unable to perform its task, a person cannot live normally without external help. Because the immune system rejects foreign bodies, transferring organs from one person to another was long thought impossible. However, in 1954 Joseph Murray avoided rejection using radiotherapy and immunosuppressants, successfully transplanting a kidney between identical twins. This paved the way for other organ transplants."
+      },
+      "facts_source_id": "murray-facts",
+      "role": {
+        "summary": "Developed kidney-transplant surgery and used irradiation and immunosuppressive treatment to overcome organ-graft rejection.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["press-release", "ceremony-speech", "murray-nobel-lecture"]
+      }
+    },
+    {
+      "id": "e-donnall-thomas",
+      "name": "E. Donnall Thomas",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning organ and cell transplantation in the treatment of human disease",
+      "born": { "date": "1920-03-15", "country": "US" },
+      "died": { "date": "2012-10-20", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Fred Hutchinson Cancer Research Center", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The formation of blood cells takes place in bone marrow, and malfunctioning of bone marrow cells can lead to illnesses such as leukemia. From the mid-1950s Donnall Thomas developed methods of providing new bone marrow cells for people through transplants. Using radiation and chemotherapy, the body’s own bone marrow cells are killed and the immune system’s rejection mechanism is subdued. Bone marrow cells from a donor are then provided through a blood transfusion."
+      },
+      "facts_source_id": "thomas-facts",
+      "role": {
+        "summary": "Established bone-marrow transplantation, including donor-cell engraftment and methods to reduce graft-versus-host reaction.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["press-release", "ceremony-speech", "thomas-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1990/summary/", "path": "sources/summary_2026-07-27.html" }]
+    },
+    {
+      "id": "murray-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["joseph-e-murray"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1990/murray/facts/", "path": "sources/murray-facts_2026-07-27.html" }]
+    },
+    {
+      "id": "thomas-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["e-donnall-thomas"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1990/thomas/facts/", "path": "sources/thomas-facts_2026-07-27.html" }]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1990/press-release/", "path": "sources/press-release_2026-07-27.html" }]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1990/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }]
+    },
+    {
+      "id": "murray-nobel-lecture",
+      "title": "The First Successful Organ Transplants in Man",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["joseph-e-murray"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1990/murray/lecture/", "path": "sources/murray-nobel-lecture-page_2026-07-27.html" }]
+    },
+    {
+      "id": "thomas-nobel-lecture",
+      "title": "Bone Marrow Transplantation - Past, Present and Future",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["e-donnall-thomas"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1990/thomas/lecture/", "path": "sources/thomas-nobel-lecture-page_2026-07-27.html" }]
+    },
+    {
+      "id": "thomas-lecture-document",
+      "title": "Bone Marrow Transplantation - Past, Present and Future",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["e-donnall-thomas"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/thomas-lecture.pdf" }]
+    }
+  ],
+  "display": {
+    "label": "Transplantation Becomes Treatment",
+    "one_liner": "Kidney and bone-marrow transplantation became practical treatments by controlling immune rejection and graft-versus-host disease.",
+    "tags": ["transplantation", "immunosuppression", "bone-marrow"],
+    "sources": ["press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Making organ transplantation a clinical treatment",
+      "laureate_ids": ["joseph-e-murray"],
+      "tags": ["empirical", "engineering"],
+      "story": {
+        "question": { "text": "How could a transplanted organ function in another person despite immune rejection?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Murray developed kidney-transplant techniques, first succeeded between identical twins, and showed that irradiation and then azathioprine could diminish rejection sufficiently for transplantation beyond genetically identical recipients.", "sources": ["press-release", "ceremony-speech", "murray-nobel-lecture"] },
+        "significance": { "text": "The official account identifies this progress as opening transplantation of kidneys from deceased donors and, subsequently, other organs including liver, pancreas and heart.", "sources": ["press-release"] }
+      }
+    },
+    {
+      "title": "Bone-marrow transplantation for blood disease",
+      "laureate_ids": ["e-donnall-thomas"],
+      "tags": ["conceptual", "empirical", "engineering"],
+      "story": {
+        "question": { "text": "Could donor marrow restore blood formation after disease treatment without a fatal graft-versus-host reaction?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Thomas showed that intravenously infused marrow cells could repopulate marrow and produce new blood cells, while methotrexate and donor matching could diminish graft-versus-host reaction.", "sources": ["press-release", "ceremony-speech", "thomas-nobel-lecture"] },
+        "significance": { "text": "Bone-marrow transplantation became a way to cure leukemia, aplastic anemia and severe inherited blood or immune disorders.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

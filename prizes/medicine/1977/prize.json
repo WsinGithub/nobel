@@ -1,0 +1,112 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1977",
+  "category": "medicine",
+  "year": 1977,
+  "title": "The Nobel Prize in Physiology or Medicine 1977",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1977 was divided, one half jointly to Roger Guillemin and Andrew V. Schally \"for their discoveries concerning the peptide hormone production of the brain\" and the other half to Rosalyn Yalow \"for the development of radioimmunoassays of peptide hormones\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Peptide hormones made measurable",
+    "one_liner": "The prize recognized the brain's hormone-releasing signals and the radioimmunoassay that made peptide hormones precisely measurable.",
+    "tags": ["endocrinology", "peptide-hormones", "radioimmunoassay"],
+    "sources": ["press-release", "ceremony-speech"]
+  },
+  "laureates": [
+    {
+      "id": "roger-guillemin",
+      "name": "Roger Guillemin",
+      "share": "1/4",
+      "motivation": "for their discoveries concerning the peptide hormone production of the brain",
+      "born": {"date": "1924-01-11", "country": "FR"},
+      "died": {"date": "2024-02-21", "country": "US"},
+      "affiliations_at_award": [{"organization": "The Salk Institute", "country": "US"}],
+      "work": {
+        "official_text": "Hormones are substances that convey signals between different parts of the body and regulate their functions. Around the pituitary in the brain, Releasing hormones serve to release other hormones and are formed around the pituitary gland. The releasing hormones occur in very small amounts. From large quantities of pig brains and lamb brains respectively, Roger Guillemin and Andrew Schally separately extracted a sufficient amount of releasing hormone to determine its structure in 1969. They subsequently were able to produce it with chemical methods."
+      },
+      "role": {
+        "summary": "Independently isolated, identified and chemically synthesized hypothalamic releasing hormones.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "guillemin-facts"
+    },
+    {
+      "id": "andrew-v-schally",
+      "name": "Andrew V. Schally",
+      "share": "1/4",
+      "motivation": "for their discoveries concerning the peptide hormone production of the brain",
+      "born": {"date": "1926-11-30", "country": "LT"},
+      "died": {"date": "2024-10-17", "country": "US"},
+      "affiliations_at_award": [{"organization": "Veterans Administration Hospital", "country": "US"}],
+      "work": {
+        "official_text": "Hormones are substances that convey signals between different parts of the body and regulate their functions. Around the pituitary in the brain, Releasing hormones serve to release other hormones and are formed around the pituitary gland. The releasing hormones occur in very small amounts. From large quantities of pig brains and lamb brains respectively, Andrew Schally and Roger Guillemin separately extracted a sufficient amount of releasing hormone to determine its structure in 1969. They subsequently were able to produce it with chemical methods."
+      },
+      "role": {
+        "summary": "Independently purified, determined the structure of and synthesized hypothalamic releasing hormones.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "schally-facts"
+    },
+    {
+      "id": "rosalyn-yalow",
+      "name": "Rosalyn Yalow",
+      "share": "1/2",
+      "motivation": "for the development of radioimmunoassays of peptide hormones",
+      "born": {"date": "1921-07-19", "country": "US"},
+      "died": {"date": "2011-05-30", "country": "US"},
+      "affiliations_at_award": [{"organization": "Veterans Administration Hospital", "country": "US"}],
+      "work": {
+        "official_text": "Rosalyn Yalow was a nuclear physicist. She developed radioimmunoassay (RIA) together with doctor Solomon Berson. RIA is used to measure small concentrations of substances in the body, such as hormones in the blood. Yalow and Berson tracked insulin by injecting radioactive iodine into patients' blood. Because the method is so precise, they were able to prove that type 2 diabetes is caused by the body's inefficient use of insulin. Previously it was thought that the disease was caused by a lack of insulin."
+      },
+      "role": {
+        "summary": "Co-developed radioimmunoassay, a highly sensitive method for measuring peptide hormones in body fluids.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "yalow-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "hypothalamic-releasing-hormones",
+      "title": "Chemical signals from brain to pituitary",
+      "laureate_ids": ["roger-guillemin", "andrew-v-schally"],
+      "tags": ["hypothalamus", "pituitary", "releasing-hormones"],
+      "story": {
+        "question": {"text": "How the brain chemically directs the pituitary's release of hormones was unknown.", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Working independently, Guillemin and Schally isolated hypothalamic releasing hormones, determined their structures and synthesized them.", "sources": ["press-release", "ceremony-speech"]},
+        "significance": {"text": "Their discoveries founded modern hypothalamic research and transferred a new understanding of brain-to-endocrine signaling into clinical work.", "sources": ["press-release", "ceremony-speech"]}
+      }
+    },
+    {
+      "id": "radioimmunoassay-of-peptide-hormones",
+      "title": "Measuring trace peptide hormones",
+      "laureate_ids": ["rosalyn-yalow"],
+      "tags": ["radioimmunoassay", "hormone-measurement", "endocrinology"],
+      "story": {
+        "question": {"text": "Peptide hormones occur in blood at concentrations too low for the available quantitative methods.", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Yalow and Berson used the competition between radioactive and unlabelled insulin for antibodies to quantify hormone concentrations.", "sources": ["press-release", "ceremony-speech"]},
+        "significance": {"text": "Radioimmunoassay made hormone measurement highly sensitive and opened a new era of endocrinological and biomedical research.", "sources": ["press-release", "ceremony-speech"]}
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1977/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "guillemin-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["roger-guillemin"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1977/guillemin/facts/", "path": "sources/guillemin-facts_2026-07-27.html"}]},
+    {"id": "schally-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["andrew-v-schally"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1977/schally/facts/", "path": "sources/schally-facts_2026-07-27.html"}]},
+    {"id": "yalow-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["rosalyn-yalow"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1977/yalow/facts/", "path": "sources/yalow-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "Press release", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1977/press-release/"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1977/ceremony-speech/"}]},
+    {"id": "guillemin-lecture", "title": "Peptides in the Brain. The New Endocrinology of the Neuron", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["roger-guillemin"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1977/guillemin/lecture/"}]},
+    {"id": "guillemin-lecture-document", "title": "Peptides in the Brain. The New Endocrinology of the Neuron", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["roger-guillemin"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/guillemin-lecture.pdf"}]},
+    {"id": "schally-lecture-document", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["andrew-v-schally"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/schally-lecture.pdf"}]},
+    {"id": "yalow-lecture", "title": "Radioimmunoassay: A Probe for Fine Structure of Biological Systems", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["rosalyn-yalow"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1977/yalow/lecture/"}]},
+    {"id": "yalow-lecture-document", "title": "Radioimmunoassay: A Probe for Fine Structure of Biological Systems", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["rosalyn-yalow"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf"}]},
+    {"id": "guillemin-banquet-speech", "title": "Banquet speech", "kind": "banquet-speech", "priority": "P1", "laureate_ids": ["roger-guillemin"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1977/guillemin/speech/"}]},
+    {"id": "yalow-banquet-speech", "title": "Banquet speech", "kind": "banquet-speech", "priority": "P1", "laureate_ids": ["rosalyn-yalow"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1977/yalow/speech/"}]}
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1973",
+  "category": "chemistry",
+  "year": 1973,
+  "title": "The Nobel Prize in Chemistry 1973",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1973 was awarded jointly to Ernst Otto Fischer and Geoffrey Wilkinson \"for their pioneering work, performed independently, on the chemistry of the organometallic, \u0073\u006f called \u0073andwich compounds\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ernst-otto-fischer",
+      "name": "Ernst Otto Fischer",
+      "share": "1/2",
+      "motivation": "for their pioneering work, performed independently, on the chemistry of the organometallic, \u0073\u006f called \u0073andwich compounds",
+      "born": { "date": "1918-11-10", "country": "DE" },
+      "died": { "date": "2007-07-23", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Technical University", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "The world around us is made up of atoms that are assembled in molecules. Even though there is an enormous number of molecules in nature, it is possible to synthesize molecules in the laboratory that are not found in nature. In 1952 Ernst Otto Fischer and Geoffrey Wilkinson, working independently of one another, revealed a new type of chemical compound consisting of a carbon compound and a metallic atom. In these \u0073andwich structures, which do not exist in nature, two ring-shaped carbon compounds enclose a metallic atom on each side."
+      },
+      "facts_source_id": "fischer-facts",
+      "role": {
+        "summary": "Independently established the chemistry of organometallic \u0073andwich compounds and extended it to new metal–carbon complexes.",
+        "tags": ["empirical"],
+        "sources": ["fischer-facts", "press-release", "fischer-nobel-lecture"]
+      }
+    },
+    {
+      "id": "geoffrey-wilkinson",
+      "name": "Geoffrey Wilkinson",
+      "share": "1/2",
+      "motivation": "for their pioneering work, performed independently, on the chemistry of the organometallic, \u0073\u006f called \u0073andwich compounds",
+      "born": { "date": "1921-07-14", "country": "GB" },
+      "died": { "date": "1996-09-26", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "Imperial College", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "The world around us is made up of atoms that are assembled in molecules. Even though there is an enormous number of molecules in nature, it is possible to synthesize molecules in the laboratory that are not found in nature. In 1952 Geoffrey Wilkinson and Ernst Otto Fischer, working independently of one another, revealed a new type of chemical compound consisting of a carbon compound and a metallic atom. In these \u0073andwich structures, which do not exist in nature, two ring-shaped carbon compounds enclose a metallic atom on each side."
+      },
+      "facts_source_id": "wilkinson-facts",
+      "role": {
+        "summary": "Independently established the bonding and chemistry of organometallic \u0073andwich compounds and developed stable transition-metal alkyl chemistry.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["wilkinson-facts", "press-release", "wilkinson-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1973/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "fischer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["ernst-otto-fischer"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1973/fischer/facts/", "path": "sources/fischer-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "wilkinson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["geoffrey-wilkinson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1973/wilkinson/facts/", "path": "sources/wilkinson-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1973 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1973/press-release/", "path": "sources/press-release_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1973/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "fischer-nobel-lecture",
+      "title": "On the Road to Carbene and Carbyne Complexes",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["ernst-otto-fischer"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1973/fischer/lecture/", "path": "sources/fischer-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "fischer-lecture-document",
+      "title": "On the Road to Carbene and Carbyne Complexes",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["ernst-otto-fischer"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fischer-lecture.pdf", "path": "sources/fischer-lecture_2026-07-27.pdf" }
+      ]
+    },
+    {
+      "id": "wilkinson-nobel-lecture",
+      "title": "The Long Search for Stable Transition Metal Alkyls",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["geoffrey-wilkinson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1973/wilkinson/lecture/", "path": "sources/wilkinson-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "wilkinson-lecture-document",
+      "title": "The Long Search for Stable Transition Metal Alkyls",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["geoffrey-wilkinson"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/wilkinson-lecture.pdf", "path": "sources/wilkinson-lecture_2026-07-27.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Organometallic sandwich compounds",
+    "one_liner": "Independent work established a new class of metal–carbon structures with a metal atom held between molecular rings.",
+    "tags": ["organometallic-chemistry", "sandwich-compounds", "chemical-bonding"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Independent establishment of organometallic \u0073andwich-compound chemistry",
+      "laureate_ids": ["ernst-otto-fischer", "geoffrey-wilkinson"],
+      "tags": ["organometallic-chemistry", "chemical-bonding", "metal-carbon-compounds"],
+      "story": {
+        "question": {
+          "text": "What structures and bonding principles are possible when carbon-based rings bind directly to a metal atom?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Working independently, Fischer and Wilkinson established a new class of organometallic compounds in which a metal atom is enclosed between ring-shaped carbon compounds, and developed the chemistry needed to understand and extend these structures.",
+          "sources": ["fischer-facts", "wilkinson-facts", "press-release", "fischer-nobel-lecture", "wilkinson-nobel-lecture"]
+        },
+        "significance": {
+          "text": "Their work opened a broad field of organometallic chemistry with consequences for chemical bonding, synthesis and catalysis.",
+          "sources": ["press-release", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

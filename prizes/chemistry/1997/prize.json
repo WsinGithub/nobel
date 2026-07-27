@@ -1,0 +1,114 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1997",
+  "category": "chemistry",
+  "year": 1997,
+  "title": "The Nobel Prize in Chemistry 1997",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1997 was divided, one half jointly to Paul D. Boyer and John E. Walker \"for their elucidation of the enzymatic mechanism underlying the synthesis of adenosine triphosphate (ATP)\" and the other half to Jens C. Skou \"for the first discovery of an ion-transporting enzyme, Na+, K+ -ATPase\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "paul-d-boyer",
+      "name": "Paul D. Boyer",
+      "share": "1/4",
+      "motivation": "for their elucidation of the enzymatic mechanism underlying the synthesis of adenosine triphosphate (ATP)",
+      "born": { "date": "1918-07-31", "country": "US" },
+      "died": { "date": "2018-06-02", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California, Los Angeles", "country": "US" }
+      ],
+      "work": {
+        "official_text": "All life requires energy. In both plants and animals, energy is stored and transported by a special molecule, adenosine triphosphate (ATP). Photosynthesis and respiration generate a flow of hydrogen ions, which are used to build up ATP molecules with the help of ATP synthase, an enzyme that facilitates the process without being incorporated in the final product. In 1974 Paul Boyer presented a theory explaining how ATP synthase works. The theory was substantiated in 1994 when John Walker used X-ray crystallography to determine the structure of ATP synthase."
+      },
+      "facts_source_id": "boyer-facts",
+      "role": {
+        "summary": "Developed the binding-change mechanism that explained how ATP synthase couples proton-driven rotation to ATP synthesis.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["boyer-facts", "press-release", "ceremony-speech", "boyer-nobel-lecture"]
+      }
+    },
+    {
+      "id": "john-e-walker",
+      "name": "John E. Walker",
+      "share": "1/4",
+      "motivation": "for their elucidation of the enzymatic mechanism underlying the synthesis of adenosine triphosphate (ATP)",
+      "born": { "date": "1941-01-07", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "MRC Laboratory of Molecular Biology", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "All life requires energy. In both plants and animals, energy is stored and transported by a special molecule, adenosine triphosphate (ATP). Photosynthesis and respiration generate a flow of hydrogen ions, which are used to build up ATP molecules with the help of ATP synthase, an enzyme that facilitates the process without being incorporated in the final product. In 1974 Paul Boyer presented a theory explaining how ATP synthase works. The theory was substantiated in 1994 when John Walker used X-ray crystallography to determine the structure of ATP synthase."
+      },
+      "facts_source_id": "walker-facts",
+      "role": {
+        "summary": "Resolved the ATP synthase F1 structure by X-ray crystallography, providing the molecular evidence for the rotary mechanism.",
+        "tags": ["empirical"],
+        "sources": ["walker-facts", "press-release", "ceremony-speech", "walker-nobel-lecture"]
+      }
+    },
+    {
+      "id": "jens-c-skou",
+      "name": "Jens C. Skou",
+      "share": "1/2",
+      "motivation": "for the first discovery of an ion-transporting enzyme, Na+, K+ -ATPase",
+      "born": { "date": "1918-10-08", "country": "DK" },
+      "died": { "date": "2018-05-28", "country": "DK" },
+      "affiliations_at_award": [
+        { "organization": "Aarhus University", "country": "DK" }
+      ],
+      "work": {
+        "official_text": "Many of the cell’s functions, such as those concerned with nerve impulses, muscular contractions and digestion, require that the concentration of potassium ions inside the cell is higher than outside it, whereas the concentration of sodium ions must be lower inside than outside. It takes a great deal of energy to bring this about. The energy is stored in a special substance, adenosine triphosphate (ATP). In 1957 Jens Christian Skou discovered an enzyme, Na+/K+-ATPase, that serves as a sort of biological pump to transport ions."
+      },
+      "facts_source_id": "skou-facts",
+      "role": {
+        "summary": "Discovered the ATP-driven sodium-potassium pump that maintains cellular ion balance.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["skou-facts", "press-release", "ceremony-speech", "skou-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1997/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "boyer-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["paul-d-boyer"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1997/boyer/facts/", "path": "sources/boyer-facts_2026-07-27.html" }] },
+    { "id": "walker-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["john-e-walker"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1997/walker/facts/", "path": "sources/walker-facts_2026-07-27.html" }] },
+    { "id": "skou-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["jens-c-skou"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1997/skou/facts/", "path": "sources/skou-facts_2026-07-27.html" }] },
+    { "id": "press-release", "title": "The Nobel Prize in Chemistry 1997", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1997/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "boyer-nobel-lecture", "title": "Energy, Life, and ATP", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["paul-d-boyer"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1997/boyer/lecture/", "path": "sources/boyer-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "boyer-lecture-document", "title": "The ATP synthase - a splendid molecular machine", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["paul-d-boyer"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/boyer-lecture.pdf", "path": "sources/boyer-lecture-document_2026-07-27.pdf" }] },
+    { "id": "walker-nobel-lecture", "title": "ATP Synthesis by Rotary Catalysis", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["john-e-walker"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1997/walker/lecture/", "path": "sources/walker-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "walker-lecture-document", "title": "ATP Synthesis by Rotary Catalysis", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["john-e-walker"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2024/06/walker-nobel-lecture.pdf", "path": "sources/walker-lecture-document_2026-07-27.pdf" }] },
+    { "id": "skou-nobel-lecture", "title": "The Identification of the Sodium-Potassium Pump", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["jens-c-skou"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1997/skou/lecture/", "path": "sources/skou-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "skou-lecture-document", "title": "The Identification of the Sodium Pump", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["jens-c-skou"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/skou-lecture.pdf", "path": "sources/skou-lecture-document_2026-07-27.pdf" }] }
+  ],
+  "display": {
+    "label": "ATP Synthesis and Ion Pumps",
+    "one_liner": "ATP synthase makes the cell's energy currency by rotary catalysis, while the sodium-potassium pump spends it to maintain ion balance.",
+    "tags": ["atp-synthase", "rotary-catalysis", "ion-pumps"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "ATP synthase and rotary catalysis",
+      "laureate_ids": ["paul-d-boyer", "john-e-walker"],
+      "tags": ["atp-synthase", "rotary-catalysis", "binding-change-mechanism"],
+      "story": {
+        "question": { "text": "How does ATP synthase convert the proton flow across a membrane into the formation and release of ATP?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Boyer proposed the binding-change mechanism, in which rotation of an asymmetric central subunit drives cyclic structural changes at the catalytic sites; Walker's X-ray structure of the F1 part provided the molecular blueprint that substantiated this account.", "sources": ["press-release", "ceremony-speech", "boyer-nobel-lecture", "walker-nobel-lecture"] },
+        "significance": { "text": "The work explained a central molecular machine that stores the energy from respiration and photosynthesis in ATP, the shared energy currency of living cells.", "sources": ["summary", "press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "The sodium-potassium ion pump",
+      "laureate_ids": ["jens-c-skou"],
+      "tags": ["na-k-atpase", "ion-transport", "membrane-pumps"],
+      "story": {
+        "question": { "text": "What enzyme uses ATP to maintain the unequal sodium and potassium concentrations across a cell membrane?", "sources": ["summary", "ceremony-speech"] },
+        "advance": { "text": "Skou discovered Na+/K+-ATPase, an ATP-powered enzyme that transports potassium ions into cells and sodium ions in the opposite direction.", "sources": ["summary", "press-release", "ceremony-speech", "skou-nobel-lecture"] },
+        "significance": { "text": "The discovery established the first ion-transporting enzyme and opened the way to understanding ion pumps essential for nerve impulses, muscle contraction, digestion and drug action.", "sources": ["summary", "ceremony-speech"] }
+      }
+    }
+  ]
+}

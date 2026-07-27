@@ -1,0 +1,133 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1982",
+  "category": "chemistry",
+  "year": 1982,
+  "title": "The Nobel Prize in Chemistry 1982",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1982 was awarded to Aaron Klug \"for his development of crystallographic electron microscopy and his structural elucidation of biologically important nucleic acid-protein complexes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "aaron-klug",
+      "name": "Aaron Klug",
+      "share": "1/1",
+      "motivation": "for his development of crystallographic electron microscopy and his structural elucidation of biologically important nucleic acid-protein complexes",
+      "born": { "date": "1926-08-11", "country": "LT" },
+      "died": { "date": "2018-11-20" },
+      "affiliations_at_award": [
+        { "organization": "MRC Laboratory of Molecular Biology", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "One important tool in the mapping of biologically important substances is x-ray crystallography, in which x-rays create diffraction patterns that allow scientists to determine their structures. In electron microscopy, beams of electrons create images of microscopic phenomena. During the 1960s, Aaron Klug combined methods from x-ray crystallography with electron microscopy in order to study complex structures of DNA and proteins in organisms such as various viruses and in chromatin, which forms the chromosomes inside cell nuclei."
+      },
+      "facts_source_id": "klug-facts",
+      "role": {
+        "summary": "Combined electron microscopy with diffraction-based analysis to recover high-resolution structures of viruses, chromatin and other nucleic acid-protein assemblies.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["klug-facts", "press-release", "ceremony-speech", "klug-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1982/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "klug-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["aaron-klug"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1982/klug/facts/", "path": "sources/klug-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1982 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1982/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1982/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "klug-nobel-lecture",
+      "title": "From Macromolecules to Biological Assemblies",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["aaron-klug"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1982/klug/lecture/", "path": "sources/klug-nobel-lecture-page-browser-text_2026-07-27-2.html" }
+      ]
+    },
+    {
+      "id": "klug-lecture-document",
+      "title": "From Macromolecules to Biological Assemblies",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["aaron-klug"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/klug-lecture.pdf", "path": "sources/klug-lecture_2026-07-27.pdf" }
+      ]
+    },
+    {
+      "id": "klug-nobel-lecture-page-original",
+      "title": "Initial browser-text snapshot: Aaron Klug — Nobel Lecture",
+      "kind": "official-page-snapshot",
+      "priority": "P1",
+      "laureate_ids": ["aaron-klug"],
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1982/klug/lecture/", "path": "sources/klug-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Crystallographic electron microscopy",
+    "one_liner": "Electron microscopy combined with diffraction methods revealed the structures of biologically important nucleic acid-protein assemblies.",
+    "tags": ["electron-microscopy", "x-ray-crystallography", "structural-biology", "nucleic-acid-protein-complexes"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Structural determination of biological molecular assemblies",
+      "laureate_ids": ["aaron-klug"],
+      "tags": ["electron-microscopy", "diffraction-methods", "viruses", "chromatin", "structural-biology"],
+      "story": {
+        "question": {
+          "text": "How could the structures of large biological molecular aggregates be determined when they could not generally be prepared as ordered three-dimensional crystals for conventional X-ray diffraction?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Klug combined electron microscopy with diffraction principles and mathematical manipulation of low-dose images, then reconstructed three-dimensional structures from views in different projection directions.",
+          "sources": ["klug-facts", "press-release", "ceremony-speech", "klug-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The method made high-resolution structural investigation possible for functionally important nucleic acid-protein complexes, including viruses and chromatin, clarifying how complex biological assemblies form and function.",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "validation": [
+          {
+            "text": "The official press release notes that Klug's tobacco mosaic virus studies described a helical nucleic-acid thread interacting with 2,130 identical protein molecules and detailed virus-particle formation from its nucleic-acid and protein constituents.",
+            "sources": ["press-release"]
+          }
+        ]
+      }
+    }
+  ]
+}

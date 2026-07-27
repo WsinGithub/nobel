@@ -33,21 +33,20 @@ class CountryMappingTests(unittest.TestCase):
         for path in facts_paths:
             with self.subTest(path=path.relative_to(validate.ROOT)):
                 snapshot = validate.extract_facts_snapshot(path)
-                official_affiliations = snapshot["affiliations"]
-                if official_affiliations is None:
-                    continue
-                for affiliation in official_affiliations.split(";"):
-                    if "," not in affiliation:
-                        continue
-                    country_name = validate.normalize_official_country_name(
-                        affiliation.rsplit(",", 1)[-1].strip()
-                    )
-                    if not country_name:
-                        continue
-                    validate.country_code_for(
-                        country_name,
-                        str(path.relative_to(validate.ROOT)),
-                    )
+                record = validate.load_json(path.parents[1] / "prize.json")
+                laureate = next(
+                    (
+                        candidate
+                        for candidate in record["laureates"]
+                        if candidate["name"] == snapshot["name"]
+                    ),
+                    None,
+                )
+                self.assertIsNotNone(laureate)
+                validate.validate_affiliations(
+                    laureate,
+                    snapshot["affiliations"],
+                )
 
     def test_locationless_collaboration_affiliation_is_valid(self) -> None:
         validate.validate_affiliations(

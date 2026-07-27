@@ -1,0 +1,91 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1977",
+  "category": "physics",
+  "year": 1977,
+  "title": "The Nobel Prize in Physics 1977",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1977 was awarded jointly to Philip Warren Anderson, Sir Nevill Francis Mott and John Hasbrouck Van Vleck \"for their fundamental theoretical investigations of the electronic structure of magnetic and disordered systems\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "philip-warren-anderson",
+      "name": "Philip Warren Anderson",
+      "share": "1/3",
+      "motivation": "for their fundamental theoretical investigations of the electronic structure of magnetic and disordered systems",
+      "born": { "date": "1923-12-13", "country": "US" },
+      "died": { "date": "2020-03-29", "country": "US" },
+      "affiliations_at_award": [ { "organization": "Bell Telephone Laboratories", "country": "US" } ],
+      "work": { "official_text": "Solid materials often have a regular crystalline structure and composition, but sometimes they constitute disordered systems. These could be alloys with a regular structure but a more random composition. Other solid materials, such as glass, lack a regular structure. In 1958 Philip Anderson showed the conditions under which an electron can move about freely within a disordered system and when it is more or less bound to a specific place. This and other works have contributed to a deeper understanding of electrical phenomena in disordered systems." },
+      "facts_source_id": "anderson-facts",
+      "role": { "summary": "Established the conditions for electron localization in disordered materials and extended the theory of local magnetic moments.", "tags": ["conceptual"], "sources": ["anderson-facts", "press-release", "ceremony-speech", "anderson-nobel-lecture"] }
+    },
+    {
+      "id": "sir-nevill-francis-mott",
+      "name": "Sir Nevill Francis Mott",
+      "share": "1/3",
+      "motivation": "for their fundamental theoretical investigations of the electronic structure of magnetic and disordered systems",
+      "born": { "date": "1905-09-30", "country": "GB" },
+      "died": { "date": "1996-08-08", "country": "GB" },
+      "affiliations_at_award": [ { "organization": "University of Cambridge", "country": "GB" } ],
+      "work": { "official_text": "The electrical and magnetic properties of different materials, which are significant in electronics and other areas, are determined by the movements of electrons in relation to atomic nuclei and to one another. By observing the interaction between electrons, Nevill Mott explained in 1949 how certain crystals can alternate between being electrical conductors and insulators. He also has contributed to the development of new concepts for a deeper understanding of solid materials that do not have a regular crystalline structure but constitute disordered systems." },
+      "facts_source_id": "mott-facts",
+      "role": { "summary": "Explained interaction-driven metal–insulator transitions and developed concepts for electronic behaviour in disordered solids.", "tags": ["conceptual"], "sources": ["mott-facts", "press-release", "ceremony-speech", "mott-nobel-lecture"] }
+    },
+    {
+      "id": "john-hasbrouck-van-vleck",
+      "name": "John Hasbrouck Van Vleck",
+      "share": "1/3",
+      "motivation": "for their fundamental theoretical investigations of the electronic structure of magnetic and disordered systems",
+      "born": { "date": "1899-03-13", "country": "US" },
+      "died": { "date": "1980-10-27", "country": "US" },
+      "affiliations_at_award": [ { "organization": "Harvard University", "country": "US" } ],
+      "work": { "official_text": "The electrical and magnetic properties of different materials are determined by how the electrons move about in relation to the atomic nucleus. When an atom from a foreign substance is inserted into a crystalline structure, the crystal’s properties can be altered. During the 1930s John Van Vleck developed theories about how electrical fields in a crystal affect a foreign atom and how such an atom can be bound to nearby atoms through its electrons. He also showed how the interaction between the electron’s movements can create local magnetic moments in crystals." },
+      "facts_source_id": "vleck-facts",
+      "role": { "summary": "Developed crystal- and ligand-field theories and identified electron correlations behind local magnetic moments in crystals.", "tags": ["conceptual"], "sources": ["vleck-facts", "press-release", "ceremony-speech", "vleck-nobel-lecture"] }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1977/summary/", "path": "sources/summary-browser-text_2026-07-27.html" } ] },
+    { "id": "anderson-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["philip-warren-anderson"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1977/anderson/facts/", "path": "sources/anderson-facts-browser-text_2026-07-27.html" } ] },
+    { "id": "mott-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["sir-nevill-francis-mott"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1977/mott/facts/", "path": "sources/mott-facts-browser-text_2026-07-27.html" } ] },
+    { "id": "vleck-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["john-hasbrouck-van-vleck"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1977/vleck/facts/", "path": "sources/vleck-facts-browser-text_2026-07-27.html" } ] },
+    { "id": "press-release", "title": "Press release: The 1977 Nobel Prize in Physics", "kind": "press-release", "priority": "P1", "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1977/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" } ] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1977/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" } ] },
+    { "id": "anderson-nobel-lecture", "title": "Local Moments and Localized States", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["philip-warren-anderson"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1977/anderson/lecture/", "path": "sources/anderson-nobel-lecture-page-browser-text_2026-07-27.html" } ] },
+    { "id": "anderson-lecture-document", "title": "Local Moments and Localized States", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["philip-warren-anderson"], "representations": [ { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/anderson-lecture-1.pdf" } ] },
+    { "id": "mott-nobel-lecture", "title": "Electrons in Glass", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["sir-nevill-francis-mott"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1977/mott/lecture/", "path": "sources/mott-nobel-lecture-page-browser-text_2026-07-27.html" } ] },
+    { "id": "mott-lecture-document", "title": "Electrons in Glass", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["sir-nevill-francis-mott"], "representations": [ { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/mott-lecture.pdf" } ] },
+    { "id": "vleck-nobel-lecture", "title": "Quantum Mechanics: The Key to Understanding Magnetism", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["john-hasbrouck-van-vleck"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1977/vleck/lecture/", "path": "sources/vleck-nobel-lecture-page-browser-text_2026-07-27.html" } ] },
+    { "id": "vleck-lecture-document", "title": "Quantum Mechanics: The Key to Understanding Magnetism", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["john-hasbrouck-van-vleck"], "representations": [ { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/vleck-lecture.pdf" } ] }
+  ],
+  "display": {
+    "label": "Electrons in Magnetic and Disordered Materials",
+    "one_liner": "The prize recognized theories that explain how electron interactions and disorder shape magnetism and electrical conduction in solids.",
+    "tags": ["solid-state-physics", "magnetism", "disordered-systems", "electron-localization", "metal-insulator-transition"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Localized electronic states and transport in disordered solids",
+      "laureate_ids": ["philip-warren-anderson", "sir-nevill-francis-mott"],
+      "tags": ["disordered-systems", "electron-localization", "electrical-conductivity", "metal-insulator-transition"],
+      "story": {
+        "question": { "text": "How can electronic transport be understood when a material lacks the regular order of an ideal crystal?", "sources": ["anderson-facts", "mott-facts", "press-release"] },
+        "advance": { "text": "Anderson specified when electrons in a disordered system can move through it or become localized, while Mott developed concepts for disordered solids and interaction-driven transitions between conducting and insulating states.", "sources": ["anderson-facts", "mott-facts", "press-release", "ceremony-speech"] },
+        "significance": { "text": "Their ideas made disordered materials and their electrical properties intelligible, with direct importance for experiments and technology.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Electronic structure and local magnetism",
+      "laureate_ids": ["john-hasbrouck-van-vleck", "philip-warren-anderson"],
+      "tags": ["magnetism", "crystal-field-theory", "ligand-field-theory", "local-magnetic-moments"],
+      "story": {
+        "question": { "text": "How do an atom's surroundings and electron interactions give rise to the electrical and magnetic properties of a crystal?", "sources": ["vleck-facts", "anderson-facts", "press-release"] },
+        "advance": { "text": "Van Vleck developed crystal- and ligand-field theories and explained the role of electron correlation in local magnetic moments; Anderson further explained local magnetic moments in metals containing foreign ions.", "sources": ["vleck-facts", "press-release", "ceremony-speech"] },
+        "significance": { "text": "These theories supplied basic tools for understanding magnetic materials and related fields including complex-compound chemistry and laser technology.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1999",
+  "category": "economic-sciences",
+  "year": 1999,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1999",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1999 was awarded to Robert A. Mundell \"for his analysis of monetary and fiscal policy under different exchange rate regimes and his analysis of optimum currency areas\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-a-mundell",
+      "name": "Robert A. Mundell",
+      "share": "1/1",
+      "motivation": "for his analysis of monetary and fiscal policy under different exchange rate regimes and his analysis of optimum currency areas",
+      "born": {
+        "date": "1932-10-24",
+        "country": "CA"
+      },
+      "died": {
+        "date": "2021-04-04",
+        "country": "IT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Columbia University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Exchange rates among different currencies are an important factor in business and the economy. In the beginning of the 1960s, Robert Mundell analyzed the effects of political actions on this area, including the consequences if exchange rates remain fixed or are allowed to be governed by the market. Mundell maintained that it could be advantageous for several countries to introduce a common currency, provided that the labor force has a great deal of mobility. Mundell’s theories had relevance for the introduction of the euro as the European Union’s currency."
+      },
+      "facts_source_id": "mundell-facts",
+      "role": {
+        "summary": "Developed the theoretical framework for stabilization policy in open economies and for assessing when regions can share a currency.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "mundell-facts",
+          "press-release",
+          "scientific-background",
+          "press-release-background",
+          "presentation-speech",
+          "mundell-nobel-lecture",
+          "mundell-lecture-document"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1999/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mundell-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-a-mundell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1999/mundell/facts/",
+          "path": "sources/mundell-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1999/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific Background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1999/advanced-information/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences1999-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "press-release-background",
+      "title": "Additional background information",
+      "kind": "press-release-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences1999.pdf",
+          "path": "sources/press-release-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1999/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mundell-nobel-lecture",
+      "title": "A Reconsideration of the Twentieth Century",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-a-mundell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1999/mundell/lecture/",
+          "path": "sources/mundell-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mundell-lecture-document",
+      "title": "A Reconsideration of the Twentieth Century",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-a-mundell"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mundell-lecture.pdf",
+          "path": "sources/mundell-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Open-economy macroeconomics",
+    "one_liner": "A framework for how exchange-rate regimes and capital mobility shape monetary and fiscal policy, and for judging currency unions.",
+    "tags": [
+      "international-macroeconomics",
+      "exchange-rates",
+      "monetary-policy",
+      "optimum-currency-areas"
+    ],
+    "sources": [
+      "press-release",
+      "scientific-background",
+      "press-release-background",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "The effects of stabilization policy",
+      "laureate_ids": [
+        "robert-a-mundell"
+      ],
+      "tags": [
+        "international-macroeconomics",
+        "stabilization-policy",
+        "exchange-rates",
+        "capital-mobility",
+        "mundell-fleming-model"
+      ],
+      "story": {
+        "question": {
+          "text": "How do monetary and fiscal policy affect an open economy when capital is internationally mobile and exchange rates are fixed or floating?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "press-release-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Mundell developed an open-economy framework showing that the effects of stabilization policy depend on capital mobility and the exchange-rate regime: with floating rates monetary policy is powerful and fiscal policy powerless, while the opposite holds with fixed rates.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "press-release-background",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The framework became a foundation for international macroeconomics and practical policy analysis, including the allocation of monetary and fiscal policy responsibilities.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "press-release-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Optimum currency areas",
+      "laureate_ids": [
+        "robert-a-mundell"
+      ],
+      "tags": [
+        "international-macroeconomics",
+        "optimum-currency-areas",
+        "currency-unions",
+        "labour-mobility",
+        "asymmetric-shocks"
+      ],
+      "story": {
+        "question": {
+          "text": "When is it advantageous for regions to relinquish monetary sovereignty and share a common currency?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "press-release-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Mundell formulated the optimum-currency-area problem and emphasized labour mobility as a way to preserve employment when asymmetric shocks require adjustment in one region.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "press-release-background",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "His framework supplied the starting point for evaluating the economic costs and benefits of currency unions, including debates surrounding the European common currency.",
+          "sources": [
+            "mundell-facts",
+            "press-release",
+            "scientific-background",
+            "press-release-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

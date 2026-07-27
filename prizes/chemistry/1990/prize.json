@@ -1,0 +1,209 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1990",
+  "category": "chemistry",
+  "year": 1990,
+  "title": "The Nobel Prize in Chemistry 1990",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1990 was awarded to Elias James Corey \"for his development of the theory and methodology of organic synthesis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "elias-james-corey",
+      "name": "Elias James Corey",
+      "share": "1/1",
+      "motivation": "for his development of the theory and methodology of organic synthesis",
+      "born": { "date": "1928-07-12", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Harvard University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Nature is full of organic substances—a varied number of chemical compounds that contain the element carbon. At the end of the 1950s, E. J. Corey began developing a new approach to producing, or synthesizing, organic substances. The desired molecule was analyzed and viewed as a combination of smaller components united by essential bonds. The analysis was repeated until known and available molecules were obtained. From these, the desired molecule could then be assembled in several steps through chemical reactions."
+      },
+      "facts_source_id": "corey-facts",
+      "role": {
+        "summary": "Established retrosynthetic analysis and paired it with new reactions and stereoselective catalysts for making complex natural products.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["corey-facts", "press-release", "scientific-background", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "corey-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["elias-james-corey"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/corey/facts/", "path": "sources/corey-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1990 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Back to the future",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/speedread/", "path": "sources/speed-read-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "title": "The Nobel Prize in Chemistry 1990: Illustrated information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/8833-the-nobel-prize-in-chemistry-1990/", "path": "sources/illustrated-information-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The logic of chemical synthesis",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/8830-the-logic-of-chemical-synthesis/", "path": "sources/scientific-background-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "scientific-methods",
+      "title": "To build molecules",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/8825-to-build-molecules/", "path": "sources/scientific-background-methods-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "scientific-asymmetry",
+      "title": "To build left- or right handed molecules",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/8835-to-build-left-or-right-handed-molecules/", "path": "sources/scientific-background-asymmetry-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "scientific-context",
+      "title": "Organic synthesis – science and art",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/8839-organic-synthesis-science-and-art/", "path": "sources/scientific-background-context-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "corey-banquet-speech",
+      "title": "Elias James Corey – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["elias-james-corey"],
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/corey/speech/", "path": "sources/corey-banquet-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "corey-photo-gallery",
+      "title": "Elias James Corey – Photo gallery",
+      "kind": "photo-gallery",
+      "priority": "P1",
+      "laureate_ids": ["elias-james-corey"],
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/corey/photo-gallery/", "path": "sources/corey-photo-gallery-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "corey-nobel-lecture",
+      "title": "The Logic of Chemical Synthesis: Multistep Synthesis of Complex Carbogenic Molecules",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["elias-james-corey"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1990/corey/lecture/", "path": "sources/corey-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "corey-lecture-document",
+      "title": "The Logic of Chemical Synthesis: Multistep Synthesis of Complex Carbogenic Molecules",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["elias-james-corey"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/corey-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Retrosynthetic analysis",
+    "one_liner": "Corey made complex molecule synthesis more systematic by planning backward from a target to accessible building blocks, then developing the reactions needed to build forward.",
+    "tags": ["organic-synthesis", "retrosynthetic-analysis", "natural-products"],
+    "sources": ["summary", "press-release", "scientific-background", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Retrosynthetic planning for complex molecule synthesis",
+      "laureate_ids": ["elias-james-corey"],
+      "tags": ["retrosynthetic-analysis", "synthesis-planning", "computer-assisted-synthesis"],
+      "story": {
+        "question": {
+          "text": "How can chemists choose a practical route to a complex organic target from the enormous number of possible reactions and starting materials?",
+          "sources": ["press-release", "scientific-background", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Corey developed retrosynthetic analysis: starting with the target, identifying strategic bond disconnections, and repeatedly reducing it to known or available building blocks; the Academy notes that the logical procedure could be programmed for synthesis planning.",
+          "sources": ["corey-facts", "press-release", "scientific-background", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "This made synthesis planning more systematic and helped make total syntheses of complex, biologically active natural products feasible by linking planning to a broad toolkit of new reactions.",
+          "sources": ["press-release", "speed-read", "ceremony-speech"]
+        }
+      }
+    },
+    {
+      "title": "Methods for biologically active natural products",
+      "laureate_ids": ["elias-james-corey"],
+      "tags": ["total-synthesis", "eicosanoids", "asymmetric-synthesis"],
+      "story": {
+        "question": {
+          "text": "How could synthetic routes reach structurally complex, scarce natural products while controlling their three-dimensional form?",
+          "sources": ["press-release", "scientific-background", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Corey developed roughly fifty new or substantially improved reactions and reagents, including organometallic methods and enzyme-like chiral catalysts, alongside total syntheses of natural products including eicosanoids.",
+          "sources": ["press-release", "scientific-background", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The Academy describes these methods as making important natural products and pharmaceuticals more accessible, while turning the art of synthesis into a science.",
+          "sources": ["press-release", "ceremony-speech", "corey-banquet-speech"]
+        }
+      }
+    }
+  ]
+}

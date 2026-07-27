@@ -1,0 +1,73 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1981",
+  "category": "physics",
+  "year": 1981,
+  "title": "The Nobel Prize in Physics 1981",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1981 was divided, one half jointly to Nicolaas Bloembergen and Arthur Leonard Schawlow \"for their contribution to the development of laser spectroscopy\" and the other half to Kai M. Siegbahn \"for his contribution to the development of high-resolution electron spectroscopy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "nicolaas-bloembergen",
+      "name": "Nicolaas Bloembergen",
+      "share": "1/4",
+      "motivation": "for their contribution to the development of laser spectroscopy",
+      "born": { "date": "1920-03-11", "country": "NL" },
+      "died": { "date": "2017-09-05", "country": "US" },
+      "affiliations_at_award": [ { "organization": "Harvard University", "country": "US" } ],
+      "work": { "official_text": "Electrons in atoms and molecules have fixed energy levels, according to the principles of quantum physics. When there are transitions among different energy levels, light with certain frequencies is emitted or absorbed. This allows atoms and molecules to be analyzed with the help of the absorbed light’s spectrum. In the 1960s Nicolaas Bloembergen used laser light, which has waves in phase and of the same wavelength, to determine energy levels with great precision. By coordinating three laser waves, a fourth laser wave was created, and a larger part of the spectrum could be covered." },
+      "facts_source_id": "bloembergen-facts",
+      "role": { "summary": "Developed nonlinear optical methods, including coherent wave mixing, that expanded the spectral range available to laser spectroscopy.", "tags": ["conceptual", "engineering"], "sources": ["bloembergen-facts", "press-release", "ceremony-speech", "bloembergen-nobel-lecture"] }
+    },
+    {
+      "id": "arthur-leonard-schawlow",
+      "name": "Arthur Leonard Schawlow",
+      "share": "1/4",
+      "motivation": "for their contribution to the development of laser spectroscopy",
+      "born": { "date": "1921-05-05", "country": "US" },
+      "died": { "date": "1999-04-28", "country": "US" },
+      "affiliations_at_award": [ { "organization": "Stanford University", "country": "US" } ],
+      "work": { "official_text": "Electrons in atoms and molecules have fixed energy levels, according to the principles of quantum physics. When there are transitions among different energy levels, light with certain frequencies is emitted or absorbed. This allows atoms and molecules to be analyzed with the help of the absorbed light’s spectrum. With the laser’s coherent and intense light, the measurement phenomenon can occur. In the 1960s, Arthur Schawlow made use of this to eliminate the Doppler effect, allowing him to determine energy levels with great precision." },
+      "facts_source_id": "schawlow-facts",
+      "role": { "summary": "Advanced laser spectroscopy through laser design and Doppler-free methods for exceptionally precise atomic measurements.", "tags": ["conceptual", "engineering", "empirical"], "sources": ["schawlow-facts", "press-release", "ceremony-speech", "schawlow-nobel-lecture"] }
+    },
+    {
+      "id": "kai-m-siegbahn",
+      "name": "Kai M. Siegbahn",
+      "share": "1/2",
+      "motivation": "for his contribution to the development of high-resolution electron spectroscopy",
+      "born": { "date": "1918-04-20", "country": "SE" },
+      "died": { "date": "2007-07-20", "country": "SE" },
+      "affiliations_at_award": [ { "organization": "Uppsala University", "country": "SE" } ],
+      "work": { "official_text": "According to quantum physics principles, the electrons in atoms and molecules have defined energy levels. Albert Einstein’s theory of the “photoelectric effect” says that a light particle (photon) can liberate an electron from an atom if it has sufficient energy. In the 1950s Kai Siegbahn developed methods for achieving highly accurate measurements of energy levels in atoms by irradiating them with photons and measuring the energy of the electrons emitted using the photoelectric effect." },
+      "facts_source_id": "siegbahn-facts",
+      "role": { "summary": "Developed high-resolution photoelectron spectroscopy into a precise method for measuring binding energies and chemical environments.", "tags": ["engineering", "empirical"], "sources": ["siegbahn-facts", "press-release", "ceremony-speech", "siegbahn-nobel-lecture"] }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1981/summary/", "path": "sources/summary-browser-text_2026-07-27.html" } ] },
+    { "id": "bloembergen-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["nicolaas-bloembergen"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1981/bloembergen/facts/", "path": "sources/bloembergen-facts-browser-text_2026-07-27.html" } ] },
+    { "id": "schawlow-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["arthur-leonard-schawlow"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1981/schawlow/facts/", "path": "sources/schawlow-facts-browser-text_2026-07-27.html" } ] },
+    { "id": "siegbahn-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["kai-m-siegbahn"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1981/siegbahn/facts/", "path": "sources/siegbahn-facts-browser-text_2026-07-27.html" } ] },
+    { "id": "press-release", "title": "Press release: The 1981 Nobel Prize in Physics", "kind": "press-release", "priority": "P1", "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1981/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" } ] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1981/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" } ] },
+    { "id": "bloembergen-nobel-lecture", "title": "Nonlinear Optics and Spectroscopy", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["nicolaas-bloembergen"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1981/bloembergen/lecture/", "path": "sources/bloembergen-nobel-lecture-page-browser-text_2026-07-27.html" } ] },
+    { "id": "bloembergen-lecture-document", "title": "Nonlinear Optics and Spectroscopy", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["nicolaas-bloembergen"], "representations": [ { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bloembergen-lecture.pdf" } ] },
+    { "id": "schawlow-nobel-lecture", "title": "Spectroscopy in a New Light", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["arthur-leonard-schawlow"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1981/schawlow/lecture/", "path": "sources/schawlow-nobel-lecture-page-browser-text_2026-07-27.html" } ] },
+    { "id": "schawlow-lecture-document", "title": "Spectroscopy in a New Light", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["arthur-leonard-schawlow"], "representations": [ { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/schawlow-lecture.pdf" } ] },
+    { "id": "siegbahn-nobel-lecture", "title": "Electron Spectroscopy for Atoms, Molecules and Condensed Matter", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["kai-m-siegbahn"], "representations": [ { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1981/siegbahn/lecture/", "path": "sources/siegbahn-nobel-lecture-page-browser-text_2026-07-27.html" } ] },
+    { "id": "siegbahn-lecture-document", "title": "Electron Spectroscopy for Atoms, Molecules and Condensed Matter", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["kai-m-siegbahn"], "representations": [ { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/siegbahn-lecture-1.pdf" } ] }
+  ],
+  "display": {
+    "label": "Precision Spectroscopy with Lasers and Electrons",
+    "one_liner": "Laser and high-resolution electron spectroscopy opened more precise ways to probe the energy levels and chemical environments of matter.",
+    "tags": ["laser-spectroscopy", "nonlinear-optics", "electron-spectroscopy", "photoelectron-spectroscopy"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    { "title": "Laser spectroscopy through coherent light and nonlinear optics", "laureate_ids": ["nicolaas-bloembergen", "arthur-leonard-schawlow"], "tags": ["laser-spectroscopy", "nonlinear-optics", "doppler-free-spectroscopy"], "story": { "question": { "text": "How could atomic and molecular energy levels be measured with much greater precision and across a wider spectral range?", "sources": ["bloembergen-facts", "schawlow-facts", "press-release"] }, "advance": { "text": "Schawlow’s laser work enabled Doppler-free precision spectroscopy, while Bloembergen’s nonlinear wave-mixing methods generated new laser wavelengths and enlarged the accessible spectral range.", "sources": ["press-release", "ceremony-speech", "bloembergen-nobel-lecture", "schawlow-nobel-lecture"] }, "significance": { "text": "Laser spectroscopy became a powerful means to investigate the internal structure of atoms and molecules in greater detail.", "sources": ["press-release", "ceremony-speech"] } } },
+    { "title": "High-resolution electron spectroscopy and chemical analysis", "laureate_ids": ["kai-m-siegbahn"], "tags": ["electron-spectroscopy", "photoelectric-effect", "esca", "surface-chemistry"], "story": { "question": { "text": "How could the binding energies and chemical environments of atomic electrons be measured accurately enough to identify material structure?", "sources": ["siegbahn-facts", "press-release"] }, "advance": { "text": "Siegbahn and collaborators used high-resolution analysis of photoelectrons to resolve narrow energy-loss-free lines and systematically measure electron binding energies, establishing ESCA as a practical analytical method.", "sources": ["press-release", "ceremony-speech", "siegbahn-nobel-lecture"] }, "significance": { "text": "Electron spectroscopy made both elemental composition and chemical environment accessible for applications including catalysis and corrosion studies.", "sources": ["press-release", "ceremony-speech"] } } }
+  ]
+}

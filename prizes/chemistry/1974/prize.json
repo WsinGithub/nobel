@@ -1,0 +1,136 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1974",
+  "category": "chemistry",
+  "year": 1974,
+  "title": "The Nobel Prize in Chemistry 1974",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1974 was awarded to Paul J. Flory \"for his fundamental achievements, both theoretical and experimental, in the physical chemistry of the macromolecules\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "paul-j-flory",
+      "name": "Paul J. Flory",
+      "share": "1/1",
+      "motivation": "for his fundamental achievements, both theoretical and experimental, in the physical chemistry of the macromolecules",
+      "born": { "date": "1910-06-19", "country": "US" },
+      "died": { "date": "1985-09-08", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Stanford University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Plastic material is composed of polymers—very large molecules that take the form of long chains of smaller molecules. In the mid-1930s Paul Flory found that a polymer dissolved in a solvent becomes somewhat outstretched because of forces between the polymer’s and the solvent’s parts. When the temperature is lowered, the polymer contracts. Flory established a temperature at which the forces balance one another. The polymer’s length is then similar to its length in an undissolved state. He also defined a constant that summarizes the polymer solution’s properties."
+      },
+      "facts_source_id": "flory-facts",
+      "role": {
+        "summary": "Developed theoretical and experimental foundations for describing polymer-chain configurations, solution behavior, and polymer formation.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["flory-facts", "press-release", "ceremony-speech", "flory-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1974/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "flory-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["paul-j-flory"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1974/flory/facts/", "path": "sources/flory-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1974 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1974/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1974/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "flory-nobel-lecture",
+      "title": "Spatial Configuration of Macromolecular Chains",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["paul-j-flory"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1974/flory/lecture/", "path": "sources/flory-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "flory-lecture-document",
+      "title": "Spatial Configuration of Macromolecular Chains",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["paul-j-flory"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/flory-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The physical chemistry of polymers",
+    "one_liner": "Flory turned the behavior of long molecular chains in solution and in solids into a quantitative science, including the theta temperature and a universal solution constant.",
+    "tags": ["polymers", "macromolecules", "polymer-solutions", "theta-temperature"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Quantitative theory of polymer-chain configurations and solutions",
+      "laureate_ids": ["paul-j-flory"],
+      "tags": ["polymer-physics", "polymer-solutions", "theta-temperature", "statistical-mechanics"],
+      "story": {
+        "question": {
+          "text": "How can the shapes and measurable properties of long, flexible polymer chains be compared across different solvents and conditions?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Flory developed a statistical description of polymer chains and identified the theta temperature, where competing polymer–solvent and intrachain forces balance; he also formulated a universal constant relating polymer-solution properties to experimental measurements.",
+          "sources": ["flory-facts", "press-release", "ceremony-speech", "flory-nobel-lecture"]
+        },
+        "significance": {
+          "text": "These ideas made the physical chemistry of macromolecules quantitative and provided a common basis for understanding synthetic plastics, fibres, and biologically important chain molecules.",
+          "sources": ["press-release", "ceremony-speech"]
+        }
+      }
+    },
+    {
+      "title": "Polymer formation and macromolecular materials",
+      "laureate_ids": ["paul-j-flory"],
+      "tags": ["polymerization", "chain-transfer", "macromolecular-materials"],
+      "story": {
+        "question": {
+          "text": "How do reaction conditions govern the lengths and properties of polymer chains formed from small molecules?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Flory established theoretical connections between chain length and reaction conditions and identified chain transfer, in which a growing chain passes its growth to another molecule and stops growing itself.",
+          "sources": ["press-release"]
+        },
+        "significance": {
+          "text": "The work helped transform macromolecular chemistry from semi-empirical observation into a science with consequences for plastics, synthetic fibres, and related materials technologies.",
+          "sources": ["press-release", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

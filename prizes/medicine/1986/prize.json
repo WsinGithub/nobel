@@ -1,0 +1,322 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1986",
+  "category": "medicine",
+  "year": 1986,
+  "title": "The Nobel Prize in Physiology or Medicine 1986",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1986 was awarded jointly to Stanley Cohen and Rita Levi-Montalcini \"for their discoveries of growth factors\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Growth Factors",
+    "one_liner": "Discoveries of NGF and EGF revealed how cells locally regulate growth and differentiation.",
+    "tags": [
+      "cell-signalling",
+      "growth-factors",
+      "development"
+    ],
+    "sources": [
+      "press-release",
+      "popular-information"
+    ]
+  },
+  "laureates": [
+    {
+      "id": "stanley-cohen",
+      "name": "Stanley Cohen",
+      "share": "1/2",
+      "motivation": "for their discoveries of growth factors",
+      "born": {
+        "date": "1922-11-17",
+        "country": "US"
+      },
+      "died": {
+        "date": "2020-02-05",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Vanderbilt University School of Medicine",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Human beings develop from a single cell that divides to form new cells. These new cells then also further divide and multiply. Little by little, different types of cells with different functions are formed. After Rita Levi Montalcini discovered a substance that promotes growth of the nervous system, in the mid-1950s Stanley Cohen discovered another growth factor that promotes growth of cells in the skin and cornea. The discovery of what are now known as growth factors has provided a deeper understanding of medical problems like deformities, senile dementia, delayed wound healing, and tumor diseases."
+      },
+      "role": {
+        "summary": "Characterized growth factors, including EGF, and showed how growth signals act through cell-surface receptors.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "press-release",
+          "ceremony-speech"
+        ]
+      },
+      "facts_source_id": "cohen-facts"
+    },
+    {
+      "id": "rita-levi-montalcini",
+      "name": "Rita Levi-Montalcini",
+      "share": "1/2",
+      "motivation": "for their discoveries of growth factors",
+      "born": {
+        "date": "1909-04-22",
+        "country": "IT"
+      },
+      "died": {
+        "date": "2012-12-30",
+        "country": "IT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Institute of Cell Biology of the C.N.R.",
+          "country": "IT"
+        }
+      ],
+      "work": {
+        "official_text": "Human beings develop from a single cell that divides to form new cells. These new cells then also further divide and multiply. Little by little, different types of cells with different functions are formed. Rita Levi-Montalcini has contributed to our knowledge of how this process works. In 1952 she succeeded in isolating a substance harvested from tumors in mice that caused vigorous nervous system growth in chicken embryos. The discovery of what are now known as growth factors has provided a deeper understanding of medical problems like deformities, senile dementia, delayed wound healing, and tumor diseases."
+      },
+      "role": {
+        "summary": "Established NGF as a local nerve-growth signal through transplantation and cell-culture experiments.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "press-release",
+          "ceremony-speech"
+        ]
+      },
+      "facts_source_id": "levi-montalcini-facts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1986/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "cohen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "stanley-cohen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1986/cohen/facts/",
+          "path": "sources/cohen-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "levi-montalcini-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "rita-levi-montalcini"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/facts/",
+          "path": "sources/levi-montalcini-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1986/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Speed read: Neighbourhood growth scheme",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1986/speedread/",
+          "path": "sources/speedread_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1986/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "cohen-lecture",
+      "title": "Epidermal Growth Factor",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "stanley-cohen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1986/cohen/lecture/",
+          "path": "sources/cohen-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "cohen-lecture-document",
+      "title": "Epidermal Growth Factor",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "stanley-cohen"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/cohen-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "levi-montalcini-lecture",
+      "title": "The Nerve Growth Factor: Thirty-Five Years Later",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "rita-levi-montalcini"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/lecture/",
+          "path": "sources/levi-montalcini-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "levi-montalcini-lecture-document",
+      "title": "The Nerve Growth Factor: Thirty-Five Years Later",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "rita-levi-montalcini"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/levi-montalcini-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "id": "nerve-growth-factor",
+      "title": "Nerve growth factor (NGF)",
+      "laureate_ids": [
+        "rita-levi-montalcini"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical",
+        "engineering"
+      ],
+      "story": {
+        "question": {
+          "text": "How are the growth and directional development of nerves regulated?",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Levi-Montalcini inferred that tumours released a nerve-growth signal and developed cell-culture assays that established NGF activity.",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "NGF established local cell-to-cell signalling as a mechanism for directing nerve growth and survival.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    },
+    {
+      "id": "epidermal-growth-factor",
+      "title": "Epidermal growth factor (EGF)",
+      "laureate_ids": [
+        "stanley-cohen"
+      ],
+      "tags": [
+        "empirical",
+        "engineering"
+      ],
+      "story": {
+        "question": {
+          "text": "Which substances regulate the growth of epithelial and other cells, and how do their signals act?",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Cohen isolated and characterized EGF, determined its amino-acid sequence, and described its receptor-mediated action.",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "EGF supplied a defined experimental system for understanding growth regulation and signal transmission into cells.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

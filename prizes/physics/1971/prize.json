@@ -1,0 +1,176 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1971",
+  "category": "physics",
+  "year": 1971,
+  "title": "The Nobel Prize in Physics 1971",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1971 was awarded to Dennis Gabor \"for his invention and development of the holographic method\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "dennis-gabor",
+      "name": "Dennis Gabor",
+      "share": "1/1",
+      "motivation": "for his invention and development of the holographic method",
+      "born": {
+        "date": "1900-06-05",
+        "country": "HU"
+      },
+      "died": {
+        "date": "1979-02-08",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Imperial College",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "During the 19th century photographic methods were developed that resulted in two-dimensional images. In 1951 Dennis Gabor discovered a way of producing images with the illusion of depth. The method was based on interference—interaction between light waves—and coherence—light waves aligned in phase with one another. Light falling on an object is captured on photographic film along with a reference beam that did not fall on the object. When only the reference beam falls on the developed film, the light is bent so that a reproduction with depth is produced."
+      },
+      "facts_source_id": "gabor-facts-browser-text-facts",
+      "role": {
+        "summary": "Developed holography as a wavefront-reconstruction method that records phase information to recreate three-dimensional images.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "gabor-facts-browser-text-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1971/summary/",
+          "path": "sources/nobel-prize-physics-1971-summary-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gabor-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "dennis-gabor"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1971/gabor/facts/",
+          "path": "sources/gabor-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1971/ceremony-speech/",
+          "path": "sources/ceremony-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gabor-nobel-lecture",
+      "title": "Holography, 1948-1971",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "dennis-gabor"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1971/gabor/lecture/",
+          "path": "sources/gabor-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gabor-lecture-document",
+      "title": "Holography, 1948-1971",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "dennis-gabor"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/gabor-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Holography",
+    "one_liner": "Gabor’s method records light-wave phase as well as intensity, making three-dimensional image reconstruction and precision optical measurement possible.",
+    "tags": [
+      "holography",
+      "wavefront-reconstruction",
+      "interference",
+      "optical-measurement"
+    ],
+    "sources": [
+      "summary",
+      "gabor-facts-browser-text-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "The holographic method",
+      "laureate_ids": [
+        "dennis-gabor"
+      ],
+      "tags": [
+        "holography",
+        "interference",
+        "coherence",
+        "wavefront-reconstruction"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a photographic record retain the phase information that ordinary images lose, and thereby preserve an object's three-dimensional geometry?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Gabor superimposed an object wave with an unaffected reference wave on a photographic plate; their interference encodes the wave field, which the reference wave can reconstruct as a three-dimensional image.",
+          "sources": [
+            "gabor-facts-browser-text-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "By retaining phase information, holography enabled three-dimensional reconstruction and extended optical and interferometric measurement to extremely small changes of shape and motion.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

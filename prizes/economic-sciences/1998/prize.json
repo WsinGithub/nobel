@@ -1,0 +1,232 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1998",
+  "category": "economic-sciences",
+  "year": 1998,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1998",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1998 was awarded to Amartya Sen \"for his contributions to welfare economics\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "amartya-sen",
+      "name": "Amartya Sen",
+      "share": "1/1",
+      "motivation": "for his contributions to welfare economics",
+      "born": {
+        "date": "1933-11-03",
+        "country": "IN"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Trinity College, Cambridge",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Which are the most important and fundamental resources in a community and how should we divide them? One focus of Amartya Sen's research is how individuals' values can be considered in collective decision-making and how welfare and poverty can be measured. His efforts stem from his interest in questions of distribution and, in particular, the lot of society's poorest members. Sen's studies have included famines, to create a deeper understanding of the economic reasons behind famine and poverty."
+      },
+      "facts_source_id": "sen-facts",
+      "role": {
+        "summary": "Developed welfare economics through formal social-choice analysis, distribution-sensitive welfare and poverty measures, and empirical studies of famine.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "sen-facts",
+          "press-release",
+          "scientific-background",
+          "presentation-speech",
+          "sen-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "sen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "amartya-sen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/sen/facts/",
+          "path": "sources/sen-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Social Choice, Welfare Distributions, and Poverty",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/advanced-information/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences1998-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "sen-nobel-lecture",
+      "title": "The Possibility of Social Choice",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "amartya-sen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/sen/lecture/",
+          "path": "sources/sen-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "sen-lecture-document",
+      "title": "The Possibility of Social Choice",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "amartya-sen"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/sen-lecture.pdf",
+          "path": "sources/sen-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Welfare economics",
+    "one_liner": "A framework for social choice, welfare measurement and the economic analysis of poverty and famine.",
+    "tags": [
+      "welfare-economics",
+      "social-choice",
+      "poverty",
+      "famine"
+    ],
+    "sources": [
+      "press-release",
+      "scientific-background",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Individual values and collective decisions",
+      "laureate_ids": ["amartya-sen"],
+      "tags": ["social-choice", "collective-decision-making", "individual-rights"],
+      "story": {
+        "question": {
+          "text": "How can individual values be aggregated into collective decisions while permitting consistent social preferences and a sphere of individual rights?",
+          "sources": ["press-release", "scientific-background", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Sen developed social-choice theory by analysing how assumptions about interpersonal comparability affect consistent, non-dictatorial collective decisions and their compatibility with individual rights.",
+          "sources": ["press-release", "scientific-background", "presentation-speech", "sen-nobel-lecture"]
+        },
+        "significance": {
+          "text": "His work renewed welfare economics by making distributional and ethical questions central to the evaluation of social alternatives.",
+          "sources": ["press-release", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "title": "Indexes of welfare and poverty",
+      "laureate_ids": ["amartya-sen"],
+      "tags": ["welfare-measurement", "income-inequality", "poverty"],
+      "story": {
+        "question": {
+          "text": "How can welfare distributions, inequality and poverty be compared when average income alone misses differences among people and the depth of poverty?",
+          "sources": ["press-release", "scientific-background", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Sen connected welfare measurement to social-choice theory and developed axiomatic indicators for welfare, income inequality and poverty that use information about distribution and individual welfare.",
+          "sources": ["press-release", "scientific-background", "presentation-speech"]
+        },
+        "significance": {
+          "text": "These measures enabled more informative comparisons of social states and gave poverty measurement a stronger theoretical foundation.",
+          "sources": ["press-release", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "title": "Welfare of the poorest and famine",
+      "laureate_ids": ["amartya-sen"],
+      "tags": ["development-economics", "poverty", "famine"],
+      "story": {
+        "question": {
+          "text": "Which economic and social mechanisms leave particular groups vulnerable to famine and severe poverty?",
+          "sources": ["press-release", "scientific-background", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Sen's empirical studies of famine examined how social and economic conditions shape groups' actual opportunities, challenging food-shortage-only explanations.",
+          "sources": ["press-release", "scientific-background", "presentation-speech"]
+        },
+        "significance": {
+          "text": "The analysis improved understanding of the economic mechanisms of famine and provided a basis for measures to prevent and combat it.",
+          "sources": ["press-release", "presentation-speech"]
+        }
+      }
+    }
+  ]
+}

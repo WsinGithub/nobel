@@ -1,0 +1,172 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1985",
+  "category": "chemistry",
+  "year": 1985,
+  "title": "The Nobel Prize in Chemistry 1985",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1985 was awarded jointly to Herbert A. Hauptman and Jerome Karle \"for their outstanding achievements in the development of direct methods for the determination of crystal structures\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "herbert-a-hauptman",
+      "name": "Herbert A. Hauptman",
+      "share": "1/2",
+      "motivation": "for their outstanding achievements in the development of direct methods for the determination of crystal structures",
+      "born": { "date": "1917-02-14", "country": "US" },
+      "died": { "date": "2011-10-23", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "The Medical Foundation of Buffalo", "country": "US" }
+      ],
+      "work": {
+        "official_text": "When mapping the molecular structure of molecules, it is important to study how X-rays, electromagnetic waves with a short wavelength, are bent by a crystal. What is important is the ray’s direction, intensity and phase—how the wave crests are displaced. During the first part of the 1950s, Herbert Hauptman and Jerome Karle developed a system of equations that used measurements of the rays’ intensity to determine their phases. This made direct determination of molecular structures possible."
+      },
+      "facts_source_id": "hauptman-facts",
+      "role": {
+        "summary": "Co-developed the mathematical direct methods that recover crystallographic phase information from measured X-ray intensities.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["hauptman-facts", "press-release", "ceremony-speech", "hauptman-nobel-lecture"]
+      }
+    },
+    {
+      "id": "jerome-karle",
+      "name": "Jerome Karle",
+      "share": "1/2",
+      "motivation": "for their outstanding achievements in the development of direct methods for the determination of crystal structures",
+      "born": { "date": "1918-06-18", "country": "US" },
+      "died": { "date": "2013-06-06", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "US Naval Research Laboratory", "country": "US" }
+      ],
+      "work": {
+        "official_text": "When mapping the molecular structure of molecules, it is important to study how X-rays, electromagnetic waves with a short wavelength, are bent by a crystal. What is important is the ray’s direction, intensity and phase—how the wave crests are displaced. During the first part of the 1950s, Jerome Karle and Herbert Hauptman developed a system of equations that used measurements of the rays’ intensity to determine their phases. This made direct determination of molecular structures possible."
+      },
+      "facts_source_id": "karle-facts",
+      "role": {
+        "summary": "Co-developed direct procedures that turn diffraction intensities into crystallographic phase information and molecular structures.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["karle-facts", "press-release", "ceremony-speech", "karle-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1985/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hauptman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["herbert-a-hauptman"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1985/hauptman/facts/", "path": "sources/hauptman-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "karle-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["jerome-karle"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1985/karle/facts/", "path": "sources/karle-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1985 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1985/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1985/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hauptman-nobel-lecture",
+      "title": "Direct Methods and Anomalous Dispersion",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["herbert-a-hauptman"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1985/hauptman/lecture/", "path": "sources/hauptman-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "karle-nobel-lecture",
+      "title": "Recovering Phase Information from Intensity Data",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["jerome-karle"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1985/karle/lecture/", "path": "sources/karle-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hauptman-lecture-document",
+      "title": "Direct Methods and Anomalous Dispersion",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["herbert-a-hauptman"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hauptman-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "karle-lecture-document",
+      "title": "Recovering Phase Information from Intensity Data",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["jerome-karle"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/karle-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Direct methods in crystallography",
+    "one_liner": "Mathematical and statistical methods made it possible to recover phase information from X-ray diffraction intensities and determine crystal structures directly.",
+    "tags": ["x-ray-crystallography", "phase-problem", "direct-methods", "crystal-structures"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Direct methods for crystal-structure determination",
+      "laureate_ids": ["herbert-a-hauptman", "jerome-karle"],
+      "tags": ["x-ray-crystallography", "phase-problem", "direct-methods", "statistical-methods"],
+      "story": {
+        "question": {
+          "text": "How could crystallographers determine a structure when X-ray diffraction provided ray directions and intensities but not the phase differences needed to locate atoms?",
+          "sources": ["press-release", "ceremony-speech", "hauptman-facts", "karle-facts"]
+        },
+        "advance": {
+          "text": "Hauptman and Karle developed systems of equations and procedures that use measured intensities, non-negative electron density, and statistical overdetermination to establish direct connections to the phases sought.",
+          "sources": ["press-release", "ceremony-speech", "hauptman-nobel-lecture", "karle-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The resulting practical methods made molecular structures accessible across inorganic and organic chemistry, including natural products, and supplied faster, more detailed structural studies for chemical research.",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "validation": [
+          {
+            "text": "The Academy described the methods as sufficiently efficient for structure determinations once regarded as major achievements, with modern computers contributing to their speed and efficiency.",
+            "sources": ["ceremony-speech", "press-release"]
+          }
+        ]
+      }
+    }
+  ]
+}

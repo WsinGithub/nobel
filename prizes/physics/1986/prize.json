@@ -1,0 +1,430 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1986",
+  "category": "physics",
+  "year": 1986,
+  "title": "The Nobel Prize in Physics 1986",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1986 was divided, one half awarded to Ernst Ruska \"for his fundamental work in electron optics, and for the design of the first electron microscope\", the other half jointly to Gerd Binnig and Heinrich Rohrer \"for their design of the scanning tunneling microscope\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ernst-ruska",
+      "name": "Ernst Ruska",
+      "share": "1/2",
+      "motivation": "for his fundamental work in electron optics, and for the design of the first electron microscope",
+      "born": {
+        "date": "1906-12-25",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1988-05-27",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Fritz-Haber-Institut der Max-Planck-Gesellschaft",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Very small objects can be studied in a microscope, but when objects become as small as the wavelength of light, an image no longer is produced. The discovery that beams of electrons behave as waves with wavelengths shorter than visible light opened up new opportunities. Ernst Ruska discovered that a magnetic coil could be used as a lens for electron beams and developed the first electron microscope in 1933. It captures images of extremely small objects by means of electron beams that are directed towards an object and captured on a screen."
+      },
+      "facts_source_id": "ruska-facts",
+      "role": {
+        "summary": "Established electron optics with magnetic lenses and engineered the first electron microscope that outperformed a light microscope.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "press-release",
+          "perspectives",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "gerd-binnig",
+      "name": "Gerd Binnig",
+      "share": "1/4",
+      "motivation": "for their design of the scanning tunneling microscope",
+      "born": {
+        "date": "1947-07-20",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "IBM Zurich Research Laboratory",
+          "country": "CH"
+        }
+      ],
+      "work": {
+        "official_text": "In optical microscopes the size of objects that can be observed is limited by the wavelength of light. In 1981 Gerd Binnig and Heinrich Rohrer developed the scanning tunneling microscope, which transcends this limit. The instrument is based on an extremely thin point that passes very close to a surface. A low electrical charge is positioned between the point and the surface, and through a quantum mechanical effect, the tunnel effect, a current arises that varies with the distance from the surface. The current is registered and allows the creation of an image in which objects as small as individual atoms can be distinguished."
+      },
+      "facts_source_id": "binnig-facts",
+      "role": {
+        "summary": "Co-designed the scanning tunneling microscope and overcame the precision and stability challenges needed for atom-scale surface mapping.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "press-release",
+          "ceremony-speech",
+          "speedread"
+        ]
+      }
+    },
+    {
+      "id": "heinrich-rohrer",
+      "name": "Heinrich Rohrer",
+      "share": "1/4",
+      "motivation": "for their design of the scanning tunneling microscope",
+      "born": {
+        "date": "1933-06-06",
+        "country": "CH"
+      },
+      "died": {
+        "date": "2013-05-16",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "IBM Zurich Research Laboratory",
+          "country": "CH"
+        }
+      ],
+      "work": {
+        "official_text": "In optical microscopes the size of objects that can be observed is limited by the wavelength of light. In 1981 Heinrich Rohrer and Gerd Binnig developed the scanning tunneling microscope, which transcends this limit. The instrument is based on an extremely thin point that passes very close to a surface. A low electrical charge is positioned between the point and the surface, and through a quantum mechanical effect, the tunnel effect, a current arises that varies with the distance from the surface. The current is registered and allows the creation of an image in which objects as small as individual atoms can be distinguished."
+      },
+      "facts_source_id": "rohrer-facts",
+      "role": {
+        "summary": "Co-designed the scanning tunneling microscope and mastered its non-contact, vibration-sensitive measurement conditions.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "press-release",
+          "ceremony-speech",
+          "speedread"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/summary/",
+          "path": "sources/nobel-prize-physics-1986-summary-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ruska-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ernst-ruska"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/ruska/facts/",
+          "path": "sources/ruska-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "binnig-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "gerd-binnig"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/binnig/facts/",
+          "path": "sources/binnig-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "rohrer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "heinrich-rohrer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/rohrer/facts/",
+          "path": "sources/rohrer-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1986 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+          "path": "sources/press-release-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read: Beyond the realm of our senses",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/speedread/",
+          "path": "sources/speedread-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "perspectives",
+      "title": "Perspectives: Life through a lens",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/perspectives/",
+          "path": "sources/perspectives-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/ceremony-speech/",
+          "path": "sources/ceremony-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ruska-nobel-lecture",
+      "title": "The Development of the Electron Microscope and of Electron Microscopy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ernst-ruska"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/ruska/lecture/",
+          "path": "sources/ruska-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ruska-lecture-document",
+      "title": "The Development of the Electron Microscope and of Electron Microscopy",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "ernst-ruska"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ruska-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "binnig-nobel-lecture",
+      "title": "Scanning Tunneling Microscopy – From Birth to Adolescence",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerd-binnig"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/binnig/lecture/",
+          "path": "sources/binnig-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "binnig-lecture-document",
+      "title": "Scanning Tunneling Microscopy – From Birth to Adolescence",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerd-binnig"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/binnig-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rohrer-nobel-lecture",
+      "title": "Scanning Tunneling Microscopy – From Birth to Adolescence",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "heinrich-rohrer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/rohrer/lecture/",
+          "path": "sources/rohrer-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "rohrer-lecture-document",
+      "title": "Scanning Tunneling Microscopy – From Birth to Adolescence",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "heinrich-rohrer"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/rohrer-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Seeing the Atomic World",
+    "one_liner": "Electron optics and tunneling microscopy opened complementary routes to seeing structures far below the resolution limit of light.",
+    "tags": [
+      "electron-microscopy",
+      "electron-optics",
+      "scanning-tunneling-microscopy",
+      "atomic-resolution"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "speedread",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Electron optics and the first electron microscope",
+      "laureate_ids": [
+        "ernst-ruska"
+      ],
+      "tags": [
+        "electron-optics",
+        "electron-microscopy",
+        "resolution"
+      ],
+      "story": {
+        "question": {
+          "text": "How could microscopy resolve structures too small for visible light to form an image?",
+          "sources": [
+            "press-release",
+            "ceremony-speech",
+            "speedread"
+          ]
+        },
+        "advance": {
+          "text": "Ruska showed that a magnetic coil could serve as an electron lens, coupled lenses into a microscope, and in 1933 built an instrument whose performance surpassed a conventional light microscope.",
+          "sources": [
+            "press-release",
+            "perspectives",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "Electron microscopy made far smaller structures observable and became a foundational research tool across science, including biology and medicine.",
+          "sources": [
+            "press-release",
+            "speedread",
+            "ceremony-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "The scanning tunneling microscope",
+      "laureate_ids": [
+        "gerd-binnig",
+        "heinrich-rohrer"
+      ],
+      "tags": [
+        "scanning-tunneling-microscopy",
+        "quantum-tunneling",
+        "surface-science",
+        "atomic-resolution"
+      ],
+      "story": {
+        "question": {
+          "text": "How could a surface be mapped at atomic scale without a contact probe damaging the surface or losing resolution?",
+          "sources": [
+            "press-release",
+            "ceremony-speech",
+            "speedread"
+          ]
+        },
+        "advance": {
+          "text": "Binnig and Rohrer used the tunneling current between an extremely sharp tip and a surface as feedback to hold the gap constant while scanning, overcoming the required precision and stability challenges.",
+          "sources": [
+            "press-release",
+            "ceremony-speech",
+            "speedread"
+          ]
+        },
+        "significance": {
+          "text": "The resulting topographic maps distinguished individual atoms and opened new ways to study crystal surfaces, molecules, viruses, and other structures at the atomic level.",
+          "sources": [
+            "press-release",
+            "ceremony-speech",
+            "speedread"
+          ]
+        }
+      }
+    }
+  ]
+}
+

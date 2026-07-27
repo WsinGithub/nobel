@@ -1,0 +1,176 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1992",
+  "category": "physics",
+  "year": 1992,
+  "title": "The Nobel Prize in Physics 1992",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1992 was awarded to Georges Charpak \"for his invention and development of particle detectors, in particular the multiwire proportional chamber\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "georges-charpak",
+      "name": "Georges Charpak",
+      "share": "1/1",
+      "motivation": "for his invention and development of particle detectors, in particular the multiwire proportional chamber",
+      "born": { "date": "1924-08-01", "country": "PL" },
+      "died": { "date": "2010-09-29", "country": "FR" },
+      "affiliations_at_award": [
+        { "organization": "École Supérieure de Physique et Chimie", "country": "FR" },
+        { "organization": "CERN", "country": "CH" }
+      ],
+      "work": {
+        "official_text": "When onrushing particles collide and form showers of new particles, they offer a key to understanding the smallest components of matter. In 1968 Georges Charpak developed the multiwire proportional chamber, which represented a more effective way of detecting particles. The multiwire chamber contains many parallel metal wires surrounded by a gas. Between the chamber’s walls and the threads, an electrical charge is introduced. When particles enter, electrons in the gas are liberated in cascading fashion. Currents are generated in the wires and are registered and processed using computers."
+      },
+      "facts_source_id": "charpak-facts-browser-text-facts",
+      "role": {
+        "summary": "Invented and developed electronically read out wire chambers that made fast, precise reconstruction of particle tracks practical.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["press-release", "presentation-speech", "charpak-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1992/summary/",
+          "path": "sources/nobel-prize-physics-1992-summary-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "charpak-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["georges-charpak"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1992/charpak/facts/",
+          "path": "sources/charpak-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1992 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1992/press-release/",
+          "path": "sources/press-release-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Physics 1992",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/uncategorized/the-nobel-prize-in-physics-1992/",
+          "path": "sources/popular-information-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1992/ceremony-speech/",
+          "path": "sources/presentation-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "charpak-nobel-lecture",
+      "title": "Electronic Imaging of Ionizing Radiation with Limited Avalanches in Gases",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["georges-charpak"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1992/charpak/lecture/",
+          "path": "sources/charpak-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "charpak-lecture-document",
+      "title": "Electronic Imaging of Ionizing Radiation with Limited Avalanches in Gases",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["georges-charpak"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/charpak-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "charpak-banquet-speech",
+      "title": "Georges Charpak – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P2",
+      "laureate_ids": ["georges-charpak"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1992/charpak/speech/",
+          "path": "sources/charpak-banquet-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Electronic Particle Tracking",
+    "one_liner": "The multiwire proportional chamber replaced slow photographic track recording with fast electronic detection and computer readout.",
+    "tags": ["particle-detectors", "multiwire-proportional-chamber", "particle-physics", "electronic-readout"],
+    "sources": ["summary", "press-release", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Electronic detection of charged-particle tracks",
+      "laureate_ids": ["georges-charpak"],
+      "tags": ["multiwire-proportional-chamber", "particle-detectors", "electronic-readout"],
+      "story": {
+        "question": {
+          "text": "How can rare, complex particle interactions be recorded fast enough and precisely enough to reconstruct their individual trajectories?",
+          "sources": ["press-release", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Charpak developed the multiwire proportional chamber in 1968, coupling many proportional-counter wires to amplifiers, electronics, and computer processing for rapid position-sensitive track detection.",
+          "sources": ["press-release", "presentation-speech", "charpak-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The approach increased data-collection speed by a factor of a thousand over earlier trajectory-registration methods and became the basis for track detectors used across particle physics, with later applications in medicine and biology.",
+          "sources": ["press-release", "presentation-speech", "charpak-banquet-speech"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1974",
+  "category": "medicine",
+  "year": 1974,
+  "title": "The Nobel Prize in Physiology or Medicine 1974",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1974 was awarded jointly to Albert Claude, Christian de Duve and George E. Palade \"for their discoveries concerning the structural and functional organization of the cell\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "How cells are organised",
+    "one_liner": "Cell fractionation and electron microscopy revealed the organelles and protein-traffic pathways that make cells functional systems.",
+    "tags": ["cell-biology", "cell-fractionation", "electron-microscopy", "organelles"],
+    "sources": ["press-release", "ceremony-speech"]
+  },
+  "laureates": [
+    {
+      "id": "albert-claude",
+      "name": "Albert Claude",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the structural and functional organization of the cell",
+      "born": {"date": "1898-08-24", "country": "BE"},
+      "died": {"date": "1983-05-22", "country": "BE"},
+      "affiliations_at_award": [{"organization": "Université Catholique de Louvain", "country": "BE"}],
+      "work": {
+        "official_text": "Our bodies are made up of cells that contain organelles, components with various functions. Around 1945 Albert Claude conducted a number of trailblazing studies of cellular components. He made use of the newly developed electron microscope, which enabled him to capture images with a level of detail not previously available. Claude also developed methods for separating the various parts of pulverized cells with a centrifuge so they could be better studied. This also became a breakthrough for cell biology."
+      },
+      "role": {
+        "summary": "Established cell fractionation and introduced electron microscopy as complementary ways to identify and study cellular components.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["claude-facts", "press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "claude-facts"
+    },
+    {
+      "id": "christian-de-duve",
+      "name": "Christian de Duve",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the structural and functional organization of the cell",
+      "born": {"date": "1917-10-02", "country": "GB"},
+      "died": {"date": "2013-05-04", "country": "BE"},
+      "affiliations_at_award": [
+        {"organization": "Rockefeller University", "country": "US"},
+        {"organization": "Université Catholique de Louvain", "country": "BE"}
+      ],
+      "work": {
+        "official_text": "Our bodies are made up of cells that contain organelles, components with various functions. Albert Claude’s research with the newly developed electron microscope and his methods for separating the various parts of pulverized cells using a centrifuge opened up new opportunities for studying cells in detail. In 1955 Christian de Duve discovered previously unknown organelles in the cell, lysosomes. These have important functions in decomposing different types of materials, such as bacteria and parts of cells that have worn out."
+      },
+      "role": {
+        "summary": "Used differential centrifugation and enzyme distributions to predict and identify lysosomes as a distinct degradative organelle.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["duve-facts", "press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "duve-facts"
+    },
+    {
+      "id": "george-e-palade",
+      "name": "George E. Palade",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the structural and functional organization of the cell",
+      "born": {"date": "1912-11-19", "country": "RO"},
+      "died": {"date": "2008-10-07", "country": "US"},
+      "affiliations_at_award": [{"organization": "Yale University, School of Medicine", "country": "US"}],
+      "work": {
+        "official_text": "Our bodies are made up of cells that contain organelles, components with various functions. Albert Claude’s research with the newly developed electron microscope and his methods for separating the various parts of pulverized cells using a centrifuge opened up new opportunities for studying cells in detail. In 1955 George Palade discovered previously unknown organelles in the cell, ribosomes, where the cell’s formation of proteins takes place. He also identified the paths proteins take through the cell."
+      },
+      "role": {
+        "summary": "Combined fractionation and electron microscopy to identify ribosomes and trace protein movement through the secretory pathway.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["palade-facts", "press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "palade-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "cell-fractionation-and-electron-microscopy",
+      "title": "Methods for mapping cell structure to function",
+      "laureate_ids": ["albert-claude", "christian-de-duve", "george-e-palade"],
+      "tags": ["cell-fractionation", "electron-microscopy", "cell-structure", "cell-function"],
+      "story": {
+        "question": {"text": "How can the tiny components inside a cell be separated, seen and assigned biological functions?", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Claude established electron-microscopy and differential-centrifugation methods; de Duve used enzyme distributions to identify lysosomes; Palade combined the methods to identify ribosomes and the route followed by secretory proteins.", "sources": ["press-release", "ceremony-speech"]},
+        "significance": {"text": "Together the work founded modern cell biology by connecting organelle structure with functions including protein production, secretion, degradation and cellular defence.", "sources": ["press-release", "ceremony-speech"]}
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1974/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "claude-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["albert-claude"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1974/claude/facts/", "path": "sources/claude-facts_2026-07-27.html"}]},
+    {"id": "duve-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["christian-de-duve"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1974/duve/facts/", "path": "sources/duve-facts_2026-07-27.html"}]},
+    {"id": "palade-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["george-e-palade"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1974/palade/facts/", "path": "sources/palade-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "Press release", "kind": "press-release", "priority": "P1", "representations": [{"format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1974/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1974/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html"}]},
+    {"id": "claude-nobel-lecture", "title": "The Coming Age of the Cell", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["albert-claude"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1974/claude/lecture/", "path": "sources/claude-lecture-page-browser-text_2026-07-27.html"}]},
+    {"id": "claude-lecture-document", "title": "The Coming Age of the Cell", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["albert-claude"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/claude-lecture.pdf"}]},
+    {"id": "duve-nobel-lecture", "title": "Exploring Cells with a Centrifuge", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["christian-de-duve"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1974/duve/lecture/", "path": "sources/duve-lecture-page-browser-text_2026-07-27.html"}]},
+    {"id": "duve-lecture-document", "title": "Exploring Cells with a Centrifuge", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["christian-de-duve"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/duve-lecture.pdf"}]},
+    {"id": "palade-nobel-lecture", "title": "Intracellular Aspects of the Process of Protein Secretion", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["george-e-palade"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1974/palade/lecture/", "path": "sources/palade-lecture-page-browser-text_2026-07-27.html"}]},
+    {"id": "palade-lecture-document", "title": "Intracellular Aspects of the Process of Protein Secretion", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["george-e-palade"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/palade-lecture.pdf"}]}
+  ]
+}

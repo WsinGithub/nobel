@@ -1,0 +1,248 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1983",
+  "category": "medicine",
+  "year": 1983,
+  "title": "The Nobel Prize in Physiology or Medicine 1983",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1983 was awarded to Barbara McClintock \"for her discovery of mobile genetic elements\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "barbara-mcclintock",
+      "name": "Barbara McClintock",
+      "share": "1/1",
+      "motivation": "for her discovery of mobile genetic elements",
+      "born": {
+        "date": "1902-06-16",
+        "country": "US"
+      },
+      "died": {
+        "date": "1992-09-02",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Cold Spring Harbor Laboratory",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Many characteristics of organisms are determined by heredity– that is, by their genes–which are stored in the chromosomes inside their cells' nuclei. Barbara McClintock studied corn's hereditary characteristics, for example the different colors of its kernels. She studied how these characteristics are passed down through generations and linked this to changes in the plants' chromosomes. During the 1940s and 1950s McClintock proved that genetic elements can sometimes change position on a chromosome and that this causes nearby genes to become active or inactive."
+      },
+      "facts_source_id": "mcclintock-facts",
+      "role": {
+        "summary": "Used maize cytogenetics and genetic crosses to show that Ac and Ds elements can move and alter nearby gene activity.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "mcclintock-facts",
+          "press-release",
+          "mcclintock-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1983/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mcclintock-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "barbara-mcclintock"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/facts/",
+          "path": "sources/mcclintock-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physiology or Medicine 1983",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1983/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1983/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mcclintock-nobel-lecture",
+      "title": "The Significance of Responses of the Genome to Challenge",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "barbara-mcclintock"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/lecture/",
+          "path": "sources/mcclintock-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mcclintock-lecture-document",
+      "title": "The Significance of Responses of the Genome to Challenge",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "barbara-mcclintock"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mcclintock-lecture.pdf",
+          "path": "sources/mcclintock-lecture-document_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mcclintock-prize-presentation",
+      "title": "Barbara McClintock – Prize presentation",
+      "kind": "prize-presentation",
+      "priority": "P1",
+      "laureate_ids": [
+        "barbara-mcclintock"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/prize-presentation/",
+          "path": "sources/mcclintock-prize-presentation_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mcclintock-article",
+      "title": "In Memoriam – Barbara McClintock",
+      "kind": "article",
+      "priority": "P1",
+      "laureate_ids": [
+        "barbara-mcclintock"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/article/",
+          "path": "sources/mcclintock-article_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release-figure-2",
+      "title": "Control element Ds jumps",
+      "kind": "figure",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "gif",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2013/06/press-2.gif",
+          "path": "sources/press-release-figure-2_2026-07-27.gif"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Mobile Genetic Elements",
+    "one_liner": "Maize experiments revealed that genetic elements can move within chromosomes and switch nearby genes on or off.",
+    "tags": [
+      "genetics",
+      "transposable-elements",
+      "maize",
+      "gene-regulation"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/press-release-overview_2026-07-27.png",
+      "source_id": "press-release-figure-2",
+      "alt": "Diagram of the Ds control element moving from between genes 8 and 9 to near gene 4, switching gene 4 off.",
+      "caption": "When the Ds control element moves near a gene, that gene can be switched off; when Ds moves away, the gene can resume its function.",
+      "credit": "Copyright © Nobel Prize Outreach 2026"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Mobile elements reveal a dynamic genome",
+      "laureate_ids": [
+        "barbara-mcclintock"
+      ],
+      "story": {
+        "question": {
+          "text": "What caused the heritable, variegated pigmentation of maize kernels, and how were those changes connected to chromosome structure?",
+          "sources": [
+            "press-release",
+            "mcclintock-prize-presentation"
+          ]
+        },
+        "advance": {
+          "text": "By combining chromosome studies with genetic crosses, McClintock localized maize genes and established that the Ds element could change chromosome position and alter neighbouring gene activity, while Ac could trigger Ds transposition.",
+          "sources": [
+            "press-release",
+            "mcclintock-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The discovery replaced a static view of genes with a dynamic one and helped explain mobile elements across organisms, including transposons that can spread antibiotic-resistance genes among bacteria.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      },
+      "tags": [
+        "transposable-elements",
+        "gene-regulation",
+        "maize-genetics"
+      ]
+    }
+  ]
+}

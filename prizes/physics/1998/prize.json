@@ -1,0 +1,375 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1998",
+  "category": "physics",
+  "year": 1998,
+  "title": "The Nobel Prize in Physics 1998",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1998 was awarded jointly to Robert B. Laughlin, Horst L. Störmer and Daniel C. Tsui \"for their discovery of a new form of quantum fluid with fractionally charged excitations\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-b-laughlin",
+      "name": "Robert B. Laughlin",
+      "share": "1/3",
+      "motivation": "for their discovery of a new form of quantum fluid with fractionally charged excitations",
+      "born": {
+        "date": "1950-11-01",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The Hall effect refers to the fact that if an electrical current flows lengthwise through a metal band and a magnetic field is placed against the surface of the band at a right angle, a charge arises diagonally in the band. In interfaces in certain materials a quantum Hall effect occurs. After Horst Störmer and Daniel Tsui discovered that changes in the magnetic field result in changes in Hall conductance that vary in steps that represent fractions of a constant, Robert Laughlin explained the phenomenon in 1983 with the formation of quasiparticles and a kind of quantum fluid."
+      },
+      "facts_source_id": "laughlin-facts",
+      "role": {
+        "summary": "Explained the fractional quantum Hall effect through a quantum-fluid state with fractionally charged quasiparticle excitations.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "laughlin-facts",
+          "press-release",
+          "scientific-background"
+        ]
+      }
+    },
+    {
+      "id": "horst-l-stormer",
+      "name": "Horst L. Störmer",
+      "share": "1/3",
+      "motivation": "for their discovery of a new form of quantum fluid with fractionally charged excitations",
+      "born": {
+        "date": "1949-04-06",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Columbia University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The Hall effect refers to the fact that if an electrical current flows lengthwise through a metal band and a magnetic field is placed against the surface of the band at a right angle, a charge arises diagonally in the band. In interfaces in certain materials a quantum Hall effect occurs. Klaus von Klitzing discovered that changes in the magnetic field result in changes in what is known as Hall conductance that vary in steps of whole-number multiples of a constant. Subsequently, Horst Störmer and Daniel Tsui discovered in 1982 that there also are steps that represent fractions of the constant."
+      },
+      "facts_source_id": "stormer-facts",
+      "role": {
+        "summary": "With Daniel C. Tsui, measured fractional plateaux in the quantum Hall effect using low temperatures and strong magnetic fields.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "stormer-facts",
+          "press-release",
+          "presentation-speech"
+        ]
+      }
+    },
+    {
+      "id": "daniel-c-tsui",
+      "name": "Daniel C. Tsui",
+      "share": "1/3",
+      "motivation": "for their discovery of a new form of quantum fluid with fractionally charged excitations",
+      "born": {
+        "date": "1939-02-28",
+        "country": "CN"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The Hall effect refers to the fact that if an electrical current flows lengthwise through a metal band and a magnetic field is placed against the surface of the band at a right angle, a charge arises diagonally in the band. In interfaces in certain materials a quantum Hall effect occurs. Klaus von Klitzing discovered that changes in the magnetic field result in changes in what is known as Hall conductance that vary in steps of whole-number multiples of a constant. Subsequently, Daniel Tsui and Horst Störmer discovered in 1982 that there also are steps that represent fractions of the constant."
+      },
+      "facts_source_id": "tsui-facts",
+      "role": {
+        "summary": "With Horst L. Störmer, observed the fractional quantum Hall effect in a two-dimensional electron system.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "tsui-facts",
+          "press-release",
+          "presentation-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1998/summary/",
+          "path": "sources/nobel-prize-physics-1998-summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "laughlin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-b-laughlin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1998/laughlin/facts/",
+          "path": "sources/laughlin-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "stormer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "horst-l-stormer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1998/stormer/facts/",
+          "path": "sources/stormer-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "tsui-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "daniel-c-tsui"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1998/tsui/facts/",
+          "path": "sources/tsui-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1998 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1998/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Advanced information on the Nobel Prize in Physics 1998",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1998/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize1998-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1998/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "laughlin-nobel-lecture",
+      "title": "Fractional Quantization",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-b-laughlin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1998/laughlin/lecture/",
+          "path": "sources/laughlin-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "laughlin-lecture-document",
+      "title": "Fractional Quantization",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-b-laughlin"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/laughlin-lecture.pdf",
+          "path": "sources/laughlin-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "stormer-nobel-lecture",
+      "title": "The Fractional Quantum Hall Effect",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "horst-l-stormer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1998/stormer/lecture/",
+          "path": "sources/stormer-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "stormer-lecture-document",
+      "title": "The Fractional Quantum Hall Effect",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "horst-l-stormer"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/stormer-lecture.pdf",
+          "path": "sources/stormer-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tsui-nobel-lecture",
+      "title": "Interplay of Disorder and Interaction in Two-Dimensional Electron Gas in Intense Magnetic Fields",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "daniel-c-tsui"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1998/tsui/lecture/",
+          "path": "sources/tsui-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "tsui-lecture-document",
+      "title": "Interplay of Disorder and Interaction in Two-Dimensional Electron Gas in Intense Magnetic Fields",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "daniel-c-tsui"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/tsui-lecture.pdf",
+          "path": "sources/tsui-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Fractional Quantum Hall Effect",
+    "one_liner": "Experiments and theory revealed a quantum fluid whose collective excitations carry fractional electric charge.",
+    "tags": [
+      "fractional-quantum-hall-effect",
+      "quantum-fluid",
+      "two-dimensional-electrons"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "scientific-background"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "The fractional quantum Hall effect",
+      "laureate_ids": [
+        "horst-l-stormer",
+        "daniel-c-tsui",
+        "robert-b-laughlin"
+      ],
+      "tags": [
+        "fractional-quantum-hall-effect",
+        "quantum-fluid",
+        "fractionally-charged-excitations"
+      ],
+      "story": {
+        "question": {
+          "text": "How do strongly interacting electrons behave in a two-dimensional system at very low temperature and in a powerful magnetic field?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Störmer and Tsui observed new fractional steps in Hall resistance in 1982; Laughlin explained them as a quantum fluid with fractionally charged quasiparticle excitations.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The discovery established a new collective state of matter and introduced theoretical concepts important across modern quantum physics.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

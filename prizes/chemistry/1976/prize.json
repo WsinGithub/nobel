@@ -1,0 +1,55 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1976",
+  "category": "chemistry",
+  "year": 1976,
+  "title": "The Nobel Prize in Chemistry 1976",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1976 was awarded to William N. Lipscomb \"for his studies on the structure of boranes illuminating problems of chemical bonding\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "william-n-lipscomb",
+      "name": "William N. Lipscomb",
+      "share": "1/1",
+      "motivation": "for his studies on the structure of boranes illuminating problems of chemical bonding",
+      "born": { "date": "1919-12-09", "country": "US" },
+      "died": { "date": "2011-04-14", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Harvard University", "country": "US" }],
+      "work": { "official_text": "Boranes are chemical compounds made from the basic elements boron and hydrogen. Boranes are highly reactive when in contact with other substances and can be used to stimulate many different chemical reactions. From the 1950s onward, William Lipscomb studied the composition of different boranes. Using X-rays, he mapped their structures and, with the help of quantum mechanical calculations, was able to predict how they would react with other substances under different conditions. His studies have improved our understanding of how atoms bind together within molecules." },
+      "facts_source_id": "lipscomb-facts",
+      "role": {
+        "summary": "Combined X-ray structure determination with theoretical calculations to explain borane bonding and predict their reactivity.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["lipscomb-facts", "press-release", "ceremony-speech", "lipscomb-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1976/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }] },
+    { "id": "lipscomb-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["william-n-lipscomb"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1976/lipscomb/facts/", "path": "sources/lipscomb-facts-browser-text_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1976 Nobel Prize in Chemistry", "kind": "press-release", "priority": "P1", "representations": [{ "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1976/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1976/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }] },
+    { "id": "lipscomb-nobel-lecture", "title": "The Boranes and Their Relatives", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["william-n-lipscomb"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1976/lipscomb/lecture/", "path": "sources/lipscomb-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "lipscomb-lecture-document", "title": "The Boranes and Their Relatives", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["william-n-lipscomb"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/lipscomb-lecture.pdf", "path": "sources/lipscomb-lecture_2026-07-27.pdf" }] }
+  ],
+  "display": {
+    "label": "The chemistry of boranes",
+    "one_liner": "X-ray structures and quantum calculations revealed how electron-deficient boranes are bonded and how they react.",
+    "tags": ["boranes", "chemical-bonding", "x-ray-crystallography", "quantum-chemistry"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Structure and bonding in boranes",
+      "laureate_ids": ["william-n-lipscomb"],
+      "tags": ["boranes", "boron-hydrides", "chemical-bonding", "x-ray-diffraction", "quantum-chemistry"],
+      "story": {
+        "question": { "text": "How are the electron-deficient boron hydrides constructed and bonded, and what do those structures imply about their stability and reactions?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Lipscomb and his collaborators determined borane geometries with X-ray methods and used topological and quantum-mechanical calculations to identify feasible bonding arrangements and predict molecular behavior.", "sources": ["lipscomb-facts", "press-release", "ceremony-speech", "lipscomb-nobel-lecture"] },
+        "significance": { "text": "The work resolved long-standing problems in borane chemistry, deepened understanding of chemical bonding, and supported the development of preparative borane chemistry.", "sources": ["press-release", "ceremony-speech", "lipscomb-facts"] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "absent",
+  "checked_on": "2026-07-27",
+  "official_pages_checked": [
+    "https://www.nobelprize.org/prizes/medicine/1986/summary/",
+    "https://www.nobelprize.org/prizes/medicine/1986/press-release/",
+    "https://www.nobelprize.org/prizes/medicine/1986/speedread/",
+    "https://www.nobelprize.org/prizes/medicine/1986/ceremony-speech/"
+  ],
+  "decision": "No candidate satisfies the overview-image rule requiring a whole-prize representation together with an adequate caption and complete credit.",
+  "rejected_candidates": [
+    "Summary-page laureate portraits: individual portraits rather than one representation of the joint prize.",
+    "Press-release Figure 1: an NGF assay for one contribution branch, credited only to Scientific American 1979.",
+    "Press-release Figure 2: EGF amino-acid sequence for one contribution branch, credited only to J. Biol. Chem. 1973."
+  ]
+}

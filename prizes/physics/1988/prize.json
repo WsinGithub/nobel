@@ -1,0 +1,95 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1988",
+  "category": "physics",
+  "year": 1988,
+  "title": "The Nobel Prize in Physics 1988",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1988 was awarded jointly to Leon M. Lederman, Melvin Schwartz and Jack Steinberger \"for the neutrino beam method and the demonstration of the doublet structure of the leptons through the discovery of the muon neutrino\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "leon-m-lederman",
+      "name": "Leon M. Lederman",
+      "share": "1/3",
+      "motivation": "for the neutrino beam method and the demonstration of the doublet structure of the leptons through the discovery of the muon neutrino",
+      "born": { "date": "1922-07-15", "country": "US" },
+      "died": { "date": "2018-10-03", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Fermi National Accelerator Laboratory", "country": "US" }],
+      "work": { "official_text": "In decays of certain elementary particles, neutrinos are produced; particles that occasionally interact with matter to produce electrons. Leon Lederman, Melvin Schwartz, and Jack Steinberger managed to create a beam of neutrinos using a high-energy accelerator. In 1962, they discovered that, in some cases, instead of producing an electron, a muon (200 times heavier than an electron) was produced, proving the existence of a new type of neutrino, the muon neutrino. These particles, collectively called “leptons”, could then be systematically classified in families." },
+      "facts_source_id": "lederman-facts",
+      "role": {
+        "summary": "Co-developed and carried out the high-energy neutrino-beam experiment and its massive spark-chamber detection method.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["press-release", "illustrated-information", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "melvin-schwartz",
+      "name": "Melvin Schwartz",
+      "share": "1/3",
+      "motivation": "for the neutrino beam method and the demonstration of the doublet structure of the leptons through the discovery of the muon neutrino",
+      "born": { "date": "1932-11-02", "country": "US" },
+      "died": { "date": "2006-08-28", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Digital Pathways, Inc.", "country": "US" }],
+      "work": { "official_text": "In decays of certain elementary particles, neutrinos are produced; particles that occasionally interact with matter to produce electrons. Melvin Schwartz, Leon Lederman, and Jack Steinberger managed to create a beam of neutrinos using a high-energy accelerator. In 1962, they discovered that, in some cases, instead of producing an electron, a muon (200 times heavier than an electron) was produced, proving the existence of a new type of neutrino, the muon neutrino. These particles, collectively called “leptons”, could then be systematically classified in families." },
+      "facts_source_id": "schwartz-facts",
+      "role": {
+        "summary": "Proposed the use of a neutrino beam and co-developed the experiment that tested its interactions at high energy.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "scientific-background", "schwartz-nobel-lecture"]
+      }
+    },
+    {
+      "id": "jack-steinberger",
+      "name": "Jack Steinberger",
+      "share": "1/3",
+      "motivation": "for the neutrino beam method and the demonstration of the doublet structure of the leptons through the discovery of the muon neutrino",
+      "born": { "date": "1921-05-25", "country": "DE" },
+      "died": { "date": "2020-12-12", "country": "CH" },
+      "affiliations_at_award": [{ "organization": "CERN", "country": "CH" }],
+      "work": { "official_text": "In decays of certain elementary particles, neutrinos are produced; particles that occasionally interact with matter to produce electrons. Jack Steinberger, Leon Lederman, and Melvin Schwartz managed to create a beam of neutrinos using a high-energy accelerator. In 1962, they discovered that, in some cases, instead of producing an electron, a muon (200 times heavier than an electron) was produced, proving the existence of a new type of neutrino, the muon neutrino. These particles, collectively called “leptons”, could then be systematically classified in families." },
+      "facts_source_id": "steinberger-facts",
+      "role": {
+        "summary": "Co-developed and carried out the neutrino-beam experiment that established the muon neutrino as distinct from the electron neutrino.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["press-release", "illustrated-information", "steinberger-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1988/summary/", "path": "sources/nobel-prize-physics-1988-summary-browser-text_2026-07-27.html" }] },
+    { "id": "lederman-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["leon-m-lederman"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1988/lederman/facts/", "path": "sources/lederman-facts-browser-text_2026-07-27.html" }] },
+    { "id": "schwartz-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["melvin-schwartz"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1988/schwartz/facts/", "path": "sources/schwartz-facts-browser-text_2026-07-27.html" }] },
+    { "id": "steinberger-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["jack-steinberger"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1988/steinberger/facts/", "path": "sources/steinberger-facts-browser-text_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1988 Nobel Prize in Physics", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1988/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }] },
+    { "id": "illustrated-information", "title": "Illustrated information - The Nobel Prize in Physics 1988", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1988/illustrated-information/", "path": "sources/illustrated-information-browser-text_2026-07-27.html" }] },
+    { "id": "scientific-background", "title": "The weak force", "kind": "scientific-background", "priority": "P1", "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1988/9551-the-weak-force/", "path": "sources/scientific-background-browser-text_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1988/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }] },
+    { "id": "lederman-nobel-lecture", "title": "Observations in Particle Physics from Two Neutrinos to the Standard Model", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["leon-m-lederman"], "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1988/lederman/lecture/", "path": "sources/lederman-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "lederman-lecture-document", "title": "Observations in Particle Physics from Two Neutrinos to the Standard Model", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["leon-m-lederman"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/lederman-lecture.pdf" }] },
+    { "id": "schwartz-nobel-lecture", "title": "The First High Energy Neutrino Experiment", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["melvin-schwartz"], "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1988/schwartz/lecture/", "path": "sources/schwartz-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "schwartz-lecture-document", "title": "The First High Energy Neutrino Experiment", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["melvin-schwartz"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/schwartz-lecture.pdf" }] },
+    { "id": "steinberger-nobel-lecture", "title": "Experiments with High-Energy Neutrino Beams", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["jack-steinberger"], "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1988/steinberger/lecture/", "path": "sources/steinberger-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "steinberger-lecture-document", "title": "Experiments with High-Energy Neutrino Beams", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["jack-steinberger"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/steinberger-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "The Muon Neutrino",
+    "one_liner": "A high-energy neutrino beam revealed that muon neutrinos are distinct from electron neutrinos, establishing separate lepton families.",
+    "tags": ["neutrinos", "weak-interaction", "particle-physics", "lepton-families"],
+    "sources": ["summary", "press-release", "illustrated-information", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Neutrino beam method and the muon neutrino",
+      "laureate_ids": ["leon-m-lederman", "melvin-schwartz", "jack-steinberger"],
+      "tags": ["neutrino-beams", "muon-neutrino", "weak-interaction", "lepton-families"],
+      "story": {
+        "question": { "text": "How could weak interactions be studied experimentally at high energies when charged-particle beams are dominated by electromagnetic or strong interactions?", "sources": ["press-release", "scientific-background"] },
+        "advance": { "text": "Schwartz proposed a neutrino beam; with Lederman and Steinberger he developed an intense, purified beam and a massive spark-chamber detector. The Brookhaven experiment produced muons but no electrons, establishing a neutrino paired with the muon.", "sources": ["press-release", "illustrated-information", "ceremony-speech"] },
+        "significance": { "text": "The experiment both made high-energy neutrino research possible and showed that electrons and muons belong to distinct lepton families, a result that became an indispensable ingredient of the standard model for quarks and leptons.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

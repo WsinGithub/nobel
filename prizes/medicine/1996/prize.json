@@ -1,0 +1,267 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1996",
+  "category": "medicine",
+  "year": 1996,
+  "title": "The Nobel Prize in Physiology or Medicine 1996",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1996 was awarded jointly to Peter C. Doherty and Rolf M. Zinkernagel \"for their discoveries concerning the specificity of the cell mediated immune defence\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "peter-c-doherty",
+      "name": "Peter C. Doherty",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning the specificity of the cell mediated immune defence",
+      "born": {
+        "date": "1940-10-15",
+        "country": "AU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "St. Jude Children's Research Hospital",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "When the body's cells are attacked by viruses, the immune system begins killing the infected cells. By studying mice, Peter Doherty and Rolf Zinkernagel proved in 1973 how the immune system recognises virus-ridden cells. A kind of white blood cell, the T-cell, kills the virus-ridden cells, but only if it recognises both the foreign substances, viruses, and certain substances from the body's own cells. The discovery has provided an important basis for producing vaccines against infectious diseases, and also for treating and understanding inflammatory diseases and cancer."
+      },
+      "facts_source_id": "doherty-facts",
+      "role": {
+        "summary": "Co-discovered, through mouse-virus experiments and subsequent interpretation, that killer T cells require simultaneous recognition of viral and self histocompatibility signals.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "doherty-facts",
+          "press-release",
+          "ceremony-speech",
+          "doherty-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "rolf-m-zinkernagel",
+      "name": "Rolf M. Zinkernagel",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning the specificity of the cell mediated immune defence",
+      "born": {
+        "date": "1944-01-06",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Zurich, Institute of Experimental Immunology",
+          "country": "CH"
+        }
+      ],
+      "work": {
+        "official_text": "When the body's cells are attacked by viruses, the immune system begins killing the infected cells. By studying mice, Rolf Zinkernagel and Peter Doherty proved in 1973 how the immune system recognises virus-ridden cells. A kind of white blood cell, the T-cell, kills the virus-ridden cells, but only if it recognises both the foreign substances, viruses, and certain substances from the body's own cells. The discovery has provided an important basis for producing vaccines and medicines against infectious diseases, and also for treating and understanding inflammatory diseases and cancer."
+      },
+      "facts_source_id": "zinkernagel-facts",
+      "role": {
+        "summary": "Co-discovered and modelled the self-and-foreign recognition requirement that explains how killer T cells identify virus-infected cells.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "zinkernagel-facts",
+          "press-release",
+          "ceremony-speech",
+          "zinkernagel-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1996/summary/",
+          "path": "sources/summary-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "doherty-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "peter-c-doherty"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1996/doherty/facts/",
+          "path": "sources/doherty-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "zinkernagel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "rolf-m-zinkernagel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1996/zinkernagel/facts/",
+          "path": "sources/zinkernagel-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/medicine/1996/press-release/",
+          "path": "sources/press-release-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Double-checking cells",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/medicine/1996/speedread/",
+          "path": "sources/speed-read-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/medicine/1996/ceremony-speech/",
+          "path": "sources/ceremony-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "doherty-nobel-lecture",
+      "title": "Cell Mediated Immunity in Virus Infections",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-c-doherty"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/medicine/1996/doherty/lecture/",
+          "path": "sources/doherty-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "doherty-lecture-document",
+      "title": "Cell Mediated Immunity in Virus Infections",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-c-doherty"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/doherty-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "zinkernagel-nobel-lecture",
+      "title": "Cellular Immune Recognition and the Biological Role of Major Transplantation Antigens",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "rolf-m-zinkernagel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/medicine/1996/zinkernagel/lecture/",
+          "path": "sources/zinkernagel-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "T-Cell Recognition of Infected Cells",
+    "one_liner": "Killer T cells identify virus-infected cells by jointly recognising a viral signal and the host cell's own marker.",
+    "tags": [
+      "cell-mediated-immunity",
+      "t-cells",
+      "major-histocompatibility-complex",
+      "viral-infection"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "speed-read",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Simultaneous recognition of self and foreign molecules by killer T cells",
+      "laureate_ids": [
+        "peter-c-doherty",
+        "rolf-m-zinkernagel"
+      ],
+      "story": {
+        "question": {
+          "text": "How does the cellular immune system recognise virus-infected cells while avoiding normal cells?",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Experiments with virus-infected mice showed that killer T cells eliminated target cells only when they recognised both viral material and the infected mouse's own histocompatibility antigen; the laureates' models framed this as simultaneous self-and-foreign recognition.",
+          "sources": [
+            "press-release",
+            "doherty-facts",
+            "zinkernagel-facts"
+          ]
+        },
+        "significance": {
+          "text": "The result explained the biological role of major histocompatibility antigens, transformed understanding of cellular immune specificity, and informed vaccine, cancer and inflammatory-disease research.",
+          "sources": [
+            "press-release",
+            "ceremony-speech",
+            "speed-read"
+          ]
+        }
+      }
+    }
+  ]
+}

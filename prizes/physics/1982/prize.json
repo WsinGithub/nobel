@@ -1,0 +1,153 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1982",
+  "category": "physics",
+  "year": 1982,
+  "title": "The Nobel Prize in Physics 1982",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1982 was awarded to Kenneth G. Wilson \"for his theory for critical phenomena in connection with phase transitions\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "kenneth-g-wilson",
+      "name": "Kenneth G. Wilson",
+      "share": "1/1",
+      "motivation": "for his theory for critical phenomena in connection with phase transitions",
+      "born": {
+        "date": "1936-06-08",
+        "country": "US"
+      },
+      "died": {
+        "date": "2013-06-15",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Cornell University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "An accumulation of matter with uniform physical and chemical properties is said to be in a certain phase, such as solid, liquid or gas. There also are other phases, for example, when dealing with magnetism. A theoretical understanding of critical points for phase transitions requires a broad spectrum of scaling. Early attempts to explain this in one step led to infinities in the result. Kenneth Wilson solved the problem in 1971 through a type of renormalization, which can be described as solving the problem piece by piece."
+      },
+      "facts_source_id": "wilson-facts",
+      "role": {
+        "summary": "Developed the renormalization-group approach that made the many-scale behavior near phase transitions tractable.",
+        "tags": ["conceptual"],
+        "sources": ["wilson-facts", "wilson-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1982/summary/",
+          "path": "sources/nobel-prize-physics-1982-summary-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "wilson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["kenneth-g-wilson"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1982/wilson/facts/",
+          "path": "sources/wilson-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1982 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1982/press-release/"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1982/presentation-speech/"
+        }
+      ]
+    },
+    {
+      "id": "wilson-nobel-lecture",
+      "title": "The Renormalization Group and Critical Phenomena",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["kenneth-g-wilson"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/physics/1982/wilson/lecture/",
+          "path": "sources/wilson-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "wilson-lecture-document",
+      "title": "The Renormalization Group and Critical Phenomena",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["kenneth-g-wilson"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/wilson-lecture-2.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Critical Phenomena and the Renormalization Group",
+    "one_liner": "Wilson’s renormalization-group theory explained the universal behavior of matter at phase-transition critical points.",
+    "tags": ["critical-phenomena", "phase-transitions", "renormalization-group", "statistical-physics"],
+    "sources": ["summary", "wilson-facts", "wilson-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "title": "The renormalization-group theory of critical phenomena",
+      "laureate_ids": ["kenneth-g-wilson"],
+      "tags": ["critical-phenomena", "phase-transitions", "scaling", "renormalization-group"],
+      "story": {
+        "question": {
+          "text": "How can critical points at phase transitions be understood when their behavior spans a broad range of length scales?",
+          "sources": ["wilson-facts", "wilson-nobel-lecture"]
+        },
+        "advance": {
+          "text": "Wilson recast renormalization as a step-by-step treatment of the problem, relating microscopic behavior to macroscopic critical phenomena without the infinities produced by earlier one-step approaches.",
+          "sources": ["wilson-facts", "wilson-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The resulting theory supplied a coherent description of critical phenomena in connection with phase transitions across the many scales involved.",
+          "sources": ["summary", "wilson-facts", "wilson-nobel-lecture"]
+        }
+      }
+    }
+  ]
+}

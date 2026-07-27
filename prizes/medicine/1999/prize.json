@@ -1,0 +1,195 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1999",
+  "category": "medicine",
+  "year": 1999,
+  "title": "The Nobel Prize in Physiology or Medicine 1999",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1999 was awarded to Günter Blobel \"for the discovery that proteins have intrinsic signals that govern their transport and localization in the cell\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "gunter-blobel",
+      "name": "Günter Blobel",
+      "share": "1/1",
+      "motivation": "for the discovery that proteins have intrinsic signals that govern their transport and localization in the cell",
+      "born": {
+        "date": "1936-05-21",
+        "country": "PL"
+      },
+      "died": {
+        "date": "2018-02-18",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Rockefeller University",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Proteins, molecules composed of chains of amino acids, play a crucial role in life processes in our cells. Proteins are continuously being transported through membranes or walls that both separate the cell from its surroundings and separate the inner parts of the cell, the organelles. In 1975 Günter Blobel showed that in certain cases amino acids in a protein serve as an address label that determines where a protein is to be delivered. Amino acid sequences determine whether a protein is to be passed through the membrane out of the cell or into an organelle or is to be built in the membrane."
+      },
+      "facts_source_id": "blobel-facts",
+      "role": {
+        "summary": "Formulated and established the signal hypothesis: amino-acid sequences direct proteins to and across membranes and to cellular destinations.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["blobel-facts", "press-release", "blobel-prize-presentation"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/1999/summary/",
+        "path": "sources/summary_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "blobel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["gunter-blobel"],
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/1999/blobel/facts/",
+        "path": "sources/blobel-facts_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "title": "The Nobel Prize in Physiology or Medicine 1999",
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/1999/press-release/",
+        "path": "sources/press-release_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "title": "Award ceremony speech",
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/1999/ceremony-speech/",
+        "path": "sources/ceremony-speech_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "blobel-prize-presentation",
+      "kind": "prize-presentation",
+      "priority": "P1",
+      "title": "Prize presentation",
+      "laureate_ids": ["gunter-blobel"],
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/1999/blobel/prize-presentation/",
+        "path": "sources/blobel-prize-presentation_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "blobel-banquet-speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "title": "Banquet speech",
+      "laureate_ids": ["gunter-blobel"],
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/1999/blobel/speech/",
+        "path": "sources/blobel-banquet-speech_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "blobel-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "Protein Targeting",
+      "laureate_ids": ["gunter-blobel"],
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/1999/blobel/lecture/",
+        "path": "sources/blobel-lecture_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "blobel-lecture-document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "title": "Protein Targeting",
+      "laureate_ids": ["gunter-blobel"],
+      "representations": [{
+        "format": "pdf",
+        "language": "en",
+        "url": "https://www.nobelprize.org/uploads/2018/06/blobel-lecture.pdf",
+        "path": "sources/blobel-lecture-document_2026-07-27.pdf"
+      }]
+    }
+  ],
+  "display": {
+    "label": "Protein Targeting in the Cell",
+    "one_liner": "Intrinsic amino-acid signals act as cellular addresses, directing proteins across membranes and to the correct organelles.",
+    "tags": ["cell-biology", "protein-targeting", "signal-peptides", "organelles"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "the-signal-hypothesis",
+      "title": "The signal hypothesis",
+      "laureate_ids": ["gunter-blobel"],
+      "tags": ["protein-targeting", "signal-peptides", "endoplasmic-reticulum"],
+      "story": {
+        "question": {
+          "text": "How can newly made proteins cross the tightly sealed membranes around organelles and reach the correct cellular location?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Blobel proposed that proteins destined for export carry an intrinsic signal, then used biochemical experiments to identify signal peptides and describe their role in translocation through the endoplasmic-reticulum membrane.",
+          "sources": ["blobel-facts", "press-release", "blobel-prize-presentation"]
+        },
+        "significance": {
+          "text": "The signal hypothesis supplied a molecular account of protein transport that proved universal across yeast, plant and animal cells.",
+          "sources": ["press-release", "ceremony-speech"]
+        }
+      }
+    },
+    {
+      "id": "address-tags-for-organelle-localization",
+      "title": "Address tags for organelle localization",
+      "laureate_ids": ["gunter-blobel"],
+      "tags": ["protein-sorting", "topogenic-signals", "organelles"],
+      "story": {
+        "question": {
+          "text": "What determines whether a protein enters a particular organelle, becomes embedded in a membrane or is exported from the cell?",
+          "sources": ["blobel-facts", "press-release"]
+        },
+        "advance": {
+          "text": "Blobel showed that related intrinsic signals act as cellular address tags and formulated general principles for sorting and targeting proteins to specific cell compartments.",
+          "sources": ["blobel-facts", "press-release", "blobel-prize-presentation"]
+        },
+        "significance": {
+          "text": "The principles explain how altered sorting signals can mislocalize proteins in hereditary disease and help guide the use of cells as protein factories for medicines.",
+          "sources": ["press-release", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1975",
+  "category": "economic-sciences",
+  "year": 1975,
+  "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1975",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1975 was awarded jointly to Leonid Vitaliyevich Kantorovich and Tjalling C. Koopmans \"for their contributions to the theory of optimum allocation of resources\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "leonid-vitaliyevich-kantorovich",
+      "name": "Leonid Vitaliyevich Kantorovich",
+      "share": "1/2",
+      "motivation": "for their contributions to the theory of optimum allocation of resources",
+      "born": {"date": "1912-01-19", "country": "RU"},
+      "died": {"date": "1986-04-07", "country": "RU"},
+      "affiliations_at_award": [{"organization": "Academy of Sciences", "country": "RU"}],
+      "work": {"official_text": "Leonid Kantorovich did his most important scientific work in the field of normative economic theory, i.e., the theory of optimum allocation of resources. Like fellow Laureate Koopmans, Kantorovich studied how available productive resources could be used to the greatest advantage in the production of goods and services. An important element in his analysis was to show how the possibility of decentralizing decisions in a planned economy is dependent on the existence of a rational price system."},
+      "role": {"summary": "Developed mathematical planning methods that connected efficient resource allocation with rational prices and decentralised decisions.", "tags": ["conceptual"], "sources": ["kantorovich-facts", "press-release", "presentation-speech", "kantorovich-nobel-lecture"]},
+      "facts_source_id": "kantorovich-facts"
+    },
+    {
+      "id": "tjalling-c-koopmans",
+      "name": "Tjalling C. Koopmans",
+      "share": "1/2",
+      "motivation": "for their contributions to the theory of optimum allocation of resources",
+      "born": {"date": "1910-08-28", "country": "NL"},
+      "died": {"date": "1985-02-26", "country": "US"},
+      "affiliations_at_award": [{"organization": "Yale University", "country": "US"}],
+      "work": {"official_text": "In a series of works, Tjalling Koopmans developed the so-called activity analysis. Within this theory, new ways of interpreting the relationship between inputs and outputs of a production process are used to clarify the correspondence between efficiency in production and the existence of a system of calculation prices. In addition to the contributions he made to the normative theory of allocation of resources, Koopmans did distinguished work in the field of econometric methods."},
+      "role": {"summary": "Developed activity analysis to relate production efficiency, calculation prices and choices about optimal growth.", "tags": ["conceptual"], "sources": ["koopmans-facts", "press-release", "presentation-speech", "koopmans-nobel-lecture"]},
+      "facts_source_id": "koopmans-facts"
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "kantorovich-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["leonid-vitaliyevich-kantorovich"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/kantorovich/facts/", "path": "sources/kantorovich-facts_2026-07-27.html"}]},
+    {"id": "koopmans-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["tjalling-c-koopmans"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/koopmans/facts/", "path": "sources/koopmans-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "The Prize in Economics 1975", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "presentation-speech", "title": "The Prize in Economics 1975 - Presentation Speech", "kind": "presentation-speech", "priority": "P1", "representations": [{"format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html"}]},
+    {"id": "kantorovich-nobel-lecture", "title": "Mathematics in Economics: Achievements, Difficulties, Perspectives", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["leonid-vitaliyevich-kantorovich"], "representations": [{"format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/kantorovich/lecture/", "path": "sources/kantorovich-nobel-lecture-page_2026-07-27.html"}]},
+    {"id": "koopmans-nobel-lecture", "title": "Concepts of Optimality and Their Uses", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["tjalling-c-koopmans"], "representations": [{"format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/koopmans/lecture/", "path": "sources/koopmans-nobel-lecture-page_2026-07-27.html"}]},
+    {"id": "koopmans-lecture-document", "title": "Concepts of Optimality and Their Uses", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["tjalling-c-koopmans"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/koopmans-lecture.pdf"}]}
+  ],
+  "display": {
+    "label": "Optimal allocation of scarce resources",
+    "one_liner": "Kantorovich and Koopmans independently developed methods for allocating scarce resources efficiently, linking production choices, prices and economic planning.",
+    "tags": ["resource-allocation", "normative-economics", "linear-programming", "activity-analysis"],
+    "sources": ["press-release", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Methods for optimal allocation of scarce resources",
+      "laureate_ids": ["leonid-vitaliyevich-kantorovich", "tjalling-c-koopmans"],
+      "tags": ["resource-allocation", "normative-economics", "economic-planning", "price-systems"],
+      "story": {
+        "question": {"text": "How can scarce productive resources be used to greatest advantage in producing goods and services, while balancing present consumption with resources for the future?", "sources": ["press-release", "presentation-speech"]},
+        "advance": {"text": "Working largely independently, Kantorovich applied linear programming to improve planning and related resource allocation to rational prices; Koopmans developed activity analysis and showed how efficiency conditions yield implications for optimum price systems.", "sources": ["press-release", "presentation-speech", "kantorovich-nobel-lecture", "koopmans-nobel-lecture"]},
+        "significance": {"text": "Their methods renewed and generalized analysis of the classical allocation problem, connecting efficient production, price systems, decentralised decisions and long-term growth choices.", "sources": ["press-release", "presentation-speech"]}
+      }
+    }
+  ]
+}

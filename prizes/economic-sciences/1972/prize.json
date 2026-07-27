@@ -1,0 +1,157 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1972",
+  "category": "economic-sciences",
+  "year": 1972,
+  "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1972",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1972 was awarded jointly to John R. Hicks and Kenneth J. Arrow \"for their pioneering contributions to general economic equilibrium theory and welfare theory\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "john-r-hicks",
+      "name": "John R. Hicks",
+      "share": "1/2",
+      "motivation": "for their pioneering contributions to general economic equilibrium theory and welfare theory",
+      "born": { "date": "1904-04-08", "country": "GB" },
+      "died": { "date": "1989-05-20", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "All Souls College, Oxford", "country": "GB" }
+      ],
+      "facts_source_id": "hicks-facts",
+      "work": {
+        "official_text": "John Hicks made pioneering contributions to general economic equilibrium theory. In his work Value and Capital (1939), Hicks presented a complete economic equilibrium model with aggregated markets for commodities, factors of production, credit and money. Hick’s model became of great importance as connecting a link between general equilibrium theory and theories of business cycles."
+      },
+      "role": {
+        "summary": "Made general equilibrium economically operational through a complete multi-market model and developed welfare comparisons including consumer surplus.",
+        "tags": ["conceptual"],
+        "sources": ["hicks-facts", "press-release", "presentation-speech"]
+      }
+    },
+    {
+      "id": "kenneth-j-arrow",
+      "name": "Kenneth J. Arrow",
+      "share": "1/2",
+      "motivation": "for their pioneering contributions to general economic equilibrium theory and welfare theory",
+      "born": { "date": "1921-08-23", "country": "US" },
+      "died": { "date": "2017-02-21", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Harvard University", "country": "US" }
+      ],
+      "facts_source_id": "arrow-facts",
+      "work": {
+        "official_text": "Kenneth Arrow made a major contribution to the general equilibrium theory, which describes how the whole economy is connected. Using new mathematical methods, he renewed the equilibrium theory and put it on a stable theoretical basis. Arrow also contributed strongly to the welfare economy, where he proved theorem about its optimality. Most famous is Arrow for his impossibility set. He showed that under general criteria it is impossible to justly combine individual preferences into a common choice."
+      },
+      "role": {
+        "summary": "Reformulated general equilibrium with modern mathematics and established foundational results for welfare and collective choice.",
+        "tags": ["conceptual"],
+        "sources": ["arrow-facts", "press-release", "presentation-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hicks-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["john-r-hicks"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/hicks/facts/", "path": "sources/hicks-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "arrow-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["kenneth-j-arrow"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/arrow/facts/", "path": "sources/arrow-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/ceremony-speech/", "path": "sources/presentation-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hicks-nobel-lecture",
+      "title": "The Mainspring of Economic Growth",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["john-r-hicks"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/hicks/lecture/", "path": "sources/hicks-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "arrow-nobel-lecture",
+      "title": "General Economic Equilibrium: Purpose, Analytic Techniques, Collective Choice",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["kenneth-j-arrow"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/arrow/lecture/", "path": "sources/arrow-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "arrow-lecture-document",
+      "title": "General Economic Equilibrium: Purpose, Analytic Techniques, Collective Choice",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["kenneth-j-arrow"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/arrow-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Equilibrium and collective choice",
+    "one_liner": "Hicks and Arrow transformed general equilibrium into a rigorous framework for studying interdependent markets, welfare and social choice.",
+    "tags": ["general-equilibrium", "welfare-economics", "social-choice", "market-interdependence"],
+    "sources": ["press-release", "presentation-speech", "hicks-facts", "arrow-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Economically interpretable general equilibrium",
+      "laureate_ids": ["john-r-hicks"],
+      "tags": ["general-equilibrium", "multi-market-models", "welfare-economics", "consumer-surplus"],
+      "story": {
+        "question": { "text": "How can general equilibrium theory connect consumers, producers, commodities, factors, credit and money in a model useful for analysing economic change?", "sources": ["press-release", "presentation-speech"] },
+        "advance": { "text": "In Value and Capital, Hicks developed a complete model with aggregated markets, multimarket stability conditions, multiperiod analysis and capital theory grounded in profit maximisation.", "sources": ["hicks-facts", "press-release"] },
+        "significance": { "text": "The framework made the consequences of external changes traceable across the economic system and connected general equilibrium analysis with business-cycle and welfare questions.", "sources": ["press-release", "presentation-speech"] }
+      }
+    },
+    {
+      "title": "Rigorous equilibrium and collective-choice foundations",
+      "laureate_ids": ["kenneth-j-arrow"],
+      "tags": ["general-equilibrium", "convex-analysis", "uncertainty", "welfare-economics", "social-choice"],
+      "story": {
+        "question": { "text": "What conditions make an interdependent market system solvable and meaningful, and can individual preferences be combined into an ethically acceptable social ranking?", "sources": ["press-release", "presentation-speech"] },
+        "advance": { "text": "Arrow used modern mathematical methods and convex sets to reformulate general equilibrium, incorporated uncertainty, and showed the impossibility of constructing a social welfare function from individual preference functions under general criteria.", "sources": ["arrow-facts", "press-release", "presentation-speech"] },
+        "significance": { "text": "His work gave equilibrium theory greater generality and simplicity while establishing enduring foundations for welfare economics and collective choice.", "sources": ["press-release", "presentation-speech"] }
+      }
+    }
+  ]
+}

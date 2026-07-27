@@ -1,0 +1,90 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1975",
+  "category": "physics",
+  "year": 1975,
+  "title": "The Nobel Prize in Physics 1975",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1975 was awarded jointly to Aage Niels Bohr, Ben Roy Mottelson and Leo James Rainwater \"for the discovery of the connection between collective motion and particle motion in atomic nuclei and the development of the theory of the structure of the atomic nucleus based on this connection\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "aage-niels-bohr",
+      "name": "Aage Niels Bohr",
+      "share": "1/3",
+      "motivation": "for the discovery of the connection between collective motion and particle motion in atomic nuclei and the development of the theory of the structure of the atomic nucleus based on this connection",
+      "born": { "date": "1922-06-19", "country": "DK" },
+      "died": { "date": "2009-09-08", "country": "DK" },
+      "affiliations_at_award": [{ "organization": "Niels Bohr Institute", "country": "DK" }],
+      "work": { "official_text": "According to modern physics, an atomic nucleus consists of nucleons—protons and neutrons. In earlier models the nucleus was depicted as being spherical, but this proved to be inaccurate. In 1950 James Rainwater postulated that the atomic nucleus can be distorted. The nucleons in the outer portions of the atomic nucleus move about in paths and interact with nucleons inside, causing the nucleus to be distorted. Independently of Rainwater, Aage Bohr arrived at the same theory and corroborated it through experiments in collaboration with Ben Mottelson in 1952 and 1953." },
+      "facts_source_id": "bohr-facts",
+      "role": { "summary": "Developed a general theory of the coupling between individual nucleons and collective surface motion, including vibrations and rotations.", "tags": ["conceptual"], "sources": ["bohr-facts", "ceremony-speech", "bohr-nobel-lecture"] }
+    },
+    {
+      "id": "ben-roy-mottelson",
+      "name": "Ben Roy Mottelson",
+      "share": "1/3",
+      "motivation": "for the discovery of the connection between collective motion and particle motion in atomic nuclei and the development of the theory of the structure of the atomic nucleus based on this connection",
+      "born": { "date": "1926-07-09", "country": "US" },
+      "died": { "date": "2022-05-13" },
+      "affiliations_at_award": [{ "organization": "Nordita", "country": "DK" }],
+      "work": { "official_text": "According to modern physics, an atomic nucleus consists of nucleons – protons and neutrons. In earlier models the nucleus was depicted as being spherical, but this proved to be inaccurate. In 1950 James Rainwater postulated that the atomic nucleus can be distorted. The nucleons in the outer portions of the atomic nucleus move about in paths and interact with nucleons inside, causing the nucleus to be distorted. Independently of Rainwater, Aage Bohr arrived at the same theory and corroborated it through experiments in collaboration with Ben Mottelson in 1952 and 1953." },
+      "facts_source_id": "mottelson-facts",
+      "role": { "summary": "Co-authored the experimental comparisons that identified rotational spectra and established the collective nuclear model.", "tags": ["empirical", "conceptual"], "sources": ["mottelson-facts", "ceremony-speech", "mottelson-nobel-lecture"] }
+    },
+    {
+      "id": "leo-james-rainwater",
+      "name": "Leo James Rainwater",
+      "share": "1/3",
+      "motivation": "for the discovery of the connection between collective motion and particle motion in atomic nuclei and the development of the theory of the structure of the atomic nucleus based on this connection",
+      "born": { "date": "1917-12-09", "country": "US" },
+      "died": { "date": "1986-05-31", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Columbia University", "country": "US" }],
+      "work": { "official_text": "According to modern physics, an atomic nucleus consists of nucleons—protons and neutrons. In earlier models the nucleus was depicted as being spherical, but this proved to be inaccurate. In 1950 James Rainwater postulated that the atomic nucleus can be distorted. The nucleons in the outer portions of the atomic nucleus move about in paths and interact with nucleons inside, causing the nucleus to be distorted. Independently of Rainwater, Aage Bohr arrived at the same theory and corroborated it through experiments in collaboration with Ben Mottelson in 1952 and 1953." },
+      "facts_source_id": "rainwater-facts",
+      "role": { "summary": "Proposed that valence-nucleon motion can polarize a nuclear core and produce permanent deformation.", "tags": ["conceptual"], "sources": ["rainwater-facts", "ceremony-speech", "rainwater-nobel-lecture"] }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1975/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }] },
+    { "id": "bohr-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["aage-niels-bohr"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1975/bohr/facts/", "path": "sources/bohr-facts-browser-text_2026-07-27.html" }] },
+    { "id": "mottelson-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["ben-roy-mottelson"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1975/mottelson/facts/", "path": "sources/mottelson-facts-browser-text_2026-07-27.html" }] },
+    { "id": "rainwater-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["leo-james-rainwater"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1975/rainwater/facts/", "path": "sources/rainwater-facts-browser-text_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1975/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }] },
+    { "id": "bohr-nobel-lecture", "title": "Rotational Motion in Nuclei", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["aage-niels-bohr"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1975/bohr/lecture/", "path": "sources/bohr-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "bohr-lecture-document", "title": "Rotational Motion in Nuclei", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["aage-niels-bohr"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bohr-lecture-1.pdf" }] },
+    { "id": "mottelson-nobel-lecture", "title": "Elementary Modes of Excitation in the Nucleus", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["ben-roy-mottelson"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1975/mottelson/lecture/", "path": "sources/mottelson-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "mottelson-lecture-document", "title": "Elementary Modes of Excitation in the Nucleus", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["ben-roy-mottelson"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/mottelson-lecture.pdf" }] },
+    { "id": "rainwater-nobel-lecture", "title": "Background for the Spheroidal Nuclear Model Proposal", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["leo-james-rainwater"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1975/rainwater/lecture/", "path": "sources/rainwater-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "rainwater-lecture-document", "title": "Background for the Spheroidal Nuclear Model Proposal", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["leo-james-rainwater"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/rainwater-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Collective Nuclear Motion",
+    "one_liner": "A unified model showed how individual nucleons and collective vibrations and rotations together determine atomic-nucleus structure.",
+    "tags": ["nuclear-physics", "nuclear-structure", "collective-motion", "nuclear-deformation"],
+    "sources": ["summary", "bohr-facts", "mottelson-facts", "rainwater-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Deformed nuclei from particle–core coupling",
+      "laureate_ids": ["leo-james-rainwater", "aage-niels-bohr"],
+      "tags": ["nuclear-physics", "nuclear-structure", "nuclear-deformation", "particle-core-coupling"],
+      "story": {
+        "question": { "text": "How can individual nucleons and a nuclear core be described together when atomic nuclei depart from spherical symmetry?", "sources": ["rainwater-facts", "bohr-facts", "ceremony-speech"] },
+        "advance": { "text": "Rainwater proposed that valence nucleons can polarize the core into a permanently deformed nucleus; independently, Bohr formulated the particle–core interaction and developed a theory of collective surface motion.", "sources": ["rainwater-facts", "bohr-facts", "ceremony-speech"] },
+        "significance": { "text": "The theory connected single-particle motion with collective nuclear behaviour, supplying the foundation for a theory of the collective properties of atomic nuclei.", "sources": ["summary", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Rotational spectra as a test of collective structure",
+      "laureate_ids": ["aage-niels-bohr", "ben-roy-mottelson"],
+      "tags": ["nuclear-physics", "nuclear-structure", "rotational-spectra", "nuclear-spectroscopy"],
+      "story": {
+        "question": { "text": "Could the predicted collective rotations and vibrations of a deformed nucleus be checked against measured nuclear energy levels?", "sources": ["bohr-facts", "mottelson-facts", "ceremony-speech"] },
+        "advance": { "text": "Bohr and Mottelson compared the model with experiments in three joint papers in 1952–53 and showed that energy levels in certain nuclei form rotational spectra.", "sources": ["bohr-facts", "mottelson-facts", "ceremony-speech"] },
+        "significance": { "text": "The complete agreement between theory and experiment established the theory and stimulated further work in nuclear-structure physics.", "sources": ["ceremony-speech"] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1992",
+  "category": "medicine",
+  "year": 1992,
+  "title": "The Nobel Prize in Physiology or Medicine 1992",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1992 was awarded jointly to Edmond H. Fischer and Edwin G. Krebs \"for their discoveries concerning reversible protein phosphorylation as a biological regulatory mechanism\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "edmond-h-fischer",
+      "name": "Edmond H. Fischer",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning reversible protein phosphorylation as a biological regulatory mechanism",
+      "born": {
+        "date": "1920-04-06",
+        "country": "CN"
+      },
+      "died": {
+        "date": "2021-08-27",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Washington",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The element phosphorus and phosphate groups, consisting of phosphorous and oxygen atoms, play an important role in several vital biochemical processes. In the mid-1950s Edmond Fischer and Edwin Krebs were able to describe how processes in which proteins emit and absorb phosphate groups can take place in both directions. They demonstrated how the process is governed by special enzymes—proteins that speed up the transformation of other proteins without being incorporated in the final products of the process. These processes are important in the regulation of metabolism in the body and other functions."
+      },
+      "facts_source_id": "fischer-facts",
+      "role": {
+        "summary": "With Krebs, established reversible phosphorylation in muscle phosphorylase; later work traced phosphate-removing enzymes in cellular regulation.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "press-release",
+          "ceremony-speech",
+          "fischer-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "edwin-g-krebs",
+      "name": "Edwin G. Krebs",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning reversible protein phosphorylation as a biological regulatory mechanism",
+      "born": {
+        "date": "1918-06-06",
+        "country": "US"
+      },
+      "died": {
+        "date": "2009-12-21",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Washington",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The element phosphorus and phosphate groups, consisting of phosphorous and oxygen atoms, play an important role in several vital biochemical processes. In the mid-1950s Edwin Krebs and Edmond Fischer were able to describe how processes in which proteins emit and absorb phosphate groups can take place in both directions. They demonstrated how the process is governed by special enzymes—proteins that speed up the transformation of other proteins without being incorporated in the final products of the process. These processes are important in the regulation of metabolism in the body and other functions."
+      },
+      "facts_source_id": "krebs-facts",
+      "role": {
+        "summary": "With Fischer, identified reversible phosphorylation in phosphorylase regulation and developed the kinase-mediated amplification pathway.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "press-release",
+          "ceremony-speech",
+          "krebs-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1992/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fischer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "edmond-h-fischer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1992/fischer/facts/",
+          "path": "sources/fischer-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "krebs-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "edwin-g-krebs"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1992/krebs/facts/",
+          "path": "sources/krebs-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1992/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "title": "Illustrated information",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1992/illustrated-information/",
+          "path": "sources/illustrated-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1992/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fischer-nobel-lecture",
+      "title": "Protein Phosphorylation and Cellular Regulation, II",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "edmond-h-fischer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1992/fischer/lecture/",
+          "path": "sources/fischer-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fischer-lecture-document",
+      "title": "Protein Phosphorylation and Cellular Regulation, II",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "edmond-h-fischer"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fischer-lecture-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "krebs-nobel-lecture",
+      "title": "Protein Phosphorylation and Cellular Regulation, I",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "edwin-g-krebs"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1992/krebs/lecture/",
+          "path": "sources/krebs-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "krebs-lecture-document",
+      "title": "Protein Phosphorylation and Cellular Regulation, I",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "edwin-g-krebs"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/krebs-lecture-1.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Reversible Protein Phosphorylation",
+    "one_liner": "A molecular switching mechanism that lets cells regulate proteins, metabolism and signalling by adding or removing phosphate groups.",
+    "tags": [
+      "protein-phosphorylation",
+      "cell-regulation",
+      "signal-transduction"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "illustrated-information"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "A reversible molecular switch for glycogen mobilization",
+      "laureate_ids": [
+        "edmond-h-fischer",
+        "edwin-g-krebs"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a resting muscle rapidly make stored glycogen available as glucose for work?",
+          "sources": [
+            "press-release",
+            "illustrated-information"
+          ]
+        },
+        "advance": {
+          "text": "Their muscle-system studies showed that phosphorylase can be switched from inactive to active by ATP-derived phosphate transfer and reversed by opposing kinase and phosphatase activities.",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The work established reversible phosphorylation as a reusable mode of protein control, connecting metabolic demand to cellular action.",
+          "sources": [
+            "press-release",
+            "illustrated-information"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Phosphorylation cascades as cellular amplification",
+      "laureate_ids": [
+        "edmond-h-fischer",
+        "edwin-g-krebs"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical"
+      ],
+      "story": {
+        "question": {
+          "text": "How can an external hormone or other signal produce a rapid, amplified intracellular response?",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "The official account describes serial phosphorylation reactions, including cyclic AMP-mediated protein kinase activity, as a controlled biological amplifying system.",
+          "sources": [
+            "press-release",
+            "krebs-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The same reversible switch logic proved relevant across cellular functions, including metabolism, gene expression, immune responses and disease-related imbalances.",
+          "sources": [
+            "press-release",
+            "ceremony-speech",
+            "illustrated-information"
+          ]
+        }
+      }
+    }
+  ]
+}

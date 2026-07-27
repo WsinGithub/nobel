@@ -1,0 +1,222 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1982",
+  "category": "medicine",
+  "year": 1982,
+  "title": "The Nobel Prize in Physiology or Medicine 1982",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1982 was awarded jointly to Sune K. Bergström, Bengt I. Samuelsson and John R. Vane \"for their discoveries concerning prostaglandins and related biologically active substances\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sune-k-bergstrom",
+      "name": "Sune K. Bergström",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning prostaglandins and related biologically active substances",
+      "born": { "date": "1916-01-10", "country": "SE" },
+      "died": { "date": "2004-08-15", "country": "SE" },
+      "affiliations_at_award": [
+        { "organization": "Karolinska Institutet", "country": "SE" }
+      ],
+      "work": {
+        "official_text": "Prostaglandins are hormone-like substances that control several important processes in the body. They are also active when the body is attacked. In the 1950s Sune Bergström succeeded in producing pure prostaglandins and in determining the chemical structures of two important examples, PGE and PGF. He also showed that these are formed through the conversion of unsaturated fatty acids. Prostaglandins are used as medicines; for example, to trigger contractions during childbirth, induce abortions, or reduce the risk of gastric ulcers during treatment using other pharmaceuticals."
+      },
+      "facts_source_id": "bergstrom-facts",
+      "role": {
+        "summary": "Purified key prostaglandins, established their structures and showed their formation from unsaturated fatty acids.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["bergstrom-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "bengt-i-samuelsson",
+      "name": "Bengt I. Samuelsson",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning prostaglandins and related biologically active substances",
+      "born": { "date": "1934-05-21", "country": "SE" },
+      "died": { "date": "2024-07-05", "country": "SE" },
+      "affiliations_at_award": [
+        { "organization": "Karolinska Institutet", "country": "SE" }
+      ],
+      "work": {
+        "official_text": "Prostaglandins are hormone-like substances that control several important processes in the body. They are also active when the body is attacked. During the 1960s and 1970s Bengt Samuelsson showed in detail how prostaglandins form from unsaturated fatty acids and how they are converted. He also mapped different types of prostaglandins, such as endoperoxides, thromboxanes, and leukotrienes. Samuelson’s research has been important in the development of drugs used to treat many ailments, such as blood clots, inflammation, and allergies."
+      },
+      "facts_source_id": "samuelsson-facts",
+      "role": {
+        "summary": "Mapped arachidonic-acid and prostaglandin metabolism, including endoperoxides, thromboxanes and leukotrienes.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["samuelsson-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "john-r-vane",
+      "name": "John R. Vane",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning prostaglandins and related biologically active substances",
+      "born": { "date": "1927-03-29", "country": "GB" },
+      "died": { "date": "2004-11-19", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "The Wellcome Research Laboratories", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Prostaglandins are hormone-like substances that govern several important processes in the body. They also come into play when the body is under attack. In 1971 John Vane showed that acetylsalicylic acid, a substance found in pain-relieving and fever-reducing medications like aspirin, works by inhibiting the formation of prostglandins. In 1976 Vane discovered the prostacyclin prostglandin, which expands the smallest blood vessels and, unlike certain other prostglandins, inhibits the formation of blood particles called platelets that cause blood to coagulate."
+      },
+      "facts_source_id": "vane-facts",
+      "role": {
+        "summary": "Identified prostacyclin and showed that aspirin-like anti-inflammatory drugs block prostaglandin formation.",
+        "tags": ["empirical"],
+        "sources": ["vane-facts", "press-release", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1982/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "bergstrom-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sune-k-bergstrom"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1982/bergstrom/facts/", "path": "sources/bergstrom-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "samuelsson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["bengt-i-samuelsson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1982/samuelsson/facts/", "path": "sources/samuelsson-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "vane-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["john-r-vane"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1982/vane/facts/", "path": "sources/vane-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1982/press-release/", "path": "sources/press-release_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1982/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "bergstrom-nobel-lecture",
+      "title": "The Prostaglandins: From the Laboratory to the Clinic",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sune-k-bergstrom"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1982/bergstrom/lecture/", "path": "sources/bergstrom-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "bergstrom-lecture-document",
+      "title": "The Prostaglandins: From the Laboratory to the Clinic",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["sune-k-bergstrom"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bergstrom-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "samuelsson-nobel-lecture",
+      "title": "From Studies of Biochemical Mechanisms to Novel Biological Mediators: Prostaglandin Endoperoxides, Thromboxanes and Leukotrienes",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["bengt-i-samuelsson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1982/samuelsson/lecture/", "path": "sources/samuelsson-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "samuelsson-lecture-document",
+      "title": "From Studies of Biochemical Mechanisms to Novel Biological Mediators: Prostaglandin Endoperoxides, Thromboxanes and Leukotrienes",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["bengt-i-samuelsson"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/samuelsson-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "vane-nobel-lecture",
+      "title": "Adventures and Excursions in Bioassay: The Stepping Stones to Prostacyclin",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["john-r-vane"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1982/vane/lecture/", "path": "sources/vane-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "vane-lecture-document",
+      "title": "Adventures and Excursions in Bioassay: The Stepping Stones to Prostacyclin",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["john-r-vane"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/vane-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The Prostaglandin System",
+    "one_liner": "The chemical identification, metabolic map and pharmacology of local hormones that regulate tissues under stress.",
+    "tags": ["prostaglandins", "lipid-mediators", "pharmacology"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Chemical foundations of prostaglandin research",
+      "laureate_ids": ["sune-k-bergstrom"],
+      "story": {
+        "question": { "text": "What were the chemical identities and origin of the substances known as prostaglandins?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Bergström purified key prostaglandins, determined their structures, and showed that they form from unsaturated fatty acids.", "sources": ["bergstrom-facts", "press-release", "ceremony-speech"] },
+        "significance": { "text": "This established the chemical basis for investigating prostaglandins as a biological system with regulatory functions in health and disease.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "The metabolic branches of the prostaglandin system",
+      "laureate_ids": ["bengt-i-samuelsson"],
+      "story": {
+        "question": { "text": "How are prostaglandins formed and converted into related biological mediators?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Samuelsson detailed arachidonic-acid and prostaglandin metabolism and mapped endoperoxides, thromboxanes and leukotrienes as distinct products of the system.", "sources": ["samuelsson-facts", "press-release", "ceremony-speech"] },
+        "significance": { "text": "The metabolic map connected the system’s chemical branches with thrombosis, inflammation and allergy, and provided routes for therapeutic research.", "sources": ["samuelsson-facts", "press-release"] }
+      }
+    },
+    {
+      "title": "Prostacyclin and the mechanism of aspirin",
+      "laureate_ids": ["john-r-vane"],
+      "story": {
+        "question": { "text": "What are the biological actions of prostacyclin, and how do aspirin-like anti-inflammatory drugs act?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Vane identified prostacyclin and showed that acetylsalicylic acid inhibits prostaglandin formation; the official press release also describes its action on prostaglandins and thromboxanes.", "sources": ["vane-facts", "press-release", "ceremony-speech"] },
+        "significance": { "text": "These findings explained the action of aspirin and illuminated the opposing influences within the prostaglandin system that regulate blood vessels and platelets.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1978",
+  "category": "medicine",
+  "year": 1978,
+  "title": "The Nobel Prize in Physiology or Medicine 1978",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1978 was awarded jointly to Werner Arber, Daniel Nathans and Hamilton O. Smith \"for the discovery of restriction enzymes and their application to problems of molecular genetics\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Restriction enzymes",
+    "one_liner": "Restriction enzymes made it possible to cut DNA at defined sequences and map genes with molecular precision.",
+    "tags": ["restriction-enzymes", "molecular-genetics", "dna-mapping"],
+    "sources": ["press-release", "ceremony-speech"]
+  },
+  "laureates": [
+    {
+      "id": "werner-arber",
+      "name": "Werner Arber",
+      "share": "1/3",
+      "motivation": "for the discovery of restriction enzymes and their application to problems of molecular genetics",
+      "born": {"date": "1929-06-03", "country": "CH"},
+      "affiliations_at_award": [{"organization": "Biozentrum der Universität", "country": "CH"}],
+      "work": {
+        "official_text": "An organism's genome is stored in the form of long rows of building blocks, known as nucleotides, which form DNA molecules. In the late 1960s, Werner Arber discovered substances known as restriction enzymes, which cut DNA molecules at sites where a certain sequence of nucleotides occurs. The discovery of restriction enzymes opened the way to explaining in which order genes exist on the chromosome, to investigating genes' chemical composition, and to putting DNA together in new combinations."
+      },
+      "role": {
+        "summary": "Discovered restriction enzymes and proposed their sequence-specific action on DNA.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["arber-facts", "press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "arber-facts"
+    },
+    {
+      "id": "daniel-nathans",
+      "name": "Daniel Nathans",
+      "share": "1/3",
+      "motivation": "for the discovery of restriction enzymes and their application to problems of molecular genetics",
+      "born": {"date": "1928-10-30", "country": "US"},
+      "died": {"date": "1999-11-16", "country": "US"},
+      "affiliations_at_award": [{"organization": "Johns Hopkins University School of Medicine", "country": "US"}],
+      "work": {
+        "official_text": "An organism's genome is stored in the form of long rows of building blocks, known as nucleotides, which form DNA molecules. Werner Arber discovered restriction enzymes, which cut DNA molecules at sites where a certain sequence of nucleotides occurs. Daniel Nathans applied this discovery within genetics. Among other applications, Nathans used different restriction enzymes on the DNA of the SV40 virus and studied its components, which allowed him to map the virus' genome."
+      },
+      "role": {
+        "summary": "Pioneered restriction-enzyme methods for genetic mapping, including the first chemical map of SV40 DNA.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["nathans-facts", "press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "nathans-facts"
+    },
+    {
+      "id": "hamilton-o-smith",
+      "name": "Hamilton O. Smith",
+      "share": "1/3",
+      "motivation": "for the discovery of restriction enzymes and their application to problems of molecular genetics",
+      "born": {"date": "1931-08-23", "country": "US"},
+      "died": {"date": "2025-10-25", "country": "US"},
+      "affiliations_at_award": [{"organization": "Johns Hopkins University School of Medicine", "country": "US"}],
+      "work": {
+        "official_text": "An organism's genome is stored in the form of long rows of building blocks, known as nucleotides, which form DNA molecules. Werner Arber discovered restriction enzymes, which cut DNA molecules at sites where a certain sequence of nucleotides occurs. Hamilton Smith verified this discovery. Using a purified restriction enzyme taken from a bacterium, in 1970, Smith was able to show that the restriction enzyme cleaves the DNA molecule in the middle of a symmetrical sequence of nucleotides."
+      },
+      "role": {
+        "summary": "Verified sequence-specific DNA cleavage with a purified bacterial restriction enzyme.",
+        "tags": ["empirical"],
+        "sources": ["smith-facts", "press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "smith-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "restriction-enzymes-as-tools-for-genetics",
+      "title": "Restriction enzymes as tools for molecular genetics",
+      "laureate_ids": ["werner-arber", "daniel-nathans", "hamilton-o-smith"],
+      "tags": ["restriction-enzymes", "dna-cleavage", "genetic-mapping"],
+      "story": {
+        "question": {
+          "text": "How could researchers dissect very long DNA molecules into defined fragments to study gene organization and expression?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Arber discovered restriction enzymes and proposed their sequence-specific action; Smith verified this with a purified enzyme; Nathans applied the enzymes to construct a genetic map of SV40 DNA.",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "Defined DNA fragments enabled chemical analysis and mapping of genes, opening new ways to study higher-organism gene organization, development, hereditary disease and cancer.",
+          "sources": ["press-release", "ceremony-speech"]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1978/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "arber-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["werner-arber"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1978/arber/facts/", "path": "sources/arber-facts_2026-07-27.html"}]},
+    {"id": "nathans-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["daniel-nathans"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1978/nathans/facts/", "path": "sources/nathans-facts_2026-07-27.html"}]},
+    {"id": "smith-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["hamilton-o-smith"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1978/smith/facts/", "path": "sources/smith-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "Press release", "kind": "press-release", "priority": "P1", "representations": [{"format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1978/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1978/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html"}]},
+    {"id": "nathans-banquet-speech", "title": "Daniel Nathans – Banquet speech", "kind": "banquet-speech", "priority": "P1", "laureate_ids": ["daniel-nathans"], "representations": [{"format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1978/nathans/speech/", "path": "sources/nathans-banquet-speech-browser-text_2026-07-27.html"}]},
+    {"id": "arber-nobel-lecture", "title": "Promotion and Limitation of Genetic Exchange", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["werner-arber"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1978/arber/lecture/", "path": "sources/arber-nobel-lecture-page-browser-text_2026-07-27.html"}]},
+    {"id": "arber-lecture-document", "title": "Promotion and Limitation of Genetic Exchange", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["werner-arber"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/arber-lecture.pdf"}]},
+    {"id": "nathans-nobel-lecture", "title": "Restriction Endonucleases, Simian Virus 40, and the New Genetics", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["daniel-nathans"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1978/nathans/lecture/", "path": "sources/nathans-nobel-lecture-page-browser-text_2026-07-27.html"}]},
+    {"id": "nathans-lecture-document", "title": "Restriction Endonucleases, Simian Virus 40, and the New Genetics", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["daniel-nathans"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2025/10/nathans-lecture-2.pdf"}]},
+    {"id": "smith-nobel-lecture", "title": "Nucleotide Sequence Specificity of Restriction Endonucleases", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["hamilton-o-smith"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1978/smith/lecture/", "path": "sources/smith-nobel-lecture-page-browser-text_2026-07-27.html"}]},
+    {"id": "smith-lecture-document", "title": "Nucleotide Sequence Specificity of Restriction Endonucleases", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["hamilton-o-smith"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/smith-lecture.pdf"}]}
+  ]
+}

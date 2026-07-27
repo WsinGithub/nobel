@@ -1,0 +1,315 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2000",
+  "category": "medicine",
+  "year": 2000,
+  "title": "The Nobel Prize in Physiology or Medicine 2000",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2000 was awarded jointly to Arvid Carlsson, Paul Greengard and Eric R. Kandel \"for their discoveries concerning signal transduction in the nervous system\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "arvid-carlsson",
+      "name": "Arvid Carlsson",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning signal transduction in the nervous system",
+      "born": {
+        "date": "1923-01-25",
+        "country": "SE"
+      },
+      "died": {
+        "date": "2018-06-29",
+        "country": "SE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Göteborg University",
+          "country": "SE"
+        }
+      ],
+      "work": {
+        "official_text": "The body functions of man and animals are controlled by electric and chemical signals between the cells in our nervous system. Contacts between cells are called synapses, and special substances, called neurotransmitters, send the signals. Carlsson discovered a neurotransmitter called dopamine in the brain and described its role in our ability to move. This led to the realization that Parkinson's disease is caused by a lack of dopamine, allowing for the development of drugs for the disease."
+      },
+      "facts_source_id": "carlsson-facts",
+      "role": {
+        "summary": "Established dopamine as a neurotransmitter and connected its brain function to movement and Parkinson's disease.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["carlsson-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "paul-greengard",
+      "name": "Paul Greengard",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning signal transduction in the nervous system",
+      "born": {
+        "date": "1925-12-11",
+        "country": "US"
+      },
+      "died": {
+        "date": "2019-04-13",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Rockefeller University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The nervous systems of people and animals consist of many different cells. Between the cells, signals are conveyed by special substances, known as signal substances, through contacts or synapses. At the end of the 1960s, Paul Greengard clarified how several different signal substances work. Signal substances first influence a receiver or receptor on the surface of the cells. As a result certain protein molecules are transformed through the addition or removal of phosphate groups. This regulates various functions in the cells."
+      },
+      "facts_source_id": "greengard-facts",
+      "role": {
+        "summary": "Explained how chemical transmitters trigger intracellular signalling through second messengers, protein kinases and phosphorylation.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["greengard-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "eric-r-kandel",
+      "name": "Eric R. Kandel",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning signal transduction in the nervous system",
+      "born": {
+        "date": "1929-11-07",
+        "country": "AT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Columbia University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The brain is made up of many nerve cells, which communicate by sending electrical and chemical signals to each other. These signals control our bodies and behaviour. Eric Kandel studied how memories are stored by these nerve cells. His breakthrough came in 1970 while he was at New York University studying a marine snail with a simple nervous system. Kandel found that as the snail learned, chemical signals changed the structure of the connections between cells, known as synapses, where the signals are sent and received. He went on to show that short-term and long-term memories are formed by different signals. This is true in all animals that learn, from molluscs to man."
+      },
+      "facts_source_id": "kandel-facts",
+      "role": {
+        "summary": "Used Aplysia to show that synaptic changes and signalling mechanisms underlie short- and long-term memory.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["kandel-facts", "press-release", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/2000/summary/",
+        "path": "sources/summary_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "carlsson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["arvid-carlsson"],
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/2000/carlsson/facts/",
+        "path": "sources/carlsson-facts_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "greengard-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["paul-greengard"],
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/2000/greengard/facts/",
+        "path": "sources/greengard-facts_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "kandel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["eric-r-kandel"],
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/2000/kandel/facts/",
+        "path": "sources/kandel-facts_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "title": "The Nobel Prize in Physiology or Medicine 2000",
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/2000/press-release/",
+        "path": "sources/press-release_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "title": "Award ceremony speech",
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/2000/ceremony-speech/",
+        "path": "sources/ceremony-speech_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "carlsson-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "A Half-Century of Neurotransmitter Research: Impact on Neurology and Psychiatry",
+      "laureate_ids": ["arvid-carlsson"],
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/2000/carlsson/lecture/",
+        "path": "sources/carlsson-lecture_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "carlsson-lecture-document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "title": "A Half-Century of Neurotransmitter Research: Impact on Neurology and Psychiatry",
+      "laureate_ids": ["arvid-carlsson"],
+      "representations": [{
+        "format": "pdf",
+        "language": "en",
+        "url": "https://www.nobelprize.org/uploads/2018/06/carlsson-lecture.pdf",
+        "path": "sources/carlsson-lecture-document_2026-07-27.pdf"
+      }]
+    },
+    {
+      "id": "greengard-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "The Neurobiology of Dopamine Signaling",
+      "laureate_ids": ["paul-greengard"],
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/2000/greengard/lecture/",
+        "path": "sources/greengard-lecture_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "greengard-lecture-document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "title": "The Neurobiology of Dopamine Signaling",
+      "laureate_ids": ["paul-greengard"],
+      "representations": [{
+        "format": "pdf",
+        "language": "en",
+        "url": "https://www.nobelprize.org/uploads/2018/06/greengard-lecture.pdf",
+        "path": "sources/greengard-lecture-document_2026-07-27.pdf"
+      }]
+    },
+    {
+      "id": "kandel-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "The Molecular Biology of Memory Storage: A Dialog between Genes and Synapses",
+      "laureate_ids": ["eric-r-kandel"],
+      "representations": [{
+        "format": "html",
+        "language": "en",
+        "url": "https://www.nobelprize.org/prizes/medicine/2000/kandel/lecture/",
+        "path": "sources/kandel-lecture_2026-07-27.html"
+      }]
+    },
+    {
+      "id": "kandel-lecture-document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "title": "The Molecular Biology of Memory Storage: A Dialog between Genes and Synapses",
+      "laureate_ids": ["eric-r-kandel"],
+      "representations": [{
+        "format": "pdf",
+        "language": "en",
+        "url": "https://www.nobelprize.org/uploads/2018/06/kandel-lecture.pdf",
+        "path": "sources/kandel-lecture-document_2026-07-27.pdf"
+      }]
+    }
+  ],
+  "display": {
+    "label": "Signal Transduction in the Nervous System",
+    "one_liner": "Dopamine, intracellular signalling and synaptic plasticity revealed how nerve cells communicate and store memory.",
+    "tags": ["neuroscience", "dopamine", "synapses", "memory"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "dopamine-as-a-neurotransmitter",
+      "title": "Dopamine as a neurotransmitter in movement and disease",
+      "laureate_ids": ["arvid-carlsson"],
+      "tags": ["dopamine", "neurotransmitters", "parkinsons-disease"],
+      "story": {
+        "question": {
+          "text": "Could dopamine, thought to be only a precursor of other transmitters, have a signalling role of its own in the brain?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Carlsson showed that dopamine was present in particular brain regions and was a neurotransmitter in its own right, with a role in movement.",
+          "sources": ["carlsson-facts", "press-release", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The work connected Parkinson's disease with inadequate dopamine signalling and enabled treatment with L-DOPA.",
+          "sources": ["carlsson-facts", "press-release", "ceremony-speech"]
+        }
+      }
+    },
+    {
+      "id": "intracellular-signalling-after-neurotransmission",
+      "title": "Intracellular signalling after neurotransmission",
+      "laureate_ids": ["paul-greengard"],
+      "tags": ["signal-transduction", "protein-phosphorylation", "second-messengers"],
+      "story": {
+        "question": {
+          "text": "How do chemical transmitters acting at a nerve cell's surface change the cell's function?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Greengard showed that receptors activate intracellular messengers and protein kinases, whose phosphorylation of proteins changes cellular functions including ion-channel activity.",
+          "sources": ["greengard-facts", "press-release", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "This supplied a molecular explanation for how transmitters regulate neuronal electrical activity and cellular responses.",
+          "sources": ["greengard-facts", "press-release", "ceremony-speech"]
+        }
+      }
+    },
+    {
+      "id": "synaptic-basis-of-memory",
+      "title": "The synaptic basis of short- and long-term memory",
+      "laureate_ids": ["eric-r-kandel"],
+      "tags": ["memory", "synaptic-plasticity", "aplysia"],
+      "story": {
+        "question": {
+          "text": "How can learning leave persistent changes in the nervous system when the brain's complexity obscures its basic processes?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Using the sea slug Aplysia, Kandel showed that learning changes synaptic strength and that short- and long-term memory arise through distinct signalling processes.",
+          "sources": ["kandel-facts", "press-release", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The work located core memory mechanisms at synapses and linked them to the transmitter and phosphorylation mechanisms identified in the prize's earlier steps.",
+          "sources": ["kandel-facts", "press-release", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

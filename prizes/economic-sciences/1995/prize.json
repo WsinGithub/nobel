@@ -1,0 +1,226 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1995",
+  "category": "economic-sciences",
+  "year": 1995,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1995",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1995 was awarded to Robert E. Lucas Jr. \"for having developed and applied the hypothesis of rational expectations, and thereby having transformed macroeconomic analysis and deepened our understanding of economic policy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-e-lucas-jr",
+      "name": "Robert E. Lucas Jr.",
+      "share": "1/1",
+      "motivation": "for having developed and applied the hypothesis of rational expectations, and thereby having transformed macroeconomic analysis and deepened our understanding of economic policy",
+      "born": {
+        "date": "1937-09-15",
+        "country": "US"
+      },
+      "died": {
+        "date": "2023-05-15",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Robert E. Lucas Jr is known as a very influential macroeconomist. He was awarded the economics prize in memory of Alfred Nobel in 1995 for the for having developed and applied the hypothesis of rational expectations, and thereby having transformed macroeconomic analysis and deepened our understanding of economic policy. He has also made some fundamental contributions to behavioural economics."
+      },
+      "facts_source_id": "lucas-facts",
+      "role": {
+        "summary": "Made rational expectations operational in macroeconomic models and policy evaluation, reshaping how economists analyze changing policy regimes.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "lucas-facts",
+          "press-release",
+          "scientific-background",
+          "presentation-speech",
+          "lucas-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lucas-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-e-lucas-jr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/lucas/facts/",
+          "path": "sources/lucas-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The Scientific Contributions of Robert E. Lucas, Jr.",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/advanced-information/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lucas-nobel-lecture",
+      "title": "Monetary Neutrality",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-e-lucas-jr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/lucas/lecture/",
+          "path": "sources/lucas-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lucas-lecture-document",
+      "title": "Monetary Neutrality",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-e-lucas-jr"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/lucas-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lucas-banquet-speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-e-lucas-jr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/lucas/speech/",
+          "path": "sources/banquet-speech_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Rational expectations",
+    "one_liner": "A framework that made expectations central to macroeconomic models and to reliable evaluation of changing economic policy.",
+    "tags": [
+      "macroeconomics",
+      "rational-expectations",
+      "economic-policy",
+      "econometrics"
+    ],
+    "sources": [
+      "press-release",
+      "scientific-background",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Rational expectations in macroeconomic policy analysis",
+      "laureate_ids": [
+        "robert-e-lucas-jr"
+      ],
+      "tags": [
+        "macroeconomics",
+        "rational-expectations",
+        "lucas-critique",
+        "policy-evaluation"
+      ],
+      "story": {
+        "question": {
+          "text": "How can macroeconomic models assess policy when households, firms and organizations revise expectations in response to the policy itself?",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Lucas extended rational expectations to aggregate and general-equilibrium models, developed operational solution methods, and showed why relationships used for policy evaluation can shift when policy regimes change.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The resulting framework transformed macroeconomic analysis, made policy evaluation attend to policy-invariant foundations, and became a standard basis for studying expectations and economic policy.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

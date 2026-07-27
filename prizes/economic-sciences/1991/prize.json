@@ -1,0 +1,58 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1991",
+  "category": "economic-sciences",
+  "year": 1991,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1991",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1991 was awarded to Ronald H. Coase \"for his discovery and clarification of the significance of transaction costs and property rights for the institutional structure and functioning of the economy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ronald-h-coase",
+      "name": "Ronald H. Coase",
+      "share": "1/1",
+      "motivation": "for his discovery and clarification of the significance of transaction costs and property rights for the institutional structure and functioning of the economy",
+      "born": {"date": "1910-12-29", "country": "GB"},
+      "died": {"date": "2013-09-02", "country": "US"},
+      "affiliations_at_award": [{"organization": "University of Chicago", "country": "US"}],
+      "work": {
+        "official_text": "Ronald Coase’s writings were sparse, yet his impact on economics was profound. He did pioneering work on the ways in which transaction costs and property rights affect business and society. In his most influential paper, The Problem of the Social Cost (1960), he developed what later became known as the Coase theorem. His work was a call to legal scholars to consider the process of bargaining about rights outside the context of litigation."
+      },
+      "facts_source_id": "coase-facts",
+      "role": {
+        "summary": "Explained how transaction costs and property rights shape firms, contracts and the wider institutional structure of an economy.",
+        "tags": ["conceptual"],
+        "sources": ["coase-facts", "press-release", "presentation-speech", "coase-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "coase-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["ronald-h-coase"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/facts/", "path": "sources/coase-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "The Prize in Economics 1991", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "presentation-speech", "title": "The Prize in Economics 1991 - Presentation Speech", "kind": "presentation-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html"}]},
+    {"id": "coase-nobel-lecture", "title": "The Institutional Structure of Production", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["ronald-h-coase"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/lecture/", "path": "sources/coase-nobel-lecture-page_2026-07-27.html"}]},
+    {"id": "coase-banquet-speech", "title": "Ronald H. Coase – Banquet speech", "kind": "banquet-speech", "priority": "P1", "laureate_ids": ["ronald-h-coase"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/speech/", "path": "sources/banquet-speech_2026-07-27.html"}]},
+    {"id": "coase-biographical", "title": "Ronald H. Coase – Biographical", "kind": "biographical", "priority": "P1", "laureate_ids": ["ronald-h-coase"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/biographical/", "path": "sources/coase-biographical_2026-07-27.html"}]}
+  ],
+  "display": {
+    "label": "Transaction costs and institutions",
+    "one_liner": "A framework for explaining why firms, contracts and property rights organize economic activity alongside markets.",
+    "tags": ["transaction-costs", "property-rights", "firms", "institutions", "law-and-economics"],
+    "sources": ["press-release", "presentation-speech", "coase-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "title": "Transaction costs and the institutional structure of the economy",
+      "laureate_ids": ["ronald-h-coase"],
+      "tags": ["transaction-costs", "property-rights", "firms", "contracts", "institutions"],
+      "story": {
+        "question": {"text": "Why do firms, contractual arrangements and legal rights take the forms they do, rather than economic activity being coordinated only through market prices?", "sources": ["press-release", "presentation-speech", "coase-nobel-lecture"]},
+        "advance": {"text": "Coase identified the costs of using markets and contracts, and showed how transaction costs and rights to use resources can explain firms, contractual forms and legal institutions.", "sources": ["press-release", "presentation-speech", "coase-nobel-lecture"]},
+        "significance": {"text": "This extended microeconomic analysis to the institutional structure of production and stimulated work across economics, law, economic history and organization theory.", "sources": ["press-release", "presentation-speech"]}
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1978",
+  "category": "chemistry",
+  "year": 1978,
+  "title": "The Nobel Prize in Chemistry 1978",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1978 was awarded to Peter D. Mitchell \"for his contribution to the understanding of biological energy transfer through the formulation of the chemiosmotic theory\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "peter-d-mitchell",
+      "name": "Peter D. Mitchell",
+      "share": "1/1",
+      "motivation": "for his contribution to the understanding of biological energy transfer through the formulation of the chemiosmotic theory",
+      "born": { "date": "1920-09-29", "country": "GB" },
+      "died": { "date": "1992-04-10", "country": "GB" },
+      "affiliations_at_award": [{ "organization": "Glynn Research Laboratories", "country": "GB" }],
+      "work": { "official_text": "All life requires energy. In both plants and animals, energy is stored and transported by the adenosine triphosphate (ATP) molecule. When an ATP molecule emits a phosphate group and forms ADP (adenosine diphosphate), energy is released. Details about how ATP is built up and broken down were unclear when Peter Mitchell presented his theory in 1961. It states that the basis for the process is a flow of electrons and hydrogen ions through membranes in the mitochondria of cells because of differences in electrical potential. The process is governed by indirect interaction between enzymes." },
+      "facts_source_id": "mitchell-facts",
+      "role": {
+        "summary": "Formulated the chemiosmotic theory that connected electron transport, proton gradients and ATP synthesis in living cells.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["mitchell-facts", "press-release", "ceremony-speech", "mitchell-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1978/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }] },
+    { "id": "mitchell-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["peter-d-mitchell"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1978/mitchell/facts/", "path": "sources/mitchell-facts-browser-text_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1978 Nobel Prize in Chemistry", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1978/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1978/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }] },
+    { "id": "mitchell-nobel-lecture", "title": "David Keilin’s Respiratory Chain Concept and Its Chemiosmotic Consequences", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["peter-d-mitchell"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1978/mitchell/lecture/", "path": "sources/mitchell-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "mitchell-lecture-document", "title": "David Keilin’s Respiratory Chain Concept and Its Chemiosmotic Consequences", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["peter-d-mitchell"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/mitchell-lecture.pdf" }] },
+    { "id": "mitchell-banquet-speech", "title": "Peter Mitchell – Banquet speech", "kind": "banquet-speech", "priority": "P2", "laureate_ids": ["peter-d-mitchell"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1978/mitchell/speech/", "path": "sources/mitchell-banquet-speech-browser-text_2026-07-27.html" }] }
+  ],
+  "display": {
+    "label": "Chemiosmotic theory",
+    "one_liner": "Peter Mitchell explained how proton gradients across cell membranes drive the synthesis of ATP, life’s energy-carrying molecule.",
+    "tags": ["bioenergetics", "chemiosmotic-theory", "proton-gradient", "atp-synthesis"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Chemiosmotic theory of biological energy transfer",
+      "laureate_ids": ["peter-d-mitchell"],
+      "tags": ["bioenergetics", "chemiosmotic-theory", "protonmotive-force", "atp-synthesis"],
+      "story": {
+        "question": { "text": "How is electron transport coupled to ATP synthesis in respiration and photosynthesis, and why is an intact membrane required?", "sources": ["press-release", "ceremony-speech", "mitchell-facts"] },
+        "advance": { "text": "Mitchell proposed that electron transfer drives protons across membranes, creating an electrochemical gradient whose reverse flow powers ATP synthesis.", "sources": ["press-release", "ceremony-speech", "mitchell-nobel-lecture"] },
+        "significance": { "text": "The theory became a fundamental principle of bioenergetics and provided a framework for oxidative and photosynthetic phosphorylation and other protonmotive cellular processes.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

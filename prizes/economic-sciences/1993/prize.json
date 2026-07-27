@@ -1,0 +1,73 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1993",
+  "category": "economic-sciences",
+  "year": 1993,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1993",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1993 was awarded jointly to Robert W. Fogel and Douglass C. North \"for having renewed research in economic history by applying economic theory and quantitative methods in order to explain economic and institutional change\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Economic history, tested",
+    "one_liner": "A more rigorous way to explain long-run economic and institutional change with theory, data and historical evidence.",
+    "tags": ["economic-history", "cliometrics", "institutions", "economic-growth"],
+    "sources": ["press-release", "presentation-speech"]
+  },
+  "laureates": [
+    {
+      "id": "robert-w-fogel",
+      "name": "Robert W. Fogel",
+      "share": "1/2",
+      "motivation": "for having renewed research in economic history by applying economic theory and quantitative methods in order to explain economic and institutional change",
+      "born": {"date": "1927-07-01", "country": "US"},
+      "died": {"date": "2013-06-11", "country": "US"},
+      "affiliations_at_award": [{"organization": "University of Chicago", "country": "US"}],
+      "work": {"official_text": "Robert Fogel first attention in the early 1960s with his statistical analysis of the impact of railroads on the 19th century American development. Contrary to the thinking of the time, he argued that the building of railroads in the US had contributed far less than had been believed to the overall growth of the economy. Another work of importance, that aroused great attention and controversy, was his work on slavery as an institution and its role in the economics development of the United States."},
+      "facts_source_id": "fogel-facts",
+      "role": {
+        "summary": "Used quantitative historical evidence and counterfactual comparison to reassess how railways, slavery and demography shaped economic change.",
+        "tags": ["empirical"],
+        "sources": ["fogel-facts", "press-release", "presentation-speech", "fogel-nobel-lecture"]
+      }
+    },
+    {
+      "id": "douglass-c-north",
+      "name": "Douglass C. North",
+      "share": "1/2",
+      "motivation": "for having renewed research in economic history by applying economic theory and quantitative methods in order to explain economic and institutional change",
+      "born": {"date": "1920-11-05", "country": "US"},
+      "died": {"date": "2015-11-23", "country": "US"},
+      "affiliations_at_award": [{"organization": "Washington University", "country": "US"}],
+      "work": {"official_text": "Douglass North’s work was primarily theoretical. He argued that technical innovations alone are insufficient to propel economic development. In order for a market economy to flourish, certain legal and social institutions must be in place. His ideas were expressed in a number of books; his groundbreaking work being The Economic Growth of the United States 1790–1860, published in 1961."},
+      "facts_source_id": "north-facts",
+      "role": {
+        "summary": "Developed an institutional framework for explaining how rules, incentives and historical change shape economic performance.",
+        "tags": ["conceptual"],
+        "sources": ["north-facts", "press-release", "presentation-speech", "north-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "fogel-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["robert-w-fogel"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/fogel/facts/", "path": "sources/fogel-facts_2026-07-27.html"}]},
+    {"id": "north-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["douglass-c-north"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/north/facts/", "path": "sources/north-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "The Prize in Economics 1993", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "presentation-speech", "title": "The Prize in Economics 1993 - Presentation Speech", "kind": "presentation-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html"}]},
+    {"id": "fogel-nobel-lecture", "title": "Economic Growth, Population Theory, and Physiology: The Bearing of Long-Term Processes on the Making of Economic Policy", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["robert-w-fogel"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/fogel/lecture/", "path": "sources/fogel-nobel-lecture-page_2026-07-27.html"}]},
+    {"id": "fogel-lecture-document", "title": "Economic Growth, Population Theory, and Physiology: The Bearing of Long-Term Processes on the Making of Economic Policy", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["robert-w-fogel"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fogel-lecture.pdf"}]},
+    {"id": "north-nobel-lecture", "title": "Economic Performance through Time", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["douglass-c-north"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/north/lecture/", "path": "sources/north-nobel-lecture-page_2026-07-27.html"}]}
+  ],
+  "contributions": [
+    {
+      "title": "Cliometrics for economic and institutional change",
+      "laureate_ids": ["robert-w-fogel", "douglass-c-north"],
+      "tags": ["economic-history", "cliometrics", "economic-growth", "institutional-change"],
+      "story": {
+        "question": {"text": "How can long-run economic growth, decline and institutional change be explained rather than simply described?", "sources": ["press-release", "presentation-speech"]},
+        "advance": {"text": "The laureates combined economic theory, quantitative methods, hypothesis testing, counterfactual alternatives and historical evidence; Fogel applied this approach empirically, while North developed an institutional account of incentives and change through time.", "sources": ["press-release", "presentation-speech", "fogel-nobel-lecture", "north-nobel-lecture"]},
+        "significance": {"text": "Their work made economic history more rigorous and theoretically aware, while showing why historical evidence and institutions matter to the analysis of economic performance.", "sources": ["press-release", "presentation-speech"]}
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1994",
+  "category": "economic-sciences",
+  "year": 1994,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1994",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1994 was awarded jointly to John C. Harsanyi, John F. Nash Jr. and Reinhard Selten \"for their pioneering analysis of equilibria in the theory of non-cooperative games\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "john-c-harsanyi",
+      "name": "John C. Harsanyi",
+      "share": "1/3",
+      "motivation": "for their pioneering analysis of equilibria in the theory of non-cooperative games",
+      "born": {"date": "1920-05-29", "country": "HU"},
+      "died": {"date": "2000-08-09", "country": "US"},
+      "affiliations_at_award": [{"organization": "University of California", "country": "US"}],
+      "work": {"official_text": "John C. Harsanyi was awarded the Economic Sciences Prize in for his work in game theory and its application to economics. He showed how games of incomplete information can be analysed thereby providing a theoretical foundation for a lively field of research – the economics of information. He is also known for researching utilitarian ethics and is considered one of the most important exponents of the “rule utilitarianism”."},
+      "facts_source_id": "harsanyi-facts",
+      "role": {
+        "summary": "Made incomplete-information games tractable, establishing a basis for economic analysis of private information.",
+        "tags": ["conceptual"],
+        "sources": ["harsanyi-facts", "press-release", "presentation-speech", "harsanyi-nobel-lecture"]
+      }
+    },
+    {
+      "id": "john-f-nash-jr",
+      "name": "John F. Nash Jr.",
+      "share": "1/3",
+      "motivation": "for their pioneering analysis of equilibria in the theory of non-cooperative games",
+      "born": {"date": "1928-06-13", "country": "US"},
+      "died": {"date": "2015-05-23", "country": "US"},
+      "affiliations_at_award": [{"organization": "Princeton University", "country": "US"}],
+      "work": {"official_text": "John F. Nash is the only person who has been awarded both the Economic Sciences Prize and the Abel Prize. He received the Economic Sciences Prize for his work in game theory, more specifically the Nash equilibrium theory. He introduced the distinction between cooperative games and non-cooperative games. He also did ground breaking work in other mathematics and developed the Nash embedding theorem."},
+      "facts_source_id": "nash-facts",
+      "role": {
+        "summary": "Established the equilibrium framework for analysing non-cooperative strategic interaction.",
+        "tags": ["conceptual"],
+        "sources": ["nash-facts", "press-release", "presentation-speech", "nash-nobel-lecture"]
+      }
+    },
+    {
+      "id": "reinhard-selten",
+      "name": "Reinhard Selten",
+      "share": "1/3",
+      "motivation": "for their pioneering analysis of equilibria in the theory of non-cooperative games",
+      "born": {"date": "1930-10-05", "country": "PL"},
+      "died": {"date": "2016-08-23", "country": "PL"},
+      "affiliations_at_award": [{"organization": "Rheinische Friedrich-Wilhelms-Universität", "country": "DE"}],
+      "work": {"official_text": "Reinhard Selten received the Economic Sciences Prize for his work in game theory, along with his co recipients John F. Nash Jr and John C. Harsanyi. He refined the Nash equilibrium concept for analysing dynamic strategic interaction by getting rid of unlikely equilibria. He also applied the refined concept to analyses of oligopolistic competition. He is also well known for his work in bounded rationality. He also built the BonnEconLab at the University of Bonn."},
+      "facts_source_id": "selten-facts",
+      "role": {
+        "summary": "Refined equilibrium analysis for dynamic games and applied it to competition among a few sellers.",
+        "tags": ["conceptual"],
+        "sources": ["selten-facts", "press-release", "presentation-speech", "selten-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "harsanyi-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["john-c-harsanyi"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/harsanyi/facts/", "path": "sources/harsanyi-facts_2026-07-27.html"}]},
+    {"id": "nash-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["john-f-nash-jr"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/nash/facts/", "path": "sources/nash-facts_2026-07-27.html"}]},
+    {"id": "selten-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["reinhard-selten"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/selten/facts/", "path": "sources/selten-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "The Prize in Economics 1994", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "presentation-speech", "title": "The Prize in Economics 1994 - Presentation Speech", "kind": "presentation-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html"}]},
+    {"id": "harsanyi-nobel-lecture", "title": "Games with Incomplete Information", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["john-c-harsanyi"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/harsanyi/lecture/", "path": "sources/harsanyi-nobel-lecture-page_2026-07-27.html"}]},
+    {"id": "harsanyi-lecture-document", "title": "Games with Incomplete Information", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["john-c-harsanyi"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/harsanyi-lecture.pdf"}]},
+    {"id": "nash-nobel-lecture", "title": "The Work of John Nash in Game Theory", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["john-f-nash-jr"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/nash/lecture/", "path": "sources/nash-nobel-lecture-page_2026-07-27.html"}]},
+    {"id": "nash-lecture-document", "title": "The Work of John Nash in Game Theory", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["john-f-nash-jr"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2017/05/nash-lecture.pdf"}]},
+    {"id": "selten-nobel-lecture", "title": "Multistage Game Models and Delay Supergames", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["reinhard-selten"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/selten/lecture/", "path": "sources/selten-nobel-lecture-page_2026-07-27.html"}]},
+    {"id": "selten-lecture-document", "title": "Multistage Game Models and Delay Supergames", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["reinhard-selten"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/selten/lecture/"}]}
+  ],
+  "display": {
+    "label": "Strategic equilibrium",
+    "one_liner": "A framework for predicting stable outcomes when participants’ choices depend on one another.",
+    "tags": ["game-theory", "non-cooperative-games", "strategic-interaction", "equilibrium"],
+    "sources": ["press-release", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Equilibrium analysis of non-cooperative games",
+      "laureate_ids": ["john-c-harsanyi", "john-f-nash-jr", "reinhard-selten"],
+      "tags": ["game-theory", "non-cooperative-games", "equilibrium", "strategic-interaction"],
+      "story": {
+        "question": {"text": "How can economics predict outcomes when each participant must choose while anticipating the choices of others and cannot make binding agreements?", "sources": ["press-release", "presentation-speech"]},
+        "advance": {"text": "Nash supplied a general equilibrium concept for non-cooperative games; Selten refined it for dynamic interaction; and Harsanyi made games with incomplete information amenable to standard analysis.", "sources": ["press-release", "presentation-speech", "harsanyi-nobel-lecture", "nash-nobel-lecture", "selten-nobel-lecture"]},
+        "significance": {"text": "Together these advances made game theory a general toolbox for analysing strategic interaction, including competition, policy, negotiation and information problems.", "sources": ["press-release", "presentation-speech"]}
+      }
+    }
+  ]
+}

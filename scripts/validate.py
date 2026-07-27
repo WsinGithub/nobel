@@ -370,18 +370,29 @@ def extract_lecture_title(path: Path) -> str:
     patterns = (
         r'<h2 class="wp-block-heading">(.*?)</h2>',
         (
-            r'<select\b(?=[^>]*\bname=["\']Go to laureate page["\'])'
-            r"[^>]*>.*?</select>\s*<h2\b[^>]*>(.*?)</h2>"
-        ),
-        (
             r'<div\b(?=[^>]*\bclass=["\'][^"\']*'
             r"\bqbank-video-title\b[^\"\']*[\"\'])[^>]*>(.*?)</div>"
+        ),
+        (
+            r'<select\b(?=[^>]*\bname=["\']Go to laureate page["\'])'
+            r"[^>]*>.*?</select>.*?<h2\b[^>]*>(.*?)</h2>"
         ),
     )
     for pattern in patterns:
         match = re.search(pattern, source, re.IGNORECASE | re.DOTALL)
         if match:
             return clean_html(match.group(1))
+    pre_match = re.search(r"<pre\b[^>]*>(.*?)</pre>", source, re.IGNORECASE | re.DOTALL)
+    if pre_match:
+        pre_text = html.unescape(re.sub(r"<[^>]+>", " ", pre_match.group(1)))
+        lines = [
+            clean_html(line)
+            for line in pre_text.splitlines()
+            if clean_html(line)
+        ]
+        for index in range(len(lines) - 2, -1, -1):
+            if lines[index].casefold() == "nobel prize lecture":
+                return lines[index + 1]
     raise ValueError(f"lecture title not found in {path.relative_to(ROOT)}")
 
 
@@ -465,7 +476,13 @@ def validate_local_file(path: Path, source_format: str, source_id_value: str) ->
 def validate_affiliations(laureate: dict, official_text: str | None) -> None:
     stored = laureate.get("affiliations_at_award", [])
     official = (
-        [item.strip() for item in official_text.split(";")]
+        [
+            item.strip()
+            for item in official_text.split(";")
+            # Some historical Facts pages provide only a location, rendered
+            # as ", City, State, Country", with no institution to index.
+            if item.strip() and not item.strip().startswith(",")
+        ]
         if official_text is not None
         else []
     )

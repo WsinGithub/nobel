@@ -1,0 +1,93 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1996",
+  "category": "economic-sciences",
+  "year": 1996,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1996",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1996 was awarded jointly to James A. Mirrlees and William Vickrey \"for their fundamental contributions to the economic theory of incentives under asymmetric information\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-a-mirrlees",
+      "name": "James A. Mirrlees",
+      "share": "1/2",
+      "motivation": "for their fundamental contributions to the economic theory of incentives under asymmetric information",
+      "born": { "date": "1936-07-05", "country": "GB" },
+      "died": { "date": "2018-08-29", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Cambridge", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "James A. Mirrlees was awarded the economic sciences prize in 1996, together with William Vickrey for their fundamental contributions to the economic theory of incentives under asymmetric information. Mirrlees' papers written during his time at Oxford University focused on asymmetric information. He was also a co-creator of the Diamond-Mirrlees efficiency theorem, created in 1971 and he specialised in optimal taxation."
+      },
+      "facts_source_id": "mirrlees-facts",
+      "role": {
+        "summary": "Developed general tools for optimal taxation and incentive-compatible contracts under hidden information and hidden actions.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["mirrlees-facts", "press-release", "scientific-background", "presentation-speech", "mirrlees-nobel-lecture"]
+      }
+    },
+    {
+      "id": "william-vickrey",
+      "name": "William Vickrey",
+      "share": "1/2",
+      "motivation": "for their fundamental contributions to the economic theory of incentives under asymmetric information",
+      "born": { "date": "1914-06-21", "country": "CA" },
+      "died": { "date": "1996-10-11", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Columbia University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "William Vickrey was awarded the Economic Sciences Prize 1996, along with his co-recipient James A. Mirrllees fortheir fundamental contributions to the economic theory of incentives under asymmetric information. Vickrey was specialized in auction theory- the Vickrey auction is named after him. He has also made some important contributions in public economics, one example is his work on Harold Hotelling’s approach Georgist marginal cost pricing, which Vickrey extended."
+      },
+      "facts_source_id": "vickrey-facts",
+      "role": {
+        "summary": "Showed how auction and tax rules can align truthful revelation, efficiency, and distributional aims.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["vickrey-facts", "press-release", "presentation-speech", "vickrey-laffont-memorial-lecture", "vickrey-milgrom-memorial-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1996/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "mirrlees-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["james-a-mirrlees"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1996/mirrlees/facts/", "path": "sources/mirrlees-facts_2026-07-27.html" }] },
+    { "id": "vickrey-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["william-vickrey"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1996/vickrey/facts/", "path": "sources/vickrey-facts_2026-07-27.html" }] },
+    { "id": "press-release", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1996/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "scientific-background", "title": "Additional background material on the Bank of Sweden Prize in Economic Sciences in Memory of Alfred Nobel 1996", "kind": "scientific-background", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1996/advanced-information/", "path": "sources/scientific-background_2026-07-27.html" }] },
+    { "id": "presentation-speech", "kind": "presentation-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1996/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html" }] },
+    { "id": "mirrlees-nobel-lecture", "title": "Information and Incentives: The Economics of Carrots and Sticks", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["james-a-mirrlees"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1996/mirrlees/lecture/", "path": "sources/mirrlees-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "mirrlees-lecture-document", "title": "Information and Incentives: The Economics of Carrots and Sticks", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["james-a-mirrlees"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/mirrlees-lecture.pdf" }] },
+    { "id": "vickrey-laffont-memorial-lecture", "title": "William Vickrey: A Pioneer in the Economics of Incentives", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["william-vickrey"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/vickrey-lecture_laffont.pdf" }] },
+    { "id": "vickrey-milgrom-memorial-lecture", "title": "Procuring Universal Service: Putting Auction Theory to Work", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["william-vickrey"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/vickrey_lecture_milgrom.pdf" }] }
+  ],
+  "display": {
+    "label": "Incentives under asymmetric information",
+    "one_liner": "Methods for designing taxes, auctions, and contracts when people hold private information or take actions others cannot observe.",
+    "tags": ["information-economics", "mechanism-design", "auctions", "optimal-taxation"],
+    "sources": ["press-release", "scientific-background", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Truthful revelation and efficient allocation mechanisms",
+      "laureate_ids": ["james-a-mirrlees", "william-vickrey"],
+      "tags": ["information-economics", "mechanism-design", "incentives"],
+      "story": {
+        "question": { "text": "How can contracts and institutions produce efficient choices when decision-makers have different information?", "sources": ["press-release", "presentation-speech"] },
+        "advance": { "text": "Vickrey showed how second-price auctions elicit truthful bids, while Mirrlees developed the single-crossing and revelation-principle tools used to analyze incentive-compatible mechanisms and optimal contracts.", "sources": ["press-release", "scientific-background", "presentation-speech"] },
+        "significance": { "text": "These methods supplied a shared analytical foundation for auctions, taxation, insurance, credit, firms, and other settings where private information shapes incentives.", "sources": ["press-release", "presentation-speech"] }
+      }
+    },
+    {
+      "title": "Income taxation and moral hazard",
+      "laureate_ids": ["james-a-mirrlees", "william-vickrey"],
+      "tags": ["optimal-taxation", "moral-hazard", "principal-agent"],
+      "story": {
+        "question": { "text": "How can a government or principal pursue its objectives when individual productivity or effort cannot be directly observed?", "sources": ["press-release", "scientific-background"] },
+        "advance": { "text": "Vickrey formulated the income-tax problem with incentives and asymmetric information; Mirrlees solved the optimal-taxation problem and reformulated moral-hazard analysis around the information carried by outcomes.", "sources": ["press-release", "scientific-background", "presentation-speech"] },
+        "significance": { "text": "The resulting framework clarified the trade-offs between risk sharing, incentives, efficiency, and equity in tax and insurance arrangements.", "sources": ["press-release", "scientific-background"] }
+      }
+    }
+  ]
+}

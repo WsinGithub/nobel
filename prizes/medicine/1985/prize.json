@@ -1,0 +1,265 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1985",
+  "category": "medicine",
+  "year": 1985,
+  "title": "The Nobel Prize in Physiology or Medicine 1985",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1985 was awarded jointly to Michael S. Brown and Joseph L. Goldstein \"for their discoveries concerning the regulation of cholesterol metabolism\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "michael-s-brown",
+      "name": "Michael S. Brown",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning the regulation of cholesterol metabolism",
+      "born": {
+        "date": "1941-04-13",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Texas Southwestern Medical Center at Dallas",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Cholesterol plays an important role in several biochemical processes. However, too much cholesterol in the blood can narrow blood vessels and cause problems. In 1973, Michael Brown and Joseph Goldstein discovered a receptor on the cell surface that takes up LDL (low-density lipoprotein) particles in which cholesterol is encapsulated. They then clarified how the cells' own production of cholesterol is balanced with cholesterol supplied via the blood and influenced by diet. They also showed how genetic abnormalities affect regulation."
+      },
+      "facts_source_id": "brown-facts",
+      "role": {
+        "summary": "Co-discovered the LDL receptor pathway, connecting cellular LDL uptake with feedback control of cholesterol metabolism.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "brown-facts",
+          "press-release",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "joseph-l-goldstein",
+      "name": "Joseph L. Goldstein",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning the regulation of cholesterol metabolism",
+      "born": {
+        "date": "1940-04-18",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Texas Southwestern Medical Center at Dallas",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Cholesterol plays an important role in several biochemical processes. However, too much cholesterol in the blood can narrow blood vessels and cause problems. In 1973, Michael Brown and Joseph Goldstein discovered a receptor on the cell surface that takes up LDL (low-density lipoprotein) particles in which cholesterol is encapsulated. They then clarified how the cells' own production of cholesterol is balanced with cholesterol supplied via the blood and influenced by diet. They also showed how genetic abnormalities affect regulation."
+      },
+      "facts_source_id": "goldstein-facts",
+      "role": {
+        "summary": "Co-discovered the LDL receptor pathway, connecting cellular LDL uptake with feedback control of cholesterol metabolism.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "goldstein-facts",
+          "press-release",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1985/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "brown-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "michael-s-brown"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1985/brown/facts/",
+          "path": "sources/brown-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "goldstein-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "joseph-l-goldstein"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1985/goldstein/facts/",
+          "path": "sources/goldstein-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1985/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1985/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "brown-lecture",
+      "title": "A Receptor-Mediated Pathway for Cholesterol Homeostasis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-s-brown"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1985/brown/lecture/",
+          "path": "sources/brown-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "brown-lecture-document",
+      "title": "A Receptor-Mediated Pathway for Cholesterol Homeostasis",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "michael-s-brown"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/brown-goldstein-lecture.pdf",
+          "path": "sources/brown-lecture-document_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "goldstein-lecture",
+      "title": "A Receptor-Mediated Pathway for Cholesterol Homeostasis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "joseph-l-goldstein"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1985/goldstein/lecture/",
+          "path": "sources/goldstein-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "goldstein-lecture-document",
+      "title": "A Receptor-Mediated Pathway for Cholesterol Homeostasis",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "joseph-l-goldstein"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/brown-goldstein-lecture-1.pdf",
+          "path": "sources/goldstein-lecture-document_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The LDL Receptor Pathway",
+    "one_liner": "Cell-surface LDL receptors revealed how cells regulate cholesterol uptake and synthesis.",
+    "tags": [
+      "cholesterol",
+      "lipoproteins",
+      "cell-biology"
+    ],
+    "sources": [
+      "press-release",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "The LDL receptor pathway for cholesterol homeostasis",
+      "laureate_ids": [
+        "michael-s-brown",
+        "joseph-l-goldstein"
+      ],
+      "story": {
+        "question": {
+          "text": "How do cells balance cholesterol made within the cell with cholesterol carried in circulating LDL, and why is this balance disrupted in familial hypercholesterolemia?",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Brown and Goldstein identified LDL receptors on cell surfaces, showed that LDL-receptor complexes enter cells through coated pits and vesicles, and established feedback between LDL uptake, cholesterol synthesis and receptor number.",
+          "sources": [
+            "brown-facts",
+            "goldstein-facts",
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The pathway explained receptor defects in familial hypercholesterolemia and provided a rational basis for approaches to prevent and treat atherosclerosis and related disease.",
+          "sources": [
+            "press-release",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

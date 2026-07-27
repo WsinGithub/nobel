@@ -1,0 +1,196 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1983",
+  "category": "physics",
+  "year": 1983,
+  "title": "The Nobel Prize in Physics 1983",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1983 was divided equally between Subrahmanyan Chandrasekhar \"for his theoretical studies of the physical processes of importance to the structure and evolution of the stars\" and William Alfred Fowler \"for his theoretical and experimental studies of the nuclear reactions of importance in the formation of the chemical elements in the universe\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "subrahmanyan-chandrasekhar",
+      "name": "Subrahmanyan Chandrasekhar",
+      "share": "1/2",
+      "motivation": "for his theoretical studies of the physical processes of importance to the structure and evolution of the stars",
+      "born": { "date": "1910-10-19" },
+      "died": { "date": "1995-08-21", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of Chicago", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Stars in the universe form from clouds of gas and dust. When these clouds are pulled together by gravitational force, energy is released in the form of heat. And when a high enough temperature is reached, reactions among the atomic nuclei in the star’s interior begin. Beginning in the 1930s, Subramanyan Chandrasekhar formulated theories for the development that stars subsequently undergo. He showed that when the hydrogen fuel of stars of a certain size begins to run out, it collapses into a compact, brilliant star known as a white dwarf."
+      },
+      "facts_source_id": "chandrasekhar-facts",
+      "role": {
+        "summary": "Developed theoretical accounts of stellar structure, stability and collapse, including the mass-dependent fate of white dwarfs.",
+        "tags": ["conceptual"],
+        "sources": ["press-release", "speed-read", "chandrasekhar-nobel-lecture"]
+      }
+    },
+    {
+      "id": "william-alfred-fowler",
+      "name": "William Alfred Fowler",
+      "share": "1/2",
+      "motivation": "for his theoretical and experimental studies of the nuclear reactions of importance in the formation of the chemical elements in the universe",
+      "born": { "date": "1911-08-09", "country": "US" },
+      "died": { "date": "1995-03-14", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "California Institute of Technology (Caltech)", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Stars in the universe form from clouds of gas and dust. When these clouds are pulled together by gravitational force, energy is released in the form of heat. And when a high enough temperature is reached, reactions among the atomic nuclei in the star’s interior begin. These reactions are what causes radiation from stars. In the 1950s William Fowler showed how these nuclear reactions also account for how various elements are formed. These processes have created the elements that make up our earth and other heavenly bodies in the universe."
+      },
+      "facts_source_id": "fowler-facts",
+      "role": {
+        "summary": "Combined experimental measurements of astrophysical nuclear reactions with theoretical calculations of stellar element formation.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "speed-read", "fowler-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1983/summary/", "path": "sources/nobel-prize-physics-1983-summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "chandrasekhar-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["subrahmanyan-chandrasekhar"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/facts/", "path": "sources/chandrasekhar-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "fowler-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["william-alfred-fowler"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1983/fowler/facts/", "path": "sources/fowler-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1983 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1983/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Death of a star & Alchemy in the stars",
+      "kind": "speed-read",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1983/speedread/", "path": "sources/speed-read-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1983/ceremony-speech/" }
+      ]
+    },
+    {
+      "id": "chandrasekhar-nobel-lecture",
+      "title": "On Stars, Their Evolution and Their Stability",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["subrahmanyan-chandrasekhar"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/lecture/", "path": "sources/chandrasekhar-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "chandrasekhar-lecture-document",
+      "title": "On Stars, Their Evolution and Their Stability",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["subrahmanyan-chandrasekhar"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/chandrasekhar-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "fowler-nobel-lecture",
+      "title": "Experimental and Theoretical Nuclear Astrophysics; the Quest for the Origin of the Elements",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["william-alfred-fowler"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1983/fowler/lecture/", "path": "sources/fowler-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "fowler-lecture-document",
+      "title": "Experimental and Theoretical Nuclear Astrophysics; the Quest for the Origin of the Elements",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["william-alfred-fowler"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fowler-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "chandrasekhar-prize-presentation",
+      "title": "Subrahmanyan Chandrasekhar – Prize presentation",
+      "kind": "prize-presentation",
+      "priority": "P1",
+      "laureate_ids": ["subrahmanyan-chandrasekhar"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/prize-presentation/" }
+      ]
+    },
+    {
+      "id": "fowler-prize-presentation",
+      "title": "William A. Fowler – Prize presentation",
+      "kind": "prize-presentation",
+      "priority": "P1",
+      "laureate_ids": ["william-alfred-fowler"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1983/fowler/prize-presentation/" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Stellar Evolution and Nucleosynthesis",
+    "one_liner": "The prize explained stellar fates—from white dwarfs to collapse—and the nuclear reactions that forge the chemical elements.",
+    "tags": ["stellar-evolution", "white-dwarfs", "nucleosynthesis", "nuclear-astrophysics"],
+    "sources": ["summary", "press-release", "speed-read"]
+  },
+  "contributions": [
+    {
+      "title": "The mass-dependent fate of evolving stars",
+      "laureate_ids": ["subrahmanyan-chandrasekhar"],
+      "tags": ["stellar-evolution", "white-dwarfs", "stellar-stability", "black-holes"],
+      "story": {
+        "question": { "text": "How does a star’s mass determine its stable or collapsing endpoint after its nuclear fuel is depleted?", "sources": ["press-release", "speed-read"] },
+        "advance": { "text": "Chandrasekhar developed theories of stellar development and stability, showing that a stable white dwarf cannot be the outcome above a critical mass and relating stellar evolution to later compact and collapsing states.", "sources": ["press-release", "speed-read", "chandrasekhar-nobel-lecture"] },
+        "significance": { "text": "The work made stellar structure, white dwarfs and extreme late-stage evolution central problems of modern astrophysics.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Nuclear formation of the chemical elements in stars",
+      "laureate_ids": ["william-alfred-fowler"],
+      "tags": ["nucleosynthesis", "nuclear-reactions", "stellar-evolution", "chemical-elements"],
+      "story": {
+        "question": { "text": "Which nuclear reactions in stars produce energy and account for the origin of the chemical elements?", "sources": ["press-release", "speed-read"] },
+        "advance": { "text": "Fowler combined experimental studies of astrophysical nuclear reactions with theoretical calculations and, with co-workers, helped develop a complete account of element formation in the universe.", "sources": ["press-release", "speed-read", "fowler-nobel-lecture"] },
+        "significance": { "text": "This account remains a basis for understanding how stellar evolution forms elements from the lightest starting material through the heaviest elements.", "sources": ["press-release", "speed-read", "ceremony-speech"] }
+      }
+    }
+  ]
+}

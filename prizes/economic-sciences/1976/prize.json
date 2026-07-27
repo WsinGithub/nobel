@@ -1,0 +1,214 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1976",
+  "category": "economic-sciences",
+  "year": 1976,
+  "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1976",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1976 was awarded to Milton Friedman \"for his achievements in the fields of consumption analysis, monetary history and theory and for his demonstration of the complexity of stabilization policy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "milton-friedman",
+      "name": "Milton Friedman",
+      "share": "1/1",
+      "motivation": "for his achievements in the fields of consumption analysis, monetary history and theory and for his demonstration of the complexity of stabilization policy",
+      "born": {
+        "date": "1912-07-31",
+        "country": "US"
+      },
+      "died": {
+        "date": "2006-11-16",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "facts_source_id": "friedman-facts",
+      "work": {
+        "official_text": "Milton Friedman’s best-known contributions are in the realm of monetary economics, where he is regarded as the founder of monetarism. Friedman promoted the theory that changes in the money supply affect real economic activity in the short run and the price level in the long run, a theory he stated in his Study in the Quantity of Money (1956). An articulate spokesman for free markets, his book Capitalism and Freedom (1962) brought him international attention outside academia."
+      },
+      "role": {
+        "summary": "Reframed consumption and monetary analysis, combining theoretical arguments with empirical research on money, inflation and macroeconomic policy.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "friedman-facts",
+          "press-release",
+          "presentation-speech",
+          "friedman-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "friedman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "milton-friedman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/facts/",
+          "path": "sources/friedman-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1976",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1976 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "friedman-nobel-lecture",
+      "title": "Inflation and Unemployment",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "milton-friedman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/lecture/",
+          "path": "sources/friedman-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "friedman-lecture-document",
+      "title": "Inflation and Unemployment",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "milton-friedman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/friedman-lecture-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "friedman-banquet-speech",
+      "title": "Milton Friedman – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "milton-friedman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/speech/",
+          "path": "sources/friedman-banquet-speech_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Money, consumption and stabilization policy",
+    "one_liner": "Friedman reshaped consumption and monetary analysis, showing why policy lags and inflation expectations complicate economic stabilization.",
+    "tags": [
+      "monetary-economics",
+      "monetarism",
+      "consumption",
+      "macroeconomics",
+      "stabilization-policy"
+    ],
+    "sources": [
+      "friedman-facts",
+      "press-release",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Consumption, money and the limits of stabilization policy",
+      "laureate_ids": [
+        "milton-friedman"
+      ],
+      "tags": [
+        "consumption",
+        "monetary-economics",
+        "monetary-history",
+        "inflation",
+        "stabilization-policy"
+      ],
+      "story": {
+        "question": {
+          "text": "How do consumption choices, the supply of money and policy timing shape inflation and economic activity?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Friedman recast consumption around permanent income, developed monetary theory and historical analysis, and identified long and variable policy lags and inflation expectations as obstacles to simple stabilization measures.",
+          "sources": [
+            "friedman-facts",
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "His work restored money to the analysis of inflation and business cycles and changed both macroeconomic research and debate about monetary policy.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

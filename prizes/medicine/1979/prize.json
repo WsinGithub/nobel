@@ -1,0 +1,80 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1979",
+  "category": "medicine",
+  "year": 1979,
+  "title": "The Nobel Prize in Physiology or Medicine 1979",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1979 was awarded jointly to Allan M. Cormack and Godfrey N. Hounsfield \"for the development of computer assisted tomography\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Computed tomography",
+    "one_liner": "Cormack's reconstruction mathematics and Hounsfield's clinically usable scanner made cross-sectional X-ray imaging practical.",
+    "tags": ["computed-tomography", "medical-imaging", "x-rays"],
+    "sources": ["press-release", "ceremony-speech"]
+  },
+  "laureates": [
+    {
+      "id": "allan-m-cormack",
+      "name": "Allan M. Cormack",
+      "share": "1/2",
+      "motivation": "for the development of computer assisted tomography",
+      "born": {"date": "1924-02-23", "country": "ZA"},
+      "died": {"date": "1998-05-07", "country": "US"},
+      "affiliations_at_award": [{"organization": "Tufts University", "country": "US"}],
+      "work": {
+        "official_text": "The discovery of X-rays and the possibility of obtaining images of the body’s interior quickly led to medical applications. The possibilities of X-ray technology were further expanded with computed tomography (CT). If X-rays are sent through the body from different angles and registered when they have passed the body, images of different cross sections are created through advanced computer calculations. Around 1957 Allan Cormack developed the necessary methods of calculation. In addition to cross sections of the body, computed tomography also provides a basis for three-dimensional images."
+      },
+      "role": {
+        "summary": "Developed the mathematical reconstruction method that turns multiple X-ray projections into cross-sectional images.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "cormack-facts"
+    },
+    {
+      "id": "godfrey-n-hounsfield",
+      "name": "Godfrey N. Hounsfield",
+      "share": "1/2",
+      "motivation": "for the development of computer assisted tomography",
+      "born": {"date": "1919-08-28", "country": "GB"},
+      "died": {"date": "2004-08-12", "country": "GB"},
+      "affiliations_at_award": [{"organization": "Central Research Laboratories, EMI", "country": "GB"}],
+      "work": {
+        "official_text": "The discovery of X-rays and the possibility of obtaining images of the body’s interior quickly led to medical applications. The possibilities of X-ray technology were further expanded with computed tomography (CT). During the 1960s Godfrey Hounsfield developed an apparatus in which clusters of X-ray beams sent through the body from different angles are registered when the have passed the body. Through advanced computer calculations based on the measurement data, images of different cross sections of the body are created. These also provide a basis for three-dimensional images."
+      },
+      "role": {
+        "summary": "Independently devised and built the first computed-tomography system usable in medical care.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "hounsfield-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "cross-sectional-x-ray-imaging",
+      "title": "From X-ray projections to clinical CT",
+      "laureate_ids": ["allan-m-cormack", "godfrey-n-hounsfield"],
+      "tags": ["computed-tomography", "image-reconstruction", "clinical-diagnostics"],
+      "story": {
+        "question": {"text": "Conventional radiographs superimpose structures and cannot isolate a thin cross-section of an organ.", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Cormack established reconstruction principles from X-ray projections, while Hounsfield independently developed and built a clinically usable scanner.", "sources": ["press-release", "ceremony-speech"]},
+        "significance": {"text": "The resulting cross-sectional images made brain and other-organ diagnostics markedly more direct and precise.", "sources": ["press-release", "ceremony-speech"]}
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1979/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "cormack-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["allan-m-cormack"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1979/cormack/facts/", "path": "sources/cormack-facts_2026-07-27.html"}]},
+    {"id": "hounsfield-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["godfrey-n-hounsfield"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1979/hounsfield/facts/", "path": "sources/hounsfield-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "Press release", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1979/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1979/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html"}]},
+    {"id": "perspectives", "title": "Perspectives: With a little help from my friends", "kind": "perspectives", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1979/perspectives/"}]},
+    {"id": "cormack-lecture", "title": "Early Two-Dimensional Reconstruction and Recent Topics Stemming from It", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["allan-m-cormack"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1979/cormack/lecture/", "path": "sources/cormack-lecture-page_2026-07-27.html"}]},
+    {"id": "cormack-lecture-document", "title": "Early Two-Dimensional Reconstruction and Recent Topics Stemming from It", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["allan-m-cormack"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/cormack-lecture.pdf"}]},
+    {"id": "hounsfield-lecture", "title": "Computed Medical Imaging", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["godfrey-n-hounsfield"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1979/hounsfield/lecture/", "path": "sources/hounsfield-lecture-page_2026-07-27.html"}]},
+    {"id": "hounsfield-lecture-document", "title": "Computed Medical Imaging", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["godfrey-n-hounsfield"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hounsfield-lecture.pdf"}]}
+  ]
+}

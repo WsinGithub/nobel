@@ -1,0 +1,164 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1971",
+  "category": "economic-sciences",
+  "year": 1971,
+  "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1971",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1971 was awarded to Simon Kuznets \"for his empirically founded interpretation of economic growth which has led to new and deepened insight into the economic and social structure and process of development\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "simon-kuznets",
+      "name": "Simon Kuznets",
+      "share": "1/1",
+      "motivation": "for his empirically founded interpretation of economic growth which has led to new and deepened insight into the economic and social structure and process of development",
+      "born": {
+        "date": "1901-04-30",
+        "country": "BY"
+      },
+      "died": {
+        "date": "1985-07-08",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        }
+      ],
+      "facts_source_id": "kuznets-facts-browser-text-facts",
+      "work": {
+        "official_text": "Simon Kuznets is best known to the public for the Kuznets curve, which describes the relationship between economic growth and inequality. However, these theories are of a later date. His prize was awarded for his earlier work with growth and the economy’s size. He developed methods for calculating the size of a nation’s income and changes in it and standardized the concept of gross national product (GNP). Kuznets also analyzed swings in the economy’s growth rate over long periods and how these were connected with population growth."
+      },
+      "role": {
+        "summary": "Made economic growth measurable through national-income accounting and long-run empirical analysis, then used the evidence to interpret structural and social change.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "kuznets-facts-browser-text-facts",
+          "presentation-speech",
+          "kuznets-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1971/summary/",
+          "path": "sources/summary-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kuznets-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "simon-kuznets"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/facts/",
+          "path": "sources/kuznets-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1971/ceremony-speech/",
+          "path": "sources/presentation-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kuznets-nobel-lecture",
+      "title": "Modern Economic Growth: Findings and Reflections",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "simon-kuznets"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/lecture/"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Measuring modern economic growth",
+    "one_liner": "Kuznets turned national income and long-run statistics into a way to measure economic growth and interpret the structural and social changes that accompany it.",
+    "tags": [
+      "economic-growth",
+      "national-income-accounting",
+      "gross-national-product",
+      "structural-change",
+      "economic-history"
+    ],
+    "sources": [
+      "kuznets-facts-browser-text-facts",
+      "presentation-speech",
+      "kuznets-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Empirical measurement and interpretation of economic growth",
+      "laureate_ids": [
+        "simon-kuznets"
+      ],
+      "tags": [
+        "economic-growth",
+        "national-income-accounting",
+        "gross-national-product",
+        "long-run-data",
+        "structural-change"
+      ],
+      "story": {
+        "question": {
+          "text": "How can economists measure the size and long-run change of an economy, then use that evidence to explain growth alongside population, technology and structural change?",
+          "sources": [
+            "kuznets-facts-browser-text-facts",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Kuznets developed methods for calculating national income and its changes, standardized gross national product, and assembled and analysed extensive long-run statistical evidence on growth and population.",
+          "sources": [
+            "kuznets-facts-browser-text-facts",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "His empirically grounded interpretation made economic growth a way to study changing economic and social structures, including productivity, population, technology and industrial transformation rather than treating growth as an abstract aggregate alone.",
+          "sources": [
+            "presentation-speech",
+            "kuznets-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}

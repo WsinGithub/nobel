@@ -1,0 +1,216 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1972",
+  "category": "chemistry",
+  "year": 1972,
+  "title": "The Nobel Prize in Chemistry 1972",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1972 was divided, one half awarded to Christian B. Anfinsen \"for his work on ribonuclease, especially concerning the connection between the amino acid sequence and the biologically active conformation\", the other half jointly to Stanford Moore and William H. Stein \"for their contribution to the understanding of the connection between chemical structure and catalytic activity of the active centre of the ribonuclease molecule\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "christian-b-anfinsen",
+      "name": "Christian B. Anfinsen",
+      "share": "1/2",
+      "motivation": "for his work on ribonuclease, especially concerning the connection between the amino acid sequence and the biologically active conformation",
+      "born": { "date": "1916-03-26", "country": "US" },
+      "died": { "date": "1995-05-14", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "National Institutes of Health", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The genetic information of an organism is stored in DNA molecules which, via RNA molecules, are converted during the formation of proteins. Proteins consist of a long chain of amino acids that fold themselves in a special way. The chemical processes inside cells are controlled by a type of protein called enzymes. Christian Anfinsen studied the enzyme ribonuclease, which divides RNA into smaller components. In 1961, Anfinsen proved that the sequence of amino acids, in itself, determines the way the chain folds itself and that no additional genetic information is required in this process."
+      },
+      "facts_source_id": "anfinsen-facts",
+      "role": {
+        "summary": "Showed experimentally that a protein’s amino-acid sequence contains the information needed to attain its biologically active folded form.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["anfinsen-facts", "press-release", "ceremony-speech", "anfinsen-nobel-lecture"]
+      }
+    },
+    {
+      "id": "stanford-moore",
+      "name": "Stanford Moore",
+      "share": "1/4",
+      "motivation": "for their contribution to the understanding of the connection between chemical structure and catalytic activity of the active centre of the ribonuclease molecule",
+      "born": { "date": "1913-09-04", "country": "US" },
+      "died": { "date": "1982-08-23", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Rockefeller University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The genetic information of an organism is stored in DNA molecules which, via RNA molecules, are converted during the formation of proteins. The chemical processes inside cells are controlled by a type of protein called enzymes. Stanford Moore and William Stein studied the enzyme ribonuclease, which divides RNA into smaller components. In the late 1950s, the pair succeeded in providing a detailed understanding of the enzyme's active center and in elucidating the connection between the structure of the molecule and its ability to speed up biochemical reactions."
+      },
+      "facts_source_id": "moore-facts",
+      "role": {
+        "summary": "With William H. Stein, mapped chemically reactive residues in ribonuclease’s active site to connect molecular structure with catalytic action.",
+        "tags": ["empirical"],
+        "sources": ["moore-facts", "press-release", "ceremony-speech", "moore-nobel-lecture"]
+      }
+    },
+    {
+      "id": "william-h-stein",
+      "name": "William H. Stein",
+      "share": "1/4",
+      "motivation": "for their contribution to the understanding of the connection between chemical structure and catalytic activity of the active centre of the ribonuclease molecule",
+      "born": { "date": "1911-06-25", "country": "US" },
+      "died": { "date": "1980-02-02", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Rockefeller University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The genetic information of an organism is stored in DNA molecules which, via RNA molecules, are converted during the formation of proteins. The chemical processes inside cells are controlled by a type of protein called enzymes. William Stein and Stanford Moore studied the enzyme ribonuclease, which divides RNA into smaller components. In the late 1950s, the pair succeeded in providing a detailed understanding of the enzyme's active center and in elucidating the connection between the structure of the molecule and its ability to speed up biochemical reactions."
+      },
+      "facts_source_id": "stein-facts",
+      "role": {
+        "summary": "With Stanford Moore, used chemical modification to locate highly reactive residues in ribonuclease’s catalytic active site.",
+        "tags": ["empirical"],
+        "sources": ["stein-facts", "press-release", "ceremony-speech", "stein-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1972/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "anfinsen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["christian-b-anfinsen"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1972/anfinsen/facts/", "path": "sources/anfinsen-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "moore-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["stanford-moore"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1972/moore/facts/", "path": "sources/moore-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "stein-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["william-h-stein"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1972/stein/facts/", "path": "sources/stein-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1972 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1972/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1972/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "anfinsen-nobel-lecture",
+      "title": "Studies on the Principles that Govern the Folding of Protein Chains",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["christian-b-anfinsen"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1972/anfinsen/lecture/", "path": "sources/anfinsen-nobel-lecture-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "anfinsen-lecture-document",
+      "title": "Studies on the Principles that Govern the Folding of Protein Chains",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["christian-b-anfinsen"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/anfinsen-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "moore-nobel-lecture",
+      "title": "The Chemical Structures of Pancreatic Ribonuclease and Deoxyribonuclease",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["stanford-moore"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1972/moore/lecture/", "path": "sources/moore-nobel-lecture-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "moore-lecture-document",
+      "title": "The Chemical Structures of Pancreatic Ribonuclease and Deoxyribonuclease",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["stanford-moore"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/moore-stein-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "stein-nobel-lecture",
+      "title": "The Chemical Structures of Pancreatic Ribonuclease and Deoxyribonuclease",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["william-h-stein"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1972/stein/lecture/", "path": "sources/stein-nobel-lecture-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "stein-lecture-document",
+      "title": "The Chemical Structures of Pancreatic Ribonuclease and Deoxyribonuclease",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["william-h-stein"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/moore-stein-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Protein folding and enzyme active sites",
+    "one_liner": "Ribonuclease research linked a protein’s amino-acid sequence to its folded active form and revealed how chemical groups at an active site enable catalysis.",
+    "tags": ["protein-chemistry", "enzyme-catalysis", "ribonuclease"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Amino-acid sequence as the determinant of protein folding",
+      "laureate_ids": ["christian-b-anfinsen"],
+      "tags": ["protein-folding", "amino-acid-sequence", "ribonuclease"],
+      "story": {
+        "question": { "text": "What information determines how a protein chain folds into its biologically active form?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Anfinsen’s ribonuclease experiments showed that the linear amino-acid sequence itself contains the necessary information for the biologically active conformation, without additional genetic information.", "sources": ["anfinsen-facts", "press-release", "ceremony-speech", "anfinsen-nobel-lecture"] },
+        "significance": { "text": "The work established a central connection between protein primary structure and functional three-dimensional form.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Chemical mapping of the ribonuclease active site",
+      "laureate_ids": ["stanford-moore", "william-h-stein"],
+      "tags": ["enzyme-catalysis", "active-site", "chemical-modification"],
+      "story": {
+        "question": { "text": "How can the chemical structure of an enzyme be connected to the catalytic activity concentrated at its active site?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Moore and Stein used the unusually high reactivity of groups in the ribonuclease active site to modify and locate amino acids, providing a detailed picture before its three-dimensional structure was known.", "sources": ["moore-facts", "stein-facts", "press-release", "ceremony-speech", "moore-nobel-lecture", "stein-nobel-lecture"] },
+        "significance": { "text": "Their work made the relation between molecular structure and enzyme catalysis experimentally tractable at the active site.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

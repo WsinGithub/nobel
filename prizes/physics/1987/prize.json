@@ -1,0 +1,72 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1987",
+  "category": "physics",
+  "year": 1987,
+  "title": "The Nobel Prize in Physics 1987",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1987 was awarded jointly to J. Georg Bednorz and K. Alexander Müller \"for their important break-through in the discovery of superconductivity in ceramic materials\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "j-georg-bednorz",
+      "name": "J. Georg Bednorz",
+      "share": "1/2",
+      "motivation": "for their important break-through in the discovery of superconductivity in ceramic materials",
+      "born": { "date": "1950-05-16", "country": "DE" },
+      "affiliations_at_award": [{ "organization": "IBM Zurich Research Laboratory", "country": "CH" }],
+      "work": { "official_text": "When certain metals are cooled to extremely low temperatures, they become superconductors, conducting electrical current entirely without resistance. However, very low temperatures, just a few degrees above absolute zero, are required for this phenomenon to occur. In 1986 Georg Bednorz and Alex Müller discovered that a material composed of copper oxide with lantanum and barium additives became superconducting at a significantly higher temperature than previously tested materials. This sparked extensive research into similar materials." },
+      "facts_source_id": "bednorz-facts",
+      "role": {
+        "summary": "Co-discovered superconductivity in a barium-doped lanthanum-copper-oxide ceramic through systematic materials research and experimental verification.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["press-release", "ceremony-speech", "bednorz-nobel-lecture"]
+      }
+    },
+    {
+      "id": "k-alexander-muller",
+      "name": "K. Alexander Müller",
+      "share": "1/2",
+      "motivation": "for their important break-through in the discovery of superconductivity in ceramic materials",
+      "born": { "date": "1927-04-20", "country": "CH" },
+      "died": { "date": "2023-01-09", "country": "CH" },
+      "affiliations_at_award": [{ "organization": "IBM Zurich Research Laboratory", "country": "CH" }],
+      "work": { "official_text": "When certain metals are cooled to extremely low temperatures, they become superconductors, conducting electrical current entirely without resistance. However, very low temperatures, just a few degrees above absolute zero, are required for this phenomenon to occur. In 1986 Alex Müller and Georg Bednorz discovered that a material composed of copper oxide with lantanum and barium additives became superconducting at a significantly higher temperature than previously tested materials. This sparked extensive research into similar materials." },
+      "facts_source_id": "muller-facts",
+      "role": {
+        "summary": "Co-developed the oxide-based research direction and co-discovered a ceramic superconductor that opened the high-temperature-superconductivity field.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "ceremony-speech", "bednorz-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1987/summary/", "path": "sources/nobel-prize-physics-1987-summary-browser-text_2026-07-27.html" }] },
+    { "id": "bednorz-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["j-georg-bednorz"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1987/bednorz/facts/", "path": "sources/bednorz-facts-browser-text_2026-07-27.html" }] },
+    { "id": "muller-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["k-alexander-muller"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1987/muller/facts/", "path": "sources/muller-facts-browser-text_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1987 Nobel Prize in Physics", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1987/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1987/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }] },
+    { "id": "bednorz-nobel-lecture", "title": "Perovskite-Type Oxides – The New Approach to High-Tc Superconductivity", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["j-georg-bednorz"], "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1987/bednorz/lecture/", "path": "sources/bednorz-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "bednorz-muller-lecture-document", "title": "J. Georg Bednorz and K. Alex Müller - Nobel Lecture", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["j-georg-bednorz", "k-alexander-muller"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bednorz-muller-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "High-Temperature Ceramic Superconductivity",
+    "one_liner": "A new barium-doped copper-oxide ceramic superconducted at unprecedented temperatures, setting off the modern search for high-temperature superconductors.",
+    "tags": ["superconductivity", "ceramic-materials", "copper-oxides", "solid-state-physics"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Ceramic superconductivity at higher temperatures",
+      "laureate_ids": ["j-georg-bednorz", "k-alexander-muller"],
+      "tags": ["high-temperature-superconductivity", "ceramic-superconductors", "copper-oxides", "perovskites"],
+      "story": {
+        "question": { "text": "Could a superconducting material be found that worked at temperatures substantially higher than the limits of conventional alloys and could therefore avoid reliance on liquid-helium cooling?", "sources": ["press-release"] },
+        "advance": { "text": "Bednorz and Müller turned from conventional alloys to copper-containing oxides and added barium to lanthanum-copper-oxide crystals, obtaining the ceramic La1.85Ba0.15CuO4, the first successful high-temperature superconductor.", "sources": ["press-release", "bednorz-nobel-lecture"] },
+        "significance": { "text": "Their 1986 result launched an international search for related materials; within months, transition temperatures above 90 degrees above absolute zero were reported, bringing liquid-nitrogen cooling and potential technological applications into view.", "sources": ["press-release", "ceremony-speech"] },
+        "validation": [{ "text": "After the initial measurements, the material was purified and the magnetic properties associated with a genuine superconducting state were demonstrated.", "sources": ["press-release"] }]
+      }
+    }
+  ]
+}

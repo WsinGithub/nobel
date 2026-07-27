@@ -1,0 +1,189 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1982",
+  "category": "economic-sciences",
+  "year": 1982,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1982",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1982 was awarded to George J. Stigler \"for his seminal studies of industrial structures, functioning of markets and causes and effects of public regulation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "george-j-stigler",
+      "name": "George J. Stigler",
+      "share": "1/1",
+      "motivation": "for his seminal studies of industrial structures, functioning of markets and causes and effects of public regulation",
+      "born": {
+        "date": "1911-01-17",
+        "country": "US"
+      },
+      "died": {
+        "date": "1991-12-01",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Through his research, George Stigler made fundamental contributions to the study of market processes and the analysis of the structure of industries. As part of this research, he investigated how markets are affected by economic legislation. His studies of the forces that give rise to regulatory legislation opened up a completely new area of economic research in the intersection of economics and law."
+      },
+      "facts_source_id": "stigler-facts",
+      "role": {
+        "summary": "Combined economic theory with empirical studies of market information, industrial structure and the causes and effects of regulation.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["stigler-facts", "press-release", "presentation-speech", "stigler-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1982/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "stigler-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["george-j-stigler"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1982/stigler/facts/",
+          "path": "sources/stigler-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1982",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1982/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1982 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1982/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "stigler-nobel-lecture",
+      "title": "The Process and Progress of Economics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["george-j-stigler"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1982/stigler/lecture/",
+          "path": "sources/stigler-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "stigler-lecture-document",
+      "title": "The Process and Progress of Economics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["george-j-stigler"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/stigler-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "stigler-banquet-speech",
+      "title": "George J. Stigler – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["george-j-stigler"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1982/stigler/speech/",
+          "path": "sources/stigler-banquet-speech_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "How markets and regulation work",
+    "one_liner": "Stigler explained how information, industrial structure and regulation shape real-world market outcomes.",
+    "tags": ["industrial-organization", "economics-of-information", "economics-of-regulation", "law-and-economics"],
+    "sources": ["press-release", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Market processes and industrial structure",
+      "laureate_ids": ["george-j-stigler"],
+      "tags": ["industrial-organization", "economics-of-information", "market-processes", "search-costs"],
+      "story": {
+        "question": {
+          "text": "Why do actual markets display price variation, incomplete information and persistent structural differences that basic models leave unexplained?",
+          "sources": ["press-release", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Stigler incorporated the costs of searching for and diffusing information into analysis of firms’ and households’ optimizing behavior, while studying adjustment, returns and survival in industrial markets.",
+          "sources": ["press-release", "presentation-speech", "stigler-facts"]
+        },
+        "significance": {
+          "text": "This made economics of information and applied industrial organization central tools for explaining how markets actually function.",
+          "sources": ["press-release", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "title": "The causes and effects of public regulation",
+      "laureate_ids": ["george-j-stigler"],
+      "tags": ["economics-of-regulation", "law-and-economics", "public-regulation", "political-economy"],
+      "story": {
+        "question": {
+          "text": "How do regulatory laws affect markets, and what economic forces cause particular regulations to arise?",
+          "sources": ["press-release", "presentation-speech", "stigler-facts"]
+        },
+        "advance": {
+          "text": "Stigler studied unintended effects of regulation and developed the evidence-backed hypothesis that regulation can serve organized producer interests, treating legislation as an endogenous part of the economic system.",
+          "sources": ["press-release", "presentation-speech"]
+        },
+        "significance": {
+          "text": "The work opened economics of regulation and helped establish law and economics as fields for testing the purposes, forces and effects of legislation.",
+          "sources": ["press-release", "presentation-speech", "stigler-facts"]
+        }
+      }
+    }
+  ]
+}

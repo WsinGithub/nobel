@@ -1,0 +1,232 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1989",
+  "category": "economic-sciences",
+  "year": 1989,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1989",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1989 was awarded to Trygve Haavelmo \"for his clarification of the probability theory foundations of econometrics and his analyses of simultaneous economic structures\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "trygve-haavelmo",
+      "name": "Trygve Haavelmo",
+      "share": "1/1",
+      "motivation": "for his clarification of the probability theory foundations of econometrics and his analyses of simultaneous economic structures",
+      "born": {
+        "date": "1911-12-13",
+        "country": "NO"
+      },
+      "died": {
+        "date": "1999-07-26",
+        "country": "NO"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Oslo",
+          "country": "NO"
+        }
+      ],
+      "work": {
+        "official_text": "Trygve Haavelmo was a pioneer in what became the field of economic forecasting. His statistical techniques made possible the development of econometric models that predict how a change in one aspect of the economy will affect others; that is, he demonstrated that statistical probability theory could be integrated into economic formulations. Haavelmo’s method contributed to the techniques of national economic forecasting."
+      },
+      "facts_source_id": "haavelmo-facts",
+      "role": {
+        "summary": "Put econometrics on probabilistic foundations and developed methods for identifying and estimating interdependent economic relations from observed data.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "haavelmo-facts",
+          "press-release",
+          "presentation-speech",
+          "haavelmo-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1989/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "haavelmo-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "trygve-haavelmo"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1989/haavelmo/facts/",
+          "path": "sources/haavelmo-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1989",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1989/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1989 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1989/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "haavelmo-nobel-lecture",
+      "title": "Econometrics and the Welfare State",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "trygve-haavelmo"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1989/haavelmo/lecture/",
+          "path": "sources/haavelmo-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "haavelmo-banquet-speech",
+      "title": "Trygve Haavelmo – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "trygve-haavelmo"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1989/haavelmo/speech/",
+          "path": "sources/haavelmo-banquet-speech_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Probability foundations of econometrics",
+    "one_liner": "A framework for testing economic theories and estimating interdependent economic relationships from observational data.",
+    "tags": [
+      "econometrics",
+      "probability-theory",
+      "simultaneous-equations",
+      "identification",
+      "economic-forecasting"
+    ],
+    "sources": [
+      "press-release",
+      "presentation-speech",
+      "haavelmo-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Probability theory foundations for econometrics",
+      "laureate_ids": [
+        "trygve-haavelmo"
+      ],
+      "tags": [
+        "econometrics",
+        "probability-theory",
+        "statistical-inference",
+        "theory-testing"
+      ],
+      "story": {
+        "question": {
+          "text": "How can economic theories concerning aggregates of people and firms be tested when observations do not conform exactly to their simplified relations?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Haavelmo formulated economic theories in probabilistic terms, allowing methods from mathematical statistics to yield conclusions about underlying relations from random samples of observations.",
+          "sources": [
+            "press-release",
+            "presentation-speech",
+            "haavelmo-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "This supplied the foundations and guidelines for modern econometric methods used to estimate and test quantitative economic relations.",
+          "sources": [
+            "presentation-speech",
+            "press-release"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Identification and simultaneous economic structures",
+      "laureate_ids": [
+        "trygve-haavelmo"
+      ],
+      "tags": [
+        "identification",
+        "simultaneous-equations",
+        "interdependence",
+        "estimation-bias"
+      ],
+      "story": {
+        "question": {
+          "text": "How can economists identify and estimate an individual structural relation when market outcomes are jointly determined by many interacting relations?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Haavelmo gave an explicit mathematical solution to the identification problem and, in a probability-theory framework, formulated the bias of isolated estimates in an interdependent system and a simultaneous-estimation remedy.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The resulting methods made it possible to derive empirical estimates and tests of economic theories despite the absence of controlled experiments and became a basis for modern econometrics.",
+          "sources": [
+            "presentation-speech",
+            "press-release"
+          ]
+        }
+      }
+    }
+  ]
+}

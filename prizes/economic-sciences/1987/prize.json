@@ -1,0 +1,156 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1987",
+  "category": "economic-sciences",
+  "year": 1987,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1987",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1987 was awarded to Robert M. Solow \"for his contributions to the theory of economic growth\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-m-solow",
+      "name": "Robert M. Solow",
+      "share": "1/1",
+      "motivation": "for his contributions to the theory of economic growth",
+      "born": { "date": "1924-08-23", "country": "US" },
+      "died": { "date": "2023-12-21", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Massachusetts Institute of Technology (MIT)", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Robert Solow was awarded the Economic Sciences Prize for his important contributions to theories of economic growth. In the 1950s, he developed a mathematical model illustrating how various factors can contribute to sustained national economic growth. From the 1960s on, Solow’s studies helped persuade governments to channel funds into technological research and development to spur economic growth."
+      },
+      "facts_source_id": "solow-facts",
+      "role": {
+        "summary": "Developed the neoclassical framework for long-run growth and measurement methods that separated technological progress from capital and labour inputs.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["solow-facts", "press-release", "presentation-speech", "solow-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "solow-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["robert-m-solow"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/solow/facts/", "path": "sources/solow-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1987",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/press-release/", "path": "sources/press-release_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1987 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "solow-nobel-lecture",
+      "title": "Growth Theory and After",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["robert-m-solow"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/solow/lecture/", "path": "sources/solow-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "solow-biographical",
+      "title": "Robert M. Solow – Biographical",
+      "kind": "biographical",
+      "priority": "P2",
+      "laureate_ids": ["robert-m-solow"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/solow/biographical/", "path": "sources/solow-biographical_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "solow-banquet-speech",
+      "title": "Robert M. Solow – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P2",
+      "laureate_ids": ["robert-m-solow"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/solow/speech/", "path": "sources/solow-banquet-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "solow-interview",
+      "title": "Robert M. Solow – Interview",
+      "kind": "interview",
+      "priority": "P2",
+      "laureate_ids": ["robert-m-solow"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/solow/interview/", "path": "sources/solow-interview_2026-07-27.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The foundations of modern growth theory",
+    "one_liner": "Solow’s model made technological progress central to sustained economic growth and enabled empirical accounting of its sources.",
+    "tags": ["economic-growth", "neoclassical-growth", "growth-accounting", "technological-progress", "vintage-capital"],
+    "sources": ["press-release", "presentation-speech", "solow-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "title": "Solow’s growth model",
+      "laureate_ids": ["robert-m-solow"],
+      "tags": ["economic-growth", "neoclassical-growth", "capital-accumulation", "technological-progress"],
+      "story": {
+        "question": {
+          "text": "Which forces determine the long-run growth of output and living standards when capital, labour and technology change over time?",
+          "sources": ["press-release", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Solow formulated a mathematical growth model with adjustable capital–labour proportions and diminishing returns to capital, showing that continuous technological progress is the long-run source of real-income growth.",
+          "sources": ["press-release", "presentation-speech", "solow-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The model became a general framework for modern macroeconomic growth analysis and a unifying organising principle in macroeconomics.",
+          "sources": ["press-release", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "title": "Empirical growth analysis and vintage capital",
+      "laureate_ids": ["robert-m-solow"],
+      "tags": ["growth-accounting", "technical-change", "empirical-economics", "vintage-capital"],
+      "story": {
+        "question": {
+          "text": "How can the contributions of capital, labour and changing technology to observed production growth be measured?",
+          "sources": ["press-release", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Solow developed measurements of technical change from production, labour and capital data, and introduced an approach in which technical progress is embodied in capital goods of different vintages.",
+          "sources": ["press-release", "presentation-speech", "solow-nobel-lecture"]
+        },
+        "significance": {
+          "text": "These studies laid foundations for growth accounting, initiated empirical research on growth determinants and extended analysis of capital and industrial structure.",
+          "sources": ["press-release", "presentation-speech"]
+        }
+      }
+    }
+  ]
+}

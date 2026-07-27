@@ -1,0 +1,215 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1979",
+  "category": "physics",
+  "year": 1979,
+  "title": "The Nobel Prize in Physics 1979",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1979 was awarded jointly to Sheldon Lee Glashow, Abdus Salam and Steven Weinberg \"for their contributions to the theory of the unified weak and electromagnetic interaction between elementary particles, including, inter alia, the prediction of the weak neutral current\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sheldon-lee-glashow",
+      "name": "Sheldon Lee Glashow",
+      "share": "1/3",
+      "motivation": "for their contributions to the theory of the unified weak and electromagnetic interaction between elementary particles, including, inter alia, the prediction of the weak neutral current",
+      "born": { "date": "1932-12-05", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Harvard University, Lyman Laboratory", "country": "US" }
+      ],
+      "work": {
+        "official_text": "According to modern physics, four fundamental forces exist in nature. Electromagnetic interaction is one of these. The weak interaction—responsible, for example, for the beta decay of nuclei—is another. Thanks to contributions made by Sheldon Glashow, Abdus Salam, and Steven Weinberg in 1968, these two interactions were unified to one single, called electroweak. The theory predicted, for example, that weak interaction manifests itself in “neutral weak currents” when certain elementary particles interact. This was later confirmed."
+      },
+      "facts_source_id": "glashow-facts-browser-text-facts",
+      "role": {
+        "summary": "Contributed to the theoretical unification of weak and electromagnetic interactions in the electroweak theory.",
+        "tags": ["conceptual"],
+        "sources": ["glashow-facts-browser-text-facts", "press-release", "glashow-nobel-lecture"]
+      }
+    },
+    {
+      "id": "abdus-salam",
+      "name": "Abdus Salam",
+      "share": "1/3",
+      "motivation": "for their contributions to the theory of the unified weak and electromagnetic interaction between elementary particles, including, inter alia, the prediction of the weak neutral current",
+      "born": { "date": "1926-01-29", "country": "PK" },
+      "died": { "date": "1996-11-21", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "International Centre for Theoretical Physics", "country": "IT" },
+        { "organization": "Imperial College", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "According to modern physics, four fundamental forces exist in nature. Electromagnetic interaction is one of these. The weak interaction—responsible, for example, for the beta decay of nuclei—is another. Thanks to contributions made by Abdus Salam, Sheldon Glashow,and Steven Weinberg in 1968, these two interactions were unified to one single, called electroweak. The theory predicted, for example, that weak interaction manifests itself in “neutral weak currents” when certain elementary particles interact. This was later confirmed."
+      },
+      "facts_source_id": "salam-facts-browser-text-facts",
+      "role": {
+        "summary": "Contributed to the theoretical unification of fundamental forces through the electroweak framework.",
+        "tags": ["conceptual"],
+        "sources": ["salam-facts-browser-text-facts", "press-release", "salam-nobel-lecture"]
+      }
+    },
+    {
+      "id": "steven-weinberg",
+      "name": "Steven Weinberg",
+      "share": "1/3",
+      "motivation": "for their contributions to the theory of the unified weak and electromagnetic interaction between elementary particles, including, inter alia, the prediction of the weak neutral current",
+      "born": { "date": "1933-05-03", "country": "US" },
+      "died": { "date": "2021-07-23", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Harvard University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "According to modern physics, four fundamental forces exist in nature. Electromagnetic interaction is one of these. The weak interaction—responsible, for example, for the beta decay of nuclei—is another. Thanks to contributions made by Steven Weinberg, Sheldon Glashow, and Abdus Salam in 1968, these two interactions were unified to one single, called electroweak. The theory predicted, for example, that weak interaction manifests itself in “neutral weak currents” when certain elementary particles interact. This was later confirmed."
+      },
+      "facts_source_id": "weinberg-facts-browser-text-facts",
+      "role": {
+        "summary": "Developed conceptual foundations for unifying weak and electromagnetic interactions in a single theory.",
+        "tags": ["conceptual"],
+        "sources": ["weinberg-facts-browser-text-facts", "press-release", "weinberg-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1979/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "glashow-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sheldon-lee-glashow"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1979/glashow/facts/", "path": "sources/glashow-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "salam-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["abdus-salam"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1979/salam/facts/", "path": "sources/salam-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "weinberg-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["steven-weinberg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1979/weinberg/facts/", "path": "sources/weinberg-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1979 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1979/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1979/ceremony-speech/" }
+      ]
+    },
+    {
+      "id": "glashow-nobel-lecture",
+      "title": "Towards a Unified Theory – Threads in a Tapestry",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sheldon-lee-glashow"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1979/glashow/lecture/", "path": "sources/glashow-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "glashow-lecture-document",
+      "title": "Towards a Unified Theory – Threads in a Tapestry",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["sheldon-lee-glashow"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/glashow-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "salam-nobel-lecture",
+      "title": "Gauge Unification of Fundamental Forces",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["abdus-salam"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1979/salam/lecture/", "path": "sources/salam-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "salam-lecture-document",
+      "title": "Gauge Unification of Fundamental Forces",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["abdus-salam"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/salam-lecture-1.pdf" }
+      ]
+    },
+    {
+      "id": "weinberg-nobel-lecture",
+      "title": "Conceptual Foundations of the Unified Theory of Weak and Electromagnetic Interactions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["steven-weinberg"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1979/weinberg/lecture/", "path": "sources/weinberg-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "weinberg-lecture-document",
+      "title": "Conceptual Foundations of the Unified Theory of Weak and Electromagnetic Interactions",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["steven-weinberg"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/weinberg-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Electroweak Unification",
+    "one_liner": "A shared theory showed weak and electromagnetic interactions to be aspects of one electroweak force and predicted neutral weak currents.",
+    "tags": ["electroweak-theory", "particle-physics", "gauge-theory", "weak-neutral-current"],
+    "sources": ["summary", "press-release", "glashow-facts-browser-text-facts", "salam-facts-browser-text-facts", "weinberg-facts-browser-text-facts"]
+  },
+  "contributions": [
+    {
+      "title": "A common theory of weak and electromagnetic interactions",
+      "laureate_ids": ["sheldon-lee-glashow", "abdus-salam", "steven-weinberg"],
+      "tags": ["electroweak-theory", "gauge-theory", "particle-physics", "weak-neutral-current"],
+      "story": {
+        "question": {
+          "text": "Can the weak interaction and electromagnetic interaction, which appeared to be distinct forces, be described in a common formalism at higher energies?",
+          "sources": ["press-release"]
+        },
+        "advance": {
+          "text": "In separate works in the 1960s, Glashow, Salam and Weinberg developed a theory applicable at higher energies that unified weak and electromagnetic interactions in a common formalism.",
+          "sources": ["press-release", "glashow-facts-browser-text-facts", "salam-facts-browser-text-facts", "weinberg-facts-browser-text-facts"]
+        },
+        "significance": {
+          "text": "The theory predicted neutral weak currents; observations at CERN and later experiments agreed with the prediction, and the work became important to the decade's development of particle physics.",
+          "sources": ["press-release", "glashow-facts-browser-text-facts", "salam-facts-browser-text-facts", "weinberg-facts-browser-text-facts"]
+        }
+      }
+    }
+  ]
+}

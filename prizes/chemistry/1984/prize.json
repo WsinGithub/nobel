@@ -1,0 +1,132 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1984",
+  "category": "chemistry",
+  "year": 1984,
+  "title": "The Nobel Prize in Chemistry 1984",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1984 was awarded to Robert Bruce Merrifield \"for his development of methodology for chemical synthesis on a solid matrix\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-bruce-merrifield",
+      "name": "Robert Bruce Merrifield",
+      "share": "1/1",
+      "motivation": "for his development of methodology for chemical synthesis on a solid matrix",
+      "born": { "date": "1921-07-15", "country": "US" },
+      "died": { "date": "2006-05-14", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Rockefeller University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Peptides and proteins are substance of fundamental importance for all life. These molecules consist of amino acids assembled in chains and can be produced by artificial means by building the chain in steps. At the beginning of the 1960s, Bruce Merrifield developed a method for avoiding significant impurities in the final product that result from a relatively small amount of impurities in each step. If a chain-formed molecule in solid form is attached to the first amino acid, impurities can be rinsed away between every step. This process can be carried out mechanically."
+      },
+      "facts_source_id": "merrifield-facts",
+      "role": {
+        "summary": "Developed solid-phase peptide synthesis, making repeated coupling, washing, and automated chain construction practical.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["merrifield-facts", "press-release", "ceremony-speech", "speed-read", "merrifield-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1984/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "merrifield-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["robert-bruce-merrifield"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1984/merrifield/facts/", "path": "sources/merrifield-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1984 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1984/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Supporting protein chains",
+      "kind": "speed-read",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1984/speedread/", "path": "sources/speed-read-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1984/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "merrifield-nobel-lecture",
+      "title": "Solid Phase Synthesis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["robert-bruce-merrifield"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1984/merrifield/lecture/", "path": "sources/merrifield-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "merrifield-lecture-document",
+      "title": "Solid Phase Synthesis",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["robert-bruce-merrifield"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/merrifield-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Solid-phase peptide synthesis",
+    "one_liner": "A polymer support turned laborious peptide assembly into a wash-and-repeat process that could be automated.",
+    "tags": ["peptide-chemistry", "solid-phase-synthesis", "protein-synthesis", "automation"],
+    "sources": ["summary", "press-release", "speed-read", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Solid-phase peptide synthesis",
+      "laureate_ids": ["robert-bruce-merrifield"],
+      "tags": ["peptide-chemistry", "solid-phase-synthesis", "polymer-support", "automation"],
+      "story": {
+        "question": {
+          "text": "How could long peptide chains be assembled without repeatedly isolating fragile intermediates from solution and losing product at every step?",
+          "sources": ["press-release", "ceremony-speech", "speed-read"]
+        },
+        "advance": {
+          "text": "Merrifield attached the first amino acid to an insoluble polymer, added residues sequentially, and washed away unattached material after each reaction before releasing the completed peptide; the method was suited to automation.",
+          "sources": ["merrifield-facts", "press-release", "ceremony-speech", "speed-read"]
+        },
+        "significance": {
+          "text": "The approach enabled the synthesis of thousands of peptides and proteins, including active ribonuclease, and supplied a reusable strategy for oligonucleotide synthesis and molecular-biology applications.",
+          "sources": ["press-release", "ceremony-speech", "speed-read"]
+        },
+        "validation": [
+          {
+            "text": "The Academy reported individual-step yields of 99.5% or better, with automatic peptide synthesizers commercially available by the time of the award.",
+            "sources": ["press-release", "ceremony-speech"]
+          }
+        ]
+      }
+    }
+  ]
+}

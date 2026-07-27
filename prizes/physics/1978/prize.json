@@ -1,0 +1,224 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1978",
+  "category": "physics",
+  "year": 1978,
+  "title": "The Nobel Prize in Physics 1978",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1978 was divided, one half awarded to Pyotr Leonidovich Kapitsa \"for his basic inventions and discoveries in the area of low-temperature physics\", the other half jointly to Arno Allan Penzias and Robert Woodrow Wilson \"for their discovery of cosmic microwave background radiation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "pyotr-kapitsa",
+      "name": "Pyotr Leonidovich Kapitsa",
+      "share": "1/2",
+      "motivation": "for his basic inventions and discoveries in the area of low-temperature physics",
+      "born": { "date": "1894-07-09", "country": "RU" },
+      "died": { "date": "1984-04-08", "country": "RU" },
+      "affiliations_at_award": [
+        { "organization": "Academy of Sciences", "country": "RU" }
+      ],
+      "work": {
+        "official_text": "When substances are cooled to very low temperatures, their properties change. In this regard, liquid helium is of great interest, both because of its own properties and as a means of cooling other substances. In 1934 Piotr Kapitsa developed a method for producing liquid helium in large quantities. This became very important for a number of experiments. Among other things, Kapitsa discovered in 1937 that at very low temperatures liquid helium flows without resistance. The phenomenon became known as superfluidity."
+      },
+      "facts_source_id": "kapitsa-facts",
+      "role": {
+        "summary": "Developed liquid-helium production and experimentally established helium superfluidity at very low temperatures.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["kapitsa-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "arno-penzias",
+      "name": "Arno Allan Penzias",
+      "share": "1/4",
+      "motivation": "for their discovery of cosmic microwave background radiation",
+      "born": { "date": "1933-04-26", "country": "DE" },
+      "died": { "date": "2024-01-22", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Bell Laboratories", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Radiation falls toward the earth from outer space. This cosmic radiation initially appeared to become weaker as wavelengths of the radiation became shorter. However, when Arno Penzias and Robert Wilson studied cosmic radiation in 1964, they discovered that microwaves with a wavelength of about 7 centimeters were stronger than expected. At first they thought that the results were caused by distortions or faults in the measurements, but that was not the case. This cosmic background radiation probably is a remnant of the Big Bang when the universe was created."
+      },
+      "facts_source_id": "penzias-facts",
+      "role": {
+        "summary": "Co-discovered the uniform cosmic microwave background through persistent radio-astronomical measurement and testing.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["penzias-facts", "press-release", "speed-read", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "robert-woodrow-wilson",
+      "name": "Robert Woodrow Wilson",
+      "share": "1/4",
+      "motivation": "for their discovery of cosmic microwave background radiation",
+      "born": { "date": "1936-01-10", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Bell Laboratories", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Radiation falls toward the earth from outer space. This cosmic radiation initially appeared to become weaker as wavelengths of the radiation became shorter. However, when Robert Wilson and Arno Penzias studied cosmic radiation in 1964, they discovered that microwaves with a wavelength of about 7 centimeters were stronger than expected. At first they thought that the results were caused by distortions or faults in the measurements, but that was not the case. This cosmic background radiation probably is a remnant of the Big Bang when the universe was created."
+      },
+      "facts_source_id": "wilson-facts",
+      "role": {
+        "summary": "Co-discovered the uniform cosmic microwave background through radio-astronomical measurement and systematic exclusion of local noise.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["wilson-facts", "press-release", "speed-read", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1978/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "kapitsa-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["pyotr-kapitsa"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1978/kapitsa/facts/", "path": "sources/kapitsa-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "penzias-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["arno-penzias"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1978/penzias/facts/", "path": "sources/penzias-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "wilson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["robert-woodrow-wilson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1978/wilson/facts/", "path": "sources/wilson-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1978 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1978/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Tuning in to Big Bang’s echo",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1978/speedread/", "path": "sources/speed-read-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1978/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "kapitsa-nobel-lecture",
+      "title": "Plasma and the Controlled Thermonuclear Reaction",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["pyotr-kapitsa"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1978/kapitsa/lecture/", "path": "sources/kapitsa-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "kapitsa-lecture-document",
+      "title": "Plasma and the Controlled Thermonuclear Reaction",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["pyotr-kapitsa"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/kapitsa-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "penzias-nobel-lecture",
+      "title": "The Origin of Elements",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["arno-penzias"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1978/penzias/lecture/", "path": "sources/penzias-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "penzias-lecture-document",
+      "title": "The Origin of Elements",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["arno-penzias"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/penzias-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "wilson-nobel-lecture",
+      "title": "The Cosmic Microwave Background Radiation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["robert-woodrow-wilson"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1978/wilson/lecture/", "path": "sources/wilson-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "wilson-lecture-document",
+      "title": "The Cosmic Microwave Background Radiation",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["robert-woodrow-wilson"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/wilson-lecture-1.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Superfluid Helium and the Big Bang’s Afterglow",
+    "one_liner": "Kapitsa opened new experimental territory in ultra-cold helium, while Penzias and Wilson detected the cosmic microwave background that made the early universe observable.",
+    "tags": ["low-temperature-physics", "superfluidity", "cosmic-microwave-background", "cosmology", "radio-astronomy"],
+    "sources": ["summary", "press-release", "speed-read", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Liquid helium and superfluidity",
+      "laureate_ids": ["pyotr-kapitsa"],
+      "tags": ["low-temperature-physics", "liquid-helium", "superfluidity"],
+      "story": {
+        "question": { "text": "How can liquid helium be produced in quantity, and what properties of matter emerge close to absolute zero?", "sources": ["kapitsa-facts", "press-release"] },
+        "advance": { "text": "Kapitsa devised a machine for producing liquid helium in large quantities and showed that helium at very low temperature has negligible viscosity, the phenomenon called superfluidity.", "sources": ["kapitsa-facts", "press-release", "ceremony-speech"] },
+        "significance": { "text": "His methods and experiments made liquid helium available for many experiments and helped establish the modern expansion of low-temperature physics.", "sources": ["kapitsa-facts", "press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Cosmic microwave background radiation",
+      "laureate_ids": ["arno-penzias", "robert-woodrow-wilson"],
+      "tags": ["cosmic-microwave-background", "cosmology", "radio-astronomy", "big-bang"],
+      "story": {
+        "question": { "text": "Was the persistent microwave noise measured with a sensitive horn antenna an instrumental or atmospheric effect, or radiation from space?", "sources": ["penzias-facts", "wilson-facts", "press-release", "speed-read"] },
+        "advance": { "text": "Penzias and Wilson systematically eliminated local explanations and found radiation from outer space with the same intensity in all directions.", "sources": ["penzias-facts", "wilson-facts", "press-release", "ceremony-speech"] },
+        "significance": { "text": "The radiation supplied strong support for an observable fossil afterglow of the Big Bang and gave cosmology experimental and observational purchase on the early universe.", "sources": ["press-release", "speed-read", "ceremony-speech"] }
+      }
+    }
+  ]
+}

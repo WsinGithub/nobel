@@ -1,0 +1,146 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1988",
+  "category": "economic-sciences",
+  "year": 1988,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1988",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1988 was awarded to Maurice Allais \"for his pioneering contributions to the theory of markets and efficient utilization of resources\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "maurice-allais",
+      "name": "Maurice Allais",
+      "share": "1/1",
+      "motivation": "for his pioneering contributions to the theory of markets and efficient utilization of resources",
+      "born": { "date": "1911-05-31", "country": "FR" },
+      "died": { "date": "2010-10-09", "country": "FR" },
+      "affiliations_at_award": [
+        { "organization": "École Nationale Supérieur des Mines de Paris", "country": "FR" }
+      ],
+      "work": {
+        "official_text": "Author of several theoretical and applied economic studies, Allais’ work focused on the development of mathematical economics, especially in the fields of general equilibrium theory, capital theory, decision theory and monetary policy. In his groundbreaking work, Allais sought to balance social benefits with economic efficiency in the pricing plans of state-owned monopolies, such as utility companies."
+      },
+      "facts_source_id": "allais-facts",
+      "role": {
+        "summary": "Put market equilibrium and social efficiency on a rigorous mathematical footing, while applying the analysis to pricing and resource allocation in public monopolies.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["allais-facts", "press-release", "presentation-speech", "allais-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1988/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "allais-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["maurice-allais"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1988/allais/facts/", "path": "sources/allais-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1988",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1988/press-release/", "path": "sources/press-release_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1988 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1988/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "allais-nobel-lecture",
+      "title": "An Outline of My Main Contributions to Economic Science",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["maurice-allais"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1988/allais/lecture/", "path": "sources/allais-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "allais-lecture-document",
+      "title": "An Outline of My Main Contributions to Economic Science",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["maurice-allais"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/allais-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "allais-banquet-speech",
+      "title": "Maurice Allais – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["maurice-allais"],
+      "representations": [
+        { "format": "html", "language": "fr", "url": "https://www.nobelprize.org/prizes/economic-sciences/1988/allais/speech/", "path": "sources/allais-banquet-speech_2026-07-27.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Markets and efficient resource allocation",
+    "one_liner": "Allais gave rigorous mathematical form to market equilibrium and social efficiency, including the pricing of public monopolies.",
+    "tags": ["general-equilibrium", "welfare-economics", "resource-allocation", "public-monopolies", "market-efficiency"],
+    "sources": ["allais-facts", "press-release", "presentation-speech", "allais-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "title": "Market equilibrium and efficient resource allocation",
+      "laureate_ids": ["maurice-allais"],
+      "tags": ["general-equilibrium", "welfare-economics", "resource-allocation", "market-efficiency"],
+      "story": {
+        "question": {
+          "text": "How can the decentralized decisions of households and firms produce a market equilibrium, and when is that equilibrium socially efficient?",
+          "sources": ["press-release", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Allais provided rigorous mathematical formulations of market equilibrium and its efficiency properties, including the welfare-theory propositions linking equilibrium prices, social efficiency and redistribution of initial resources.",
+          "sources": ["press-release", "presentation-speech", "allais-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The analysis supplied both foundations for postwar French work on markets and practical guidance for using prices rather than direct regulation in public-sector planning.",
+          "sources": ["press-release", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "title": "Pricing and efficiency in public monopolies",
+      "laureate_ids": ["maurice-allais"],
+      "tags": ["natural-monopolies", "public-enterprises", "pricing", "resource-allocation"],
+      "story": {
+        "question": {
+          "text": "How can efficient prices and resource allocation be analysed when returns to scale create natural monopolies?",
+          "sources": ["press-release", "presentation-speech", "allais-facts"]
+        },
+        "advance": {
+          "text": "Allais generalized the market-efficiency analysis to returns to scale and natural monopolies, and used it to balance social benefits with economic efficiency in state-owned monopoly pricing plans.",
+          "sources": ["press-release", "allais-facts", "presentation-speech"]
+        },
+        "significance": {
+          "text": "His work informed analysis of efficient resource use in large public monopolies and linked rigorous economic theory to public-enterprise management.",
+          "sources": ["press-release", "presentation-speech"]
+        }
+      }
+    }
+  ]
+}

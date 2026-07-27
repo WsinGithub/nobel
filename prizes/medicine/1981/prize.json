@@ -1,0 +1,107 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1981",
+  "category": "medicine",
+  "year": 1981,
+  "title": "The Nobel Prize in Physiology or Medicine 1981",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1981 was divided, one half awarded to Roger W. Sperry \"for his discoveries concerning the functional specialization of the cerebral hemispheres\", the other half jointly to David H. Hubel and Torsten N. Wiesel \"for their discoveries concerning information processing in the visual system\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "roger-w-sperry",
+      "name": "Roger W. Sperry",
+      "share": "1/2",
+      "motivation": "for his discoveries concerning the functional specialization of the cerebral hemispheres",
+      "born": { "date": "1913-08-20", "country": "US" },
+      "died": { "date": "1994-04-17", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "California Institute of Technology (Caltech)", "country": "US" }
+      ],
+      "work": { "official_text": "Both human and animal brains have two halves with somewhat different functions. One way Roger Sperry studied these functions was by examining patients whose hemisphere-connecting nerves had been severed to alleviate serious epilepsy. By the 1960s, Sperry could reveal that the left hemisphere is more geared toward abstract and analytical thought, calculation, and linguistic ability, while the right hemisphere is more important for comprehending spatial patterns and complex sounds like music." },
+      "facts_source_id": "sperry-facts",
+      "role": {
+        "summary": "Used split-brain studies to establish that the cerebral hemispheres have distinct higher functions.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["sperry-facts", "press-release", "sperry-nobel-lecture"]
+      }
+    },
+    {
+      "id": "david-h-hubel",
+      "name": "David H. Hubel",
+      "share": "1/4",
+      "motivation": "for their discoveries concerning information processing in the visual system",
+      "born": { "date": "1926-02-27", "country": "CA" },
+      "died": { "date": "2013-09-22", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Harvard Medical School", "country": "US" }
+      ],
+      "work": { "official_text": "Our vision works by the light around us being captured by a large number of light-sensitive cells located in the retinas at the back of our eyes. The light is converted into signals that are sent to the brain and there converted into visual impressions. David Hubel and Torsten Wiesel clarified how this process works during the 1960s: In the cerebral cortex signals are analyzed in sequence by cells with the specific tasks of interpreting contrasts, patterns, and movements. They also showed that this ability develops in children during the initial period after birth." },
+      "facts_source_id": "hubel-facts",
+      "role": {
+        "summary": "Mapped how visual-cortex cells sequentially analyse features of retinal input.",
+        "tags": ["empirical"],
+        "sources": ["hubel-facts", "press-release", "hubel-nobel-lecture"]
+      }
+    },
+    {
+      "id": "torsten-n-wiesel",
+      "name": "Torsten N. Wiesel",
+      "share": "1/4",
+      "motivation": "for their discoveries concerning information processing in the visual system",
+      "born": { "date": "1924-06-03", "country": "SE" },
+      "affiliations_at_award": [
+        { "organization": "Harvard Medical School", "country": "US" }
+      ],
+      "work": { "official_text": "Our vision works by the light around us being captured by a large number of light-sensitive cells located in the retinas at the back of our eyes. The light is converted into signals that are sent to the brain and there converted into visual impressions. Torsten Wiesel and David Hubel clarified how this process works during the 1960s: In the cerebral cortex signals are analyzed in sequence by cells with the specific tasks of interpreting contrasts, patterns, and movements. They also showed that this ability develops in children during the initial period after birth." },
+      "facts_source_id": "wiesel-facts",
+      "role": {
+        "summary": "Co-established visual-cortex processing and its experience-dependent development after birth.",
+        "tags": ["empirical"],
+        "sources": ["wiesel-facts", "press-release", "wiesel-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1981/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "sperry-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["roger-w-sperry"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1981/sperry/facts/", "path": "sources/sperry-facts_2026-07-27.html" }] },
+    { "id": "hubel-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["david-h-hubel"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1981/hubel/facts/", "path": "sources/hubel-facts_2026-07-27.html" }] },
+    { "id": "wiesel-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["torsten-n-wiesel"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1981/wiesel/facts/", "path": "sources/wiesel-facts_2026-07-27.html" }] },
+    { "id": "press-release", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1981/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Presentation Speech by Professor David Ottoson of the Karolinska Institute", "kind": "presentation-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1981/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "sperry-nobel-lecture", "title": "Some Effects of Disconnecting the Cerebral Hemispheres", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["roger-w-sperry"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1981/sperry/lecture/", "path": "sources/sperry-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "hubel-nobel-lecture", "title": "Evolution of Ideas on the Primary Visual Cortex, 1955-1978: A Biased Historical Account", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["david-h-hubel"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1981/hubel/lecture/", "path": "sources/hubel-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "hubel-nobel-lecture-document", "title": "Evolution of Ideas on the Primary Visual Cortex, 1955-1978: A Biased Historical Account", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["david-h-hubel"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hubel-lecture.pdf" }] },
+    { "id": "wiesel-nobel-lecture", "title": "The Postnatal Development of the Visual Cortex and the Influence of Environment", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["torsten-n-wiesel"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1981/wiesel/lecture/", "path": "sources/wiesel-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "wiesel-nobel-lecture-document", "title": "The Postnatal Development of the Visual Cortex and the Influence of Environment", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["torsten-n-wiesel"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/wiesel-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Specialised Brain Hemispheres and Visual Processing",
+    "one_liner": "Studies of split brains and visual cortex showed how distinct neural systems process thought and sight.",
+    "tags": ["neuroscience", "cerebral-cortex", "vision"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Functional specialization of the cerebral hemispheres",
+      "laureate_ids": ["roger-w-sperry"],
+      "story": {
+        "question": { "text": "How do the brain’s connected hemispheres contribute to higher functions?", "sources": ["press-release", "sperry-facts"] },
+        "advance": { "text": "Sperry’s split-brain studies showed that each hemisphere could have its own specialised capacities for learning, retention and cognition.", "sources": ["press-release", "sperry-facts", "sperry-nobel-lecture"] },
+        "significance": { "text": "The work changed understanding of higher brain functions by establishing that the hemispheres are highly specialised.", "sources": ["press-release", "ceremony-speech"] }
+      },
+      "tags": ["brain-lateralization", "split-brain"]
+    },
+    {
+      "title": "Step-wise processing and development in the visual cortex",
+      "laureate_ids": ["david-h-hubel", "torsten-n-wiesel"],
+      "story": {
+        "question": { "text": "How does the brain transform retinal signals into visual perception?", "sources": ["press-release", "hubel-facts", "wiesel-facts"] },
+        "advance": { "text": "Hubel and Wiesel showed that visual-cortex cells analyse contrasts, patterns and motion in a sequence, and that this processing develops after birth in response to patterned visual input.", "sources": ["press-release", "hubel-facts", "wiesel-facts"] },
+        "significance": { "text": "Their work revealed the brain’s inner visual code and the early plasticity of the visual cortex.", "sources": ["ceremony-speech", "press-release"] }
+      },
+      "tags": ["visual-cortex", "neural-plasticity"]
+    }
+  ]
+}

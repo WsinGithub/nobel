@@ -1,0 +1,212 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1981",
+  "category": "economic-sciences",
+  "year": 1981,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1981",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1981 was awarded to James Tobin \"for his analysis of financial markets and their relations to expenditure decisions, employment, production and prices\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-tobin",
+      "name": "James Tobin",
+      "share": "1/1",
+      "motivation": "for his analysis of financial markets and their relations to expenditure decisions, employment, production and prices",
+      "born": {
+        "date": "1918-03-05",
+        "country": "US"
+      },
+      "died": {
+        "date": "2002-03-11",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Yale University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "James Tobin’s achievements cover a broad spectrum of economic research. He made substantial contributions in such widely differing areas as econometric methods and strictly formalized game theory, the theory of household and firm behavior, general macro theory and applied analysis of economic policy. His most outstanding and significant research contribution belongs to the theory of financial markets and their relation to consumption and investment decisions, production, employment and prices."
+      },
+      "facts_source_id": "tobin-facts",
+      "role": {
+        "summary": "Developed a theoretical account of how portfolio choices in financial markets shape consumption, investment, production, employment and prices.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "tobin-facts",
+          "press-release",
+          "presentation-speech",
+          "tobin-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "tobin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "james-tobin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/tobin/facts/",
+          "path": "sources/tobin-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1981",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1981 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "tobin-nobel-lecture",
+      "title": "Money and Finance in the Macro-Economic Process",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-tobin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/tobin/lecture/",
+          "path": "sources/tobin-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "tobin-lecture-document",
+      "title": "Money and Finance in the Macro-Economic Process",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-tobin"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/tobin-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tobin-banquet-speech",
+      "title": "James Tobin – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-tobin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/tobin/speech/",
+          "path": "sources/tobin-banquet-speech_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Financial markets in the macroeconomy",
+    "one_liner": "A theory of how portfolio choices and financial markets transmit into spending, investment, output, employment and prices.",
+    "tags": [
+      "financial-markets",
+      "portfolio-theory",
+      "macroeconomics",
+      "monetary-economics"
+    ],
+    "sources": [
+      "press-release",
+      "presentation-speech",
+      "tobin-facts"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Financial markets and real economic activity",
+      "laureate_ids": [
+        "james-tobin"
+      ],
+      "tags": [
+        "financial-markets",
+        "portfolio-allocation",
+        "consumption",
+        "investment",
+        "macroeconomics"
+      ],
+      "story": {
+        "question": {
+          "text": "How do changes in money and financial-asset markets affect the consumption, production and investment decisions made in the real economy?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Tobin analysed portfolio allocation among cash, bank deposits, bonds, shares and physical assets, connecting financial-market changes to expenditure decisions and to production, employment and prices.",
+          "sources": [
+            "press-release",
+            "presentation-speech",
+            "tobin-facts"
+          ]
+        },
+        "significance": {
+          "text": "The analysis clarified a channel through which monetary and fiscal policy effects are transmitted via monetary and financial markets into the wider economy.",
+          "sources": [
+            "presentation-speech",
+            "press-release"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1983",
+  "category": "economic-sciences",
+  "year": 1983,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1983",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1983 was awarded to Gerard Debreu \"for having incorporated new analytical methods into economic theory and for his rigorous reformulation of the theory of general equilibrium\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "gerard-debreu",
+      "name": "Gerard Debreu",
+      "share": "1/1",
+      "motivation": "for having incorporated new analytical methods into economic theory and for his rigorous reformulation of the theory of general equilibrium",
+      "born": {
+        "date": "1921-07-04",
+        "country": "FR"
+      },
+      "died": {
+        "date": "2004-12-31",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, Berkeley",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Gerard Debreu\u2019s classic monograph, The Theory of Value: An Axiomatic Analysis of Economic Equilibrium, was published in 1959. In it, Debreu provided the mathematical underpinnings for the phenomenon of equilibrium in supply and demand. Debreu also made significant contributions to the theory of consumer behavior."
+      },
+      "facts_source_id": "debreu-facts",
+      "role": {
+        "summary": "Made general-equilibrium theory mathematically rigorous, establishing existence results and extending its analytical reach to preference, uncertainty and stability questions.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "debreu-facts",
+          "press-release",
+          "presentation-speech",
+          "debreu-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "debreu-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "gerard-debreu"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/debreu/facts/",
+          "path": "sources/debreu-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1983",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1983 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "debreu-nobel-lecture",
+      "title": "Economic Theory in the Mathematical Mode",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerard-debreu"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/debreu/lecture/",
+          "path": "sources/debreu-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "debreu-lecture-document",
+      "title": "Economic Theory in the Mathematical Mode",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerard-debreu"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/debreu-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "debreu-banquet-speech",
+      "title": "Gerard Debreu - Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P2",
+      "laureate_ids": [
+        "gerard-debreu"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/debreu/speech/",
+          "path": "sources/debreu-banquet-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "debreu-prize-presentation-video",
+      "title": "Gerard Debreu - Prize presentation",
+      "kind": "prize-presentation-video",
+      "priority": "P2",
+      "laureate_ids": [
+        "gerard-debreu"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/debreu/prize-presentation/"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Making general equilibrium rigorous",
+    "one_liner": "Mathematical methods that established when market-wide prices can coordinate supply and demand, and made general-equilibrium theory a durable analytical framework.",
+    "tags": [
+      "general-equilibrium",
+      "mathematical-economics",
+      "market-equilibrium",
+      "price-theory"
+    ],
+    "sources": [
+      "press-release",
+      "presentation-speech",
+      "debreu-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "A rigorous theory of general market equilibrium",
+      "laureate_ids": [
+        "gerard-debreu"
+      ],
+      "tags": [
+        "general-equilibrium",
+        "market-equilibrium",
+        "existence-theorem",
+        "mathematical-economics"
+      ],
+      "story": {
+        "question": {
+          "text": "Under what conditions can the many decentralized decisions of consumers and firms be coordinated by a system of prices?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Debreu helped formulate a mathematical model that proved the existence of equilibrium prices, then established existence under less stringent assumptions and analyzed further properties of competitive equilibrium.",
+          "sources": [
+            "press-release",
+            "presentation-speech",
+            "debreu-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "His formulation supplied a general reference frame for analysing uncertainty, public goods, taxes, environmental problems and computable models of whole economies, while setting influential standards of analytical rigor.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1973",
+  "category": "medicine",
+  "year": 1973,
+  "title": "The Nobel Prize in Physiology or Medicine 1973",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1973 was awarded jointly to Karl von Frisch, Konrad Lorenz and Nikolaas Tinbergen \"for their discoveries concerning organization and elicitation of individual and social behaviour patterns\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Foundations of ethology",
+    "one_liner": "The laureates showed how animal behaviour can be analysed through communication, innate responses and controlled tests of the stimuli that elicit them.",
+    "tags": ["ethology", "animal-behaviour", "innate-behaviour"],
+    "sources": ["press-release"]
+  },
+  "laureates": [
+    {
+      "id": "karl-von-frisch",
+      "name": "Karl von Frisch",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning organization and elicitation of individual and social behaviour patterns",
+      "born": {"date": "1886-11-20", "country": "AT"},
+      "died": {"date": "1982-06-12", "country": "DE"},
+      "affiliations_at_award": [
+        {"organization": "Zoologisches Institut der Universität München", "country": "DE"}
+      ],
+      "work": {
+        "official_text": "Some animal and human patterns of behavior are innate. Examples of such behavioral patterns in animals can be seen in how they convey information to one another, how they behave when mating and how they care for their young. Karl von Frisch, Konrad Lorenz and Nikolaas Tinbergen made pioneering contributions within ethology by studying animal behavior. At the end of the 1920s, von Frisch pointed out that when bees find nectar in a flower, they fly in a special pattern and perform a kind of dance that shows other bees in the vicinity where to find the nectar."
+      },
+      "role": {
+        "summary": "Experimentally decoded the bee dances that communicate a food source's direction and distance.",
+        "tags": ["empirical"],
+        "sources": ["press-release"]
+      },
+      "facts_source_id": "frisch-facts"
+    },
+    {
+      "id": "konrad-lorenz",
+      "name": "Konrad Lorenz",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning organization and elicitation of individual and social behaviour patterns",
+      "born": {"date": "1903-11-07", "country": "AT"},
+      "died": {"date": "1989-02-27", "country": "AT"},
+      "affiliations_at_award": [
+        {"organization": "Konrad-Lorenz-Institut der Österreichischen Akademie der Wissen­schaften, Forschungsstelle für Ethologie, Altenberg"},
+        {"organization": "Grünau im Almtal", "country": "AT"},
+        {"organization": "Max-Planck-Institut für Verhaltensphysiologie", "country": "DE"}
+      ],
+      "work": {
+        "official_text": "Some animal and human patterns of behavior are innate. Examples of such behavioral patterns in animals can be seen in how they convey information to one another, how they behave when mating and how they care for their young. Karl von Frisch, Konrad Lorenz and Nikolaas Tinbergen made pioneering contributions within ethnology by studying animal behavior. Among other things, Konrad Lorenz revealed in the 1930s that birds hatched in an incubator without the presence of their parents follow whatever they first catch sight of. For example, they can become fixated on a person."
+      },
+      "role": {
+        "summary": "Established fixed action patterns, key stimuli and imprinting as experimentally tractable features of behaviour.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release"]
+      },
+      "facts_source_id": "lorenz-facts"
+    },
+    {
+      "id": "nikolaas-tinbergen",
+      "name": "Nikolaas Tinbergen",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning organization and elicitation of individual and social behaviour patterns",
+      "born": {"date": "1907-04-15", "country": "NL"},
+      "died": {"date": "1988-12-21", "country": "GB"},
+      "affiliations_at_award": [
+        {"organization": "University of Oxford", "country": "GB"}
+      ],
+      "work": {
+        "official_text": "Some animal and human patterns of behavior are innate. Examples of such behavioral patterns in animals can be seen in how they convey information to one another, how they behave when mating and how they care for their young. Karl von Frisch, Konrad Lorenz and Nikolaas Tinbergen made pioneering contributions within ethology by studying animal behavior. Nikolaas Tinbergen used dummies in his experiments. One of his discoveries at the end of the 1930s was that birds preferred to brood eggs with exaggerated markings in the form of size, spots and color."
+      },
+      "role": {
+        "summary": "Used controlled dummy experiments to measure how specific stimulus features elicit behaviour.",
+        "tags": ["empirical"],
+        "sources": ["press-release"]
+      },
+      "facts_source_id": "tinbergen-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "bee-communication",
+      "title": "Bee communication through dance",
+      "laureate_ids": ["karl-von-frisch"],
+      "tags": ["bee-dance", "communication", "navigation"],
+      "story": {
+        "question": {"text": "How can a foraging bee convey the location of a food source to other bees?", "sources": ["press-release"]},
+        "advance": {"text": "Von Frisch's experiments explained the round and waggle dances, including how their form conveys direction relative to the sun and distance from the hive.", "sources": ["press-release"]},
+        "significance": {"text": "The work made animal communication a precise subject for experimental study and showed that this complex behaviour is genetically programmed rather than learned.", "sources": ["press-release"]}
+      }
+    },
+    {
+      "id": "fixed-action-patterns-and-imprinting",
+      "title": "Fixed action patterns and imprinting",
+      "laureate_ids": ["konrad-lorenz"],
+      "tags": ["fixed-action-patterns", "key-stimuli", "imprinting"],
+      "story": {
+        "question": {"text": "Which behaviours arise without prior learning, and what early experience is needed for normal development?", "sources": ["press-release"]},
+        "advance": {"text": "Lorenz showed that specific key stimuli can elicit innate fixed action patterns and analysed irreversible imprinting during an early critical period.", "sources": ["press-release"]},
+        "significance": {"text": "His findings distinguished innate responses from learning while identifying the developmental importance of particular early stimuli.", "sources": ["press-release"]}
+      }
+    },
+    {
+      "id": "experimental-analysis-of-key-stimuli",
+      "title": "Experimental analysis of key stimuli",
+      "laureate_ids": ["nikolaas-tinbergen"],
+      "tags": ["experimentation", "key-stimuli", "supernormal-stimuli"],
+      "story": {
+        "question": {"text": "Which visual features of a stimulus trigger a particular animal response?", "sources": ["press-release"]},
+        "advance": {"text": "Tinbergen used carefully designed dummies to vary form, colour and contrast, measuring their power to elicit behaviour and revealing supernormal stimuli.", "sources": ["press-release"]},
+        "significance": {"text": "His experiments supplied a rigorous method for testing hypotheses about the organization and elicitation of instinctive behaviour.", "sources": ["press-release"]}
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1973/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "frisch-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["karl-von-frisch"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1973/frisch/facts/", "path": "sources/frisch-facts_2026-07-27.html"}]},
+    {"id": "lorenz-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["konrad-lorenz"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1973/lorenz/facts/", "path": "sources/lorenz-facts_2026-07-27.html"}]},
+    {"id": "tinbergen-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["nikolaas-tinbergen"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1973/tinbergen/facts/", "path": "sources/tinbergen-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "Press release", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1973/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1973/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html"}]},
+    {"id": "frisch-lecture", "title": "Decoding the Language of the Bee", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["karl-von-frisch"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1973/frisch/lecture/", "path": "sources/frisch-lecture-page_2026-07-27.html"}]},
+    {"id": "frisch-lecture-document", "title": "Decoding the Language of the Bee", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["karl-von-frisch"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/frisch-lecture.pdf", "path": "sources/frisch-lecture_2026-07-27.pdf"}]},
+    {"id": "lorenz-lecture", "title": "Analogy as a Source of Knowledge", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["konrad-lorenz"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1973/lorenz/lecture/", "path": "sources/lorenz-lecture-page_2026-07-27.html"}]},
+    {"id": "lorenz-lecture-document", "title": "Analogy as a Source of Knowledge", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["konrad-lorenz"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/lorenz-lecture.pdf", "path": "sources/lorenz-lecture_2026-07-27.pdf"}]},
+    {"id": "tinbergen-lecture", "title": "Ethology and Stress Diseases", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["nikolaas-tinbergen"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1973/tinbergen/lecture/", "path": "sources/tinbergen-lecture-page_2026-07-27.html"}]},
+    {"id": "tinbergen-lecture-document", "title": "Ethology and Stress Diseases", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["nikolaas-tinbergen"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/tinbergen-lecture.pdf", "path": "sources/tinbergen-lecture_2026-07-27.pdf"}]}
+  ]
+}

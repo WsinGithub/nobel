@@ -74,7 +74,9 @@
         ],
         "sources": [
           "georges-kohler-facts",
-          "press-release"
+          "press-release",
+          "speed-read",
+          "presentation-speech"
         ]
       }
     },
@@ -109,7 +111,9 @@
         ],
         "sources": [
           "cesar-milstein-facts",
-          "press-release"
+          "press-release",
+          "speed-read",
+          "presentation-speech"
         ]
       }
     }
@@ -188,19 +192,138 @@
           "path": "sources/press-release_2026-07-23.html"
         }
       ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Creating supply on demand",
+      "kind": "speed-read",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1984/speedread/",
+          "path": "sources/speedread_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1984/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "niels-jerne-lecture",
+      "title": "The Generative Grammar of the Immune System",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["niels-jerne"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1984/jerne/lecture/",
+          "path": "sources/jerne-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "niels-jerne-lecture-document",
+      "title": "The Generative Grammar of the Immune System",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["niels-jerne"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/jerne-lecture.pdf",
+          "path": "sources/jerne-lecture-document_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "georges-kohler-lecture",
+      "title": "Derivation and Diversification of Monoclonal Antibodies",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["georges-kohler"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1984/kohler/lecture/",
+          "path": "sources/kohler-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "georges-kohler-lecture-document",
+      "title": "Derivation and Diversification of Monoclonal Antibodies",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["georges-kohler"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kohler-lecture.pdf",
+          "path": "sources/kohler-lecture-document_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cesar-milstein-lecture",
+      "title": "From the Structure of Antibodies to the Diversification of the Immune Response",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["cesar-milstein"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1984/milstein/lecture/",
+          "path": "sources/milstein-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "cesar-milstein-lecture-document",
+      "title": "From the Structure of Antibodies to the Diversification of the Immune Response",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["cesar-milstein"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/milstein-lecture.pdf",
+          "path": "sources/milstein-lecture-document_2026-07-27.pdf"
+        }
+      ]
     }
   ],
   "display": {
-    "label": "Immune-System Theory · Monoclonal Antibodies",
-    "one_liner": "Conceptual models of immune regulation and a method for producing specific antibodies.",
+    "label": "Immune Recognition and Monoclonal Antibodies",
+    "one_liner": "Theories of immune-system specificity and a method for producing antibodies with a chosen target.",
     "tags": [
       "immunology",
       "antibodies",
       "biotechnology"
     ],
     "sources": [
-      "summary",
-      "press-release"
+      "press-release",
+      "speed-read",
+      "presentation-speech"
     ]
   },
   "contributions": [
@@ -208,14 +331,42 @@
       "title": "Theories of immune-system specificity and regulation",
       "laureate_ids": [
         "niels-jerne"
-      ]
+      ],
+      "story": {
+        "question": {
+          "text": "How can the immune system generate many specific responses, distinguish self from foreign material, and regulate the response once an antigen appears?",
+          "sources": ["press-release", "speed-read", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Jerne proposed that antigen selects from a pre-existing repertoire of antibodies, described maturation of lymphocytes under the influence of self antigens, and developed a network theory in which antibodies and anti-antibodies regulate one another.",
+          "sources": ["niels-jerne-facts", "press-release", "speed-read", "presentation-speech"]
+        },
+        "significance": {
+          "text": "These theories helped establish modern cellular immunology and provided a framework for understanding immune specificity, development and regulation.",
+          "sources": ["press-release", "presentation-speech"]
+        }
+      }
     },
     {
       "title": "Principle for producing monoclonal antibodies",
       "laureate_ids": [
         "georges-kohler",
         "cesar-milstein"
-      ]
+      ],
+      "story": {
+        "question": {
+          "text": "How could antibodies of a predetermined specificity be produced indefinitely for research and medicine?",
+          "sources": ["press-release", "speed-read", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Köhler and Milstein fused antigen-specific spleen cells with continuously growing myeloma cells to make hybridomas, then isolated clones that produce one antibody specificity without limit.",
+          "sources": ["georges-kohler-facts", "cesar-milstein-facts", "press-release", "speed-read", "presentation-speech"]
+        },
+        "significance": {
+          "text": "Hybridomas made monoclonal antibodies a widely useful laboratory tool and opened precise routes to diagnosis and treatment of disease.",
+          "sources": ["press-release", "speed-read", "presentation-speech"]
+        }
+      }
     }
   ]
 }

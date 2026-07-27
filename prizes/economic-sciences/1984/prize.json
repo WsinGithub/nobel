@@ -1,0 +1,213 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1984",
+  "category": "economic-sciences",
+  "year": 1984,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1984",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1984 was awarded to Richard Stone \"for having made fundamental contributions to the development of systems of national accounts and hence greatly improved the basis for empirical economic analysis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "richard-stone",
+      "name": "Richard Stone",
+      "share": "1/1",
+      "motivation": "for having made fundamental contributions to the development of systems of national accounts and hence greatly improved the basis for empirical economic analysis",
+      "born": {
+        "date": "1913-08-30",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1991-12-06",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Cambridge",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Richard Stone was awarded the Economic Sciences Prize for developing an accounting model that could be used to track economic activities on a nation, and later, an international scale. The greater part of his work was done in the 1950s, when he offered the first concrete statistical means by which to measure investment, government spending, and consumption. He went on to adapt his model for organizations such as the United Nations."
+      },
+      "facts_source_id": "stone-facts",
+      "role": {
+        "summary": "Developed integrated national-account systems that made economy-wide transactions measurable, internally consistent and internationally comparable.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "stone-facts",
+          "press-release",
+          "presentation-speech",
+          "stone-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1984/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "stone-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-stone"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1984/stone/facts/",
+          "path": "sources/stone-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1984",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1984/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1984 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1984/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "stone-nobel-lecture",
+      "title": "The Accounts of Society",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-stone"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1984/stone/lecture/",
+          "path": "sources/stone-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "stone-lecture-document",
+      "title": "The Accounts of Society",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-stone"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/stone-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "stone-banquet-speech",
+      "title": "Richard Stone - Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-stone"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1984/stone/speech/",
+          "path": "sources/stone-banquet-speech_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Making national economies measurable",
+    "one_liner": "Integrated national accounts turned economy-wide transactions into a consistent statistical system for analysis, comparison and policy.",
+    "tags": [
+      "national-accounts",
+      "economic-statistics",
+      "macroeconomics",
+      "international-comparison"
+    ],
+    "sources": [
+      "press-release",
+      "presentation-speech",
+      "stone-facts"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Integrated systems of national accounts",
+      "laureate_ids": [
+        "richard-stone"
+      ],
+      "tags": [
+        "national-accounts",
+        "economic-statistics",
+        "double-entry-accounting",
+        "macroeconomics"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the innumerable transactions of a national economy be summarized into data that support coherent analysis?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Stone developed integrated national accounts in which one sector’s outlays recur as another’s income, linking households, businesses, government, saving, investment and external balances in a cross-checkable system.",
+          "sources": [
+            "press-release",
+            "presentation-speech",
+            "stone-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The system supplied concrete statistical measures for investment, government spending and consumption, was adapted for international use, and strengthened the empirical basis for economic analysis and comparison.",
+          "sources": [
+            "stone-facts",
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

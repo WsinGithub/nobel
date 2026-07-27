@@ -1,0 +1,425 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2001",
+  "category": "physics",
+  "year": 2001,
+  "title": "The Nobel Prize in Physics 2001",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2001 was awarded jointly to Eric A. Cornell, Wolfgang Ketterle and Carl E. Wieman \"for the achievement of Bose-Einstein condensation in dilute gases of alkali atoms, and for early fundamental studies of the properties of the condensates\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "eric-a-cornell",
+      "name": "Eric A. Cornell",
+      "share": "1/3",
+      "motivation": "for the achievement of Bose-Einstein condensation in dilute gases of alkali atoms, and for early fundamental studies of the properties of the condensates",
+      "born": {
+        "date": "1961-12-19",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Colorado, JILA",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One of the fundamental numbers in the world of quantum mechanics is the spin quantum number. Particles and atoms that have whole-number spin are described by other rules and equations than those that have half-number spin. Satyendra Nath Bose and Albert Einstein predicted in 1924 that at very low temperatures atoms with whole-number spin would be able to concentrate themselves in the lowest energy state and form a Bose-Einstein condensate. In 1995 Eric Cornell and Carl Wieman succeeded in proving the phenomenon in a rarefied gas of rubidium atoms at an extremely low temperature."
+      },
+      "facts_source_id": "cornell-facts",
+      "role": {
+        "summary": "With Carl Wieman, achieved condensation in a dilute rubidium gas after resolving the final trap-loss problem.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "cornell-facts",
+          "popular-information",
+          "presentation-speech"
+        ]
+      }
+    },
+    {
+      "id": "wolfgang-ketterle",
+      "name": "Wolfgang Ketterle",
+      "share": "1/3",
+      "motivation": "for the achievement of Bose-Einstein condensation in dilute gases of alkali atoms, and for early fundamental studies of the properties of the condensates",
+      "born": {
+        "date": "1957-10-21",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One of the fundamental numbers in the world of quantum mechanics is the spin quantum number. Particles and atoms that have whole-number spin are described by other rules and equations than those that have half-number spin. Satyendra Nath Bose and Albert Einstein predicted in 1924 that at very low temperatures atoms with whole-number spin would be able to concentrate themselves in the lowest energy state and form a Bose-Einstein condensate. In 1995 Wolfgang Ketterle succeeded in proving the phenomenon in a rarefied gas of sodium atoms at an extremely low temperature."
+      },
+      "facts_source_id": "ketterle-facts",
+      "role": {
+        "summary": "Independently made large sodium condensates and used them to demonstrate matter-wave coherence and an atom-laser effect.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "ketterle-facts",
+          "popular-information",
+          "presentation-speech"
+        ]
+      }
+    },
+    {
+      "id": "carl-e-wieman",
+      "name": "Carl E. Wieman",
+      "share": "1/3",
+      "motivation": "for the achievement of Bose-Einstein condensation in dilute gases of alkali atoms, and for early fundamental studies of the properties of the condensates",
+      "born": {
+        "date": "1951-03-26",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Colorado, JILA",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One of the fundamental numbers in the world of quantum mechanics is the spin quantum number. Particles and atoms that have whole-number spin are described by other rules and equations than those that have half-number spin. Satyendra Nath Bose and Albert Einstein predicted in 1924 that at very low temperatures atoms with whole-number spin would be able to concentrate themselves in the lowest energy state and form a Bose-Einstein condensate. In 1995 Carl Wieman and Eric Cornell succeeded in proving the phenomenon in a rarefied gas of rubidium atoms at an extremely low temperature."
+      },
+      "facts_source_id": "wieman-facts",
+      "role": {
+        "summary": "Led the JILA approach that combined laser cooling, magnetic trapping and evaporative cooling to produce a rubidium condensate with Cornell.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "wieman-facts",
+          "popular-information",
+          "presentation-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "cornell-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "eric-a-cornell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/cornell/facts/",
+          "path": "sources/cornell-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ketterle-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "wolfgang-ketterle"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/ketterle/facts/",
+          "path": "sources/ketterle-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "wieman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "carl-e-wieman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/wieman/facts/",
+          "path": "sources/wieman-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The Nobel Prize in Physics 2001",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "New state of matter revealed: Bose-Einstein Condensate",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Bose-Einstein Condensation in Alkali Gases",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2001-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "cornell-nobel-lecture",
+      "title": "Bose-Einstein Condensation in a Dilute Gas; The First 70 Years and Some Recent Experiments",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "eric-a-cornell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/cornell/lecture/",
+          "path": "sources/cornell-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "cornell-lecture-document",
+      "title": "Bose-Einstein Condensation in a Dilute Gas; The First 70 Years and Some Recent Experiments",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "eric-a-cornell"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/cornellwieman-lecture.pdf",
+          "path": "sources/cornell-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ketterle-nobel-lecture",
+      "title": "When Atoms Behave as Waves: Bose-Einstein Condensation and the Atom Laser",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "wolfgang-ketterle"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/ketterle/lecture/",
+          "path": "sources/ketterle-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ketterle-lecture-document",
+      "title": "When Atoms Behave as Waves: Bose-Einstein Condensation and the Atom Laser",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "wolfgang-ketterle"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ketterle-lecture.pdf",
+          "path": "sources/ketterle-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "wieman-nobel-lecture",
+      "title": "Bose-Einstein Condensation in a Dilute Gas; The First 70 Years and Some Recent Experiments",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "carl-e-wieman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2001/wieman/lecture/",
+          "path": "sources/wieman-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "wieman-lecture-document",
+      "title": "Bose-Einstein Condensation in a Dilute Gas; The First 70 Years and Some Recent Experiments",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "carl-e-wieman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/cornellwieman-lecture-1.pdf",
+          "path": "sources/wieman-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Bose-Einstein Condensation",
+    "one_liner": "Laser cooling and trapping brought dilute alkali gases into a coherent quantum state of matter.",
+    "tags": [
+      "bose-einstein-condensation",
+      "ultracold-atoms",
+      "quantum-matter"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Laser cooling and evaporative cooling lead to BEC",
+      "laureate_ids": [
+        "eric-a-cornell",
+        "wolfgang-ketterle",
+        "carl-e-wieman"
+      ],
+      "tags": [
+        "bose-einstein-condensation",
+        "laser-cooling",
+        "ultracold-atoms"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a sufficiently dense gas of atoms be cooled and confined so that their matter waves co-ordinate into a Bose-Einstein condensate?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Using laser cooling, magnetic trapping and evaporative cooling, the laureates achieved condensation in dilute rubidium and sodium gases in 1995.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The experiments revealed a new state of matter in which atoms behave as a coherent wave and opened a field for fundamental research and potential precision-measurement and nanotechnology applications.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Matter-wave coherence and the atom laser",
+      "laureate_ids": [
+        "wolfgang-ketterle"
+      ],
+      "tags": [
+        "matter-waves",
+        "atom-laser",
+        "quantum-coherence"
+      ],
+      "story": {
+        "question": {
+          "text": "What observable properties show that a condensate is a coherent state of matter rather than an ordinary collection of atoms?",
+          "sources": [
+            "popular-information",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Ketterle observed interference between two expanding condensates and extracted repeated pulses of coherent matter, an atom-laser effect.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "These early studies established the condensate's coherence and made it a tool for investigating matter waves and possible applications.",
+          "sources": [
+            "popular-information",
+            "presentation-speech",
+            "ketterle-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}

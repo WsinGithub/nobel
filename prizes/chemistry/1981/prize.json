@@ -1,0 +1,171 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1981",
+  "category": "chemistry",
+  "year": 1981,
+  "title": "The Nobel Prize in Chemistry 1981",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1981 was awarded jointly to Kenichi Fukui and Roald Hoffmann \"for their theories, developed independently, concerning the course of chemical reactions\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "kenichi-fukui",
+      "name": "Kenichi Fukui",
+      "share": "1/2",
+      "motivation": "for their theories, developed independently, concerning the course of chemical reactions",
+      "born": { "date": "1918-10-04", "country": "JP" },
+      "died": { "date": "1998-01-09", "country": "JP" },
+      "affiliations_at_award": [
+        { "organization": "Kyoto University", "country": "JP" }
+      ],
+      "work": {
+        "official_text": "In chemical reactions, molecules composed of atoms meet and form new compounds. Electrons orbiting around the atoms’ nuclei play an important role here. In 1952, Kenichi Fukui developed a theory that showed that the properties of the orbits of electrons that are most weakly bonded to the atom are critically important in understanding chemical reactions. In later, more developed theories, Fukui and Roald Hoffmann proved independently of one another how the symmetrical properties of electron orbitals explain the course of chemical reactions."
+      },
+      "facts_source_id": "fukui-facts",
+      "role": {
+        "summary": "Developed frontier-orbital theory, connecting the most weakly bound and accessible electron orbitals to molecular reactivity.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["fukui-facts", "press-release", "ceremony-speech", "fukui-nobel-lecture"]
+      }
+    },
+    {
+      "id": "roald-hoffmann",
+      "name": "Roald Hoffmann",
+      "share": "1/2",
+      "motivation": "for their theories, developed independently, concerning the course of chemical reactions",
+      "born": { "date": "1937-07-18", "country": "UA" },
+      "affiliations_at_award": [
+        { "organization": "Cornell University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "In chemical reactions, molecules composed of atoms meet and form new compounds. Electrons orbiting around the atoms’ nuclei play an important role here. After Kenichi Fukui proved that the properties of the electron orbits that most weakly bound to the atom are critical in chemical reactions, Roald Hoffmann went on to further develop these theories from the mid-1960s. Independently of one another, Hoffmann and Fukui both demonstrated how the symmetrical properties of electron orbitals explain the course of chemical reactions."
+      },
+      "facts_source_id": "hoffmann-facts",
+      "role": {
+        "summary": "Developed symmetry-based explanations of reaction pathways, including the conservation of orbital symmetry in chemical reactions.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["hoffmann-facts", "press-release", "ceremony-speech", "hoffmann-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1981/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "fukui-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["kenichi-fukui"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1981/fukui/facts/", "path": "sources/fukui-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hoffmann-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["roald-hoffmann"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/facts/", "path": "sources/hoffmann-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1981 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1981/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1981/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "fukui-nobel-lecture",
+      "title": "The Role of Frontier Orbitals in Chemical Reactions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["kenichi-fukui"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1981/fukui/lecture/", "path": "sources/fukui-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "fukui-lecture-document",
+      "title": "The Role of Frontier Orbitals in Chemical Reactions",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["kenichi-fukui"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fukui-lecture.pdf", "path": "sources/fukui-lecture_2026-07-27.pdf" }
+      ]
+    },
+    {
+      "id": "hoffmann-nobel-lecture",
+      "title": "Building Bridges between Inorganic and Organic Chemistry",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["roald-hoffmann"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/lecture/", "path": "sources/hoffmann-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "hoffmann-lecture-document",
+      "title": "Building Bridges between Inorganic and Organic Chemistry",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["roald-hoffmann"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hoffman-lecture.pdf", "path": "sources/hoffmann-lecture_2026-07-27.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Frontier orbitals and reaction pathways",
+    "one_liner": "Frontier-orbital and orbital-symmetry theories made the paths of chemical reactions understandable and predictable.",
+    "tags": ["frontier-orbitals", "orbital-symmetry", "chemical-reactivity", "quantum-chemistry"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Theories for anticipating chemical reaction pathways",
+      "laureate_ids": ["kenichi-fukui", "roald-hoffmann"],
+      "tags": ["frontier-orbitals", "orbital-symmetry", "chemical-reactivity", "reaction-design"],
+      "story": {
+        "question": {
+          "text": "How can chemists anticipate the course of a reaction from the electronic properties and symmetry relations of the reacting molecules?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Fukui identified frontier orbitals as decisive for molecular reactivity, while Fukui and Hoffmann independently showed that their symmetry properties explain reaction courses; Hoffmann and co-workers developed this as conservation of orbital symmetry.",
+          "sources": ["fukui-facts", "hoffmann-facts", "press-release", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "These simplified theoretical models became powerful tools for understanding reactivity and designing chemical experiments, with applications across chemistry including life-process and drug research.",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "validation": [
+          {
+            "text": "The official press release says that the theories developed through close interaction with experimental findings and that they have been used in many branches of chemistry since the 1970s.",
+            "sources": ["press-release"]
+          }
+        ]
+      }
+    }
+  ]
+}

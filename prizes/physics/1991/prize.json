@@ -1,0 +1,58 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1991",
+  "category": "physics",
+  "year": 1991,
+  "title": "The Nobel Prize in Physics 1991",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1991 was awarded to Pierre-Gilles de Gennes \"for discovering that methods developed for studying order phenomena in simple systems can be generalized to more complex forms of matter, in particular to liquid crystals and polymers\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "pierre-gilles-de-gennes",
+      "name": "Pierre-Gilles de Gennes",
+      "share": "1/1",
+      "motivation": "for discovering that methods developed for studying order phenomena in simple systems can be generalized to more complex forms of matter, in particular to liquid crystals and polymers",
+      "born": { "date": "1932-10-24", "country": "FR" },
+      "died": { "date": "2007-05-18", "country": "FR" },
+      "affiliations_at_award": [{ "organization": "Collège de France", "country": "FR" }],
+      "work": { "official_text": "An accumulation of matter with uniform physical and chemical properties is said to be in a certain phase, such as solid, liquid or gas. Magnetism and the orientation of molecules can also give rise to different phases. Different phases are characterized by different forms of order and disorder. During the 1970s Pierre Gilles de Gennes showed how transitions from order to disorder come about, especially for liquid crystals and polymers in solution. He demonstrated that the results apply to a number of different types of phase transitions." },
+      "facts_source_id": "gennes-facts",
+      "role": {
+        "summary": "Unified theories of ordering and phase transitions across liquid crystals, polymers, magnets and superconductors.",
+        "tags": ["conceptual"],
+        "sources": ["press-release", "popular-information", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1991/summary/", "path": "sources/nobel-prize-physics-1991-summary_2026-07-27.html" }] },
+    { "id": "gennes-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["pierre-gilles-de-gennes"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1991/gennes/facts/", "path": "sources/gennes-facts_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1991 Nobel Prize in Physics", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1991/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "popular-information", "title": "The Nobel Prize in Physics 1991", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/uncategorized/the-nobel-prize-in-physics-1991/", "path": "sources/popular-information_2026-07-27.html" }] },
+    { "id": "scientific-background", "title": "What do they look like?", "kind": "scientific-background", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1991/9905-what-do-they-look-like/", "path": "sources/scientific-background_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1991/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "gennes-nobel-lecture", "title": "Soft Matter", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["pierre-gilles-de-gennes"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1991/gennes/lecture/", "path": "sources/gennes-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "gennes-lecture-document", "title": "Soft Matter", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["pierre-gilles-de-gennes"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/gennes-lecture.pdf" }] },
+    { "id": "photo-gallery", "title": "Pierre-Gilles de Gennes – Photo gallery", "kind": "photo-gallery", "priority": "P1", "laureate_ids": ["pierre-gilles-de-gennes"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1991/gennes/photo-gallery/", "path": "sources/gennes-photo-gallery_2026-07-27.html" }] }
+  ],
+  "display": {
+    "label": "Order in Soft Matter",
+    "one_liner": "Pierre-Gilles de Gennes extended the physics of phase transitions to liquid crystals and polymers.",
+    "tags": ["soft-matter", "phase-transitions", "liquid-crystals", "polymers"],
+    "sources": ["summary", "press-release", "popular-information", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Universal order phenomena in liquid crystals and polymers",
+      "laureate_ids": ["pierre-gilles-de-gennes"],
+      "tags": ["phase-transitions", "liquid-crystals", "polymer-physics", "scaling-laws"],
+      "story": {
+        "question": { "text": "How can phase changes and ordering in complex soft materials be understood when their molecular structure is far less simple than that of magnets or superconductors?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "De Gennes showed that mathematical descriptions of critical phenomena in simpler systems apply to liquid crystals and polymer solutions, including scaling laws for polymer behaviour.", "sources": ["press-release", "ceremony-speech", "popular-information"] },
+        "significance": { "text": "This connected apparently different forms of matter through general physical rules, opening theoretical and experimental work on liquid crystals, polymers and other soft systems.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

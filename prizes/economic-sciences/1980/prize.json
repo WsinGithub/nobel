@@ -1,0 +1,128 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1980",
+  "category": "economic-sciences",
+  "year": 1980,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1980",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1980 was awarded to Lawrence R. Klein \"for the creation of econometric models and the application to the analysis of economic fluctuations and economic policies\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "lawrence-r-klein",
+      "name": "Lawrence R. Klein",
+      "share": "1/1",
+      "motivation": "for the creation of econometric models and the application to the analysis of economic fluctuations and economic policies",
+      "born": {"date": "1920-09-14", "country": "US"},
+      "died": {"date": "2013-10-20", "country": "US"},
+      "affiliations_at_award": [
+        {"organization": "University of Pennsylvania", "country": "US"}
+      ],
+      "work": {
+        "official_text": "Lawrence Klein started his career by publishing a paper in 1950 in which he presented attempts to specify some different models of the American economy during the interwar period. Through his publications and his extensive guidance to groups of research workers in different countries, Klein stimulated research on economic forecasting models and on the possibilities of using such models for practical analysis of economic policies."
+      },
+      "facts_source_id": "klein-facts",
+      "role": {
+        "summary": "Built and applied econometric macroeconomic models for forecasting business fluctuations and analysing economic-policy effects, including internationally linked models.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["klein-facts", "press-release", "presentation-speech", "klein-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1980/summary/", "path": "sources/summary_2026-07-27.html"}
+      ]
+    },
+    {
+      "id": "klein-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["lawrence-r-klein"],
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1980/klein/facts/", "path": "sources/klein-facts_2026-07-27.html"}
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1980",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1980/press-release/", "path": "sources/press-release_2026-07-27.html"}
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1980 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1980/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html"}
+      ]
+    },
+    {
+      "id": "klein-nobel-lecture",
+      "title": "Some Economic Scenarios for the 1980’s",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["lawrence-r-klein"],
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/1980/klein/lecture/", "path": "sources/klein-nobel-lecture-page_2026-07-27.html"}
+      ]
+    },
+    {
+      "id": "klein-lecture-document",
+      "title": "Some Economic Scenarios for the 1980’s",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["lawrence-r-klein"],
+      "representations": [
+        {"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2017/04/klein-lecture.pdf", "path": "sources/klein-lecture-document_2026-07-27.pdf"}
+      ]
+    },
+    {
+      "id": "klein-banquet-speech",
+      "title": "Lawrence R. Klein - Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P2",
+      "laureate_ids": ["lawrence-r-klein"],
+      "representations": [
+        {"format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/economic-sciences/1980/klein/speech/", "path": "sources/klein-banquet-speech-browser-text_2026-07-27.html"}
+      ]
+    }
+  ],
+  "display": {
+    "label": "Econometric models for economic forecasting",
+    "one_liner": "Large-scale macroeconomic models made forecasts and the effects of economic-policy choices available for practical analysis.",
+    "tags": ["econometrics", "macroeconomics", "economic-forecasting", "business-fluctuations", "economic-policy"],
+    "sources": ["press-release", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Econometric macroeconomic models for forecasting and policy analysis",
+      "laureate_ids": ["lawrence-r-klein"],
+      "tags": ["econometrics", "macroeconomics", "economic-forecasting", "business-fluctuations", "economic-policy"],
+      "story": {
+        "question": {"text": "How can economic fluctuations be represented quantitatively to forecast their development and study the effects of economic-policy measures?", "sources": ["press-release", "presentation-speech"]},
+        "advance": {"text": "Klein constructed and applied interdependent econometric macromodels, turning Keynesian theory, economic data and statistical techniques into regular forecasts and calculations of policy effects.", "sources": ["press-release", "presentation-speech", "klein-nobel-lecture"]},
+        "significance": {"text": "His models made short-term forecasting and policy analysis practical tools for studying production, prices, unemployment and related economic outcomes.", "sources": ["klein-facts", "press-release", "presentation-speech"]}
+      }
+    },
+    {
+      "title": "Internationally linked models of business fluctuations",
+      "laureate_ids": ["lawrence-r-klein"],
+      "tags": ["econometrics", "international-macroeconomics", "project-link", "economic-forecasting"],
+      "story": {
+        "question": {"text": "How can models from different countries be coordinated to analyse the international transmission of business fluctuations and economic-policy effects?", "sources": ["press-release", "presentation-speech"]},
+        "advance": {"text": "Through Project LINK, Klein initiated and led the coordination of country econometric models to forecast international trade and capital movements and trace policy effects across economies.", "sources": ["press-release", "presentation-speech", "klein-nobel-lecture"]},
+        "significance": {"text": "The project opened a new line of empirical macroeconomic research and broadened the use of econometric modelling across countries and institutions.", "sources": ["press-release", "presentation-speech", "klein-facts"]}
+      }
+    }
+  ]
+}

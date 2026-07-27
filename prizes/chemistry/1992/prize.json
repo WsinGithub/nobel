@@ -1,0 +1,125 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1992",
+  "category": "chemistry",
+  "year": 1992,
+  "title": "The Nobel Prize in Chemistry 1992",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1992 was awarded to Rudolph A. Marcus \"for his contributions to the theory of electron transfer reactions in chemical systems\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "rudolph-a-marcus",
+      "name": "Rudolph A. Marcus",
+      "share": "1/1",
+      "motivation": "for his contributions to the theory of electron transfer reactions in chemical systems",
+      "born": { "date": "1923-07-21", "country": "CA" },
+      "affiliations_at_award": [
+        { "organization": "California Institute of Technology (Caltech)", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The transfer of an electron from one atom or molecule to another is a fundamental chemical reaction that underlies variable chemical processes such as corrosion and photosynthesis. From 1956 to 1965 Rudolph Marcus developed a theory for electron transfer among molecules in a solution. The theory takes into consideration changes in the structure of the reacting molecules and the solvent’s molecules. Based on changes in the energy of the molecular system, the speed of chemical reactions can be calculated."
+      },
+      "facts_source_id": "marcus-facts",
+      "role": {
+        "summary": "Developed the theoretical framework that relates molecular and solvent reorganisation to electron-transfer rates.",
+        "tags": ["conceptual"],
+        "sources": ["press-release", "presentation-speech", "marcus-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1992/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "marcus-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["rudolph-a-marcus"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1992/marcus/facts/", "path": "sources/marcus-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1992 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1992/press-release/", "path": "sources/press-release_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Chemistry 1992",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/uncategorized/the-nobel-prize-in-chemistry-1992-1992", "path": "sources/popular-information_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1992/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "marcus-nobel-lecture",
+      "title": "Electron Transfer Reactions in Chemistry: Theory and Experiment",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["rudolph-a-marcus"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1992/marcus/lecture/", "path": "sources/marcus-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "marcus-lecture-document",
+      "title": "Electron Transfer Reactions in Chemistry: Theory and Experiment",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["rudolph-a-marcus"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/marcus-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The Theory of Electron Transfer",
+    "one_liner": "A quantitative framework for how molecular and solvent rearrangements govern the rates of electron-transfer reactions.",
+    "tags": ["electron-transfer", "reaction-rates", "marcus-theory"],
+    "sources": ["press-release", "popular-information", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Theory of electron transfer reactions",
+      "laureate_ids": ["rudolph-a-marcus"],
+      "tags": ["electron-transfer", "reaction-rates", "reorganisation-energy", "marcus-inverted-region"],
+      "story": {
+        "question": {
+          "text": "Why can transfer of a single electron between molecules have greatly different, sometimes unexpectedly slow, reaction rates?",
+          "sources": ["press-release", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Marcus related electron-transfer rates to energy changes caused by reorganisation of the reacting molecules and their solvent surroundings, deriving expressions for the energy barrier and the connection between rate and driving force.",
+          "sources": ["marcus-facts", "press-release", "presentation-speech"]
+        },
+        "significance": {
+          "text": "The theory supplied experimental chemists with a tool for interpreting electron-transfer phenomena and explained the counterintuitive inverted region, later confirmed experimentally; its applications span photosynthesis, photochemistry, redox chemistry, corrosion and electrochemistry.",
+          "sources": ["press-release", "popular-information", "presentation-speech"]
+        }
+      }
+    }
+  ]
+}

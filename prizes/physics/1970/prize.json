@@ -1,0 +1,158 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1970",
+  "category": "physics",
+  "year": 1970,
+  "title": "The Nobel Prize in Physics 1970",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1970 was divided equally between Hannes Olof Gösta Alfvén \"for fundamental work and discoveries in magnetohydro-dynamics with fruitful applications in different parts of plasma physics\" and Louis Eugène Félix Néel \"for fundamental work and discoveries concerning antiferromagnetism and ferrimagnetism which have led to important applications in solid state physics\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "hannes-alfven",
+      "name": "Hannes Alfvén",
+      "share": "1/2",
+      "motivation": "for fundamental work and discoveries in magnetohydro-dynamics with fruitful applications in different parts of plasma physics",
+      "born": { "date": "1908-05-30", "country": "SE" },
+      "died": { "date": "1995-04-02", "country": "SE" },
+      "affiliations_at_award": [
+        { "organization": "Royal Institute of Technology", "country": "SE" }
+      ],
+      "work": {
+        "official_text": "The phenomenon of aurora borealis occurs when bursts of charged particles from the sun collide with the earth’s magnetic field. These jets of particles are an example of a special state of matter—plasma. Plasma is a gas comprised of electrons and ions (electrically charged atoms) that forms at high temperatures. From the late 1930s onward, Hannes Alfvén developed a theory about aurora borealis, which led to magneto-hydrodynamics; the theory of the relationships between a plasma’s movements, electric currents and fields, and magnetic fields."
+      },
+      "facts_source_id": "alfven-facts",
+      "role": {
+        "summary": "Established magnetohydrodynamics as a framework for how magnetic fields, currents and plasma motion interact.",
+        "tags": ["conceptual"],
+        "sources": ["alfven-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "louis-neel",
+      "name": "Louis Néel",
+      "share": "1/2",
+      "motivation": "for fundamental work and discoveries concerning antiferromagnetism and ferrimagnetism which have led to important applications in solid state physics",
+      "born": { "date": "1904-11-22", "country": "FR" },
+      "died": { "date": "2000-11-17", "country": "FR" },
+      "affiliations_at_award": [
+        { "organization": "University of Grenoble", "country": "FR" }
+      ],
+      "work": {
+        "official_text": "Magnetism takes different forms, some stemming from the magnetic moments of atoms of different materials. In ferromagnetic material the magnetic moments are oriented in the same direction. In 1932 Louis Néel described the antiferromagnetism phenomenon, where nearby magnetic moments in a material are oriented in opposite directions. In 1947 he also described the ferrimagnetism phenomenon, where the magnetic moments are aligned in opposite directions but of different magnitudes. The findings became an important factor in the development of computer memory and other applications."
+      },
+      "facts_source_id": "neel-facts",
+      "role": {
+        "summary": "Explained antiferromagnetic and ferrimagnetic ordering, including unequal opposing sublattices in ferrites.",
+        "tags": ["conceptual"],
+        "sources": ["neel-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1970/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "alfven-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["hannes-alfven"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1970/alfven/facts/", "path": "sources/alfven-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "neel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["louis-neel"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1970/neel/facts/", "path": "sources/neel-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1970/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "alfven-nobel-lecture",
+      "title": "Plasma Physics, Space Research and the Origin of the Solar System",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["hannes-alfven"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1970/alfven/lecture/", "path": "sources/alfven-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "alfven-lecture-document",
+      "title": "Plasma Physics, Space Research and the Origin of the Solar System",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["hannes-alfven"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/alfven-lecture.pdf", "path": "sources/alfven-lecture_2026-07-27.pdf" }
+      ]
+    },
+    {
+      "id": "neel-nobel-lecture",
+      "title": "Magnetism and the Local Molecular Field",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["louis-neel"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1970/neel/lecture/", "path": "sources/neel-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "neel-lecture-document",
+      "title": "Magnetism and the Local Molecular Field",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["louis-neel"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/neel-lecture.pdf", "path": "sources/neel-lecture_2026-07-27.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Plasma Physics and Magnetic Order",
+    "one_liner": "Alfvén established magnetohydrodynamics for plasmas, while Néel explained the opposing magnetic order of antiferromagnets and ferrimagnets.",
+    "tags": ["plasma-physics", "magnetohydrodynamics", "antiferromagnetism", "ferrimagnetism", "magnetism"],
+    "sources": ["summary", "alfven-facts", "neel-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Magnetohydrodynamics and plasma physics",
+      "laureate_ids": ["hannes-alfven"],
+      "tags": ["plasma-physics", "magnetohydrodynamics", "alfven-waves", "magnetic-fields"],
+      "story": {
+        "question": { "text": "How do magnetic fields, electric currents and the motion of an electrically conducting plasma influence one another?", "sources": ["alfven-facts", "ceremony-speech"] },
+        "advance": { "text": "Alfvén introduced magnetic fields into plasma dynamics and discovered magnetohydrodynamical waves, establishing magnetohydrodynamics as a framework for plasma behaviour.", "sources": ["alfven-facts", "ceremony-speech"] },
+        "significance": { "text": "The framework became important in cosmic physics and in understanding the magnetic confinement and stability of plasmas for fusion research.", "sources": ["ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Antiferromagnetism and ferrimagnetism",
+      "laureate_ids": ["louis-neel"],
+      "tags": ["magnetism", "antiferromagnetism", "ferrimagnetism", "ferrites", "solid-state-physics"],
+      "story": {
+        "question": { "text": "How can magnetic moments in solids order oppositely and still yield the observed magnetic behaviour of crystals and ferrites?", "sources": ["neel-facts", "ceremony-speech"] },
+        "advance": { "text": "Néel described antiferromagnetism and then ferrimagnetism, in which opposing magnetic sublattices have different strengths and can produce an external field.", "sources": ["neel-facts", "ceremony-speech"] },
+        "significance": { "text": "His account explained important magnetic materials and underpinned applications including computer memories and high-frequency techniques.", "sources": ["neel-facts", "ceremony-speech"] }
+      }
+    }
+  ]
+}

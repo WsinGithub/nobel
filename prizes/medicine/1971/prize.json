@@ -1,0 +1,61 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1971",
+  "category": "medicine",
+  "year": 1971,
+  "title": "The Nobel Prize in Physiology or Medicine 1971",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1971 was awarded to Earl W. Sutherland, Jr. \"for his discoveries concerning the mechanisms of the action of hormones\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Second-messenger signalling",
+    "one_liner": "Earl Sutherland showed how hormones can signal at a cell surface while cyclic AMP carries the message inside the cell.",
+    "tags": ["hormones", "cell-signalling", "cyclic-amp"],
+    "sources": ["press-release"]
+  },
+  "laureates": [
+    {
+      "id": "earl-w-sutherland-jr",
+      "name": "Earl W. Sutherland, Jr.",
+      "share": "1/1",
+      "motivation": "for his discoveries concerning the mechanisms of the action of hormones",
+      "born": {"date": "1915-11-19", "country": "US"},
+      "died": {"date": "1974-03-09", "country": "US"},
+      "affiliations_at_award": [
+        {"organization": "Vanderbilt University", "country": "US"}
+      ],
+      "work": {
+        "official_text": "Signals between different parts of the body are conveyed by small electrical impulses and by chemical substances, hormones and signal substances. Communication also takes place between different cell parts. Earl Sutherland investigated how hormones, especially adrenaline, work. He showed how signals from one cell to another are conveyed by a messenger—the hormone—and how signals within the cell are then conveyed by another messenger. Around 1960 he showed how cyclic adenosine monophosphate (cAMP) serves as the secondary messenger within the cell."
+      },
+      "role": {
+        "summary": "Established cyclic AMP as the intracellular second messenger that relays hormone signals from the cell surface.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "ceremony-speech"]
+      },
+      "facts_source_id": "sutherland-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "cyclic-amp-second-messenger",
+      "title": "Cyclic AMP as a second messenger",
+      "laureate_ids": ["earl-w-sutherland-jr"],
+      "tags": ["cyclic-amp", "second-messenger", "hormone-action"],
+      "story": {
+        "question": {"text": "How can epinephrine regulate glucose production in liver cells without the hormone entering the cell?", "sources": ["press-release"]},
+        "advance": {"text": "Sutherland found that epinephrine activates adenyl cyclase at the cell surface, producing cyclic AMP, which then activates phosphorylase inside the cell.", "sources": ["press-release"]},
+        "significance": {"text": "The work supplied a general mechanism for hormone action: a surface-bound hormone can trigger an intracellular signal through a second messenger.", "sources": ["press-release", "ceremony-speech"]},
+        "validation": [{"text": "By the late 1960s, evidence had confirmed that many polypeptide hormones act through cell-surface signalling and cyclic AMP in accordance with Sutherland’s scheme.", "sources": ["press-release"]}]
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1971/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "sutherland-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["earl-w-sutherland-jr"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1971/sutherland/facts/", "path": "sources/sutherland-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "Press release", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1971/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1971/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html"}]},
+    {"id": "sutherland-lecture", "title": "Studies on the Mechanism of Hormone Action", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["earl-w-sutherland-jr"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1971/sutherland/lecture/"}]},
+    {"id": "sutherland-lecture-document", "title": "Studies on the Mechanism of Hormone Action", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["earl-w-sutherland-jr"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/sutherland-lecture.pdf"}]}
+  ]
+}

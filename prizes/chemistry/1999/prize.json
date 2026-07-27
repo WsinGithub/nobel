@@ -1,0 +1,62 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1999",
+  "category": "chemistry",
+  "year": 1999,
+  "title": "The Nobel Prize in Chemistry 1999",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1999 was awarded to Ahmed H. Zewail \"for his studies of the transition states of chemical reactions using femtosecond spectroscopy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ahmed-h-zewail",
+      "name": "Ahmed H. Zewail",
+      "share": "1/1",
+      "motivation": "for his studies of the transition states of chemical reactions using femtosecond spectroscopy",
+      "born": { "date": "1946-02-26", "country": "EG" },
+      "died": { "date": "2016-08-02", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "California Institute of Technology (Caltech)", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Chemical reactions in which molecules held together by atoms meet and reorganize into new compounds are one of nature's most fundamental processes. This transition from one constellation to another happens very quickly. The process is possible because the atoms inside a molecule vibrate. The time between these vibrations is very short—10-100 femtoseconds. In the late 1980s Ahmed Zewail developed methods for studying chemical reactions in detail. By using laser technology to produce flashes of light just a few femtoseconds long, reactions can be mapped."
+      },
+      "facts_source_id": "zewail-facts",
+      "role": {
+        "summary": "Developed ultrafast laser methods that made atomic motion through chemical transition states experimentally observable.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["zewail-facts", "press-release", "scientific-background", "ceremony-speech", "zewail-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1999/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "zewail-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["ahmed-h-zewail"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1999/zewail/facts/", "path": "sources/zewail-facts_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1999 Nobel Prize in Chemistry", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1999/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "scientific-background", "title": "Advanced information", "kind": "scientific-background", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1999/advanced-information/", "path": "sources/advanced-information_2026-07-27.html" }, { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize1999-1.pdf" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1999/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "zewail-nobel-lecture", "title": "Femtochemistry: Atomic-Scale Dynamics of the Chemical Bond Using Ultrafast Lasers", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["ahmed-h-zewail"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1999/zewail/lecture/", "path": "sources/zewail-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "zewail-lecture-document", "title": "Femtochemistry: Atomic-Scale Dynamics of the Chemical Bond Using Ultrafast Lasers", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["ahmed-h-zewail"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/zewail-lecture.pdf" }] },
+    { "id": "zewail-banquet-speech", "title": "Banquet speech", "kind": "banquet-speech", "priority": "P1", "laureate_ids": ["ahmed-h-zewail"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1999/zewail/speech/", "path": "sources/zewail-banquet-speech_2026-07-27.html" }] }
+  ],
+  "display": {
+    "label": "Femtochemistry",
+    "one_liner": "Femtosecond laser pulses made it possible to follow atoms as chemical bonds break and form.",
+    "tags": ["femtochemistry", "femtosecond-spectroscopy", "chemical-reactions"],
+    "sources": ["summary", "press-release", "scientific-background", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "observing-transition-states-in-real-time",
+      "title": "Observing transition states in real time",
+      "laureate_ids": ["ahmed-h-zewail"],
+      "tags": ["transition-states", "femtosecond-spectroscopy", "ultrafast-lasers"],
+      "story": {
+        "question": { "text": "Can the decisive atomic motions of a chemical reaction be observed on the same time scale on which bonds break and form?", "sources": ["press-release", "scientific-background", "ceremony-speech"] },
+        "advance": { "text": "Zewail developed femtosecond laser experiments that initiate a reaction and then probe it after controlled delays, resolving transient structures as molecules cross a reaction barrier.", "sources": ["zewail-facts", "press-release", "scientific-background", "ceremony-speech", "zewail-nobel-lecture"] },
+        "significance": { "text": "The method turned the transition state from an inferred concept into experimentally accessible molecular motion and opened femtochemistry across gases, liquids, solids, surfaces and polymers.", "sources": ["press-release", "scientific-background", "ceremony-speech"] }
+      }
+    }
+  ]
+}

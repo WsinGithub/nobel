@@ -1,0 +1,197 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1973",
+  "category": "economic-sciences",
+  "year": 1973,
+  "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1973",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1973 was awarded to Wassily Leontief \"for the development of the input-output method and for its application to important economic problems\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "wassily-leontief",
+      "name": "Wassily Leontief",
+      "share": "1/1",
+      "motivation": "for the development of the input-output method and for its application to important economic problems",
+      "born": {
+        "date": "1906-08-05",
+        "country": "RU"
+      },
+      "died": {
+        "date": "1999-02-05",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        }
+      ],
+      "facts_source_id": "leontief-facts-browser-text-facts",
+      "work": {
+        "official_text": "Wassily Leontief created the input-output analysis, which describes the interdependence in the production system as a network of deliveries between the various sectors of production. The method provided tools for a systematic analysis of the complicated interindustrial transactions in an economy. Leontieff is also distinguished for having developed linear programming, a mathematical technique for solving complex problems of economic operations."
+      },
+      "role": {
+        "summary": "Created input-output analysis and made its theoretical framework empirically usable for the analysis, forecasting and planning of interdependent production systems.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "leontief-facts-browser-text-facts",
+          "press-release",
+          "presentation-speech",
+          "leontief-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1973/summary/",
+          "path": "sources/summary-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "leontief-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "wassily-leontief"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1973/leontief/facts/",
+          "path": "sources/leontief-facts-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economic Sciences in Memory of Alfred Nobel to the Father of Input-Output Analysis",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1973/press-release/",
+          "path": "sources/press-release-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1973/ceremony-speech/",
+          "path": "sources/presentation-speech-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "leontief-nobel-lecture",
+      "title": "Structure of the World Economy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "wassily-leontief"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en-x-browser-text",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1973/leontief/lecture/",
+          "path": "sources/leontief-nobel-lecture-page-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "leontief-lecture-document",
+      "title": "Structure of the World Economy",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "wassily-leontief"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/leontief-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Input-output analysis",
+    "one_liner": "Leontief made the economy’s web of interindustry deliveries measurable, enabling systematic analysis of production, planning and shocks.",
+    "tags": [
+      "input-output-analysis",
+      "interindustry-analysis",
+      "economic-planning",
+      "forecasting",
+      "production-systems"
+    ],
+    "sources": [
+      "leontief-facts-browser-text-facts",
+      "press-release",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Input-output analysis of interdependent production",
+      "laureate_ids": [
+        "wassily-leontief"
+      ],
+      "tags": [
+        "input-output-analysis",
+        "interindustry-analysis",
+        "economic-planning",
+        "forecasting",
+        "environmental-analysis"
+      ],
+      "story": {
+        "question": {
+          "text": "How can economists trace the direct and indirect production required across all sectors when final demand, costs or output change?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Leontief formulated input-output analysis as a mathematical and statistical representation of interindustry deliveries, then developed the empirical data needed to apply and test it on economic problems.",
+          "sources": [
+            "leontief-facts-browser-text-facts",
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The method made systematic forecasting and planning possible across different economic systems, and could analyse large shocks, the spread of cost changes and production-related environmental residuals.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

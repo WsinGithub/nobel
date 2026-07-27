@@ -1,0 +1,250 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/1985",
+  "category": "economic-sciences",
+  "year": 1985,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1985",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1985 was awarded to Franco Modigliani \"for his pioneering analyses of saving and of financial markets\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "franco-modigliani",
+      "name": "Franco Modigliani",
+      "share": "1/1",
+      "motivation": "for his pioneering analyses of saving and of financial markets",
+      "born": {
+        "date": "1918-06-18",
+        "country": "IT"
+      },
+      "died": {
+        "date": "2003-09-25",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Franco Modigliani was awarded the Economic Sciences Prize for his pioneering research in several fields of economic theory that had practical applications. One of these was his analysis of personal savings, termed the life-cycle theory, which proved useful in predicting the future effects of various pension plans. He also did important research on financial markets with economist Merton H. Miller. They showed that under certain assumptions, the value of a firm is independent of its ratio of debt to equity."
+      },
+      "facts_source_id": "modigliani-facts",
+      "role": {
+        "summary": "Developed the life-cycle framework for household saving and, with Merton Miller, established benchmark theorems for firm value and capital costs.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "modigliani-facts",
+          "press-release",
+          "presentation-speech",
+          "modigliani-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "modigliani-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "franco-modigliani"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/modigliani/facts/",
+          "path": "sources/modigliani-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Prize in Economics 1985",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Prize in Economics 1985 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "modigliani-nobel-lecture",
+      "title": "Life Cycle, Individual Thrift and the Wealth of Nations",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "franco-modigliani"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/modigliani/lecture/",
+          "path": "sources/modigliani-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "modigliani-lecture-document",
+      "title": "Life Cycle, Individual Thrift and the Wealth of Nations",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "franco-modigliani"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/modigliani-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "modigliani-banquet-speech",
+      "title": "Franco Modigliani - Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "franco-modigliani"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/modigliani/speech/",
+          "path": "sources/modigliani-banquet-speech_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Saving over a lifetime and firm value",
+    "one_liner": "A framework for household saving across the life cycle and benchmark theorems showing how financing affects neither firm value nor investment under ideal markets.",
+    "tags": [
+      "life-cycle-hypothesis",
+      "household-saving",
+      "consumption",
+      "corporate-finance",
+      "firm-valuation"
+    ],
+    "sources": [
+      "press-release",
+      "presentation-speech",
+      "modigliani-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "The life-cycle hypothesis of household saving",
+      "laureate_ids": [
+        "franco-modigliani"
+      ],
+      "tags": [
+        "life-cycle-hypothesis",
+        "household-saving",
+        "consumption",
+        "retirement"
+      ],
+      "story": {
+        "question": {
+          "text": "How can household saving and consumption be understood when people plan across their working years and retirement?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Modigliani constructed and developed the life-cycle hypothesis: people accumulate savings during active years to finance consumption in retirement.",
+          "sources": [
+            "press-release",
+            "presentation-speech",
+            "modigliani-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The model became a basis for later theoretical and empirical research on consumption and saving, including analyses of pension and social-insurance policies.",
+          "sources": [
+            "modigliani-facts",
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "The Modigliani-Miller theorems of firm value and capital costs",
+      "laureate_ids": [
+        "franco-modigliani"
+      ],
+      "tags": [
+        "modigliani-miller-theorem",
+        "corporate-finance",
+        "firm-valuation",
+        "capital-costs"
+      ],
+      "story": {
+        "question": {
+          "text": "How do a firm's debt and equity structure affect its market value and the cost of capital?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "With Merton Miller, Modigliani formulated theorems showing that under perfectly functioning financial markets in equilibrium, a corporation's market value is independent of the size and structure of its debts.",
+          "sources": [
+            "modigliani-facts",
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The theorems created a scientific theory of corporate finance and supplied a benchmark for later research on investment decisions, financing, taxes and financial-market frictions.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

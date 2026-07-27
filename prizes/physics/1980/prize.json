@@ -1,0 +1,76 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1980",
+  "category": "physics",
+  "year": 1980,
+  "title": "The Nobel Prize in Physics 1980",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1980 was awarded jointly to James Watson Cronin and Val Logsdon Fitch \"for the discovery of violations of fundamental symmetry principles in the decay of neutral K-mesons\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-watson-cronin",
+      "name": "James Watson Cronin",
+      "share": "1/2",
+      "motivation": "for the discovery of violations of fundamental symmetry principles in the decay of neutral K-mesons",
+      "born": { "date": "1931-09-29", "country": "US" },
+      "died": { "date": "2016-08-25", "country": "US" },
+      "affiliations_at_award": [{ "organization": "University of Chicago", "country": "US" }],
+      "work": { "official_text": "For a long time, physicists assumed that various symmetries characterized nature. In a kind of “mirror world” where right and left were reversed and matter was replaced by antimatter, the same physical laws would apply, they posited. The left-right symmetry had already been proven violated when, in 1964, James Cronin and Val Fitch discovered that the matter-antimatter symmetry is violated when the neutral K-meson decays. Their experiment also proved that symmetry does not apply during time reversal: reactions going backward in time are not identical to those going forward." },
+      "facts_source_id": "cronin-facts-browser-text-facts",
+      "role": {
+        "summary": "Co-led the precision neutral-K-meson decay experiment that established CP-symmetry violation.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["cronin-facts-browser-text-facts", "press-release", "ceremony-speech", "cronin-nobel-lecture"]
+      }
+    },
+    {
+      "id": "val-logsdon-fitch",
+      "name": "Val Logsdon Fitch",
+      "share": "1/2",
+      "motivation": "for the discovery of violations of fundamental symmetry principles in the decay of neutral K-mesons",
+      "born": { "date": "1923-03-10", "country": "US" },
+      "died": { "date": "2015-02-05", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Princeton University", "country": "US" }],
+      "work": { "official_text": "For a long time, physicists assumed that various symmetries characterized nature. In a kind of “mirror world” where right and left were reversed and matter was replaced by antimatter, the same physical laws would apply, they posited. The left-right symmetry had already been proven violated when, in 1964, Val Fitch and James Cronin discovered that the matter-antimatter symmetry is violated when the neutral K-meson decays. Their experiment also proved that symmetry does not apply during time reversal: reactions going backward in time are not identical to those going forward." },
+      "facts_source_id": "fitch-facts-browser-text-facts",
+      "role": {
+        "summary": "Co-led the neutral-K-meson experiment whose forbidden decays revealed CP-symmetry violation.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["fitch-facts-browser-text-facts", "press-release", "ceremony-speech", "fitch-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1980/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }] },
+    { "id": "cronin-facts-browser-text-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["james-watson-cronin"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1980/cronin/facts/", "path": "sources/cronin-facts-browser-text_2026-07-27.html" }] },
+    { "id": "fitch-facts-browser-text-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["val-logsdon-fitch"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1980/fitch/facts/", "path": "sources/fitch-facts-browser-text_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1980 Nobel Prize in Physics", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1980/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1980/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }] },
+    { "id": "cronin-nobel-lecture", "title": "CP Symmetry Violation – The Search for Its Origin", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["james-watson-cronin"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1980/cronin/lecture/", "path": "sources/cronin-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "cronin-lecture-document", "title": "CP Symmetry Violation – The Search for Its Origin", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["james-watson-cronin"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/cronin-lecture.pdf" }] },
+    { "id": "fitch-nobel-lecture", "title": "The Discovery of Charge – Conjugation Parity Asymmetry", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["val-logsdon-fitch"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1980/fitch/lecture/", "path": "sources/fitch-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "fitch-lecture-document", "title": "The Discovery of Charge – Conjugation Parity Asymmetry", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["val-logsdon-fitch"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fitch-lecture.pdf" }] },
+    { "id": "photo-gallery", "title": "James Cronin — Photo gallery", "kind": "photo-gallery", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1980/cronin/photo-gallery/", "path": "sources/photo-gallery-browser-text_2026-07-27.html" }] }
+  ],
+  "display": {
+    "label": "CP Violation in Neutral Kaon Decay",
+    "one_liner": "A precision neutral-kaon experiment showed that nature does not perfectly preserve the symmetry between matter and antimatter.",
+    "tags": ["cp-violation", "neutral-kaons", "particle-physics", "fundamental-symmetries"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Violation of charge-parity symmetry in neutral kaons",
+      "laureate_ids": ["james-watson-cronin", "val-logsdon-fitch"],
+      "tags": ["cp-violation", "neutral-kaons", "matter-antimatter", "weak-interaction"],
+      "story": {
+        "question": { "text": "Does combining matter–antimatter exchange with mirror reflection preserve the decay behaviour of neutral K-mesons?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Cronin and Fitch led a Brookhaven AGS experiment that produced neutral kaons, recorded their decays in flight with a specially designed detector arrangement, and observed decays that symmetry had forbidden.", "sources": ["press-release", "ceremony-speech", "cronin-nobel-lecture", "fitch-nobel-lecture"] },
+        "significance": { "text": "The result established that matter–antimatter and left–right asymmetries are not always completely compensated, with the consequence that perfect time-reversal symmetry is not always true.", "sources": ["cronin-facts-browser-text-facts", "fitch-facts-browser-text-facts", "press-release"] },
+        "validation": [{ "text": "The ceremony speech reports that the interpretation as a small but clear lack of symmetry was confirmed in a long series of other experiments.", "sources": ["ceremony-speech"] }]
+      }
+    }
+  ]
+}

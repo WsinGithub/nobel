@@ -1,0 +1,149 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1995",
+  "category": "chemistry",
+  "year": 1995,
+  "title": "The Nobel Prize in Chemistry 1995",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1995 was awarded jointly to Paul J. Crutzen, Mario J. Molina and F. Sherwood Rowland \"for their work in atmospheric chemistry, particularly concerning the formation and decomposition of ozone\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "paul-j-crutzen",
+      "name": "Paul J. Crutzen",
+      "share": "1/3",
+      "motivation": "for their work in atmospheric chemistry, particularly concerning the formation and decomposition of ozone",
+      "born": { "date": "1933-12-03", "country": "NL" },
+      "died": { "date": "2021-01-28", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Max-Planck-Institut für Chemie", "country": "DE" }
+      ],
+      "work": { "official_text": "The atmosphere around our earth contains small amounts of ozone; molecules made from three oxygen atoms. Ozone has played a major role in absorbing ultraviolet radiation from the sun, which would otherwise negatively impact life on earth. In 1970, Crutzen demonstrated that nitric oxide accelerates a chemical reaction in which ozone is transformed into regular oxygen (containing two oxygen atoms). In later work, Crutzen contributed a theory that an increased thinning of the ozone layer at the poles could be explained by the emission of industrial gases." },
+      "facts_source_id": "crutzen-facts",
+      "role": {
+        "summary": "Identified catalytic nitrogen-oxide chemistry that accelerates stratospheric ozone loss.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "presentation-speech"]
+      }
+    },
+    {
+      "id": "mario-j-molina",
+      "name": "Mario J. Molina",
+      "share": "1/3",
+      "motivation": "for their work in atmospheric chemistry, particularly concerning the formation and decomposition of ozone",
+      "born": { "date": "1943-03-19", "country": "MX" },
+      "died": { "date": "2020-10-07", "country": "MX" },
+      "affiliations_at_award": [
+        { "organization": "Massachusetts Institute of Technology (MIT)", "country": "US" }
+      ],
+      "work": { "official_text": "The atmosphere around our earth contains small amounts of ozone; molecules made from three oxygen atoms. Ozone has played a major role in absorbing ultraviolet radiation from the sun, which would otherwise negatively impact life on earth. In 1974, Mario Molina and Sherwood Rowland demonstrated that CFC gases, freons, have a damaging effect on ozone in the atmosphere. Freons had many uses, including propellants in spray cans and refrigerants in refrigerators. By limiting the use of freons, the depletion of the ozone layer has been slowed." },
+      "facts_source_id": "molina-facts",
+      "role": {
+        "summary": "Co-developed the mechanism by which CFC photochemistry releases ozone-destroying chlorine.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "presentation-speech"]
+      }
+    },
+    {
+      "id": "f-sherwood-rowland",
+      "name": "F. Sherwood Rowland",
+      "share": "1/3",
+      "motivation": "for their work in atmospheric chemistry, particularly concerning the formation and decomposition of ozone",
+      "born": { "date": "1927-06-28", "country": "US" },
+      "died": { "date": "2012-03-10", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California", "country": "US" }
+      ],
+      "work": { "official_text": "The atmosphere around our earth contains small amounts of ozone; molecules made from three oxygen atoms. Ozone has played a major role in absorbing ultraviolet radiation from the sun, which would otherwise negatively impact life on earth. In 1974, Sherwood Rowland and Mario Molina demonstrated that CFC gases, freons, have a damaging effect on ozone in the atmosphere. Freons had many uses, including propellants in spray cans and refrigerants in refrigerators. By limiting the use of freons, the depletion of the ozone layer has been slowed." },
+      "facts_source_id": "rowland-facts",
+      "role": {
+        "summary": "Co-developed the CFC atmospheric-fate analysis that connected industrial gases to ozone depletion.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "presentation-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary", "kind": "summary", "priority": "P0",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1995/summary/", "path": "sources/summary_2026-07-27.html" }]
+    },
+    {
+      "id": "crutzen-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["paul-j-crutzen"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1995/crutzen/facts/", "path": "sources/crutzen-facts_2026-07-27.html" }]
+    },
+    {
+      "id": "molina-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["mario-j-molina"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1995/molina/facts/", "path": "sources/molina-facts_2026-07-27.html" }]
+    },
+    {
+      "id": "rowland-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["f-sherwood-rowland"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1995/rowland/facts/", "path": "sources/rowland-facts_2026-07-27.html" }]
+    },
+    {
+      "id": "press-release", "title": "Press release: The 1995 Nobel Prize in Chemistry", "kind": "press-release", "priority": "P1",
+      "representations": [{ "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1995/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "popular-information", "title": "The Nobel Prize in Chemistry 1995", "kind": "popular-information", "priority": "P1",
+      "representations": [{ "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1995/9060-the-nobel-prize-in-chemistry-1995-1995-2/", "path": "sources/popular-information-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "presentation-speech", "title": "Award ceremony speech", "kind": "presentation-speech", "priority": "P1",
+      "representations": [{ "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1995/ceremony-speech/", "path": "sources/presentation-speech-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "crutzen-nobel-lecture", "title": "My Life with O3, NOx and Other YZOxs", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["paul-j-crutzen"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1995/crutzen/lecture/", "path": "sources/crutzen-nobel-lecture-page-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "crutzen-lecture-document", "title": "My Life with O3, NOx and Other YZOxs", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["paul-j-crutzen"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/crutzen-lecture.pdf" }]
+    },
+    {
+      "id": "molina-nobel-lecture", "title": "Polar Ozone Depletion", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["mario-j-molina"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1995/molina/lecture/", "path": "sources/molina-nobel-lecture-page-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "molina-lecture-document", "title": "Polar Ozone Depletion", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["mario-j-molina"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/molina-lecture.pdf" }]
+    },
+    {
+      "id": "rowland-nobel-lecture", "title": "Nobel Lecture in Chemistry", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["f-sherwood-rowland"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1995/rowland/lecture/", "path": "sources/rowland-nobel-lecture-page-browser-text_2026-07-27.html" }]
+    },
+    {
+      "id": "rowland-lecture-document", "title": "Nobel Lecture in Chemistry", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["f-sherwood-rowland"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/rowland-lecture.pdf" }]
+    }
+  ],
+  "display": {
+    "label": "Atmospheric Chemistry That Protected Ozone",
+    "one_liner": "Their work explained how nitrogen oxides and CFCs drive ozone loss, making global emission controls scientifically actionable.",
+    "tags": ["atmospheric-chemistry", "ozone", "environment"],
+    "sources": ["press-release", "popular-information", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Catalytic chemistry of ozone loss",
+      "laureate_ids": ["paul-j-crutzen"],
+      "tags": ["atmospheric-chemistry", "nitrogen-oxides", "ozone"],
+      "story": {
+        "question": { "text": "Why did measured ozone abundances depart from the early photochemical account of ozone formation and decomposition?", "sources": ["press-release"] },
+        "advance": { "text": "Crutzen showed that nitrogen oxides participate catalytically in reactions that accelerate ozone reduction and later identified particle-surface chemistry relevant to Antarctic depletion.", "sources": ["press-release", "presentation-speech"] },
+        "significance": { "text": "This linked atmospheric trace chemistry and emissions to the thickness of the protective ozone layer.", "sources": ["press-release", "popular-information"] }
+      }
+    },
+    {
+      "title": "CFC-driven stratospheric ozone depletion",
+      "laureate_ids": ["mario-j-molina", "f-sherwood-rowland"],
+      "tags": ["atmospheric-chemistry", "chlorofluorocarbons", "ozone"],
+      "story": {
+        "question": { "text": "Could long-lived industrial CFC gases alter ozone high in the stratosphere?", "sources": ["press-release"] },
+        "advance": { "text": "Molina and Rowland showed that ultraviolet light can decompose transported CFCs and release chlorine atoms that catalytically deplete ozone.", "sources": ["press-release", "presentation-speech"] },
+        "significance": { "text": "Their account made the environmental risk of CFC emissions explicit and underpinned restrictions on ozone-damaging releases.", "sources": ["press-release", "popular-information", "presentation-speech"] }
+      }
+    }
+  ]
+}

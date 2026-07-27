@@ -1,0 +1,359 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2002",
+  "category": "economic-sciences",
+  "year": 2002,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2002",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2002 was divided equally between Daniel Kahneman \"for having integrated insights from psychological research into economic science, especially concerning human judgment and decision-making under uncertainty\" and Vernon L. Smith \"for having established laboratory experiments as a tool in empirical economic analysis, especially in the study of alternative market mechanisms\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "daniel-kahneman",
+      "name": "Daniel Kahneman",
+      "share": "1/2",
+      "motivation": "for having integrated insights from psychological research into economic science, especially concerning human judgment and decision-making under uncertainty",
+      "born": {
+        "date": "1934-03-05",
+        "country": "IL"
+      },
+      "died": {
+        "date": "2024-03-27"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Daniel Kahneman began his prize-awarded research in the late 1960s. In order to increase understanding of how people make economic decisions, he drew on cognitive psychology in relation to the mental process used in forming judgements and making choices. His research on decision-making under uncertainty resulted in the formulation of a new branch of economics, prospect theory."
+      },
+      "facts_source_id": "kahneman-facts",
+      "role": {
+        "summary": "Integrated cognitive psychology into economic analysis of judgement and choice under uncertainty, including prospect theory and research on heuristic shortcuts.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "kahneman-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "kahneman-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "vernon-l-smith",
+      "name": "Vernon L. Smith",
+      "share": "1/2",
+      "motivation": "for having established laboratory experiments as a tool in empirical economic analysis, especially in the study of alternative market mechanisms",
+      "born": {
+        "date": "1927-01-01",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "George Mason University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Vernon Smith has laid the foundation for the field of experimental economics. He has developed an array of experimental methods, setting standards for what constitutes a reliable laboratory experiment in economics. In his own experimental work, he has demonstrated the importance of alternative market institutions, e.g., how the revenue expected by a seller depends on the choice of auction method."
+      },
+      "facts_source_id": "smith-facts",
+      "role": {
+        "summary": "Established controlled laboratory experiments and market-design tests as reliable empirical methods for studying alternative market institutions.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "smith-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "smith-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kahneman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "daniel-kahneman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/",
+          "path": "sources/kahneman-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "smith-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "vernon-l-smith"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/smith/facts/",
+          "path": "sources/smith-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The 2002 Prize in Economic Sciences",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/popular-information/"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Advanced information on the Prize in Economic Sciences 2002",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/advanced-information/"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2002.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/ceremony-speech/"
+        }
+      ]
+    },
+    {
+      "id": "kahneman-nobel-lecture",
+      "title": "Maps of Bounded Rationality",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "daniel-kahneman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/",
+          "path": "sources/kahneman-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kahneman-lecture-document",
+      "title": "Maps of Bounded Rationality",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "daniel-kahneman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "smith-nobel-lecture",
+      "title": "Constructivist and Ecological Rationality in Economics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "vernon-l-smith"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/smith/lecture/",
+          "path": "sources/smith-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "smith-lecture-document",
+      "title": "Constructivist and Ecological Rationality in Economics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "vernon-l-smith"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/05/vernon-smith-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Psychological and Experimental Economics",
+    "one_liner": "Two complementary foundations for economics: how people judge and choose under uncertainty, and how controlled experiments reveal the effects of market rules.",
+    "tags": [
+      "behavioral-economics",
+      "experimental-economics",
+      "decision-making",
+      "market-design"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Psychological Economics of Judgement and Choice",
+      "laureate_ids": [
+        "daniel-kahneman"
+      ],
+      "tags": [
+        "behavioral-economics",
+        "decision-making-under-uncertainty",
+        "prospect-theory",
+        "heuristics"
+      ],
+      "story": {
+        "question": {
+          "text": "How do people form judgements and make choices under uncertainty when their decisions systematically depart from the rational-decision assumptions of standard economic theory?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Kahneman integrated cognitive psychology into economics, identifying heuristic shortcuts in judgement and, with Amos Tversky, formulating prospect theory as an account of observed decisions under uncertainty.",
+          "sources": [
+            "kahneman-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "kahneman-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The work laid the foundation for research that enriches economic and financial theory with insights from cognitive psychology and intrinsic human motivation.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Experimental Economics and Alternative Market Mechanisms",
+      "laureate_ids": [
+        "vernon-l-smith"
+      ],
+      "tags": [
+        "experimental-economics",
+        "laboratory-experiments",
+        "market-mechanisms",
+        "market-design"
+      ],
+      "story": {
+        "question": {
+          "text": "How can predictions about market outcomes and alternative auction or market mechanisms be tested when observation of real-world economies cannot provide controlled evidence?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Smith developed laboratory methods and reliability standards for experimental economics, demonstrating how alternative market institutions affect outcomes such as the revenue expected by a seller under different auction methods.",
+          "sources": [
+            "smith-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "smith-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "His work established experiments as an essential empirical tool and showed how laboratory wind-tunnel tests can inform new market designs before implementation, including in deregulation and privatization.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

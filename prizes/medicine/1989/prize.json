@@ -1,0 +1,137 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1989",
+  "category": "medicine",
+  "year": 1989,
+  "title": "The Nobel Prize in Physiology or Medicine 1989",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1989 was awarded jointly to J. Michael Bishop and Harold E. Varmus \"for their discovery of the cellular origin of retroviral oncogenes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "j-michael-bishop",
+      "name": "J. Michael Bishop",
+      "share": "1/2",
+      "motivation": "for their discovery of the cellular origin of retroviral oncogenes",
+      "born": { "date": "1936-02-22", "country": "US" },
+      "died": { "date": "2026-03-20", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California School of Medicine", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The growth, division, and death of living cells are regulated by their genes. If these functions are out of balance, tumors can form. One reason for this may be the incorporation of virus genes into the genes of host cells. In the mid-1970s, Michael Bishop and Harold Varmus discovered virus genes that can cause cancer. However, they also found that these so-called oncogenes did not originally come from the virus, but from normal cells, and that these had been incorporated into the virus. Cancer can thereby occur through the activation of the organism's own genes–through a mutation, for example."
+      },
+      "facts_source_id": "bishop-facts",
+      "role": {
+        "summary": "Co-discovered that a retroviral oncogene originated as a normal cellular gene and helped establish its role in growth control.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "presentation-speech", "bishop-nobel-lecture"]
+      }
+    },
+    {
+      "id": "harold-e-varmus",
+      "name": "Harold E. Varmus",
+      "share": "1/2",
+      "motivation": "for their discovery of the cellular origin of retroviral oncogenes",
+      "born": { "date": "1939-12-18", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California School of Medicine", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The growth, division, and death of living cells are regulated by their genes. If these functions are out of balance, tumors can form. One reason for this may be the incorporation of virus genes into the genes of host cells. In the mid-1970s, Harold Varmus and Michael Bishop discovered virus genes that can cause cancer. However, they also found that these so-called oncogenes did not originally come from the virus, but from normal cells, and that these had been incorporated into the virus. Cancer can thereby occur through the activation of the organism's own genes–through a mutation, for example."
+      },
+      "facts_source_id": "varmus-facts",
+      "role": {
+        "summary": "Co-developed the evidence that retroviral oncogenes are acquired cellular genes, opening the study of normal growth-control pathways.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["press-release", "presentation-speech", "varmus-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1989/summary/", "path": "sources/summary_2026-07-27.html" }]
+    },
+    {
+      "id": "bishop-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["j-michael-bishop"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1989/bishop/facts/", "path": "sources/bishop-facts_2026-07-27.html" }]
+    },
+    {
+      "id": "varmus-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["harold-e-varmus"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1989/varmus/facts/", "path": "sources/varmus-facts_2026-07-27.html" }]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1989/press-release/", "path": "sources/press-release_2026-07-27.html" }]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1989/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html" }]
+    },
+    {
+      "id": "bishop-nobel-lecture",
+      "title": "Retroviruses and Oncogenes II",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["j-michael-bishop"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1989/bishop/lecture/", "path": "sources/bishop-lecture-page_2026-07-27.html" }]
+    },
+    {
+      "id": "bishop-lecture-document",
+      "title": "Retroviruses and Oncogenes II",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["j-michael-bishop"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bishop-lecture.pdf" }]
+    },
+    {
+      "id": "varmus-nobel-lecture",
+      "title": "Retroviruses and Oncogenes I",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["harold-e-varmus"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1989/varmus/lecture/", "path": "sources/varmus-lecture-page_2026-07-27.html" }]
+    },
+    {
+      "id": "varmus-lecture-document",
+      "title": "Retroviruses and Oncogenes I",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["harold-e-varmus"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/varmus-lecture.pdf" }]
+    }
+  ],
+  "display": {
+    "label": "Cellular Origins of Oncogenes",
+    "one_liner": "Retroviral cancer genes were shown to be altered versions of normal cellular genes that govern growth and division.",
+    "tags": ["oncogenes", "retroviruses", "cancer-biology"],
+    "sources": ["press-release", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Cellular origin of retroviral oncogenes",
+      "laureate_ids": ["j-michael-bishop", "harold-e-varmus"],
+      "story": {
+        "question": { "text": "Were the genes in tumor-inducing retroviruses truly viral genes, and how did they relate to cancer and normal cell growth?", "sources": ["press-release", "presentation-speech"] },
+        "advance": { "text": "Bishop and Varmus used variants of Rous virus to make a nucleic-acid probe, found corresponding material in normal cells across species, and concluded that the viral oncogene had been acquired from a cellular gene.", "sources": ["press-release", "presentation-speech"] },
+        "significance": { "text": "The finding established oncogenes as part of normal growth-control systems and gave cancer research a framework for studying how genetic changes disrupt cellular signalling.", "sources": ["press-release", "presentation-speech"] }
+      },
+      "tags": ["oncogenes", "retroviruses", "cell-growth", "cancer-biology"]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1979",
+  "category": "chemistry",
+  "year": 1979,
+  "title": "The Nobel Prize in Chemistry 1979",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1979 was awarded jointly to Herbert C. Brown and Georg Wittig \"for their development of the use of boron- and phosphorus-containing compounds, respectively, into important reagents in organic synthesis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "herbert-c-brown",
+      "name": "Herbert C. Brown",
+      "share": "1/2",
+      "motivation": "for their development of the use of boron- and phosphorus-containing compounds, respectively, into important reagents in organic synthesis",
+      "born": { "date": "1912-05-22", "country": "GB" },
+      "died": { "date": "2004-12-19", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Purdue University", "country": "US" }],
+      "work": { "official_text": "During chemical reactions, molecules composed of atoms meet and form new compounds. Through chemical reactions, it is possible to synthesize chemical compounds in laboratories with molecules that do not exist in nature. During the latter part of the 1950s, Herbert Brown developed methods by which chemical compounds containing the element boron were made to react with carbon compounds to form other carbon compounds. A number of different carbon compounds can be produced, and the reactions are used to make medicines and other products." },
+      "facts_source_id": "brown-facts",
+      "role": {
+        "summary": "Developed and systematically explored borohydrides and organoboranes as versatile reagents for organic synthesis.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["brown-facts", "press-release", "ceremony-speech", "brown-nobel-lecture"]
+      }
+    },
+    {
+      "id": "georg-wittig",
+      "name": "Georg Wittig",
+      "share": "1/2",
+      "motivation": "for their development of the use of boron- and phosphorus-containing compounds, respectively, into important reagents in organic synthesis",
+      "born": { "date": "1897-06-16", "country": "DE" },
+      "died": { "date": "1987-08-26", "country": "DE" },
+      "affiliations_at_award": [{ "organization": "University of Heidelberg", "country": "DE" }],
+      "work": { "official_text": "During chemical reactions, molecules composed of atoms meet and form new compounds. Through chemical reactions, it is possible to synthesize chemical compounds in laboratories with molecules that do not exist in nature. In 1953 Georg Wittig discovered a reaction between a phosphorous carbon compound and another carbon compound that resulted in formation of a carbon compound with a least one double bond between carbon atoms. Among other things, biologically active compounds can be formed. For example, vitamin A can be produced by artificial means with the help of this reaction." },
+      "facts_source_id": "wittig-facts",
+      "role": {
+        "summary": "Discovered the phosphorus-ylide reaction that provides a precise route to carbon-carbon double bonds in synthesis.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["wittig-facts", "press-release", "ceremony-speech", "wittig-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1979/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }] },
+    { "id": "brown-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["herbert-c-brown"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1979/brown/facts/", "path": "sources/brown-facts-browser-text_2026-07-27.html" }] },
+    { "id": "wittig-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["georg-wittig"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1979/wittig/facts/", "path": "sources/wittig-facts-browser-text_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1979 Nobel Prize in Chemistry", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1979/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }] },
+    { "id": "popular-information", "title": "Speed read: Chemical construction tools", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1979/speedread/", "path": "sources/speedread-browser-text_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1979/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }] },
+    { "id": "brown-nobel-lecture", "title": "From Little Acorns to Tall Oaks – from Boranes through Organoboranes", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["herbert-c-brown"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1979/brown/lecture/", "path": "sources/brown-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "wittig-nobel-lecture", "title": "From Diyls to Ylides to My Idyll", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["georg-wittig"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1979/wittig/lecture/", "path": "sources/wittig-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "brown-lecture-document", "title": "From Little Acorns to Tall Oaks – from Boranes through Organoboranes", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["herbert-c-brown"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/brown-lecture.pdf" }] },
+    { "id": "wittig-lecture-document", "title": "From Diyls to Ylides to My Idyll", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["georg-wittig"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/wittig-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Organic synthesis reagents",
+    "one_liner": "Boron and phosphorus reagents gave chemists versatile new ways to form and modify carbon-based molecules.",
+    "tags": ["organic-synthesis", "organoboranes", "wittig-reaction", "carbon-carbon-bonds"],
+    "sources": ["summary", "press-release", "popular-information", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Boron reagents for organic synthesis",
+      "laureate_ids": ["herbert-c-brown"],
+      "tags": ["organoboranes", "borohydrides", "organic-synthesis", "carbon-carbon-bonds"],
+      "story": {
+        "question": { "text": "How could boron-containing compounds be developed into selective and broadly useful tools for transforming and joining carbon compounds?", "sources": ["press-release", "ceremony-speech", "brown-facts"] },
+        "advance": { "text": "Brown developed borohydride reagents for selective transformations and introduced organoboranes, obtained by reacting diborane with olefins.", "sources": ["press-release", "ceremony-speech", "brown-nobel-lecture"] },
+        "significance": { "text": "The reagents enabled reductions, rearrangements, additions and new ways of linking carbon atoms, becoming widely useful in organic synthesis.", "sources": ["press-release", "ceremony-speech", "popular-information"] }
+      }
+    },
+    {
+      "title": "The Wittig reaction for carbon-carbon double bonds",
+      "laureate_ids": ["georg-wittig"],
+      "tags": ["wittig-reaction", "phosphorus-ylides", "alkenes", "organic-synthesis"],
+      "story": {
+        "question": { "text": "How could chemists introduce carbon-carbon double bonds at useful, defined positions while constructing organic molecules?", "sources": ["press-release", "ceremony-speech", "wittig-facts"] },
+        "advance": { "text": "Wittig discovered that a phosphorus ylide can react with a carbonyl compound to exchange oxygen for carbon and form an olefin.", "sources": ["press-release", "ceremony-speech", "wittig-nobel-lecture"] },
+        "significance": { "text": "The reaction became a standard synthetic tool for biologically active compounds and is used in the industrial synthesis of vitamin A.", "sources": ["press-release", "ceremony-speech", "popular-information"] }
+      }
+    }
+  ]
+}

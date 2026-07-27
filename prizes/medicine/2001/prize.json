@@ -1,0 +1,226 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2001",
+  "category": "medicine",
+  "year": 2001,
+  "title": "The Nobel Prize in Physiology or Medicine 2001",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2001 was awarded jointly to Leland H. Hartwell, Tim Hunt and Sir Paul M. Nurse \"for their discoveries of key regulators of the cell cycle\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "leland-h-hartwell",
+      "name": "Leland H. Hartwell",
+      "share": "1/3",
+      "motivation": "for their discoveries of key regulators of the cell cycle",
+      "born": {
+        "date": "1939-10-30",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Fred Hutchinson Cancer Research Center",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "From the beginning organisms evolve from one cell, which divides and becomes new cells that in turn divide. Eventually different types of cells are formed with different roles. For an organism to function and develop normally, cell division has to occur at a suitable pace. Leland Hartwell has helped to show how the cell cycle is controlled. Through studies of yeast in 1971, Hartwell was able to identify hundreds of genes that govern cell division. He also showed that the cell cycle comes to a halt if the cell’s DNA is damaged."
+      },
+      "facts_source_id": "hartwell-facts",
+      "role": {
+        "summary": "Used yeast genetics to identify cell-cycle genes and establish checkpoints that halt progression after DNA damage.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["hartwell-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "tim-hunt",
+      "name": "Tim Hunt",
+      "share": "1/3",
+      "motivation": "for their discoveries of key regulators of the cell cycle",
+      "born": {
+        "date": "1943-02-19",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Imperial Cancer Research Fund",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "From the beginning organisms evolve from one cell, which divides and becomes new cells that in turn divide. Eventually different types of cells are formed with different roles. For an organism to function and develop normally, cell division has to occur at a suitable pace. Tim Hunt has helped to show how the cell cycle is controlled. Through studies of sea urchins in the beginning of the 1980s, he discovered proteins that are broken down during different phases of the cell cycle and that have important functions in its control."
+      },
+      "facts_source_id": "hunt-facts",
+      "role": {
+        "summary": "Discovered cyclins and showed that their periodic degradation is a fundamental control mechanism in cell division.",
+        "tags": ["empirical"],
+        "sources": ["hunt-facts", "press-release", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "sir-paul-m-nurse",
+      "name": "Sir Paul M. Nurse",
+      "share": "1/3",
+      "motivation": "for their discoveries of key regulators of the cell cycle",
+      "born": {
+        "date": "1949-01-25",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Imperial Cancer Research Fund",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "From the beginning organisms evolve from one cell, which divides and becomes new cells that in turn divide. Eventually different types of cells are formed with different roles. For an organism to function and develop normally, cell division has to occur at a suitable pace. Paul Nurse has helped to show how the cell cycle is controlled. Through studies of yeast in the mid-1970s, Nurse was able to show that a special gene plays a decisive role in several of the cell cycle’s phases. In 1987 he identified a corresponding human gene."
+      },
+      "facts_source_id": "nurse-facts",
+      "role": {
+        "summary": "Identified the conserved CDK regulator that drives cells through multiple phases of the cell cycle.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["nurse-facts", "press-release", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2001/summary/", "path": "sources/summary_2026-07-27.html"}]
+    },
+    {
+      "id": "hartwell-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["leland-h-hartwell"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2001/hartwell/facts/", "path": "sources/hartwell-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "hunt-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["tim-hunt"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2001/hunt/facts/", "path": "sources/hunt-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "nurse-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-paul-m-nurse"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2001/nurse/facts/", "path": "sources/nurse-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2001/press-release/", "path": "sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "title": "The Nobel Prize in Physiology or Medicine 2001",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2001/7743-the-nobel-prize-in-physiology-or-medicine-2001/", "path": "sources/popular-information_2026-07-27.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "title": "Award ceremony speech",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2001/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html"}]
+    },
+    {
+      "id": "hartwell-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "Yeast and Cancer",
+      "laureate_ids": ["leland-h-hartwell"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2001/hartwell/lecture/", "path": "sources/hartwell-lecture_2026-07-27.html"}]
+    },
+    {
+      "id": "hartwell-lecture-document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "title": "Yeast and Cancer",
+      "laureate_ids": ["leland-h-hartwell"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hartwell-lecture.pdf", "path": "sources/hartwell-lecture-document_2026-07-27.pdf"}]
+    },
+    {
+      "id": "hunt-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "Protein Synthesis, Proteolysis, and Cell Cycle Transitions",
+      "laureate_ids": ["tim-hunt"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2001/hunt/lecture/", "path": "sources/hunt-lecture_2026-07-27.html"}]
+    },
+    {
+      "id": "hunt-lecture-document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "title": "Protein Synthesis, Proteolysis, and Cell Cycle Transitions",
+      "laureate_ids": ["tim-hunt"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hunt-lecture.pdf", "path": "sources/hunt-lecture-document_2026-07-27.pdf"}]
+    },
+    {
+      "id": "nurse-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "Controlling the Cell Cycle",
+      "laureate_ids": ["sir-paul-m-nurse"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/2001/nurse/lecture/", "path": "sources/nurse-lecture_2026-07-27.html"}]
+    },
+    {
+      "id": "nurse-lecture-document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "title": "Controlling the Cell Cycle",
+      "laureate_ids": ["sir-paul-m-nurse"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/nurse-lecture.pdf", "path": "sources/nurse-lecture-document_2026-07-27.pdf"}]
+    }
+  ],
+  "display": {
+    "label": "Cell-Cycle Control",
+    "one_liner": "Genes, cyclin-dependent kinases and cyclins explain how cells coordinate DNA replication and division.",
+    "tags": ["cell-cycle", "cdk", "cyclins", "cell-division"],
+    "sources": ["summary", "press-release", "popular-information", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "cell-cycle-genes-in-yeast-cells",
+      "title": "Cell cycle genes in yeast cells",
+      "laureate_ids": ["leland-h-hartwell"],
+      "tags": ["cell-cycle", "yeast-genetics", "checkpoints"],
+      "story": {
+        "question": {"text": "Which genes control the ordered progression of the cell cycle?", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Hartwell used baker’s yeast genetics to identify more than one hundred cell-division-cycle genes, including CDC28 at the start transition, and introduced checkpoints for ordered progression and DNA-damage arrest.", "sources": ["hartwell-facts", "press-release", "ceremony-speech"]},
+        "significance": {"text": "The genetic approach provided a framework for identifying regulators of cell division and for understanding how failed checkpoints can contribute to chromosome alterations in cancer cells.", "sources": ["press-release", "ceremony-speech"]}
+      }
+    },
+    {
+      "id": "a-general-principle",
+      "title": "A general principle",
+      "laureate_ids": ["sir-paul-m-nurse"],
+      "tags": ["cell-cycle", "cdk", "evolutionary-conservation"],
+      "story": {
+        "question": {"text": "Were the central genetic regulators of cell division conserved beyond baker’s yeast?", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Nurse identified cdc2 in fission yeast, established its key cell-division role, and identified the corresponding human gene, CDK1, whose kinase activity is regulated by reversible phosphorylation.", "sources": ["nurse-facts", "press-release", "ceremony-speech"]},
+        "significance": {"text": "This established that a conserved cyclin-dependent-kinase system drives the cell cycle across evolutionarily distant eukaryotes.", "sources": ["press-release", "popular-information", "ceremony-speech"]}
+      }
+    },
+    {
+      "id": "discovery-of-cyclins",
+      "title": "Discovery of cyclins",
+      "laureate_ids": ["tim-hunt"],
+      "tags": ["cell-cycle", "cyclins", "protein-degradation"],
+      "story": {
+        "question": {"text": "What switches the CDK engine on and off as cells move through the cycle?", "sources": ["press-release", "ceremony-speech"]},
+        "advance": {"text": "Hunt discovered cyclins in sea-urchin studies and showed that their periodic degradation at cell division is a general control mechanism that regulates CDK function.", "sources": ["hunt-facts", "press-release", "ceremony-speech"]},
+        "significance": {"text": "Cyclin variation supplied the periodic switching mechanism that, together with CDK, coordinates DNA synthesis, chromosome separation and cell division.", "sources": ["press-release", "popular-information", "ceremony-speech"]}
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# 1987 Medicine official-asset review
+
+- Official visible-page snapshots were saved after direct retrieval of the NobelPrize.org Summary returned 403. The official Summary, Facts, press release, Speed read, award-ceremony speech, and Nobel Lecture page were available as visible official text.
+- The official lecture page exposes `Read the Nobel Lecture` as a 295 kB PDF. It is a standard lecture document, so it is represented link-only as `lecture-document`; no `lecture-slides` source or placeholder was created. No slides, PPT, or PPTX were exposed.
+- The Summary page's visible image is an individual laureate portrait captioned `Photo from the Nobel Foundation archive.` It is not whole-prize representative. The press-release visible text describes an explanatory gene-rearrangement figure, but the available page view did not provide a locally acquirable binary plus complete image-specific credit. Therefore no overview image was added: the available candidates do not satisfy the combined whole-prize representation, caption, and credit rule.
+- No separate official scientific-background page was exposed in the 1987 prize navigation. The available Speed read is preserved as the prize's popular-information source.

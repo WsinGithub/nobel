@@ -1,0 +1,83 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1972",
+  "category": "medicine",
+  "year": 1972,
+  "title": "The Nobel Prize in Physiology or Medicine 1972",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1972 was awarded jointly to Gerald M. Edelman and Rodney R. Porter \"for their discoveries concerning the chemical structure of antibodies\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "The structure of antibodies",
+    "one_liner": "By breaking antibodies into interpretable pieces, Edelman and Porter revealed their paired light and heavy chains and their characteristic Y-shaped architecture.",
+    "tags": ["immunology", "antibodies", "protein-structure"],
+    "sources": ["press-release", "speed-read"]
+  },
+  "laureates": [
+    {
+      "id": "gerald-m-edelman",
+      "name": "Gerald M. Edelman",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning the chemical structure of antibodies",
+      "born": {"date": "1929-07-01", "country": "US"},
+      "died": {"date": "2014-05-17", "country": "US"},
+      "affiliations_at_award": [
+        {"organization": "Rockefeller University", "country": "US"}
+      ],
+      "work": {
+        "official_text": "Our immune system protects us from attacks by microorganism and poisons, in part through formation of antibodies in the blood that neutralize foreign substances. Gerald Edelmann and Rodney Porter separately researched the chemical composition of antibodies. Using various chemical methods, they split up antibodies into smaller parts and mapped their biological effects. In 1959, this allowed them to determine the structure of antibodies. Antibodies are made up of two smaller and two larger polypeptide chains that form a Y-shaped structure."
+      },
+      "role": {
+        "summary": "Separated antibody molecules into their constituent chains by breaking sulfur-linked cross-links.",
+        "tags": ["empirical"],
+        "sources": ["press-release", "speed-read"]
+      },
+      "facts_source_id": "edelman-facts"
+    },
+    {
+      "id": "rodney-r-porter",
+      "name": "Rodney R. Porter",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning the chemical structure of antibodies",
+      "born": {"date": "1917-10-08", "country": "GB"},
+      "died": {"date": "1985-09-06", "country": "GB"},
+      "affiliations_at_award": [
+        {"organization": "University of Oxford", "country": "GB"}
+      ],
+      "work": {
+        "official_text": "Our immune system protects us from attacks by microorganism and poisons, in part through formation of antibodies in the blood that neutralize foreign substances. Rodney Porter and Gerald Edelmann separately researched the chemical composition of antibodies. Using various chemical methods, they split up antibodies into smaller parts and mapped their biological effects. In 1959, this allowed them to determine the structure of antibodies. Antibodies are made up of two smaller and two larger polypeptide chains that form a Y-shaped structure."
+      },
+      "role": {
+        "summary": "Used papain fragments to locate antibody binding functions and built the accepted Y-shaped structural model.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["press-release", "speed-read"]
+      },
+      "facts_source_id": "porter-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "antibody-chain-architecture",
+      "title": "Antibody chain architecture",
+      "laureate_ids": ["gerald-m-edelman", "rodney-r-porter"],
+      "tags": ["immunoglobulins", "light-chains", "heavy-chains", "protein-structure"],
+      "story": {
+        "question": {"text": "How can antibodies be chemically dissected to explain their specific recognition of foreign targets?", "sources": ["press-release", "speed-read"]},
+        "advance": {"text": "Edelman and Porter independently split antibody molecules into manageable components: Edelman broke the bonds linking chains, while Porter used papain to generate functional fragments. Together these approaches established two light and two heavy chains arranged in a Y-shaped molecule.", "sources": ["press-release", "speed-read"]},
+        "significance": {"text": "The structural account connected antibody form to target binding and other immune functions, providing a foundation for rational immunological research, diagnostics and therapy.", "sources": ["press-release"]}
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1972/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "edelman-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["gerald-m-edelman"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1972/edelman/facts/", "path": "sources/edelman-facts_2026-07-27.html"}]},
+    {"id": "porter-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["rodney-r-porter"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1972/porter/facts/", "path": "sources/porter-facts_2026-07-27.html"}]},
+    {"id": "press-release", "title": "Press release", "kind": "press-release", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1972/press-release/", "path": "sources/press-release_2026-07-27.html"}]},
+    {"id": "speed-read", "title": "Speed read: Anatomy of a killer", "kind": "other", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1972/speedread/", "path": "sources/speed-read_2026-07-27.html"}]},
+    {"id": "edelman-lecture", "title": "Antibody Structure and Molecular Immunology", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["gerald-m-edelman"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1972/edelman/lecture/", "path": "sources/edelman-lecture-page_2026-07-27.html"}]},
+    {"id": "edelman-lecture-document", "title": "Antibody Structure and Molecular Immunology", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["gerald-m-edelman"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/edelman-lecture.pdf"}]},
+    {"id": "porter-lecture", "title": "Structural Studies of Immunoglobulins", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["rodney-r-porter"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1972/porter/lecture/", "path": "sources/porter-lecture-page_2026-07-27.html"}]},
+    {"id": "porter-lecture-document", "title": "Structural Studies of Immunoglobulins", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["rodney-r-porter"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/porter-lecture.pdf"}]}
+  ]
+}

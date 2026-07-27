@@ -1,0 +1,180 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1997",
+  "category": "medicine",
+  "year": 1997,
+  "title": "The Nobel Prize in Physiology or Medicine 1997",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1997 was awarded to Stanley B. Prusiner \"for his discovery of Prions - a new biological principle of infection\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "stanley-b-prusiner",
+      "name": "Stanley B. Prusiner",
+      "share": "1/1",
+      "motivation": "for his discovery of Prions - a new biological principle of infection",
+      "born": {
+        "date": "1942-05-28",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California School of Medicine",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Creutzfeldt-Jakob disease and related illnesses affecting people and animals involve the degeneration of brain cells. In 1982 Stanley Prusiner was able to isolate a suspected infectious agent, a protein that Prusiner called a prion. He identified the gene behind the prion protein, but determined that it is also present in healthy people and animals. Prusiner showed that the prion molecules are folded in a different way than the normal proteins and that the folding of the prion can be transferred to normal proteins. This is the basis for the illness."
+      },
+      "facts_source_id": "prusiner-facts",
+      "role": {
+        "summary": "Established prions as protein-only infectious agents and traced disease to the conversion of normal prion protein into a pathogenic conformation.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "prusiner-facts",
+          "press-release",
+          "prusiner-nobel-lecture",
+          "prusiner-lecture-document"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1997/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "prusiner-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "stanley-b-prusiner"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1997/prusiner/facts/",
+          "path": "sources/prusiner-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1997/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1997/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "prusiner-nobel-lecture",
+      "title": "Prions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "stanley-b-prusiner"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1997/prusiner/lecture/",
+          "path": "sources/prusiner-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "prusiner-lecture-document",
+      "title": "Prions",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "stanley-b-prusiner"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/prusiner-lecture.pdf",
+          "path": "sources/prusiner-lecture-document_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Prions and Protein Misfolding",
+    "one_liner": "The discovery that a misfolded protein can transmit infection and drive fatal neurodegenerative disease.",
+    "tags": [
+      "prions",
+      "protein-misfolding",
+      "neurodegeneration"
+    ],
+    "sources": [
+      "summary",
+      "press-release"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Prions as protein-only infectious agents",
+      "laureate_ids": [
+        "stanley-b-prusiner"
+      ],
+      "story": {
+        "question": {
+          "text": "What was the infectious agent responsible for transmissible brain diseases such as Creutzfeldt-Jakob disease, kuru and scrapie?",
+          "sources": [
+            "press-release"
+          ]
+        },
+        "advance": {
+          "text": "Prusiner isolated an infectious preparation whose evidence indicated a single protein, named the prion, and showed that pathogenic prion protein can convert normal prion protein into a more stable disease-causing conformation.",
+          "sources": [
+            "press-release",
+            "prusiner-facts"
+          ]
+        },
+        "significance": {
+          "text": "The discovery established a new class of infectious agent, clarified mechanisms of prion diseases and opened avenues for understanding other dementia-related diseases and treatment strategies.",
+          "sources": [
+            "press-release"
+          ]
+        }
+      }
+    }
+  ]
+}

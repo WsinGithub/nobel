@@ -1,0 +1,100 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1988",
+  "category": "chemistry",
+  "year": 1988,
+  "title": "The Nobel Prize in Chemistry 1988",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1988 was awarded jointly to Johann Deisenhofer, Robert Huber and Hartmut Michel \"for the determination of the three-dimensional structure of a photosynthetic reaction centre\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "johann-deisenhofer",
+      "name": "Johann Deisenhofer",
+      "share": "1/3",
+      "motivation": "for the determination of the three-dimensional structure of a photosynthetic reaction centre",
+      "born": { "date": "1943-09-30", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "University of Texas Southwestern Medical Center at Dallas", "country": "US" },
+        { "organization": "Howard Hughes Medical Institute", "country": "US" }
+      ],
+      "work": { "official_text": "One of the most fundamental processes of life is photosynthesis, which uses energy from sunlight to make carbohydrates out of water and carbon dioxide. The energy conversion takes place through the transportation of electrons via a number of proteins that are attached to special membranes in the cell. In 1983 Johann Deisenhofer, Hartmut Michel and Robert Huber determined the structure for the photosynthetic reaction center." },
+      "facts_source_id": "deisenhofer-facts",
+      "role": {
+        "summary": "Co-determined the reaction centre’s atomic structure from diffraction data, resolving the organization of its membrane protein complex.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["deisenhofer-facts", "press-release", "reaction-centre-structure", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "robert-huber",
+      "name": "Robert Huber",
+      "share": "1/3",
+      "motivation": "for the determination of the three-dimensional structure of a photosynthetic reaction centre",
+      "born": { "date": "1937-02-20", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Max-Planck-Institut für Biochemie", "country": "DE" }
+      ],
+      "work": { "official_text": "One of the most fundamental processes of life is photosynthesis, which uses energy from sunlight to make carbohydrates out of water and carbon dioxide. The energy conversion takes place through the transportation of electrons via a number of proteins that are attached to special membranes in the cell. In 1983 Robert Huber, Johann Deisenhofer and Hartmut Michel determined the structure for the photosynthetic reaction center." },
+      "facts_source_id": "huber-facts",
+      "role": {
+        "summary": "Co-determined the reaction centre’s atomic structure, connecting the crystallographic result to light energy and electron transfer in biology.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["huber-facts", "press-release", "reaction-centre-structure", "huber-nobel-lecture"]
+      }
+    },
+    {
+      "id": "hartmut-michel",
+      "name": "Hartmut Michel",
+      "share": "1/3",
+      "motivation": "for the determination of the three-dimensional structure of a photosynthetic reaction centre",
+      "born": { "date": "1948-07-18", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Max-Planck-Institut für Biophysik", "country": "DE" }
+      ],
+      "work": { "official_text": "One of the most fundamental processes of life is photosynthesis, which uses energy from sunlight to make carbohydrates out of water and carbon dioxide. Hartmut Michel studied a bacterium that performs photosynthesis like green plants. The energy conversion takes place through the transportation of electrons via a number of proteins that are attached to special membranes in the cell. In 1982 Michel succeeded in crystallizing these types of proteins. The follow year he, along with Johann Deisenhofer and Robert Huber, determined the structure for the photosynthetic reaction center." },
+      "facts_source_id": "michel-facts",
+      "role": {
+        "summary": "Developed the crystallization route that made an atomic structure of the reaction centre—and detailed studies of other membrane proteins—possible.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["michel-facts", "press-release", "speed-read", "ceremony-speech", "michel-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "deisenhofer-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["johann-deisenhofer"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/deisenhofer/facts/", "path": "sources/deisenhofer-facts_2026-07-27.html" }] },
+    { "id": "huber-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["robert-huber"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/huber/facts/", "path": "sources/huber-facts_2026-07-27.html" }] },
+    { "id": "michel-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["hartmut-michel"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/michel/facts/", "path": "sources/michel-facts_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1988 Nobel Prize in Chemistry", "kind": "press-release", "priority": "P1", "representations": [{ "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }] },
+    { "id": "speed-read", "title": "Speed read: Unlocking hidden treasure", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/speedread/", "path": "sources/speed-read-browser-text_2026-07-27.html" }] },
+    { "id": "reaction-centre-structure", "title": "The structure of a photosynthetic reaction center", "kind": "scientific-background", "priority": "P1", "representations": [{ "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/8796-the-structure-of-a-photosynthetic-reaction-center/", "path": "sources/reaction-centre-structure-browser-text_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }] },
+    { "id": "deisenhofer-nobel-lecture", "title": "The Photosynthetic Reaction Centre from the Purple Bacterium Rhodopseudomonas Viridis", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["johann-deisenhofer"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/deisenhofer/lecture/", "path": "sources/deisenhofer-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "huber-nobel-lecture", "title": "A Structural Basis of Light Energy and Electron Transfer in Biology", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["robert-huber"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/huber/lecture/", "path": "sources/huber-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "michel-nobel-lecture", "title": "The Photosynthetic Reaction Centre from the Purple Bacterium Rhodopseudomonas Viridis", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["hartmut-michel"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/michel/lecture/", "path": "sources/michel-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "deisenhofer-lecture-document", "title": "The Photosynthetic Reaction Centre from the Purple Bacterium Rhodopseudomonas Viridis", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["johann-deisenhofer"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/deisenhofer-michel-lecture.pdf" }] },
+    { "id": "huber-lecture-document", "title": "A Structural Basis of Light Energy and Electron Transfer in Biology", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["robert-huber"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/huber-lecture.pdf" }] },
+    { "id": "michel-lecture-document", "title": "The Photosynthetic Reaction Centre from the Purple Bacterium Rhodopseudomonas Viridis", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["hartmut-michel"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/deisenhofer-michel-lecture.pdf" }] },
+    { "id": "michel-banquet-speech", "title": "Hartmut Michel — Banquet speech", "kind": "banquet-speech", "priority": "P1", "laureate_ids": ["hartmut-michel"], "representations": [{ "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1988/michel/speech/", "path": "sources/michel-banquet-speech-browser-text_2026-07-27.html" }] }
+  ],
+  "display": {
+    "label": "Photosynthetic reaction-centre structure",
+    "one_liner": "Crystallization and X-ray structural analysis revealed, atom by atom, the membrane protein complex that converts light into biological electron transfer.",
+    "tags": ["photosynthesis", "membrane-proteins", "x-ray-crystallography", "electron-transfer"],
+    "sources": ["summary", "press-release", "speed-read", "reaction-centre-structure", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Atomic structure of a photosynthetic reaction centre",
+      "laureate_ids": ["johann-deisenhofer", "robert-huber", "hartmut-michel"],
+      "tags": ["photosynthesis", "reaction-centre", "membrane-proteins", "x-ray-crystallography"],
+      "story": {
+        "question": { "text": "How could the detailed three-dimensional structure of a membrane-bound protein central to photosynthesis be determined when such proteins were difficult to obtain as crystals?", "sources": ["press-release", "speed-read", "ceremony-speech"] },
+        "advance": { "text": "Michel obtained ordered reaction-centre crystals; with Deisenhofer and Huber, the team used them to determine the complex’s structure in atomic detail and identify the arrangement of its protein subunits and photochemically active groups.", "sources": ["press-release", "reaction-centre-structure", "ceremony-speech", "deisenhofer-nobel-lecture", "huber-nobel-lecture", "michel-nobel-lecture"] },
+        "significance": { "text": "The structure advanced understanding of photosynthesis and rapid biological electron transfer, clarified structural principles for membrane proteins, and improved prospects for detailed structures of other membrane proteins.", "sources": ["press-release", "ceremony-speech", "speed-read"] }
+      }
+    }
+  ]
+}

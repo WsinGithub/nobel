@@ -1,0 +1,361 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2000",
+  "category": "economic-sciences",
+  "year": 2000,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2000",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2000 was divided equally between James J. Heckman \"for his development of theory and methods for analyzing selective samples\" and Daniel L. McFadden \"for his development of theory and methods for analyzing discrete choice\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-j-heckman",
+      "name": "James J. Heckman",
+      "share": "1/2",
+      "motivation": "for his development of theory and methods for analyzing selective samples",
+      "born": {
+        "date": "1944-04-19",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "James Heckman received the Prize in Economic Sciences for his development of theory and methods used in the analysis of individual or household behavior. His work in selective samples led him to develop methods (such as the Heckman correction) for overcoming statistical sample-selection problems. His research has given policymakers new insights into areas such as education, job training and the importance of accounting for general equilibrium in the analysis of labor markets."
+      },
+      "facts_source_id": "heckman-facts",
+      "role": {
+        "summary": "Developed methods for selective samples and applied them to labour, education and programme-evaluation questions involving unobserved differences.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "heckman-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "heckman-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "daniel-l-mcfadden",
+      "name": "Daniel L. McFadden",
+      "share": "1/2",
+      "motivation": "for his development of theory and methods for analyzing discrete choice",
+      "born": {
+        "date": "1937-07-29",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Daniel McFadden’s work combines economic theory, statistical methods and empirical applications toward the resolution of social problems. In the 1970s, he developed conditional logit analysis – a method for determining how individuals choose between finite alternatives to maximize their utility. For example, his work helped predict usage rates for public transportation systems."
+      },
+      "facts_source_id": "mcfadden-facts",
+      "role": {
+        "summary": "Developed theory and statistical methods for discrete choice, with applications including transportation planning and other social problems.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "mcfadden-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "mcfadden-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "heckman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "james-j-heckman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/heckman/facts/",
+          "path": "sources/heckman-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mcfadden-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "daniel-l-mcfadden"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/mcfadden/facts/",
+          "path": "sources/mcfadden-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Microeconometrics and Microdata",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The Scientific Contributions of James Heckman and Daniel McFadden",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/advanced-information/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2000-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "heckman-nobel-lecture",
+      "title": "Microdata, Heterogeneity and the Evaluation of Public Policy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-j-heckman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/heckman/lecture/",
+          "path": "sources/heckman-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "heckman-lecture-document",
+      "title": "Microdata, Heterogeneity and the Evaluation of Public Policy",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-j-heckman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/heckman-lecture.pdf",
+          "path": "sources/heckman-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mcfadden-nobel-lecture",
+      "title": "Economic Choices",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "daniel-l-mcfadden"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/mcfadden/lecture/",
+          "path": "sources/mcfadden-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mcfadden-lecture-document",
+      "title": "Economic Choices",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "daniel-l-mcfadden"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mcfadden-lecture.pdf",
+          "path": "sources/mcfadden-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Microeconometrics",
+    "one_liner": "Methods for reliable inference from microdata when samples are selective or individual choices are discrete.",
+    "tags": [
+      "microeconometrics",
+      "sample-selection",
+      "discrete-choice"
+    ],
+    "sources": [
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Selective samples and sample-selection problems",
+      "laureate_ids": [
+        "james-j-heckman"
+      ],
+      "tags": [
+        "microeconometrics",
+        "sample-selection",
+        "labour-economics",
+        "programme-evaluation"
+      ],
+      "story": {
+        "question": {
+          "text": "How can researchers draw reliable conclusions from non-random microdata when unobserved characteristics influence whether people work, study or otherwise enter the observed sample?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Heckman developed methods for analysing selective samples and related problems involving unobserved individual differences, including the Heckman correction for sample-selection bias.",
+          "sources": [
+            "heckman-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "heckman-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "These methods made statistically sound analysis of individual behaviour and empirical evaluation of labour-market, education and social programmes possible when random samples are unavailable.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Discrete choice and conditional logit analysis",
+      "laureate_ids": [
+        "daniel-l-mcfadden"
+      ],
+      "tags": [
+        "microeconometrics",
+        "discrete-choice",
+        "conditional-logit",
+        "transportation"
+      ],
+      "story": {
+        "question": {
+          "text": "How can economic theory and statistical methods explain choices among a finite set of alternatives, such as a job, residence or travel mode?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "McFadden developed a theory of discrete choice and conditional logit analysis for estimating how individuals choose among finite alternatives to maximise utility.",
+          "sources": [
+            "mcfadden-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "mcfadden-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The methods supplied an economic-theory foundation for empirical discrete-choice research and became practical tools for applications including transportation planning and evaluation of communication, housing and environmental changes.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

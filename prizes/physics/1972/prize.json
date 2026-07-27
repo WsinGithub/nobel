@@ -1,0 +1,215 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1972",
+  "category": "physics",
+  "year": 1972,
+  "title": "The Nobel Prize in Physics 1972",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1972 was awarded jointly to John Bardeen, Leon Neil Cooper and John Robert Schrieffer \"for their jointly developed theory of superconductivity, usually called the BCS-theory\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "john-bardeen",
+      "name": "John Bardeen",
+      "share": "1/3",
+      "motivation": "for their jointly developed theory of superconductivity, usually called the BCS-theory",
+      "born": { "date": "1908-05-23", "country": "US" },
+      "died": { "date": "1991-01-30", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of Illinois", "country": "US" }
+      ],
+      "work": {
+        "official_text": "When certain metals are cooled to extremely low temperatures, they become superconductors, conducting electrical current entirely without resistance. Based on quantum mechanics, John Bardeen, Leon Cooper, and Robert Schrieffer formulated a theory for the phenomenon in 1957. At extremely low temperatures, the interaction between electrons and atoms in the metals’ crystalline structure causes the electrons to pair up with one another. As a result, their movement becomes orderly, unlike the random movement at normal temperatures, and electrical resistance disappears."
+      },
+      "facts_source_id": "bardeen-facts",
+      "role": {
+        "summary": "Co-developed the microscopic theory of superconductivity from electron–phonon interactions and correlated electron pairs.",
+        "tags": ["conceptual"],
+        "sources": ["bardeen-facts", "press-release", "ceremony-speech", "bardeen-nobel-lecture"]
+      }
+    },
+    {
+      "id": "leon-n-cooper",
+      "name": "Leon N. Cooper",
+      "share": "1/3",
+      "motivation": "for their jointly developed theory of superconductivity, usually called the BCS-theory",
+      "born": { "date": "1930-02-28", "country": "US" },
+      "died": { "date": "2024-10-23", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Brown University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "When certain metals are cooled to extremely low temperatures, they become superconductors, conducting electrical current entirely without resistance. Based on quantum mechanics, Leon Cooper, John Bardeen, and Robert Schrieffer formulated a theory for the phenomenon in 1957. At extremely low temperatures, the interaction between electrons and atoms in the metals’ crystalline structure causes the electrons to pair up with one another. As a result, their movement becomes orderly, unlike the random movement at normal temperatures, and electrical resistance disappears."
+      },
+      "facts_source_id": "cooper-facts",
+      "role": {
+        "summary": "Co-developed the BCS theory and examined quantum interference effects associated with superconducting electron pairing.",
+        "tags": ["conceptual"],
+        "sources": ["cooper-facts", "press-release", "ceremony-speech", "cooper-nobel-lecture"]
+      }
+    },
+    {
+      "id": "robert-schrieffer",
+      "name": "Robert Schrieffer",
+      "share": "1/3",
+      "motivation": "for their jointly developed theory of superconductivity, usually called the BCS-theory",
+      "born": { "date": "1931-05-31", "country": "US" },
+      "died": { "date": "2019-07-27", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of Pennsylvania", "country": "US" }
+      ],
+      "work": {
+        "official_text": "When certain metals are cooled to extremely low temperatures, they become superconductors, conducting electrical current entirely without resistance. Based on quantum mechanics, Robert Schrieffer, Leon Cooper, and John Bardeen formulated a theory for the phenomenon in 1957. At extremely low temperatures, the interaction between electrons and atoms in the metals’ crystalline structure causes the electrons to pair up with one another. As a result, their movement becomes orderly, unlike the random movement at normal temperatures, and electrical resistance disappears."
+      },
+      "facts_source_id": "schrieffer-facts",
+      "role": {
+        "summary": "Co-developed the BCS theory and analysed macroscopic quantum phenomena arising from pairing in superconductors.",
+        "tags": ["conceptual"],
+        "sources": ["schrieffer-facts", "press-release", "ceremony-speech", "schrieffer-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1972/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "bardeen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["john-bardeen"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1972/bardeen/facts/", "path": "sources/bardeen-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "cooper-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["leon-n-cooper"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1972/cooper/facts/", "path": "sources/cooper-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "schrieffer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["robert-schrieffer"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1972/schrieffer/facts/", "path": "sources/schrieffer-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1972 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1972/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1972/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "bardeen-nobel-lecture",
+      "title": "Electron-Phonon Interactions and Superconductivity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["john-bardeen"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1972/bardeen/lecture/", "path": "sources/bardeen-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "bardeen-lecture-document",
+      "title": "Electron-Phonon Interactions and Superconductivity",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["john-bardeen"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bardeen-lecture-1.pdf" }
+      ]
+    },
+    {
+      "id": "cooper-nobel-lecture",
+      "title": "Microscopic Quantum Interference Effects in the Theory of Superconductivity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["leon-n-cooper"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1972/cooper/lecture/", "path": "sources/cooper-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "cooper-lecture-document",
+      "title": "Microscopic Quantum Interference Effects in the Theory of Superconductivity",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["leon-n-cooper"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/cooper-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "schrieffer-nobel-lecture",
+      "title": "Macroscopic Quantum Phenomena from Pairing in Superconductors",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["robert-schrieffer"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1972/schrieffer/lecture/", "path": "sources/schrieffer-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "schrieffer-lecture-document",
+      "title": "Macroscopic Quantum Phenomena from Pairing in Superconductors",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["robert-schrieffer"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/schrieffer-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "BCS Theory of Superconductivity",
+    "one_liner": "A microscopic quantum theory explained why electron pairs form an ordered, resistance-free state in superconducting metals.",
+    "tags": ["superconductivity", "bcs-theory", "cooper-pairs", "electron-phonon-interactions", "quantum-physics"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "The BCS theory of superconductivity",
+      "laureate_ids": ["john-bardeen", "leon-n-cooper", "robert-schrieffer"],
+      "tags": ["superconductivity", "bcs-theory", "cooper-pairs", "electron-phonon-interactions", "many-electron-physics"],
+      "story": {
+        "question": {
+          "text": "What microscopic mechanism makes electrical resistance disappear in superconducting metals?",
+          "sources": ["press-release", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Bardeen, Cooper and Schrieffer developed a 1957 theory in which electron coupling through lattice vibrations forms bound pairs whose strongly correlated motion produces a macroscopic coherent state.",
+          "sources": ["press-release", "ceremony-speech", "bardeen-facts", "cooper-facts", "schrieffer-facts"]
+        },
+        "significance": {
+          "text": "The theory explained superconductors in considerable detail, predicted new effects, and stimulated theoretical and experimental work including tunnel studies, flux quantization and the Josephson effects.",
+          "sources": ["press-release", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1993",
+  "category": "physics",
+  "year": 1993,
+  "title": "The Nobel Prize in Physics 1993",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1993 was awarded jointly to Russell A. Hulse and Joseph H. Taylor Jr. \"for the discovery of a new type of pulsar, a discovery that has opened up new possibilities for the study of gravitation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "russell-a-hulse",
+      "name": "Russell A. Hulse",
+      "share": "1/2",
+      "motivation": "for the discovery of a new type of pulsar, a discovery that has opened up new possibilities for the study of gravitation",
+      "born": { "date": "1950-11-28", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Princeton University", "country": "US" }],
+      "work": { "official_text": "Pulsars are very compact stars that radiate radio waves with very regular variations. In 1974 Russell Hulse and Joseph Taylor discovered a pulsar comprised of two stars in very close proximity that rotate around each other. Hulse and Taylor could demonstrate that the stars’ radiation and movements correspond with Einstein’s general theory of relativity. Among other things, this theory predicts that the pulsar would emit energy in the form of gravitational waves, which should result in slowly declining intervals. Taylor was able to confirm this in 1978." },
+      "facts_source_id": "hulse-facts",
+      "role": {
+        "summary": "Detected the unusual pulsar signal and, with Taylor, established the first binary-pulsar system as a relativistic-gravity laboratory.",
+        "tags": ["empirical"],
+        "sources": ["hulse-facts", "press-release", "popular-information", "presentation-speech", "hulse-nobel-lecture"]
+      }
+    },
+    {
+      "id": "joseph-h-taylor-jr",
+      "name": "Joseph H. Taylor Jr.",
+      "share": "1/2",
+      "motivation": "for the discovery of a new type of pulsar, a discovery that has opened up new possibilities for the study of gravitation",
+      "born": { "date": "1941-03-29", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Princeton University", "country": "US" }],
+      "work": { "official_text": "Pulsars are very compact stars that radiate radio waves with very regular variations. In 1974 Joseph Taylor and Russell Hulse discovered a pulsar comprised of two stars in very close proximity that rotate around each other. Taylor and Hulse could demonstrate that the stars’ radiation and movements correspond with Einstein’s general theory of relativity. Among other things, this theory predicts that the pulsar would emit energy in the form of gravitational waves, which should result in slowly declining intervals. Taylor was able to confirm this in 1978." },
+      "facts_source_id": "taylor-facts",
+      "role": {
+        "summary": "Led the long-term pulsar-timing programme that measured orbital decay at the rate expected from gravitational-wave emission.",
+        "tags": ["empirical"],
+        "sources": ["taylor-facts", "press-release", "popular-information", "presentation-speech", "taylor-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1993/summary/", "path": "sources/nobel-prize-physics-1993-summary-browser-text_2026-07-27.html" }] },
+    { "id": "hulse-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["russell-a-hulse"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1993/hulse/facts/", "path": "sources/hulse-facts-browser-text_2026-07-27.html" }] },
+    { "id": "taylor-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["joseph-h-taylor-jr"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1993/taylor/facts/", "path": "sources/taylor-facts-browser-text_2026-07-27.html" }] },
+    { "id": "press-release", "title": "Press release: The 1993 Nobel Prize in Physics", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1993/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }] },
+    { "id": "popular-information", "title": "The Nobel Prize in Physics 1993", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/uncategorized/the-nobel-prize-in-physics-1993", "path": "sources/popular-information-browser-text_2026-07-27.html" }] },
+    { "id": "speed-read", "title": "Speed read: Catching gravity’s waves", "kind": "speed-read", "priority": "P1", "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1993/speedread/", "path": "sources/speed-read-browser-text_2026-07-27.html" }] },
+    { "id": "presentation-speech", "title": "Award ceremony speech", "kind": "presentation-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1993/ceremony-speech/", "path": "sources/presentation-speech-browser-text_2026-07-27.html" }] },
+    { "id": "hulse-nobel-lecture", "title": "The Discovery of the Binary Pulsar", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["russell-a-hulse"], "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1993/hulse/lecture/", "path": "sources/hulse-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "hulse-lecture-document", "title": "The Discovery of the Binary Pulsar", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["russell-a-hulse"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hulse-lecture.pdf" }] },
+    { "id": "taylor-nobel-lecture", "title": "Binary Pulsars and Relativistic Gravity", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["joseph-h-taylor-jr"], "representations": [{ "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1993/taylor/lecture/", "path": "sources/taylor-nobel-lecture-page-browser-text_2026-07-27.html" }] },
+    { "id": "taylor-lecture-document", "title": "Binary Pulsars and Relativistic Gravity", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["joseph-h-taylor-jr"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/taylor-lecture-1.pdf" }] }
+  ],
+  "display": {
+    "label": "A Binary Pulsar Tests Gravity",
+    "one_liner": "Precise timing of a compact two-star system showed its shrinking orbit follows general relativity’s gravitational-wave prediction.",
+    "tags": ["binary-pulsar", "general-relativity", "gravitational-waves", "pulsar-timing"],
+    "sources": ["summary", "press-release", "popular-information", "speed-read", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "The binary pulsar as a laboratory for gravity",
+      "laureate_ids": ["russell-a-hulse", "joseph-h-taylor-jr"],
+      "tags": ["binary-pulsar", "pulsar-timing", "general-relativity"],
+      "story": {
+        "question": { "text": "How can gravitation be tested where motions and fields are far stronger than in the Solar System?", "sources": ["press-release", "presentation-speech"] },
+        "advance": { "text": "Hulse and Taylor identified PSR 1913+16 as a pulsar with an unseen companion, whose stable pulse timing revealed a compact binary orbit and relativistic effects.", "sources": ["press-release", "popular-information", "hulse-nobel-lecture", "taylor-nobel-lecture"] },
+        "significance": { "text": "The system provided a new space laboratory for testing general relativity and alternative theories of gravity.", "sources": ["press-release", "presentation-speech", "speed-read"] }
+      }
+    },
+    {
+      "title": "Orbital decay as evidence for gravitational radiation",
+      "laureate_ids": ["joseph-h-taylor-jr"],
+      "tags": ["gravitational-radiation", "orbital-decay", "relativity-test"],
+      "story": {
+        "question": { "text": "Does a fast compact binary lose orbital energy at the rate expected when general relativity predicts gravitational-wave emission?", "sources": ["press-release", "speed-read"] },
+        "advance": { "text": "Long-term timing showed the orbit period declining, in agreement with the calculated relativistic energy loss to within about one half of a percent in the Academy’s account.", "sources": ["press-release", "taylor-facts", "taylor-nobel-lecture"] },
+        "significance": { "text": "The observation supplied strong indirect evidence for gravitational radiation and motivated later gravity-wave detectors.", "sources": ["press-release", "speed-read", "presentation-speech"] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1994",
+  "category": "chemistry",
+  "year": 1994,
+  "title": "The Nobel Prize in Chemistry 1994",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1994 was awarded to George A. Olah \"for his contribution to carbocation chemistry\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "george-a-olah",
+      "name": "George A. Olah",
+      "share": "1/1",
+      "motivation": "for his contribution to carbocation chemistry",
+      "born": { "date": "1927-05-22", "country": "HU" },
+      "died": { "date": "2017-03-08", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of Southern California", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Chemical reactions in which molecules composed of atoms collide and form new compounds represent one of nature’s fundamental processes. Carbocations are electrically charged molecules in which the charge is concentrated on one carbon atom. They play an important role as intermediate stages in chemical reactions and have very short life spans. At the beginning of the 1960s, George Olah used very strong acids to produce carbocations in solution with life spans long enough so they could be studied."
+      },
+      "facts_source_id": "george-a-olah-facts",
+      "role": {
+        "summary": "Made carbocations long-lived enough for direct structural and reactivity studies.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["george-a-olah-facts", "press-release", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary", "kind": "summary", "priority": "P0",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1994/summary/", "path": "sources/summary_2026-07-27.html" }]
+    },
+    {
+      "id": "george-a-olah-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["george-a-olah"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1994/olah/facts/", "path": "sources/olah-facts_2026-07-27.html" }]
+    },
+    {
+      "id": "press-release", "kind": "press-release", "priority": "P1", "title": "The 1994 Nobel Prize in Chemistry",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1994/press-release/", "path": "sources/press-release_2026-07-27.html" }]
+    },
+    {
+      "id": "ceremony-speech", "kind": "presentation-speech", "priority": "P1", "title": "Award ceremony speech",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1994/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }]
+    },
+    {
+      "id": "george-a-olah-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "My Search for Carbocations and Their Role in Chemistry", "laureate_ids": ["george-a-olah"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1994/olah/lecture/", "path": "sources/olah-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "george-a-olah-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "My Search for Carbocations and Their Role in Chemistry", "laureate_ids": ["george-a-olah"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/olah-lecture.pdf" }]
+    }
+  ],
+  "display": {
+    "label": "Carbocation chemistry",
+    "one_liner": "Superacids made fleeting carbon cations observable and usable in chemical synthesis.",
+    "tags": ["organic-chemistry", "reaction-mechanisms", "superacids"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Direct study of carbocations in superacidic media",
+      "laureate_ids": ["george-a-olah"],
+      "tags": ["organic-chemistry", "reaction-mechanisms"],
+      "story": {
+        "question": { "text": "How can extremely short-lived, reactive carbocation intermediates be observed and their structures and reactivity determined?", "sources": ["press-release"] },
+        "advance": { "text": "Olah used superacids, weakly nucleophilic solvents and low temperatures to prepare long-lived carbocations at concentrations suitable for spectroscopic study.", "sources": ["press-release", "ceremony-speech"] },
+        "significance": { "text": "The work transformed carbocation research and enabled applications in hydrocarbon isomerisation and synthesis.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

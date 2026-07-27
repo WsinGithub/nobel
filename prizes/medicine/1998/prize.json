@@ -1,0 +1,103 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1998",
+  "category": "medicine",
+  "year": 1998,
+  "title": "The Nobel Prize in Physiology or Medicine 1998",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1998 was awarded jointly to Robert F. Furchgott, Louis J. Ignarro and Ferid Murad \"for their discoveries concerning nitric oxide as a signalling molecule in the cardiovascular system\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-f-furchgott",
+      "name": "Robert F. Furchgott",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning nitric oxide as a signalling molecule in the cardiovascular system",
+      "born": { "date": "1916-06-04", "country": "US" },
+      "died": { "date": "2009-05-19", "country": "US" },
+      "affiliations_at_award": [{ "organization": "SUNY Health Science Center", "country": "US" }],
+      "work": { "official_text": "Since the 1970s researchers have understood that the role of the innermost layer of blood vessels, the endothelium, goes beyond protection. In 1980 Robert Furchgott showed that the ability of blood vessels to contract or expand disappeared if the endothelium was removed. He concluded that a substance that causes expansion was formed in this layer. In 1986 he and Louis Ignarro, independently of each other, demonstrated that this substance was nitric oxide (NO). The discovery has made possible new medications, such as those used to treat heart and cardiovascular diseases and impotence." },
+      "facts_source_id": "furchgott-facts",
+      "role": { "summary": "Demonstrated that the endothelium produces the vessel-relaxing factor later identified as nitric oxide.", "tags": ["empirical", "conceptual"], "sources": ["furchgott-facts", "press-release", "ceremony-speech"] }
+    },
+    {
+      "id": "louis-j-ignarro",
+      "name": "Louis J. Ignarro",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning nitric oxide as a signalling molecule in the cardiovascular system",
+      "born": { "date": "1941-05-31", "country": "US" },
+      "affiliations_at_award": [{ "organization": "University of California School of Medicine", "country": "US" }],
+      "work": { "official_text": "Ferid Murad’s studies of how nitroglycerin and nitric oxide (NO) cause blood vessels to expand inspired Louis Ignarro to conduct studies of his own at the end of the 1970s. He also looked for the substance that, according to Robert Furchgott, was formed in the innermost layer of blood vessels and produced a similar effect. Simultaneously with Furchgott, but independently of him, Ignarro revealed in 1986 that NO was this substance. The discovery has made possible new medications, such as those used to treat heart and cardiovascular diseases and impotence." },
+      "facts_source_id": "ignarro-facts",
+      "role": { "summary": "Independently identified EDRF as nitric oxide and connected it to vascular relaxation.", "tags": ["empirical", "conceptual"], "sources": ["ignarro-facts", "press-release", "ceremony-speech"] }
+    },
+    {
+      "id": "ferid-murad",
+      "name": "Ferid Murad",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning nitric oxide as a signalling molecule in the cardiovascular system",
+      "born": { "date": "1936-09-14", "country": "US" },
+      "died": { "date": "2023-09-04", "country": "US" },
+      "affiliations_at_award": [{ "organization": "University of Texas Medical School at Houston", "country": "US" }],
+      "work": { "official_text": "Ever since the days of Alfred Nobel, it has been known that nitroglycerin causes blood vessels to expand. Ferid Murad studied how nitroglycerin activated an enzyme that formed cyclic guanosine monophosphate (cGMP), which in turn caused blood vessels to expand. In 1976 Murad was able to show that nitroglycerin produced this effect by emitting nitric oxide (NO). The discovery represented a new principle for transferring signals between cells; a gas as a signal-transferring molecule had never been observed before." },
+      "facts_source_id": "murad-facts",
+      "role": { "summary": "Showed that nitric oxide activates guanylyl cyclase and raises cyclic GMP to relax smooth muscle.", "tags": ["empirical", "conceptual"], "sources": ["murad-facts", "press-release", "ceremony-speech"] }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1998/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "furchgott-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["robert-f-furchgott"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1998/furchgott/facts/", "path": "sources/furchgott-facts_2026-07-27.html" }] },
+    { "id": "ignarro-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["louis-j-ignarro"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1998/ignarro/facts/", "path": "sources/ignarro-facts_2026-07-27.html" }] },
+    { "id": "murad-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["ferid-murad"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1998/murad/facts/", "path": "sources/murad-facts_2026-07-27.html" }] },
+    { "id": "press-release", "kind": "press-release", "priority": "P1", "title": "The Nobel Prize in Physiology or Medicine 1998", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1998/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "ceremony-speech", "kind": "presentation-speech", "priority": "P1", "title": "Award ceremony speech", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1998/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "furchgott-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "Endothelium-Derived Relaxing Factor: Discovery, Early Studies, and Identification as Nitric Oxide", "laureate_ids": ["robert-f-furchgott"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1998/furchgott/lecture/", "path": "sources/furchgott-lecture_2026-07-27.html" }] },
+    { "id": "ignarro-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "Nitric Oxide: A Unique Endogenous Signaling Molecule in Vascular Biology", "laureate_ids": ["louis-j-ignarro"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1998/ignarro/lecture/", "path": "sources/ignarro-lecture_2026-07-27.html" }] },
+    { "id": "murad-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "Discovery of Some of the Biological Effects of Nitric Oxide and Its Role in Cell Signaling", "laureate_ids": ["ferid-murad"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1998/murad/lecture/", "path": "sources/murad-lecture_2026-07-27.html" }] },
+    { "id": "furchgott-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "Endothelium-Derived Relaxing Factor: Discovery, Early Studies, and Identification as Nitric Oxide", "laureate_ids": ["robert-f-furchgott"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/furchgott-lecture.pdf" }] },
+    { "id": "ignarro-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "Nitric Oxide: A Unique Endogenous Signaling Molecule in Vascular Biology", "laureate_ids": ["louis-j-ignarro"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ignarro-lecture.pdf" }] },
+    { "id": "murad-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "Discovery of Some of the Biological Effects of Nitric Oxide and Its Role in Cell Signaling", "laureate_ids": ["ferid-murad"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/murad-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Nitric Oxide as a Biological Signal",
+    "one_liner": "The discovery that a fleeting gas coordinates blood-vessel relaxation revealed a new principle of cell-to-cell signalling.",
+    "tags": ["nitric-oxide", "cardiovascular-system", "cell-signalling"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "endothelial-relaxing-factor",
+      "title": "The endothelial factor that relaxes blood vessels",
+      "laureate_ids": ["robert-f-furchgott"],
+      "tags": ["endothelium", "vasodilation", "nitric-oxide"],
+      "story": {
+        "question": { "text": "Why could the same drug contract or dilate a blood vessel?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Furchgott showed that acetylcholine dilates vessels only with intact endothelium and named the unknown mediator EDRF.", "sources": ["furchgott-facts", "press-release", "ceremony-speech"] },
+        "significance": { "text": "The result launched the search for an endothelial signal and supplied the physiological setting for its identification as nitric oxide.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "id": "nitric-oxide-guanylyl-cyclase",
+      "title": "Nitric oxide activation of guanylyl cyclase",
+      "laureate_ids": ["ferid-murad"],
+      "tags": ["nitric-oxide", "guanylyl-cyclase", "cyclic-gmp"],
+      "story": {
+        "question": { "text": "How do nitroglycerin and related vasodilators relax smooth muscle?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Murad showed that nitric oxide released from nitroglycerin activates guanylyl cyclase, raising cyclic GMP and relaxing smooth muscle.", "sources": ["murad-facts", "press-release", "ceremony-speech"] },
+        "significance": { "text": "This established a gas as a possible signalling intermediate and gave later EDRF work a mechanistic trail.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    },
+    {
+      "id": "edrf-identified-as-nitric-oxide",
+      "title": "Identification of EDRF as nitric oxide",
+      "laureate_ids": ["robert-f-furchgott", "louis-j-ignarro"],
+      "tags": ["endothelium", "nitric-oxide", "vascular-biology"],
+      "story": {
+        "question": { "text": "What was the short-lived endothelial mediator that relaxed vascular smooth muscle?", "sources": ["press-release", "ceremony-speech"] },
+        "advance": { "text": "Ignarro and Furchgott independently concluded in 1986 that EDRF was nitric oxide; Ignarro's spectral analysis compared the factor and NO directly.", "sources": ["ignarro-facts", "furchgott-facts", "press-release", "ceremony-speech"] },
+        "significance": { "text": "The identification revealed a new biological signalling principle and clarified how nitrovasodilator medicines work.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

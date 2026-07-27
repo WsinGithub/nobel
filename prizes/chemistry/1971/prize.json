@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1971",
+  "category": "chemistry",
+  "year": 1971,
+  "title": "The Nobel Prize in Chemistry 1971",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1971 was awarded to Gerhard Herzberg \"for his contributions to the knowledge of electronic structure and geometry of molecules, particularly free radicals\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "gerhard-herzberg",
+      "name": "Gerhard Herzberg",
+      "share": "1/1",
+      "motivation": "for his contributions to the knowledge of electronic structure and geometry of molecules, particularly free radicals",
+      "born": { "date": "1904-12-25", "country": "DE" },
+      "died": { "date": "1999-03-03", "country": "CA" },
+      "affiliations_at_award": [
+        { "organization": "National Research Council of Canada", "country": "CA" }
+      ],
+      "work": {
+        "official_text": "Our world consists of atoms that are assembled in molecules. During many chemical reactions, molecules are broken down into smaller parts, free radicals, that are quickly combined with other parts and form new molecules. Molecules absorb light of fixed wavelengths, and these light spectrums can be used with quantum mechanical calculations to figure out how different molecules are constructed. Gerhard Herzberg developed these methods, and during the 1950s and 1960s he mapped out the chemical structure of a great many free radicals."
+      },
+      "facts_source_id": "herzberg-facts",
+      "role": {
+        "summary": "Combined precision molecular spectroscopy with quantum-mechanical interpretation to determine the structures and energy-dependent geometries of short-lived free radicals.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["herzberg-facts", "ceremony-speech", "herzberg-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1971/summary/", "path": "sources/summary-official_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "herzberg-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["gerhard-herzberg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1971/herzberg/facts/", "path": "sources/herzberg-facts-official_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1971/ceremony-speech/", "path": "sources/ceremony-speech-official_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "herzberg-nobel-lecture",
+      "title": "Spectroscopic Studies of Molecular Structure",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["gerhard-herzberg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1971/herzberg/lecture/", "path": "sources/herzberg-nobel-lecture-official_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "herzberg-lecture-document",
+      "title": "Spectroscopic Studies of Molecular Structure",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["gerhard-herzberg"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/herzberg-lecture.pdf", "path": "sources/herzberg-lecture_2026-07-27.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Molecular spectroscopy of free radicals",
+    "one_liner": "Herzberg used molecular spectra and quantum-mechanical analysis to reveal the electronic structure and changing geometry of reactive, short-lived free radicals.",
+    "tags": ["molecular-spectroscopy", "free-radicals", "quantum-chemistry", "molecular-structure"],
+    "sources": ["summary", "herzberg-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Spectroscopic determination of free-radical structure",
+      "laureate_ids": ["gerhard-herzberg"],
+      "tags": ["molecular-spectroscopy", "free-radicals", "electronic-structure", "molecular-geometry"],
+      "story": {
+        "question": {
+          "text": "How can the structure and properties of short-lived molecular fragments that occur during chemical reactions be determined?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Herzberg developed spectroscopic methods, interpreted with quantum mechanics, and used them to make precision determinations for more than thirty free radicals, including their electronic structure and energy-dependent geometry.",
+          "sources": ["herzberg-facts", "ceremony-speech", "herzberg-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The work made reactive intermediates experimentally accessible and supplied knowledge fundamental to understanding how chemical reactions proceed.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

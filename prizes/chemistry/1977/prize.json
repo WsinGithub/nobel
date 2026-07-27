@@ -1,0 +1,129 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1977",
+  "category": "chemistry",
+  "year": 1977,
+  "title": "The Nobel Prize in Chemistry 1977",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1977 was awarded to Ilya Prigogine \"for his contributions to non-equilibrium thermodynamics, particularly the theory of dissipative structures\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ilya-prigogine",
+      "name": "Ilya Prigogine",
+      "share": "1/1",
+      "motivation": "for his contributions to non-equilibrium thermodynamics, particularly the theory of dissipative structures",
+      "born": { "date": "1917-01-25", "country": "RU" },
+      "died": { "date": "2003-05-28", "country": "BE" },
+      "affiliations_at_award": [
+        { "organization": "Université Libre de Bruxelles", "country": "BE" },
+        { "organization": "University of Texas", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Thermodynamics is about heat and its transformation into other forms of energy—basically involving statistical descriptions of atomic and molecular movements. Irreversible thermodynamic processes go in only one direction, usually toward more disorder. However, during the 1960s Ilya Prigogine developed a theory about dissipative structures, which maintains that long before a state of equilibrium is reached in irreversible processes, orderly and stable systems can arise from more disordered systems. The result has been applied in a great many areas."
+      },
+      "facts_source_id": "prigogine-facts",
+      "role": {
+        "summary": "Developed the theory of dissipative structures, extending thermodynamics to ordered systems far from equilibrium.",
+        "tags": ["conceptual"],
+        "sources": ["prigogine-facts", "press-release", "ceremony-speech", "prigogine-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1977/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "prigogine-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["ilya-prigogine"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1977/prigogine/facts/", "path": "sources/prigogine-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Press release: The 1977 Nobel Prize in Chemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1977/press-release/", "path": "sources/press-release-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1977/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "prigogine-nobel-lecture",
+      "title": "Time, Structure and Fluctuations",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["ilya-prigogine"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1977/prigogine/lecture/", "path": "sources/prigogine-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "prigogine-lecture-document",
+      "title": "Time, Structure and Fluctuations",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["ilya-prigogine"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf", "path": "sources/prigogine-lecture_2026-07-27.pdf" }
+      ]
+    },
+    {
+      "id": "biographical",
+      "title": "Ilya Prigogine – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": ["ilya-prigogine"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1977/prigogine/biographical/", "path": "sources/prigogine-biographical-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "banquet-speech",
+      "title": "Ilya Prigogine's speech at the Nobel Banquet",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["ilya-prigogine"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1977/prigogine/speech/", "path": "sources/prigogine-banquet-speech-browser-text_2026-07-27.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Order far from equilibrium",
+    "one_liner": "Dissipative structures showed how stable, ordered patterns can arise in systems driven far from thermodynamic equilibrium.",
+    "tags": ["non-equilibrium-thermodynamics", "dissipative-structures", "self-organization"],
+    "sources": ["summary", "press-release", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Dissipative structures in non-equilibrium thermodynamics",
+      "laureate_ids": ["ilya-prigogine"],
+      "tags": ["non-equilibrium-thermodynamics", "dissipative-structures", "self-organization", "irreversible-processes"],
+      "story": {
+        "question": { "text": "How can stable, ordered structures arise in open systems that are driven far from thermodynamic equilibrium, when irreversible processes are normally associated with increasing disorder?", "sources": ["prigogine-facts", "press-release", "ceremony-speech"] },
+        "advance": { "text": "Prigogine extended thermodynamic theory to far-from-equilibrium conditions and developed the concept of dissipative structures: ordered systems maintained through exchange with their environment, exemplified by regularly spaced convection cells in a liquid heated from below.", "sources": ["press-release", "ceremony-speech", "prigogine-nobel-lecture"] },
+        "significance": { "text": "The theory made it possible to account for the formation and stability of ordered patterns in irreversible systems and led to applications across chemistry, biology and other fields.", "sources": ["prigogine-facts", "press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}
