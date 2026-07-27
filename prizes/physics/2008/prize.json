@@ -1,0 +1,501 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2008",
+  "category": "physics",
+  "year": 2008,
+  "title": "The Nobel Prize in Physics 2008",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2008 was divided, one half awarded to Yoichiro Nambu \"for the discovery of the mechanism of spontaneous broken symmetry in subatomic physics\", the other half jointly to Makoto Kobayashi and Toshihide Maskawa \"for the discovery of the origin of the broken symmetry which predicts the existence of at least three families of quarks in nature\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "yoichiro-nambu",
+      "name": "Yoichiro Nambu",
+      "share": "1/2",
+      "motivation": "for the discovery of the mechanism of spontaneous broken symmetry in subatomic physics",
+      "born": {
+        "date": "1921-01-18",
+        "country": "JP"
+      },
+      "died": {
+        "date": "2015-07-05",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Enrico Fermi Institute, University of Chicago",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "For a long time, physicists assumed that various symmetries characterized nature. In a kind of “mirror world” where right and left were reversed and matter was replaced by antimatter, the same physical laws would apply, they posited. However, symmetries had been proven to be violated at times. In 1960, Yoichiro Nambu formulated a mathematical theory for understanding spontaneous symmetry violations, providing a basis for better understanding elementary particles and their interactions."
+      },
+      "facts_source_id": "nambu-facts",
+      "role": {
+        "summary": "Formulated the mathematical description of spontaneous broken symmetry that became foundational to the Standard Model of elementary-particle physics.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "nambu-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "nambu-nobel-lecture",
+          "nambu-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "makoto-kobayashi",
+      "name": "Makoto Kobayashi",
+      "share": "1/4",
+      "motivation": "for the discovery of the origin of the broken symmetry which predicts the existence of at least three families of quarks in nature",
+      "born": {
+        "date": "1944-04-07",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "High Energy Accelerator Research Organization (KEK)",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "Physicists long assumed that nature is characterized by symmetry. In a kind of mirrored world where right and left changed places and matter was exchanged for antimatter, natural laws would stand. After it was discovered that the decay of certain particles (kaons) was asymmetrical, a mathematics-based explanation for this was presented by Makoto Kobayashi and Toshihide Maskawa in 1972. The explanation meant that there must be at least three families of quarks that form matter. This theory was later verified."
+      },
+      "facts_source_id": "kobayashi-facts",
+      "role": {
+        "summary": "Co-developed the quark-mixing explanation of CP-symmetry breaking, which required a third family of quarks.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "kobayashi-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "kobayashi-nobel-lecture",
+          "kobayashi-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "toshihide-maskawa",
+      "name": "Toshihide Maskawa",
+      "share": "1/4",
+      "motivation": "for the discovery of the origin of the broken symmetry which predicts the existence of at least three families of quarks in nature",
+      "born": {
+        "date": "1940-02-07",
+        "country": "JP"
+      },
+      "died": {
+        "date": "2021-07-23",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Kyoto Sangyo University",
+          "country": "JP"
+        },
+        {
+          "organization": "Yukawa Institute for Theoretical Physics (YITP), Kyoto University",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "Physicists long assumed that nature is characterized by symmetry. In a kind of mirrored world where right and left changed places and matter was exchanged for antimatter, natural laws would stand. After it was discovered that the decay of certain particles (kaons) was asymmetrical, a mathematics-based explanation for this was presented by Toshihide Maskawa and Makoto Kobayashi in 1972. The explanation meant that there must be at least three families of quarks that form matter. This theory was later verified."
+      },
+      "facts_source_id": "maskawa-facts",
+      "role": {
+        "summary": "Co-developed the quark-mixing explanation of CP-symmetry breaking, predicting the third quark family later found experimentally.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "maskawa-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "maskawa-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "nambu-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "yoichiro-nambu"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/nambu/facts/",
+          "path": "sources/nambu-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kobayashi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "makoto-kobayashi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/kobayashi/facts/",
+          "path": "sources/kobayashi-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "maskawa-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "toshihide-maskawa"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/maskawa/facts/",
+          "path": "sources/maskawa-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The 2008 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Unravelling the hidden symmetries of nature",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2008-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Broken Symmetries",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2008-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "kind": "illustrated-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/illustrated-information/",
+          "path": "sources/illustrated-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "nambu-nobel-lecture",
+      "title": "Spontaneous Symmetry Breaking in Particle Physics: a Case of Cross Fertilization",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "yoichiro-nambu"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/nambu/lecture/",
+          "path": "sources/nambu-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "nambu-lecture-text",
+      "title": "Spontaneous Symmetry Breaking in Particle Physics: a Case of Cross Fertilization",
+      "kind": "nobel-lecture-text",
+      "priority": "P1",
+      "laureate_ids": [
+        "yoichiro-nambu"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/nambu_lecture.pdf",
+          "path": "sources/nambu-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nambu-lecture-slides",
+      "title": "Spontaneous Symmetry Breaking in Particle Physics: a Case of Cross Fertilization",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "yoichiro-nambu"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/nambu-slides.pdf",
+          "path": "sources/nambu-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kobayashi-nobel-lecture",
+      "title": "CP Violation and Flavour Mixing",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "makoto-kobayashi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/kobayashi/lecture/",
+          "path": "sources/kobayashi-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kobayashi-lecture-text",
+      "title": "CP Violation and Flavour Mixing",
+      "kind": "nobel-lecture-text",
+      "priority": "P1",
+      "laureate_ids": [
+        "makoto-kobayashi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kobayashi_lecture.pdf",
+          "path": "sources/kobayashi-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kobayashi-lecture-slides",
+      "title": "CP Violation and Flavour Mixing",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "makoto-kobayashi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kobayashi-slides.pdf",
+          "path": "sources/kobayashi-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "maskawa-nobel-lecture",
+      "title": "What Does CP Violation Tell Us?",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "toshihide-maskawa"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2008/maskawa/lecture/",
+          "path": "sources/maskawa-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "maskawa-lecture-text",
+      "title": "What Does CP Violation Tell Us?",
+      "kind": "nobel-lecture-text",
+      "priority": "P1",
+      "laureate_ids": [
+        "toshihide-maskawa"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/maskawa_lecture.pdf",
+          "path": "sources/maskawa-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Broken symmetries",
+    "one_liner": "The theories that explain how symmetry breaking shapes elementary particles and matter's imbalance over antimatter.",
+    "tags": [
+      "particle-physics",
+      "symmetry-breaking",
+      "standard-model",
+      "quarks"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-8b1c01e4a4e1_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "A balance scale illustrates the tiny excess of matter over antimatter after the Big Bang.",
+      "caption": "A minute imbalance between matter and antimatter was enough for matter to fill the universe.",
+      "credit": "© The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Spontaneous symmetry breaking in particle physics",
+      "laureate_ids": [
+        "yoichiro-nambu"
+      ],
+      "tags": [
+        "conceptual"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the apparent asymmetry of elementary particles arise from underlying physical symmetries?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Nambu introduced spontaneous symmetry violation into elementary-particle physics and supplied mathematical tools for describing it.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "nambu-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "His methods became pervasive in Standard Model theories and provide a framework for understanding particle interactions and mass-generating symmetry breaking.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "CP violation and the third quark family",
+      "laureate_ids": [
+        "makoto-kobayashi",
+        "toshihide-maskawa"
+      ],
+      "tags": [
+        "conceptual"
+      ],
+      "story": {
+        "question": {
+          "text": "Why do some kaon decays violate the combined charge-and-mirror symmetry expected for matter and antimatter?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Kobayashi and Maskawa described quark mixing with a three-by-three matrix, explaining CP violation only if a third quark family existed.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "kobayashi-nobel-lecture",
+            "maskawa-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The predicted quarks were subsequently observed, and the BaBar and Belle experiments independently confirmed the B-meson asymmetry predicted by their model.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

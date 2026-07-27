@@ -1,0 +1,478 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2008",
+  "category": "chemistry",
+  "year": 2008,
+  "title": "The Nobel Prize in Chemistry 2008",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2008 was awarded jointly to Osamu Shimomura, Martin Chalfie and Roger Y. Tsien \"for the discovery and development of the green fluorescent protein, GFP\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "osamu-shimomura",
+      "name": "Osamu Shimomura",
+      "share": "1/3",
+      "motivation": "for the discovery and development of the green fluorescent protein, GFP",
+      "born": {
+        "date": "1928-08-27",
+        "country": "JP"
+      },
+      "died": {
+        "date": "2018-10-19",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Marine Biological Laboratory (MBL)",
+          "country": "US"
+        },
+        {
+          "organization": "Boston University Medical School",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Some organisms produce what has been named Green Fluorescent Protein (GFP), which emits a shimmering light. The formation of GFP is regulated by a gene that can be incorporated into the genomes of other organisms. Because GFP can be linked to other proteins thanks to genetic engineering, it has become an important tool for studying biological processes in cells. The first steps in achieving this were taken by Osamu Shimamura, who isolated GFP from the jellyfish Aequorea victoria in the 1960s and found that the protein glowed green when illuminated with ultraviolet light."
+      },
+      "facts_source_id": "osamu-shimomura-facts",
+      "role": {
+        "summary": "Isolated GFP from Aequorea victoria and established that it fluoresces green under ultraviolet light.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "osamu-shimomura-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "shimomura-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "martin-chalfie",
+      "name": "Martin Chalfie",
+      "share": "1/3",
+      "motivation": "for the discovery and development of the green fluorescent protein, GFP",
+      "born": {
+        "date": "1947-01-15",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Columbia University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Some organisms produce what has been named Green Fluorescent Protein (GFP), which emits a shimmering light. The formation of GFP is regulated by a gene that can be incorporated into the genomes of other organisms. Because GFP can be linked to other proteins thanks to genetic engineering, it has become an important tool for studying biological processes in cells. Martin Chalfie began to use GFP for this purpose in 1988. He inserted the GFP gene into the ringworm C. elegans and succeeded in coloring six individual cells that could then be tracked."
+      },
+      "facts_source_id": "martin-chalfie-facts",
+      "role": {
+        "summary": "Demonstrated GFP as a genetic tag by making six C. elegans touch receptor neurons visible.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "martin-chalfie-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "chalfie-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "roger-y-tsien",
+      "name": "Roger Y. Tsien",
+      "share": "1/3",
+      "motivation": "for the discovery and development of the green fluorescent protein, GFP",
+      "born": {
+        "date": "1952-02-01",
+        "country": "US"
+      },
+      "died": {
+        "date": "2016-08-24",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, San Diego",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Some organisms produce what has been named Green Fluorescent Protein (GFP), which emits a shimmering light. The formation of GFP is regulated by a gene that can be incorporated into the genomes of other organisms. Because GFP can be linked to other proteins thanks to genetic engineering, it has become an important tool for studying biological processes in cells. During the 1990s, Roger Y. Tsien elucidated how GFP produces its shimmering light and succeeded in varying the color of the light so that different proteins and multiple, simultaneous biological processes could be tracked."
+      },
+      "facts_source_id": "roger-y-tsien-facts",
+      "role": {
+        "summary": "Explained GFP fluorescence and engineered brighter variants in multiple colours for simultaneous biological tracking.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "roger-y-tsien-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "tsien-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "osamu-shimomura-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "osamu-shimomura"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/shimomura/facts/",
+          "path": "sources/osamu-shimomura-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "martin-chalfie-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "martin-chalfie"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/chalfie/facts/",
+          "path": "sources/martin-chalfie-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "roger-y-tsien-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "roger-y-tsien"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/tsien/facts/",
+          "path": "sources/roger-y-tsien-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "Glowing proteins - a guiding star for biochemistry",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "How the jellyfish's green light revolutionised bioscience",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2008-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The discovery and development of green fluorescent protein, GFP",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2013/06/advanced-chemistryprize2008.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "shimomura-nobel-lecture",
+      "title": "Discovery of Green Fluorescent Protein, GFP",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "osamu-shimomura"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/shimomura/lecture/",
+          "path": "sources/shimomura-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "shimomura-lecture-slides",
+      "title": "Discovery of Green Fluorescent Protein, GFP",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "osamu-shimomura"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/shimomura-slides.pdf",
+          "path": "sources/shimomura-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shimomura-lecture-transcript",
+      "title": "Discovery of Green Fluorescent Protein, GFP",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "osamu-shimomura"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/shimomura_lecture.pdf",
+          "path": "sources/shimomura-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "chalfie-nobel-lecture",
+      "title": "GFP: Lighting Up Life",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "martin-chalfie"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/chalfie/lecture/",
+          "path": "sources/chalfie-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "chalfie-lecture-slides",
+      "title": "GFP: Lighting Up Life",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "martin-chalfie"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/chalfie-slides.pdf",
+          "path": "sources/chalfie-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "chalfie-lecture-transcript",
+      "title": "GFP: Lighting Up Life",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "martin-chalfie"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/chalfie_lecture.pdf",
+          "path": "sources/chalfie-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tsien-nobel-lecture",
+      "title": "Constructing and Exploiting the Fluorescent Protein Paintbox",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "roger-y-tsien"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2008/tsien/lecture/",
+          "path": "sources/tsien-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "tsien-lecture-slides",
+      "title": "Constructing and Exploiting the Fluorescent Protein Paintbox",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "roger-y-tsien"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/tsien-slides.pdf",
+          "path": "sources/tsien-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tsien-lecture-transcript",
+      "title": "Constructing and Exploiting the Fluorescent Protein Paintbox",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "roger-y-tsien"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/tsien_lecture.pdf",
+          "path": "sources/tsien-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Green Fluorescent Protein",
+    "one_liner": "GFP turned biological processes invisible to ordinary microscopy into glowing, trackable signals inside living cells.",
+    "tags": [
+      "biochemistry",
+      "fluorescence",
+      "cell-biology",
+      "genetic-engineering"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-ca7c98493503_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "The Aequorea victoria jellyfish and close-ups of its glowing bioluminescent organ around the umbrella.",
+      "caption": "GFP was first isolated from the glowing rim of the jellyfish Aequorea victoria.",
+      "credit": "© The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Making the molecular machinery of living cells visible",
+      "laureate_ids": [
+        "osamu-shimomura",
+        "martin-chalfie",
+        "roger-y-tsien"
+      ],
+      "story": {
+        "question": {
+          "text": "How can researchers observe the positions, movements and interactions of proteins inside living cells?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Shimomura discovered GFP's green fluorescence, Chalfie established it as a genetic tag in C. elegans, and Tsien explained the fluorescence and created a palette of brighter, differently coloured variants.",
+          "sources": [
+            "osamu-shimomura-facts",
+            "martin-chalfie-facts",
+            "roger-y-tsien-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Linked to otherwise invisible proteins, fluorescent proteins let researchers follow cellular processes and multiple biological events at the same time, transforming bioscience research.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

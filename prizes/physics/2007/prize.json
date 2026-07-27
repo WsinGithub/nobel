@@ -1,0 +1,344 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2007",
+  "category": "physics",
+  "year": 2007,
+  "title": "The Nobel Prize in Physics 2007",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2007 was awarded jointly to Albert Fert and Peter Grünberg \"for the discovery of Giant Magnetoresistance\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "albert-fert",
+      "name": "Albert Fert",
+      "share": "1/2",
+      "motivation": "for the discovery of Giant Magnetoresistance",
+      "born": {
+        "date": "1938-03-07",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Université Paris-Sud",
+          "country": "FR"
+        },
+        {
+          "organization": "Unité Mixte de Physique CNRS/THALES",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "When materials are reduced to just a few atomic layers—a few nanometers in thickness—their properties change. Independently of one another, Albert Fert and Peter Grünberg discovered the phenomenon Giant Magneto Resistance (GMR) in 1988. GMR involves small changes in magnetic fields creating major differences in electrical resistance. It has also had an impact on electronics, especially read heads, where information stored magnetically is converted to electric current. Thanks to GMR, hard drives have become much smaller."
+      },
+      "facts_source_id": "fert-facts",
+      "role": {
+        "summary": "Independently discovered GMR in atomically thin magnetic layers and developed its spin-dependent transport into spintronics.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "fert-facts",
+          "popular-information",
+          "scientific-background",
+          "fert-nobel-lecture",
+          "fert-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "peter-grunberg",
+      "name": "Peter Grünberg",
+      "share": "1/2",
+      "motivation": "for the discovery of Giant Magnetoresistance",
+      "born": {
+        "date": "1939-05-18",
+        "country": "CZ"
+      },
+      "died": {
+        "date": "2018-04-09",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Forschungszentrum Jülich",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "When materials are reduced to just a few atomic layers—a few nanometers in thickness—their properties change. Independently of one another, Peter Grünberg and Albert Fert discovered the phenomenon Giant Magneto Resistance (GMR) in 1988. GMR involves small changes in magnetic fields creating major differences in electrical resistance. It has also had an impact on electronics, especially read heads, where information stored magnetically is converted to electric current. Thanks to GMR, hard drives have become much smaller."
+      },
+      "facts_source_id": "grunberg-facts",
+      "role": {
+        "summary": "Independently discovered GMR by tracing interlayer coupling and magnetic-direction-dependent electron scattering in thin films.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "grunberg-facts",
+          "popular-information",
+          "scientific-background",
+          "grunberg-nobel-lecture",
+          "grunberg-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2007/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fert-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "albert-fert"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2007/fert/facts/",
+          "path": "sources/fert-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "grunberg-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "peter-grunberg"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2007/grunberg/facts/",
+          "path": "sources/grunberg-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2007/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Read Heads for Pocket Electronics",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2007/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2013/06/popular-physicsprize2007.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The Discovery of Giant Magnetoresistance",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2007/advanced-information/",
+          "path": "sources/scientific-background-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2007-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fert-nobel-lecture",
+      "title": "The Origin, Development and Future of Spintronics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "albert-fert"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2007/fert/lecture/",
+          "path": "sources/fert-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fert-lecture-slides",
+      "title": "The Origin, Development and Future of Spintronics",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "albert-fert"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fert-slides.pdf",
+          "path": "sources/fert-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "grunberg-nobel-lecture",
+      "title": "From Spinwaves to Giant Magnetoresistance (GMR) and Beyond",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-grunberg"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2007/grunberg/lecture/",
+          "path": "sources/grunberg-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "grunberg-lecture-slides",
+      "title": "From Spinwaves to Giant Magnetoresistance (GMR) and Beyond",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "peter-grunberg"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/grunberg-slides.pdf",
+          "path": "sources/grunberg-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fert-nobel-lecture-document",
+      "title": "The Origin, Development and Future of Spintronics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "albert-fert"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/07/fert_lecture-1.pdf",
+          "path": "sources/fert-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "grunberg-nobel-lecture-document",
+      "title": "From Spinwaves to Giant Magnetoresistance (GMR) and Beyond",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-grunberg"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/grunberg_lecture.pdf",
+          "path": "sources/grunberg-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Giant Magnetoresistance",
+    "one_liner": "Atomically thin magnetic layers that turn weak magnetic changes into readable electrical signals.",
+    "tags": [
+      "nanotechnology",
+      "spintronics",
+      "magnetic-storage"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "A hard-disk read head and disk beside a graph showing areal-density growth and the introduction of GMR.",
+      "caption": "Giant magnetoresistance enabled sensitive read heads and the rapid increase in hard-disk storage density.",
+      "credit": "© The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Giant magnetoresistance for compact hard-disk read heads",
+      "laureate_ids": [
+        "albert-fert",
+        "peter-grunberg"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the extremely weak magnetic changes on densely packed hard disks be converted into an electrical signal?",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Fert and Grünberg independently discovered GMR in 1988: in structures only a few atomic layers thick, weak magnetic changes can produce large changes in electrical resistance.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "GMR became the basis of sensitive read-out heads, enabling the radical miniaturisation of hard disks and becoming standard technology after the first GMR read head was launched in 1997.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}

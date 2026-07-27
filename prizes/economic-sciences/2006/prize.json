@@ -1,0 +1,228 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2006",
+  "category": "economic-sciences",
+  "year": 2006,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2006",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2006 was awarded to Edmund S. Phelps \"for his analysis of intertemporal tradeoffs in macroeconomic policy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "edmund-s-phelps",
+      "name": "Edmund S. Phelps",
+      "share": "1/1",
+      "motivation": "for his analysis of intertemporal tradeoffs in macroeconomic policy",
+      "born": {
+        "date": "1933-07-26",
+        "country": "US"
+      },
+      "died": {
+        "date": "2026-05-15"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Columbia University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Edmund Phelps was awarded the Prize in Economic Sciences for his analysis of intertemporal trade-offs in macroeconomic policy, especially with regard to inflation, wages, and unemployment. In the late 1960s Phelps began his prize-awarded work, which challenged the assumption that high levels of unemployment corresponded with low levels of inflation and vice versa."
+      },
+      "facts_source_id": "phelps-facts",
+      "role": {
+        "summary": "Developed expectations-based macroeconomic models of inflation, unemployment, capital formation, and intergenerational tradeoffs.",
+        "tags": ["conceptual"],
+        "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech", "phelps-nobel-lecture", "phelps-lecture-slides"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "phelps-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["edmund-s-phelps"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/phelps/facts/",
+          "path": "sources/phelps-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Inflation and unemployment",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2006-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Edmund Phelps's Contributions to Macroeconomics",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2006-1.pdf",
+          "path": "sources/advanced-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "phelps-nobel-lecture",
+      "title": "Macroeconomics for a Modern Economy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["edmund-s-phelps"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/phelps/lecture/",
+          "path": "sources/phelps-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "phelps-lecture-document",
+      "title": "Macroeconomics for a Modern Economy",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["edmund-s-phelps"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/phelps_lecture.pdf",
+          "path": "sources/phelps-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "phelps-lecture-slides",
+      "title": "Macroeconomics for a Modern Economy",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": ["edmund-s-phelps"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/phelps-slides.pdf",
+          "path": "sources/phelps-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Inflation, unemployment and expectations",
+    "one_liner": "Phelps showed how inflation expectations eliminate a long-run inflation-unemployment tradeoff and shape the limits of macroeconomic policy.",
+    "tags": ["inflation", "unemployment", "inflation-expectations", "macroeconomic-policy", "capital-formation"],
+    "sources": ["summary", "press-release", "popular-information", "scientific-background", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Inflation and unemployment",
+      "laureate_ids": ["edmund-s-phelps"],
+      "tags": ["inflation", "unemployment", "inflation-expectations", "macroeconomic-policy"],
+      "story": {
+        "question": {
+          "text": "Could policymakers permanently choose lower unemployment by accepting higher inflation?",
+          "sources": ["press-release", "popular-information", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Phelps developed the expectations-augmented Phillips curve and a model of equilibrium unemployment in which wage and price decisions reflect expectations and information problems.",
+          "sources": ["press-release", "popular-information", "presentation-speech"]
+        },
+        "significance": {
+          "text": "The framework explains why inflation cannot permanently lower unemployment and why stabilization policy chiefly affects short-run fluctuations while present policy shapes future choices.",
+          "sources": ["press-release", "popular-information", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "title": "Capital formation across generations",
+      "laureate_ids": ["edmund-s-phelps"],
+      "tags": ["capital-formation", "intergenerational-tradeoffs", "human-capital", "economic-growth"],
+      "story": {
+        "question": {
+          "text": "How should present consumption and saving be balanced when investment affects the welfare of future generations?",
+          "sources": ["press-release", "popular-information", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Phelps developed the golden rule of capital formation, analyzed distributional conflicts in transitions between savings rates, and extended the analysis to human capital and technology diffusion.",
+          "sources": ["press-release", "popular-information", "presentation-speech"]
+        },
+        "significance": {
+          "text": "These analyses clarified when changes in saving and public measures can affect welfare across generations and how education and research investment contribute to growth.",
+          "sources": ["press-release", "popular-information", "presentation-speech"]
+        }
+      }
+    }
+  ]
+}

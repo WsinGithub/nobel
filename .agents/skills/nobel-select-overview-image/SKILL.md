@@ -16,8 +16,10 @@ Run:
 `.\scripts\nobel.cmd overview-images <category/year>`
 
 The command searches saved canonical HTML in this order: Popular information,
-Press release, Scientific background, then Presentation speech. It writes an
-ignored manifest and contact sheet under `tmp/overview-images/` and prints only
+Illustrated information, Press release, Scientific background, then
+Presentation speech. It supports both current `<figure>` markup and the
+standalone content images used by older illustrated pages. It writes an ignored
+manifest and contact sheet under `tmp/overview-images/` and prints only
 reviewable candidates.
 
 Inspect the contact sheet. Page order is a heuristic, not a verdict. Prefer the

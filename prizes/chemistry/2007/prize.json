@@ -29,15 +29,17 @@
       },
       "facts_source_id": "gerhard-ertl-facts",
       "role": {
-        "summary": "Developed precise surface-science methods and used them to map catalytic reactions at the molecular level.",
+        "summary": "Established high-vacuum, multi-method experiments that made surface reactions observable step by step.",
         "tags": [
           "empirical",
           "engineering"
         ],
         "sources": [
           "gerhard-ertl-facts",
+          "press-release",
           "popular-information",
-          "scientific-background"
+          "scientific-background",
+          "ertl-nobel-lecture"
         ]
       }
     }
@@ -52,7 +54,7 @@
           "format": "html",
           "language": "en",
           "url": "https://www.nobelprize.org/prizes/chemistry/2007/summary/",
-          "path": "sources/summary_2026-07-22.html"
+          "path": "sources/summary_2026-07-27.html"
         }
       ]
     },
@@ -68,7 +70,7 @@
           "format": "html",
           "language": "en",
           "url": "https://www.nobelprize.org/prizes/chemistry/2007/ertl/facts/",
-          "path": "sources/ertl-facts_2026-07-22.html"
+          "path": "sources/ertl-facts_2026-07-27.html"
         }
       ]
     },
@@ -81,7 +83,7 @@
           "format": "html",
           "language": "en",
           "url": "https://www.nobelprize.org/prizes/chemistry/2007/press-release/",
-          "path": "sources/press-release_2026-07-22.html"
+          "path": "sources/press-release_2026-07-27.html"
         }
       ]
     },
@@ -94,20 +96,143 @@
           "format": "html",
           "language": "en",
           "url": "https://www.nobelprize.org/prizes/chemistry/2007/popular-information/",
-          "path": "sources/popular-information_2026-07-22.html"
+          "path": "sources/popular-information_2026-07-27.html"
         }
       ]
     },
     {
       "id": "scientific-background",
+      "title": "Chemical Processes on Solid Surfaces",
       "kind": "scientific-background",
       "priority": "P1",
       "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
         {
           "format": "pdf",
           "language": "en",
           "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2007-1.pdf",
           "path": "sources/advanced-information_2026-07-22.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ertl-nobel-lecture",
+      "title": "Reactions at Surfaces: From Atoms to Complexity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerhard-ertl"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/ertl/lecture/",
+          "path": "sources/ertl-nobel-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ertl-lecture-slides",
+      "title": "Reactions at Surfaces: From Atoms to Complexity",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "gerhard-ertl"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ertl-slides.pdf",
+          "path": "sources/ertl-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ertl-lecture-transcript",
+      "title": "Reactions at Surfaces: From Atoms to Complexity",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerhard-ertl"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ertl_lecture.pdf",
+          "path": "sources/ertl-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "summary-snapshot-2026-07-22",
+      "kind": "official-snapshot",
+      "priority": "P2",
+      "representations": [
+        {
+          "format": "html-archive",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/summary/",
+          "path": "sources/summary_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "ertl-facts-snapshot-2026-07-22",
+      "kind": "official-snapshot",
+      "priority": "P2",
+      "representations": [
+        {
+          "format": "html-archive",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/ertl/facts/",
+          "path": "sources/ertl-facts_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release-snapshot-2026-07-22",
+      "kind": "official-snapshot",
+      "priority": "P2",
+      "representations": [
+        {
+          "format": "html-archive",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/press-release/",
+          "path": "sources/press-release_2026-07-22.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information-snapshot-2026-07-22",
+      "kind": "official-snapshot",
+      "priority": "P2",
+      "representations": [
+        {
+          "format": "html-archive",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2007/popular-information/",
+          "path": "sources/popular-information_2026-07-22.html"
         }
       ]
     }
@@ -117,12 +242,58 @@
     "one_liner": "How chemical reactions proceed on solid surfaces, from catalysts to atmospheric chemistry.",
     "tags": [
       "surface-science",
-      "catalysis"
+      "heterogeneous-catalysis",
+      "industrial-chemistry"
     ],
     "sources": [
       "summary",
+      "press-release",
       "popular-information",
       "scientific-background"
-    ]
-  }
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-1bce10eddffc_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration of surface reactions in agriculture, catalytic exhaust cleaning, atmospheric chemistry, semiconductor production, and renewable-fuel production.",
+      "caption": "Surface reactions connect catalytic exhaust cleaning, fertilizer production, atmospheric chemistry, electronics, and renewable fuels.",
+      "credit": "© The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Making surface reactions observable",
+      "laureate_ids": [
+        "gerhard-ertl"
+      ],
+      "story": {
+        "question": {
+          "text": "How do chemical reactions proceed on solid surfaces, where a single atomic layer can determine the outcome?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Ertl combined high-vacuum control with complementary experimental techniques to build a complete, step-by-step picture of surface reactions, including the iron-catalysed Haber-Bosch process.",
+          "sources": [
+            "gerhard-ertl-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ertl-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The resulting methodology became a foundation of modern surface chemistry, informing industrial processes from artificial-fertilizer production to catalytic exhaust cleaning.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
 }

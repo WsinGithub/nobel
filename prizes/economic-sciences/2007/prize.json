@@ -1,0 +1,246 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2007",
+  "category": "economic-sciences",
+  "year": 2007,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2007",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2007 was awarded jointly to Leonid Hurwicz, Eric S. Maskin and Roger B. Myerson \"for having laid the foundations of mechanism design theory\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "leonid-hurwicz",
+      "name": "Leonid Hurwicz",
+      "share": "1/3",
+      "motivation": "for having laid the foundations of mechanism design theory",
+      "born": { "date": "1917-08-21", "country": "RU" },
+      "died": { "date": "2008-06-24", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of Minnesota", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Leonid Hurwicz started working on mechanism design theory in the 1960s. The theory allows us to distinguish situations in which markets work well from those in which they do not. It has helped economists identify efficient trading mechanisms, regulation schemes and voting procedures."
+      },
+      "facts_source_id": "hurwicz-facts",
+      "role": {
+        "summary": "Pioneered mechanism design theory, establishing a framework for assessing and designing institutions when people hold different information.",
+        "tags": ["conceptual"],
+        "sources": ["hurwicz-facts", "press-release", "popular-information", "scientific-background"]
+      }
+    },
+    {
+      "id": "eric-s-maskin",
+      "name": "Eric S. Maskin",
+      "share": "1/3",
+      "motivation": "for having laid the foundations of mechanism design theory",
+      "born": { "date": "1950-12-12", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Institute for Advanced Study", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Eric Maskin has worked in diverse areas of economic theory. He received the Nobel Prize for his work on mechanism design theory, a specialized form of game theory that attempts to maximize gain for all parties within markets. Maskin and fellow laureate Roger Myerson built on the mechanism design work of Leonid Hurwicz, who was the pioneer in the field."
+      },
+      "facts_source_id": "maskin-facts",
+      "role": {
+        "summary": "Developed mechanism-design theory into implementation results for rules that can be realized despite conflicting incentives and private information.",
+        "tags": ["conceptual"],
+        "sources": ["maskin-facts", "press-release", "popular-information", "scientific-background"]
+      }
+    },
+    {
+      "id": "roger-b-myerson",
+      "name": "Roger B. Myerson",
+      "share": "1/3",
+      "motivation": "for having laid the foundations of mechanism design theory",
+      "born": { "date": "1951-03-29", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of Chicago", "country": "US" }
+      ],
+      "work": {
+        "official_text": "In 1972, while studying at Harvard, Myerson took a course on game theory, which then became his main research subject. He conducted much of his Prize-awarded research at Northwestern University, Illinois, where he was a professor from 1976-2001. He was awarded the Prize in Economic Sciences in recognition of his contributions to mechanism design theory, which analyzes rules for coordinating economic agents efficiently when they have different information and difficulty trusting each other."
+      },
+      "facts_source_id": "myerson-facts",
+      "role": {
+        "summary": "Extended the foundations of mechanism design for coordinating agents whose information and incentives differ.",
+        "tags": ["conceptual"],
+        "sources": ["myerson-facts", "press-release", "popular-information", "scientific-background"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/", "path": "sources/summary_2026-07-27.html" }]
+    },
+    {
+      "id": "hurwicz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["leonid-hurwicz"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/hurwicz/facts/", "path": "sources/hurwicz-facts-fields_2026-07-27.html" }]
+    },
+    {
+      "id": "maskin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["eric-s-maskin"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/maskin/facts/", "path": "sources/maskin-facts-fields_2026-07-27.html" }]
+    },
+    {
+      "id": "myerson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["roger-b-myerson"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/myerson/facts/", "path": "sources/myerson-facts-fields_2026-07-27.html" }]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/", "path": "sources/press-release_2026-07-27.html" }]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/popular-information/", "path": "sources/popular-information_2026-07-27.html" }]
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/advanced-information/", "path": "sources/scientific-background_2026-07-27.html" }]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html" }]
+    },
+    {
+      "id": "hurwicz-lecture-page",
+      "title": "But Who Will Guard the Guardians",
+      "kind": "lecture-page",
+      "priority": "P1",
+      "laureate_ids": ["leonid-hurwicz"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/hurwicz/lecture/", "path": "sources/hurwicz-nobel-lecture-page_2026-07-27.html" }]
+    },
+    {
+      "id": "hurwicz-lecture-document",
+      "title": "But Who Will Guard the Guardians",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["leonid-hurwicz"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hurwicz_lecture.pdf", "path": "sources/hurwicz-lecture-document_2026-07-27.pdf" }]
+    },
+    {
+      "id": "maskin-lecture-page",
+      "title": "Mechanism Design: How to Implement Social Goals",
+      "kind": "lecture-page",
+      "priority": "P1",
+      "laureate_ids": ["eric-s-maskin"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/maskin/lecture/", "path": "sources/maskin-nobel-lecture-page_2026-07-27.html" }]
+    },
+    {
+      "id": "myerson-lecture-page",
+      "title": "Perspectives on Mechanism Design in Economic Theory",
+      "kind": "lecture-page",
+      "priority": "P1",
+      "laureate_ids": ["roger-b-myerson"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/myerson/lecture/", "path": "sources/myerson-nobel-lecture-page_2026-07-27.html" }]
+    },
+    {
+      "id": "hurwicz-nobel-lecture",
+      "title": "But Who Will Guard the Guardians",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["leonid-hurwicz"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/hurwicz/lecture/" }]
+    },
+    {
+      "id": "maskin-nobel-lecture",
+      "title": "Mechanism Design: How to Implement Social Goals",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["eric-s-maskin"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/maskin/lecture/" }]
+    },
+    {
+      "id": "myerson-nobel-lecture",
+      "title": "Perspectives on Mechanism Design in Economic Theory",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["roger-b-myerson"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/myerson/lecture/" }]
+    },
+    {
+      "id": "maskin-lecture-document",
+      "title": "Mechanism Design: How to Implement Social Goals",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["eric-s-maskin"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/maskin_lecture.pdf", "path": "sources/maskin-lecture-document_2026-07-27.pdf" }]
+    },
+    {
+      "id": "myerson-lecture-document",
+      "title": "Perspectives on Mechanism Design in Economic Theory",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["roger-b-myerson"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/myerson_lecture.pdf", "path": "sources/myerson-lecture-document_2026-07-27.pdf" }]
+    },
+    {
+      "id": "maskin-lecture-slides",
+      "title": "Mechanism Design: How to Implement Social Goals",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": ["eric-s-maskin"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/maskin-slides.pdf", "path": "sources/maskin-lecture-slides_2026-07-27.pdf" }]
+    },
+    {
+      "id": "myerson-lecture-slides",
+      "title": "Perspectives on Mechanism Design in Economic Theory",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": ["roger-b-myerson"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/myerson-slides.pdf", "path": "sources/myerson-lecture-slides_2026-07-27.pdf" }]
+    }
+  ],
+  "display": {
+    "label": "Mechanism Design",
+    "one_liner": "How to design rules and institutions that lead to good outcomes when people have different information and incentives.",
+    "tags": ["mechanism-design", "game-theory", "institutions"],
+    "sources": ["summary", "press-release", "popular-information", "scientific-background", "presentation-speech"],
+    "figure": {
+      "path": "sources/overview-mechanism-design_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "A graph plotting Erika's and Peter's valuations, with a shaded triangle marking trade pairs that realise all gains.",
+      "caption": "A valuation diagram illustrates how mechanism design identifies rules that realise gains from trade.",
+      "credit": "© The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Foundations of mechanism design theory",
+      "laureate_ids": ["leonid-hurwicz", "eric-s-maskin", "roger-b-myerson"],
+      "tags": ["mechanism-design", "game-theory", "institutions"],
+      "story": {
+        "question": {
+          "text": "How can rules be designed to achieve desirable outcomes when participants have private information and different incentives?",
+          "sources": ["press-release", "popular-information", "scientific-background"]
+        },
+        "advance": {
+          "text": "Hurwicz initiated the framework of mechanism design; Maskin and Myerson developed its foundations for analyzing which rules can coordinate self-interested agents efficiently.",
+          "sources": ["hurwicz-facts", "maskin-facts", "myerson-facts", "press-release", "scientific-background"]
+        },
+        "significance": {
+          "text": "The theory provides a way to distinguish when markets work well and to design trading mechanisms, regulation schemes and voting procedures when they do not.",
+          "sources": ["hurwicz-facts", "press-release", "popular-information", "scientific-background", "presentation-speech"]
+        }
+      }
+    }
+  ]
+}

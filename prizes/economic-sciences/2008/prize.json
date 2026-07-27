@@ -1,0 +1,276 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2008",
+  "category": "economic-sciences",
+  "year": 2008,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2008",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2008 was awarded to Paul Krugman \"for his analysis of trade patterns and location of economic activity\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "paul-krugman",
+      "name": "Paul Krugman",
+      "share": "1/1",
+      "motivation": "for his analysis of trade patterns and location of economic activity",
+      "born": {
+        "date": "1953-02-28",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "International trade has long been a central issue in economic science. The traditional theory posits that different countries have different circumstances, and therefore their people tend to produce different goods. Paul Krugman instead claimed in his 1979 theory that economies of scale mean that world trade is dominated by similar countries producing similar products. Economies of scale and reduced transport costs also explain why an increasing proportion of people live and work in cities."
+      },
+      "facts_source_id": "krugman-facts",
+      "role": {
+        "summary": "Developed the new trade theory and new economic geography, using economies of scale, product variety and transport costs to explain trade and the concentration of activity.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "krugman-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "krugman-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "krugman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-krugman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/krugman/facts/",
+          "path": "sources/krugman-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "International Trade and Economic Geography",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2008-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific Background: Trade and Geography – Economies of Scale, Differentiated Products and Transport Costs",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/advanced-information/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2008-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "kind": "illustrated-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/illustrated-information/",
+          "path": "sources/illustrated-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "krugman-nobel-lecture",
+      "title": "The Increasing Returns Revolution in Trade and Geography",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-krugman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/krugman/lecture/",
+          "path": "sources/krugman-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "krugman-lecture-slides",
+      "title": "The Increasing Returns Revolution in Trade and Geography",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-krugman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/krugman-slides.pdf",
+          "path": "sources/krugman-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "krugman-lecture-document",
+      "title": "The Increasing Returns Revolution in Trade and Geography",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-krugman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/krugman_lecture.pdf",
+          "path": "sources/krugman-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Trade and Economic Geography",
+    "one_liner": "How economies of scale, product variety and transport costs shape trade between similar countries and the concentration of economic activity.",
+    "tags": [
+      "international-trade",
+      "economic-geography",
+      "economies-of-scale"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/illustrated-information-overview-image-0eef8729474c_2026-07-27.jpg",
+      "source_id": "illustrated-information",
+      "alt": "A globe crossed by luminous international trade routes.",
+      "caption": "Krugman’s framework connects international trade, economies of scale and the geographic concentration of economic activity.",
+      "credit": "Layout and illustrations: Typoform. © 2008 The Royal Swedish Academy of Sciences."
+    }
+  },
+  "contributions": [
+    {
+      "title": "International Trade and Economic Geography",
+      "laureate_ids": [
+        "paul-krugman"
+      ],
+      "tags": [
+        "international-trade",
+        "economic-geography",
+        "increasing-returns",
+        "core-periphery"
+      ],
+      "story": {
+        "question": {
+          "text": "Why do similar countries trade similar products, and why do firms and people concentrate economic activity in some places rather than others?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Krugman developed models in which economies of scale and consumers' preference for variety explain intra-industry trade, then applied related mechanisms of scale and transport costs to the location of firms and labour.",
+          "sources": [
+            "krugman-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech",
+            "krugman-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The work integrated international trade and economic geography, providing an account of trade among similar countries and of self-reinforcing urban concentration and core-periphery outcomes.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

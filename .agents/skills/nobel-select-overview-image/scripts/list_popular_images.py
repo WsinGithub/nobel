@@ -25,6 +25,7 @@ from urllib.parse import urlsplit, urlunsplit
 MANIFEST_VERSION = 1
 SOURCE_ORDER = (
     "popular-information",
+    "illustrated-information",
     "press-release",
     "scientific-background",
     "presentation-speech",
@@ -268,6 +269,23 @@ class FigureParser(HTMLParser):
                 self.credit_depth += 1
             if tag in {"img", "source"}:
                 self.figure["variants"].extend(image_variants(tag, attributes))
+        elif tag == "img" and self.article_depth > 0:
+            # Older Nobel "Illustrated Presentation" pages often place
+            # content images directly in the article without <figure>.
+            # Treat each such image as a reviewable figure candidate while
+            # retaining ancestor classes for the usual conservative filters.
+            self.figures.append(
+                {
+                    "figure_class": classes,
+                    "ancestor_classes": clean_text(
+                        " ".join(item[1] for item in self.stack if item[1])
+                    ),
+                    "inside_article": True,
+                    "variants": image_variants(tag, attributes),
+                    "caption_parts": [],
+                    "credit_parts": [],
+                }
+            )
 
         if tag not in VOID_TAGS:
             self.stack.append((tag, classes, is_credit))

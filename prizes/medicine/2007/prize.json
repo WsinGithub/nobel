@@ -1,0 +1,498 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2007",
+  "category": "medicine",
+  "year": 2007,
+  "title": "The Nobel Prize in Physiology or Medicine 2007",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2007 was awarded jointly to Mario R. Capecchi, Sir Martin J. Evans and Oliver Smithies \"for their discoveries of principles for introducing specific gene modifications in mice by the use of embryonic stem cells\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "mario-r-capecchi",
+      "name": "Mario R. Capecchi",
+      "share": "1/3",
+      "motivation": "for their discoveries of principles for introducing specific gene modifications in mice by the use of embryonic stem cells",
+      "born": {
+        "date": "1937-10-06",
+        "country": "IT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Utah",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "DNA carries organisms' genomes and also determines their vital processes. The ability to artificially alter DNA opens the way to both new scientific understanding and new treatment methods for various illnesses. In the early 1980s, Mario Capecchi discovered that sections of DNA that had been inserted into the cell nuclei of mammals could be incorporated into the cell's genome. In 1986, Capecchi and Oliver Smithies successfully achieved specific modifications in the genomes of mice. By inactivating specific genes, their functions could be determined."
+      },
+      "facts_source_id": "capecchi-facts",
+      "role": {
+        "summary": "Developed gene targeting in mammalian cells and positive-negative selection for targeted mouse mutations.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "capecchi-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
+    },
+    {
+      "id": "sir-martin-j-evans",
+      "name": "Sir Martin J. Evans",
+      "share": "1/3",
+      "motivation": "for their discoveries of principles for introducing specific gene modifications in mice by the use of embryonic stem cells",
+      "born": {
+        "date": "1941-01-01",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Cardiff University",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "DNA carries organisms' genomes and also determines their vital processes. The ability to artificially alter DNA opens the way to both new scientific understanding and new treatment methods for various illnesses. In 1981 Evans managed to cultivate what are referred to as embryonic stem cells from mice. This achievement opened the way to producing living mice with modified genomes. This advancement allowed Mario Capecchi and Oliver Smithies to breed live mice with specific genes inactivated, making it possible to elucidate these genes' functions."
+      },
+      "facts_source_id": "evans-facts",
+      "role": {
+        "summary": "Established embryonic stem-cell culture and germline transmission, enabling engineered mice.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "evans-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
+    },
+    {
+      "id": "oliver-smithies",
+      "name": "Oliver Smithies",
+      "share": "1/3",
+      "motivation": "for their discoveries of principles for introducing specific gene modifications in mice by the use of embryonic stem cells",
+      "born": {
+        "date": "1925-06-23",
+        "country": "GB"
+      },
+      "died": {
+        "date": "2017-01-10",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of North Carolina",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "DNA carries organisms' genomes and also determines their vital processes. The ability to artificially alter DNA opens the way to both new scientific understanding and new treatment methods for various illnesses. In conjunction with attempts to find treatment methods for hereditary blood diseases, Smithies discovered that a disease-causing gene could be modified. In 1986, Smithies and Mario Capecchi were able to achieve specific modifications in the genomes of mice. By inactivating specific genes, their functions could be determined."
+      },
+      "facts_source_id": "smithies-facts",
+      "role": {
+        "summary": "Applied homologous recombination to targeted gene modification and disease-relevant mouse genetics.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "smithies-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "capecchi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "mario-r-capecchi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/capecchi/facts/",
+          "path": "sources/capecchi-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "evans-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-martin-j-evans"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/evans/facts/",
+          "path": "sources/evans-facts_2026-07-27.html"
+        }
+      ],
+      "title": "Embryonic Stem Cells: The Mouse Source  Vehicle for Mammalian Genetics and Beyond"
+    },
+    {
+      "id": "smithies-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "oliver-smithies"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/smithies/facts/",
+          "path": "sources/smithies-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Making model mice",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-medicineprize2007.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Gene Modification in Mice",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2007.pdf",
+          "path": "sources/advanced-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "capecchi-nobel-lecture",
+      "title": "Gene Targeting 1977 - Present",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "mario-r-capecchi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/capecchi/lecture/",
+          "path": "sources/capecchi-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "capecchi-lecture-slides",
+      "title": "Gene Targeting 1977 - Present",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "mario-r-capecchi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/capecchi-slides.pdf",
+          "path": "sources/capecchi-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "evans-nobel-lecture",
+      "title": "Embryonic Stem Cells: The Mouse Source  Vehicle for Mammalian Genetics and Beyond",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-martin-j-evans"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/evans/lecture/",
+          "path": "sources/evans-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "evans-lecture-slides",
+      "title": "Embryonic Stem Cells: The Mouse Source  Vehicle for Mammalian Genetics and Beyond",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-martin-j-evans"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/evans-slides.pdf",
+          "path": "sources/evans-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "smithies-nobel-lecture",
+      "title": "Turning Pages",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "oliver-smithies"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2007/smithies/lecture/",
+          "path": "sources/smithies-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "smithies-lecture-slides",
+      "title": "Turning Pages",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "oliver-smithies"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/smithies-slides.pdf",
+          "path": "sources/smithies-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "capecchi-lecture-document",
+      "title": "Gene Targeting 1977 - Present",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "mario-r-capecchi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/capecchi_lecture.pdf",
+          "path": "sources/capecchi-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "evans-lecture-document",
+      "title": "Embryonic Stem Cells: The Mouse Source  Vehicle for Mammalian Genetics and Beyond",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-martin-j-evans"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/evans_lecture.pdf",
+          "path": "sources/evans-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "smithies-lecture-document",
+      "title": "Turning Pages",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "oliver-smithies"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/smithies_lecture.pdf",
+          "path": "sources/smithies-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Targeted Gene Modification in Mice",
+    "one_liner": "How embryonic stem cells and gene targeting made knockout mice into precise models of biology and disease.",
+    "tags": [
+      "gene-targeting",
+      "embryonic-stem-cells",
+      "knockout-mice"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-e1e6e6b7282c_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "A diagram connecting homologous recombination in a mammalian cell with embryonic stem-cell culture and an early mouse embryo.",
+      "caption": "Gene targeting combines homologous recombination with embryonic stem cells to create mice with defined genetic changes.",
+      "credit": "© The Nobel Committee for Physiology or Medicine"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Embryonic stem cells as vehicles for engineered mice",
+      "laureate_ids": [
+        "sir-martin-j-evans"
+      ],
+      "tags": [
+        "empirical",
+        "engineering"
+      ],
+      "story": {
+        "question": {
+          "text": "How can a genetically modified cell give rise to a living mouse and pass the modification to its offspring?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Evans established mouse embryonic stem-cell culture and showed that the cells could contribute to the germ line after blastocyst injection.",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Embryonic stem cells supplied the essential vehicle for making mice with defined genome modifications.",
+          "sources": [
+            "scientific-background",
+            "press-release"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Homologous recombination for targeted gene modification",
+      "laureate_ids": [
+        "mario-r-capecchi",
+        "oliver-smithies"
+      ],
+      "tags": [
+        "empirical",
+        "engineering"
+      ],
+      "story": {
+        "question": {
+          "text": "Could a chosen gene sequence in the mammalian genome be altered instead of adding DNA at an unpredictable site?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Capecchi and Smithies developed methods that used homologous recombination to target genes, enabling defined changes in mouse embryonic stem cells.",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Gene targeting and knockout technology made it possible to determine gene function and create disease-relevant mouse models.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    }
+  ]
+}

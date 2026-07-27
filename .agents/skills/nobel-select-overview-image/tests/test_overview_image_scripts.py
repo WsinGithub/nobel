@@ -58,6 +58,15 @@ PRESS_HTML = """<!doctype html>
 </article>
 """
 
+ILLUSTRATED_HTML = """<!doctype html>
+<article>
+  <p>
+    <img src="https://www.nobelprize.org/uploads/2026/illustrated-overview.jpg"
+         alt="Illustrated overview" width="1200" height="700">
+  </p>
+</article>
+"""
+
 
 def write_json(path: Path, data: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -155,6 +164,59 @@ def non_figure_content(prize: dict) -> dict:
 
 
 class ManifestTests(unittest.TestCase):
+    def test_prize_manifest_includes_illustrated_information(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            prize_path, _ = make_repo(root)
+            prize = json.loads(prize_path.read_text(encoding="utf-8"))
+            illustrated_path = (
+                prize_path.parent
+                / "sources"
+                / "illustrated-information_2026-07-24.html"
+            )
+            illustrated_path.write_text(ILLUSTRATED_HTML, encoding="utf-8")
+            prize["sources"].append(
+                {
+                    "id": "illustrated-information",
+                    "kind": "illustrated-information",
+                    "representations": [
+                        {
+                            "format": "html",
+                            "url": (
+                                "https://www.nobelprize.org/prizes/physics/2025/"
+                                "illustrated-information/"
+                            ),
+                            "path": (
+                                "sources/"
+                                "illustrated-information_2026-07-24.html"
+                            ),
+                        }
+                    ],
+                }
+            )
+            write_json(prize_path, prize)
+
+            manifest = list_images.build_manifest("physics/2025", root)
+
+            self.assertEqual(
+                [document["source_id"] for document in manifest["documents"]],
+                [
+                    "popular-information",
+                    "illustrated-information",
+                    "press-release",
+                ],
+            )
+            illustrated = next(
+                item
+                for item in manifest["candidates"]
+                if item["source_id"] == "illustrated-information"
+            )
+            self.assertEqual(
+                illustrated["url"],
+                "https://www.nobelprize.org/uploads/2026/illustrated-overview.jpg",
+            )
+            self.assertFalse(illustrated["hard_reject"])
+
     def test_prize_manifest_orders_sources_selects_largest_and_deduplicates(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

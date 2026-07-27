@@ -1,0 +1,230 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2006",
+  "category": "chemistry",
+  "year": 2006,
+  "title": "The Nobel Prize in Chemistry 2006",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2006 was awarded to Roger D. Kornberg \"for his studies of the molecular basis of eukaryotic transcription\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "roger-d-kornberg",
+      "name": "Roger D. Kornberg",
+      "share": "1/1",
+      "motivation": "for his studies of the molecular basis of eukaryotic transcription",
+      "born": {
+        "date": "1947-04-24",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "An organism's genes are stored inside DNA molecules. From DNA, genes are transferred to RNA and then converted during protein formation. In the case of bacteria without cell nuclei, the process by which information stored in DNA is transferred to RNA was mapped during the 1960s. Concerning organisms with cells with delimited nuclei (eukaryotic cells), Roger Kornberg succeeded in mapping the process by studying yeast in the first decade of the new millennium. His contributions included determining the structure of the enzyme active in the process–RNA polymerase– and creating images of how the RNA molecule is constructed."
+      },
+      "facts_source_id": "kornberg-facts",
+      "role": {
+        "summary": "Mapped eukaryotic transcription at molecular resolution by determining RNA polymerase structure and visualising RNA construction.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "kornberg-facts",
+          "popular-information",
+          "advanced-information"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2006/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kornberg-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "roger-d-kornberg"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2006/kornberg/facts/",
+          "path": "sources/kornberg-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2006/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2006/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "advanced-information",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2006/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2006.pdf",
+          "path": "sources/advanced-chemistryprize2006_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kornberg-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "The Molecular Basis of Eukaryotic Transcription",
+      "laureate_ids": [
+        "roger-d-kornberg"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2006/kornberg/lecture/",
+          "path": "sources/kornberg-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kornberg-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "title": "The Molecular Basis of Eukaryotic Transcription",
+      "laureate_ids": [
+        "roger-d-kornberg"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kornberg_lecture.pdf",
+          "path": "sources/kornberg-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kornberg-lecture-slides",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "title": "The Molecular Basis of Eukaryotic Transcription",
+      "laureate_ids": [
+        "roger-d-kornberg"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kornberg-slides.pdf",
+          "path": "sources/kornberg-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Eukaryotic Transcription",
+    "one_liner": "Molecular snapshots of RNA polymerase explain how genetic information is copied from DNA into RNA.",
+    "tags": [
+      "gene-expression",
+      "rna-polymerase",
+      "structural-biology"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "advanced-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-d0a7640f7391_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "RNA polymerase transcribing a DNA helix into a growing RNA strand.",
+      "caption": "The transcription process: RNA polymerase in white, DNA in blue and the growing RNA strand in red.",
+      "credit": "© The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "id": "molecular-snapshots-of-transcription",
+      "title": "Molecular snapshots of eukaryotic transcription",
+      "laureate_ids": [
+        "roger-d-kornberg"
+      ],
+      "tags": [
+        "eukaryotic-transcription",
+        "rna-polymerase",
+        "structural-biology"
+      ],
+      "story": {
+        "question": {
+          "text": "How is genetic information copied from DNA into messenger RNA in cells with defined nuclei?",
+          "sources": [
+            "popular-information",
+            "advanced-information"
+          ]
+        },
+        "advance": {
+          "text": "Kornberg determined RNA polymerase structure and produced molecular images that show RNA being constructed during transcription.",
+          "sources": [
+            "kornberg-facts",
+            "popular-information"
+          ]
+        },
+        "significance": {
+          "text": "The work made the molecular mechanisms governing transcription intelligible and supports understanding of gene expression in eukaryotes.",
+          "sources": [
+            "popular-information",
+            "advanced-information"
+          ]
+        }
+      }
+    }
+  ]
+}

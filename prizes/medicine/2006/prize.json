@@ -1,0 +1,337 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2006",
+  "category": "medicine",
+  "year": 2006,
+  "title": "The Nobel Prize in Physiology or Medicine 2006",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2006 was awarded jointly to Andrew Z. Fire and Craig C. Mello \"for their discovery of RNA interference - gene silencing by double-stranded RNA\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "andrew-z-fire",
+      "name": "Andrew Z. Fire",
+      "share": "1/2",
+      "motivation": "for their discovery of RNA interference - gene silencing by double-stranded RNA",
+      "born": {
+        "date": "1959-04-27",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University School of Medicine",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "RNA has multiple functions. Among these, messenger RNA carries genetic information from DNA to protein formation. RNA is often a single-stranded spiral, but also exists in double-stranded form. In 1998, Andrew Fire and Craig Mello discovered through their studies of the roundworm C. elegans a phenomenon dubbed RNA interference. In this phenomenon, double-stranded RNA blocks messenger RNA so that certain genetic information is not converted during protein formation. This silences these genes, i.e. renders them inactive. The phenomenon plays an important regulatory role within a genome."
+      },
+      "facts_source_id": "fire-facts",
+      "role": {
+        "summary": "Co-discovered that double-stranded RNA can trigger potent, sequence-specific silencing of matching genes in C. elegans.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "fire-facts",
+          "press-release",
+          "popular-information"
+        ]
+      }
+    },
+    {
+      "id": "craig-c-mello",
+      "name": "Craig C. Mello",
+      "share": "1/2",
+      "motivation": "for their discovery of RNA interference - gene silencing by double-stranded RNA",
+      "born": {
+        "date": "1960-10-18",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Massachusetts Medical School",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "RNA has multiple functions. Among these, messenger RNA carries genetic information from DNA to protein formation. RNA is often a single-stranded spiral, but also exists in double-stranded form. In 1998, Craig Mello and Andrew Fire discovered through their studies of the roundworm C. elegans a phenomenon dubbed RNA interference. In this phenomenon, double-stranded RNA blocks messenger RNA so that certain genetic information is not converted during protein formation. This silences these genes, i.e. renders them inactive. The phenomenon plays an important regulatory role within a genome."
+      },
+      "facts_source_id": "mello-facts",
+      "role": {
+        "summary": "Co-discovered that double-stranded RNA can trigger potent, sequence-specific silencing of matching genes in C. elegans.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "mello-facts",
+          "press-release",
+          "popular-information"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2006/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fire-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "andrew-z-fire"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2006/fire/facts/",
+          "path": "sources/fire-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mello-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "craig-c-mello"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2006/mello/facts/",
+          "path": "sources/mello-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physiology or Medicine 2006",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2006/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Physiology or Medicine 2006",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2006/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fire-nobel-lecture",
+      "title": "Gene Silencing by Double Stranded RNA",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "andrew-z-fire"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2006/fire/lecture/",
+          "path": "sources/fire-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "The Nobel Prize in Physiology or Medicine 2006",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2006/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Nobel Prize in Physiology or Medicine 2006 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2006/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "fire-nobel-lecture-transcript",
+      "title": "Gene Silencing by Double Stranded RNA",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "andrew-z-fire"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fire_lecture.pdf",
+          "path": "sources/fire-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fire-lecture-slides",
+      "title": "Gene Silencing by Double Stranded RNA",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "andrew-z-fire"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fire-slides.pdf",
+          "path": "sources/fire-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mello-nobel-lecture",
+      "title": "Return to the RNAi World: Rethinking Gene Expression and Evolution",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "craig-c-mello"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2006/mello/lecture/",
+          "path": "sources/mello-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mello-nobel-lecture-transcript",
+      "title": "Return to the RNAi World: Rethinking Gene Expression and Evolution",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "craig-c-mello"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mello_lecture.pdf",
+          "path": "sources/mello-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mello-lecture-slides",
+      "title": "Return to the RNAi World: Rethinking Gene Expression and Evolution",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "craig-c-mello"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mello-slides.pdf",
+          "path": "sources/mello-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "RNA Interference",
+    "one_liner": "Double-stranded RNA can trigger sequence-specific mRNA degradation, revealing a fundamental mechanism of gene regulation.",
+    "tags": [
+      "rna-interference",
+      "gene-regulation",
+      "gene-silencing"
+    ],
+    "sources": [
+      "press-release",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-585075c078c2_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram of RNA interference, in which double-stranded RNA leads to the breakdown of messenger RNA for a specific gene.",
+      "caption": "Double-stranded RNA can break down the messenger RNA for a specific gene, stopping protein production.",
+      "credit": "© The Nobel Assembly at Karolinska Institutet"
+    }
+  },
+  "contributions": [
+    {
+      "title": "RNA interference by double-stranded RNA",
+      "laureate_ids": [
+        "andrew-z-fire",
+        "craig-c-mello"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the activity of a specific gene be switched off after its information has been copied into messenger RNA?",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Fire and Mello showed in C. elegans that double-stranded RNA matching a gene can eliminate its messenger RNA, producing potent and sequence-specific gene silencing.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        },
+        "significance": {
+          "text": "The discovery revealed a natural mechanism of gene regulation and created a widely used way to study gene function, with potential therapeutic applications.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      },
+      "tags": [
+        "rna-interference",
+        "gene-silencing",
+        "gene-regulation"
+      ]
+    }
+  ]
+}

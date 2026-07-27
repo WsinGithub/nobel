@@ -1,0 +1,543 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2008",
+  "category": "medicine",
+  "year": 2008,
+  "title": "The Nobel Prize in Physiology or Medicine 2008",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2008 was divided, one half awarded to Harald zur Hausen \"for his discovery of human papilloma viruses causing cervical cancer\", the other half jointly to Françoise Barré-Sinoussi and Luc Montagnier \"for their discovery of human immunodeficiency virus\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "harald-zur-hausen",
+      "name": "Harald zur Hausen",
+      "share": "1/2",
+      "motivation": "for his discovery of human papilloma viruses causing cervical cancer",
+      "born": {
+        "date": "1936-03-11",
+        "country": "DE"
+      },
+      "died": {
+        "date": "2023-05-28",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "German Cancer Research Center",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "The growth, division, and death of living cells are regulated by their genes. If these functions are out of balance, tumors can form. One reason for this may be the incorporation of virus genes into the genes of host cells. Harald zur Hausen demonstrated in 1983 that cervical cancer in humans is caused by certain types of papilloma viruses (wart viruses), the genes from which are incorporated into the host cells' DNA. This discovery made it possible to develop a vaccine against cervical cancer, which had been the second most common tumor disease in women."
+      },
+      "facts_source_id": "hausen-facts",
+      "role": {
+        "summary": "Challenged the prevailing explanation for cervical cancer and established that specific human papilloma viruses cause it.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "hausen-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "illustrated-information",
+          "hausen-nobel-lecture",
+          "hausen-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "francoise-barre-sinoussi",
+      "name": "Françoise Barré-Sinoussi",
+      "share": "1/4",
+      "motivation": "for their discovery of human immunodeficiency virus",
+      "born": {
+        "date": "1947-07-30",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Regulation of Retroviral Infections Unit, Virology Department, Institut Pasteur",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "Retroviruses are viruses whose genomes consist of RNA and whose genes can be incorporated into host cells' DNA. In 1983, Françoise Barré-Sinoussi and Luc Montaigner discovered a retrovirus in patients with swollen lymph glands that attacked lymphocytes–a kind of blood cell that is very important to the body's immune system. The retrovirus, later named Human Immunodeficiency Virus (HIV), proved to be the cause of the immunodeficiency disease AIDS. This discovery has been crucial in radically improving treatment methods for AIDS sufferers."
+      },
+      "facts_source_id": "barre-sinoussi-facts",
+      "role": {
+        "summary": "With Luc Montagnier, identified the retrovirus later named HIV in patients with swollen lymph glands.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "barre-sinoussi-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "illustrated-information",
+          "barre-sinoussi-nobel-lecture",
+          "barre-sinoussi-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "luc-montagnier",
+      "name": "Luc Montagnier",
+      "share": "1/4",
+      "motivation": "for their discovery of human immunodeficiency virus",
+      "born": {
+        "date": "1932-08-18",
+        "country": "FR"
+      },
+      "died": {
+        "date": "2022-02-08",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "World Foundation for AIDS Research and Prevention",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "Retroviruses are viruses whose genomes consist of RNA and whose genes can be incorporated into host cells' DNA. In 1983, Luc Montaigner and Françoise Barré-Sinoussi discovered a retrovirus in patients with swollen lymph glands that attacked lymphocytes–a kind of blood cell that is very important to the body's immune system. The retrovirus, later named Human Immunodeficiency Virus (HIV), proved to be the cause of the immunodeficiency disease AIDS. This discovery has been crucial in radically improving treatment methods for AIDS sufferers."
+      },
+      "facts_source_id": "montagnier-facts",
+      "role": {
+        "summary": "With Françoise Barré-Sinoussi, discovered the retrovirus that was shown to cause AIDS and became known as HIV.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "montagnier-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "illustrated-information",
+          "montagnier-nobel-lecture",
+          "montagnier-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/summary/",
+          "path": "sources/nobel-prize-medicine-2008-summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hausen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "harald-zur-hausen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/hausen/facts/",
+          "path": "sources/hausen-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "barre-sinoussi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "francoise-barre-sinoussi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/barre-sinoussi/facts/",
+          "path": "sources/barre-sinoussi-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "montagnier-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "luc-montagnier"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/montagnier/facts/",
+          "path": "sources/montagnier-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physiology or Medicine 2008",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-3.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Physiology or Medicine 2008",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-medicineprize2008.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2008.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "title": "Illustrated Presentation",
+      "kind": "illustrated-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/illustrated-information/",
+          "path": "sources/illustrated-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The 2008 Nobel Prize in Physiology or Medicine - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hausen-nobel-lecture",
+      "title": "The Search for Infectious Causes of Human Cancers: Where and Why",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "harald-zur-hausen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/hausen/lecture/",
+          "path": "sources/hausen-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hausen-nobel-lecture-transcript",
+      "title": "The Search for Infectious Causes of Human Cancers: Where and Why",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "harald-zur-hausen"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hausen_lecture.pdf",
+          "path": "sources/hausen-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hausen-lecture-slides",
+      "title": "The Search for Infectious Causes of Human Cancers: Where and Why",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "harald-zur-hausen"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hausen_slides.pdf",
+          "path": "sources/hausen-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "barre-sinoussi-nobel-lecture",
+      "title": "HIV: a Discovery Opening the Road to Novel Scientific Achievements and Global Health Improvement",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "francoise-barre-sinoussi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/barre-sinoussi/lecture/",
+          "path": "sources/barre-sinoussi-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "barre-sinoussi-nobel-lecture-transcript",
+      "title": "HIV: a Discovery Opening the Road to Novel Scientific Achievements and Global Health Improvement",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "francoise-barre-sinoussi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/barre-sinoussi_lecture.pdf",
+          "path": "sources/barre-sinoussi-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "barre-sinoussi-lecture-slides",
+      "title": "HIV: a Discovery Opening the Road to Novel Scientific Achievements and Global Health Improvement",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "francoise-barre-sinoussi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/barre-sinoussi-slides.pdf",
+          "path": "sources/barre-sinoussi-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "montagnier-nobel-lecture",
+      "title": "25 Years after HIV Discovery: Prospects for Cure and Vaccine",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "luc-montagnier"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2008/montagnier/lecture/",
+          "path": "sources/montagnier-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "montagnier-nobel-lecture-transcript",
+      "title": "25 Years after HIV Discovery: Prospects for Cure and Vaccine",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "luc-montagnier"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/montagnier_lecture.pdf",
+          "path": "sources/montagnier-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "montagnier-lecture-slides",
+      "title": "25 Years after HIV Discovery: Prospects for Cure and Vaccine",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "luc-montagnier"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/montagnier_slides.pdf",
+          "path": "sources/montagnier-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Viruses Behind Cancer and AIDS",
+    "one_liner": "Discoveries of HPV and HIV revealed the viral causes of cervical cancer and AIDS, enabling prevention, diagnosis and treatment.",
+    "tags": [
+      "human-papilloma-virus",
+      "hiv",
+      "cervical-cancer",
+      "aids",
+      "virology"
+    ],
+    "sources": [
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "illustrated-information",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/illustrated-information-overview-image-a2f43d66b2ae_2026-07-27.jpg",
+      "source_id": "illustrated-information",
+      "alt": "Illustrations comparing human papillomavirus (HPV) and human immunodeficiency virus (HIV).",
+      "caption": "HPV and HIV, the two disease-causing viruses recognised by the 2008 medicine prize.",
+      "credit": "Illustrations and layout: Annika Röhl and Bengt Gullbing. © 2008 The Nobel Committee for Physiology or Medicine at Karolinska Institutet."
+    }
+  },
+  "contributions": [
+    {
+      "title": "Human papilloma viruses cause cervical cancer",
+      "laureate_ids": [
+        "harald-zur-hausen"
+      ],
+      "story": {
+        "question": {
+          "text": "What causes cervical cancer?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "illustrated-information"
+          ]
+        },
+        "advance": {
+          "text": "Harald zur Hausen challenged the prevailing herpes-virus hypothesis and demonstrated that specific human papilloma viruses cause cervical cancer.",
+          "sources": [
+            "hausen-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "illustrated-information"
+          ]
+        },
+        "significance": {
+          "text": "The causal link made it possible to develop vaccines against the viral types responsible for most cervical cancers.",
+          "sources": [
+            "hausen-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      },
+      "tags": [
+        "human-papilloma-virus",
+        "cervical-cancer",
+        "cancer-prevention"
+      ]
+    },
+    {
+      "title": "Human immunodeficiency virus causes AIDS",
+      "laureate_ids": [
+        "francoise-barre-sinoussi",
+        "luc-montagnier"
+      ],
+      "story": {
+        "question": {
+          "text": "What infectious agent causes the newly recognized acquired immunodeficiency syndrome?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "illustrated-information"
+          ]
+        },
+        "advance": {
+          "text": "Françoise Barré-Sinoussi and Luc Montagnier discovered a retrovirus in patients with swollen lymph glands; it was later named HIV and shown to cause AIDS.",
+          "sources": [
+            "barre-sinoussi-facts",
+            "montagnier-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "illustrated-information"
+          ]
+        },
+        "significance": {
+          "text": "Identifying HIV enabled diagnostic tests and helped radically improve treatment methods for people with AIDS.",
+          "sources": [
+            "barre-sinoussi-facts",
+            "montagnier-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      },
+      "tags": [
+        "hiv",
+        "aids",
+        "retrovirology"
+      ]
+    }
+  ]
+}

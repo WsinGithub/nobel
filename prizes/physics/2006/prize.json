@@ -1,0 +1,339 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2006",
+  "category": "physics",
+  "year": 2006,
+  "title": "The Nobel Prize in Physics 2006",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2006 was awarded jointly to John C. Mather and George F. Smoot \"for their discovery of the blackbody form and anisotropy of the cosmic microwave background radiation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "john-c-mather",
+      "name": "John C. Mather",
+      "share": "1/2",
+      "motivation": "for their discovery of the blackbody form and anisotropy of the cosmic microwave background radiation",
+      "born": {
+        "date": "1946-08-07",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "NASA Goddard Space Flight Center",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Various types of particles and radiation travel through outer space, including cosmic background radiation, which has been carefully studied through measurements from the COBE satellite. John Mather, a driving force in the project, had particular responsibility for a part that in 1989 indicated that cosmic background radiation’s spectrum corresponds to black-body radiation—radiation emitted by a dark, glowing body. The result provided evidence that the background radiation is a remnant from the creation of the universe in the Big Bang."
+      },
+      "facts_source_id": "mather-facts",
+      "role": {
+        "summary": "Drove the COBE project and led the measurement that established the cosmic background radiation’s black-body spectrum.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "mather-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "mather-nobel-lecture",
+          "mather-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "george-f-smoot",
+      "name": "George F. Smoot",
+      "share": "1/2",
+      "motivation": "for their discovery of the blackbody form and anisotropy of the cosmic microwave background radiation",
+      "born": {
+        "date": "1945-02-20",
+        "country": "US"
+      },
+      "died": {
+        "date": "2025-09-18",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, Berkeley",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Various types of particles and radiation travel through outer space, including cosmic background radiation, which has been carefully studied through measurements from the COBE satellite. George Smoot led a project that in 1992 was able to point out small variations in radiation in different directions. This provides a clue to how stars and other heavenly bodies have come into existence. The variations can be explained by a kind of quantum mechanical fluctuations that have caused matter in certain places to form clumps that then have grown because of gravitation."
+      },
+      "facts_source_id": "smoot-facts",
+      "role": {
+        "summary": "Led the COBE analysis that revealed minute directional variations in the cosmic microwave background radiation.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "smoot-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "smoot-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2006/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mather-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-c-mather"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2006/mather/facts/",
+          "path": "sources/mather-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "smoot-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "george-f-smoot"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2006/smoot/facts/",
+          "path": "sources/smoot-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2006/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2006/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2006-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific background to the Nobel Prize in Physics 2006",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2006/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2006-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2006/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mather-nobel-lecture",
+      "title": "From the Big Bang to the Nobel Prize and Beyond",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-c-mather"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2006/mather/lecture/",
+          "path": "sources/mather-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mather-lecture-slides",
+      "title": "From the Big Bang to the Nobel Prize and Beyond",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-c-mather"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mather-slides.pdf",
+          "path": "sources/mather-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mather-lecture-document",
+      "title": "From the Big Bang to the Nobel Prize and Beyond",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-c-mather"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mather_lecture.pdf",
+          "path": "sources/mather-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "smoot-nobel-lecture",
+      "title": "Cosmic Microwave Background Radiation Anisotropies: Their Discovery and Utilization",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "george-f-smoot"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2006/smoot/lecture/",
+          "path": "sources/smoot-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "smoot-lecture-document",
+      "title": "Cosmic Microwave Background Radiation Anisotropies: Their Discovery and Utilization",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "george-f-smoot"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/smoot_lecture.pdf",
+          "path": "sources/smoot-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cosmic Microwave Background",
+    "one_liner": "COBE measurements revealed the Big Bang’s thermal afterglow and the tiny variations that seeded cosmic structure.",
+    "tags": [
+      "cosmology",
+      "cosmic-microwave-background",
+      "space-observatories"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-5fcdb6c48f65_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "The COBE satellite observing the cosmic microwave background in all directions around Earth.",
+      "caption": "The COBE satellite measured the cosmic microwave background in every direction.",
+      "credit": "© The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "COBE’s precision portrait of the cosmic microwave background",
+      "laureate_ids": [
+        "john-c-mather",
+        "george-f-smoot"
+      ],
+      "story": {
+        "question": {
+          "text": "What can the universe’s cosmic microwave background radiation reveal about its origin and the formation of stars and galaxies?",
+          "sources": [
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "COBE measurements established the radiation’s black-body spectrum and revealed small variations in its temperature across the sky.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The spectrum provided evidence of a Big Bang remnant, while the variations supplied a clue to the clumping of matter that grew into celestial structures.",
+          "sources": [
+            "mather-facts",
+            "smoot-facts",
+            "popular-information"
+          ]
+        }
+      }
+    }
+  ]
+}
