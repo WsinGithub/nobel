@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1968",
+  "category": "chemistry",
+  "year": 1968,
+  "title": "The Nobel Prize in Chemistry 1968",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1968 was awarded to Lars Onsager \"for the discovery of the reciprocal relations bearing his name, which are fundamental for the thermodynamics of irreversible processes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "lars-onsager",
+      "name": "Lars Onsager",
+      "share": "1/1",
+      "motivation": "for the discovery of the reciprocal relations bearing his name, which are fundamental for the thermodynamics of irreversible processes",
+      "born": { "date": "1903-11-27", "country": "NO" },
+      "died": { "date": "1976-10-05", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Yale University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Thermodynamics is about heat and its conversion into other forms of energy—basically involving statistical descriptions of atomic and molecular movements. Irreversible thermodynamic processes go in only one direction and not in the reverse. Lars Onsager analyzed mathematical equations for various irreversible thermodynamic processes and in 1931 found the connection that led him to formulate equations that came to be known as reciprocal relations. This allowed a complete description of irreversible processes."
+      },
+      "facts_source_id": "onsager-facts",
+      "role": {
+        "summary": "Derived reciprocal relations that connect coupled irreversible flows and make their thermodynamics tractable.",
+        "tags": ["conceptual"],
+        "sources": ["onsager-facts", "ceremony-speech", "onsager-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1968/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "onsager-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["lars-onsager"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1968/onsager/facts/", "path": "sources/onsager-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1968/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "onsager-nobel-lecture",
+      "title": "The Motion of Ions: Principles and Concepts",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["lars-onsager"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1968/onsager/lecture/", "path": "sources/onsager-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "onsager-lecture-document",
+      "title": "The Motion of Ions: Principles and Concepts",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["lars-onsager"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/onsager-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Reciprocal relations",
+    "one_liner": "Onsager showed how coupled, one-way processes such as heat flow and diffusion obey reciprocal mathematical relationships.",
+    "tags": ["thermodynamics", "non-equilibrium", "statistical-mechanics", "transport"],
+    "sources": ["onsager-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Reciprocal relations for irreversible processes",
+      "laureate_ids": ["lars-onsager"],
+      "tags": ["thermodynamics", "non-equilibrium", "statistical-mechanics", "transport"],
+      "story": {
+        "question": {
+          "text": "How can simultaneous, irreversible flows such as heat conduction and diffusion be described when they influence one another?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Onsager formulated reciprocal connections between coefficients in appropriately written flow equations, using statistical-mechanical reasoning about fluctuations and their return to equilibrium.",
+          "sources": ["onsager-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The relations made a complete theoretical description of irreversible processes possible and later became central to applications across physics, chemistry, biology, and technology.",
+          "sources": ["onsager-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

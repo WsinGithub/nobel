@@ -1,0 +1,99 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1968",
+  "category": "physics",
+  "year": 1968,
+  "title": "The Nobel Prize in Physics 1968",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1968 was awarded to Luis Walter Alvarez \"for his decisive contributions to elementary particle physics, in particular the discovery of a large number of resonance states, made possible through his development of the technique of using hydrogen bubble chamber and data analysis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "luis-walter-alvarez",
+      "name": "Luis Walter Alvarez",
+      "share": "1/1",
+      "motivation": "for his decisive contributions to elementary particle physics, in particular the discovery of a large number of resonance states, made possible through his development of the technique of using hydrogen bubble chamber and data analysis",
+      "born": { "date": "1911-06-13", "country": "US" },
+      "died": { "date": "1988-09-01", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Opportunities to investigate our world’s smallest components were revolutionized by C.T.R. Wilson’s invention of the cloud chamber and Donald Glaser’s invention of the bubble chamber. In these devices electrically charged particles leave trails behind them. In the latter part of the 1950s, Luis Alvarez further developed the bubble chamber by using liquid hydrogen. He also developed new measurement systems and computer-based methods for analyzing large quantities of data. This has led to the discovery of a number of previously unknown particles."
+      },
+      "facts_source_id": "alvarez-facts",
+      "role": {
+        "summary": "Developed the hydrogen bubble chamber and automated data-analysis methods that made short-lived particle resonances experimentally accessible.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["alvarez-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1968/summary/", "path": "sources/summary_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "alvarez-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["luis-walter-alvarez"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1968/alvarez/facts/", "path": "sources/alvarez-facts_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1968/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "alvarez-nobel-lecture",
+      "title": "Recent Developments in Particle Physics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["luis-walter-alvarez"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1968/alvarez/lecture/", "path": "sources/alvarez-nobel-lecture-page_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "alvarez-lecture-document",
+      "title": "Recent Developments in Particle Physics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["luis-walter-alvarez"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/alvarez-lecture.pdf", "path": "sources/alvarez-lecture_2026-07-27.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Bubble Chambers and Particle Resonances",
+    "one_liner": "Luis Alvarez combined a liquid-hydrogen bubble chamber with automated measurement and computer analysis to reveal a profusion of short-lived particle states.",
+    "tags": ["particle-physics", "bubble-chamber", "particle-resonances", "data-analysis", "experimental-physics"],
+    "sources": ["alvarez-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Hydrogen bubble-chamber particle physics",
+      "laureate_ids": ["luis-walter-alvarez"],
+      "tags": ["particle-physics", "bubble-chamber", "particle-resonances", "data-analysis", "high-energy-physics"],
+      "story": {
+        "question": { "text": "How could very short-lived particles be identified when their own tracks were too short to measure directly?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Alvarez developed a large liquid-hydrogen bubble chamber, automated scanning and measuring instruments, and computer methods for turning its photographs into analysable collision data.", "sources": ["alvarez-facts", "ceremony-speech"] },
+        "significance": { "text": "The resulting technique revealed many previously unknown particles, including a large number of resonance states, and made high-energy particle studies practicable at scale.", "sources": ["summary", "alvarez-facts", "ceremony-speech"] }
+      }
+    }
+  ]
+}

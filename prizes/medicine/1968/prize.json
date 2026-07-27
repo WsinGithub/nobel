@@ -1,0 +1,102 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1968",
+  "category": "medicine",
+  "year": 1968,
+  "title": "The Nobel Prize in Physiology or Medicine 1968",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1968 was awarded jointly to Robert W. Holley, Har Gobind Khorana and Marshall W. Nirenberg \"for their interpretation of the genetic code and its function in protein synthesis\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "How the genetic code directs protein synthesis",
+    "one_liner": "Holley, Khorana and Nirenberg revealed how nucleotide triplets are read and translated into the amino-acid sequences of proteins.",
+    "tags": ["genetic-code", "rna", "protein-synthesis", "molecular-biology"],
+    "sources": ["ceremony-speech", "illustrated-information"],
+    "figure": {
+      "path": "sources/illustrated-information-overview-manual_2026-07-27.png",
+      "source_id": "illustrated-information",
+      "alt": "A genetic-code table pairing RNA codons with amino acids, alongside a transfer RNA molecule reading an mRNA codon.",
+      "caption": "The genetic code translates RNA codons into amino acids, with transfer RNA connecting the two molecular languages.",
+      "credit": "Nobel Media"
+    }
+  },
+  "laureates": [
+    {
+      "id": "robert-w-holley",
+      "name": "Robert W. Holley",
+      "share": "1/3",
+      "motivation": "for their interpretation of the genetic code and its function in protein synthesis",
+      "born": {"date": "1922-01-28", "country": "US"},
+      "died": {"date": "1993-02-11", "country": "US"},
+      "affiliations_at_award": [{"organization": "Cornell University", "country": "US"}],
+      "work": {"official_text": "In the 1950s, it was established that genetic information is transferred from DNA to RNA, to protein. A sequence of three nucleotides in DNA–known as a codon–corresponds to a particular amino acid in a protein. The proteins are formed in what are known as ribosomes, which lie outside the cell nucleus. The transportation of amino acids to these ribosomes takes place with the help of a particular kind of RNA called transfer RNA or tRNA. There exists a special tRNA molecule for each codon. Robert Holley was the first person to successfully isolate tRNA and, in 1964, was also able to map its structure."},
+      "role": {"summary": "Isolated and determined the structure of alanine transfer RNA, identifying the adaptor that reads codons during protein synthesis.", "tags": ["empirical"], "sources": ["ceremony-speech", "holley-lecture"]},
+      "facts_source_id": "holley-facts"
+    },
+    {
+      "id": "har-gobind-khorana",
+      "name": "Har Gobind Khorana",
+      "share": "1/3",
+      "motivation": "for their interpretation of the genetic code and its function in protein synthesis",
+      "born": {"date": "1922-01-09", "country": "IN"},
+      "died": {"date": "2011-11-09", "country": "US"},
+      "affiliations_at_award": [{"organization": "University of Wisconsin", "country": "US"}],
+      "work": {"official_text": "In the 1950s, it was established that genetic information is transferred from DNA to RNA, to protein. One sequence of three nucleotides in DNA corresponds to a certain amino acid within a protein. How could this genetic code be cracked? After Marshall Nirenberg discovered the first piece of the puzzle, the remainder of the code was gradually revealed in the years that followed. Har Gobind Khorana made important contributions to this field by building different RNA chains with the help of enzymes. Using these enzymes, he was able to produce proteins. The amino acid sequences of these proteins then solved the rest of the puzzle."},
+      "role": {"summary": "Developed defined synthetic nucleic acids that enabled systematic assignment of codons to amino acids.", "tags": ["engineering", "empirical"], "sources": ["ceremony-speech", "khorana-lecture"]},
+      "facts_source_id": "khorana-facts"
+    },
+    {
+      "id": "marshall-w-nirenberg",
+      "name": "Marshall W. Nirenberg",
+      "share": "1/3",
+      "motivation": "for their interpretation of the genetic code and its function in protein synthesis",
+      "born": {"date": "1927-04-10", "country": "US"},
+      "died": {"date": "2010-01-15", "country": "US"},
+      "affiliations_at_award": [{"organization": "National Institutes of Health", "country": "US"}],
+      "work": {"official_text": "In the 1950s, it was established that genetic information is transferred from DNA to RNA, to protein. One sequence of three nucleotides in DNA corresponds to a certain amino acid within a protein. How could this genetic code be cracked? Marshall Nirenberg and Heinrich Matthaei produced a long RNA chain consisting of a single nucleotide. When this resulted in a long chain of a single amino acid, the first part of the genetic code puzzle fell into place. The remainder of the code was mapped out in the years that followed."},
+      "role": {"summary": "Used a simple synthetic RNA template to establish the first codon assignment and open experimental decoding of the genetic code.", "tags": ["conceptual", "empirical"], "sources": ["ceremony-speech", "nirenberg-lecture"]},
+      "facts_source_id": "nirenberg-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "experimental-decoding-of-the-genetic-code",
+      "title": "Experimental decoding of the genetic code",
+      "laureate_ids": ["har-gobind-khorana", "marshall-w-nirenberg"],
+      "tags": ["genetic-code", "synthetic-rna", "protein-synthesis"],
+      "story": {
+        "question": {"text": "How can the nucleotide language of nucleic acids be matched to the amino-acid language of proteins?", "sources": ["ceremony-speech", "illustrated-information"]},
+        "advance": {"text": "Nirenberg used a simple RNA template to obtain the first decoding result, and Khorana's defined synthetic nucleic acids enabled the remaining codon assignments.", "sources": ["ceremony-speech", "illustrated-information"]},
+        "significance": {"text": "The experiments established how triplet codons direct protein synthesis and made the information flow from nucleic acid to protein experimentally intelligible.", "sources": ["ceremony-speech", "illustrated-information"]}
+      }
+    },
+    {
+      "id": "transfer-rna-as-the-adaptor",
+      "title": "Transfer RNA as the adaptor in translation",
+      "laureate_ids": ["robert-w-holley"],
+      "tags": ["transfer-rna", "protein-synthesis", "rna-structure"],
+      "story": {
+        "question": {"text": "What molecule reads the genetic code and carries amino acids into protein synthesis?", "sources": ["ceremony-speech", "holley-lecture"]},
+        "advance": {"text": "Holley purified alanine transfer RNA and determined its chemical structure, defining a molecule that reads genetic information and transforms it into the protein alphabet.", "sources": ["ceremony-speech", "holley-lecture"]},
+        "significance": {"text": "The work connected codon interpretation with the molecular machinery that translates genetic information into proteins.", "sources": ["ceremony-speech", "illustrated-information"]}
+      }
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1968/summary/", "path": "sources/summary_2026-07-27.html"}]},
+    {"id": "holley-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["robert-w-holley"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1968/holley/facts/", "path": "sources/holley-facts_2026-07-27.html"}]},
+    {"id": "khorana-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["har-gobind-khorana"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1968/khorana/facts/", "path": "sources/khorana-facts_2026-07-27.html"}]},
+    {"id": "nirenberg-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["marshall-w-nirenberg"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1968/nirenberg/facts/", "path": "sources/nirenberg-facts_2026-07-27.html"}]},
+    {"id": "illustrated-information", "title": "The Genetic Code", "kind": "illustrated-information", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://educationalgames.nobelprize.org/educational/medicine/dna/a/translation/gencode.html"}, {"format": "gif", "language": "en", "url": "https://educationalgames.nobelprize.org/educational/medicine/dna/a/translation/pics/gencode.gif", "path": "sources/illustrated-information-original_2026-07-27.gif"}]},
+    {"id": "genetic-code-game-about", "title": "The Genetic Code - About", "kind": "educational-information", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://educationalgames.nobelprize.org/educational/medicine/gene-code/about.html"}]},
+    {"id": "genetic-code-game-credits", "title": "The Genetic Code - Credits", "kind": "educational-information", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://educationalgames.nobelprize.org/educational/medicine/gene-code/credits.html"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1968/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html"}]},
+    {"id": "holley-lecture", "title": "Alanine Transfer RNA", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["robert-w-holley"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1968/holley/lecture/", "path": "sources/holley-lecture_2026-07-27.html"}]},
+    {"id": "holley-lecture-document", "title": "Alanine Transfer RNA", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["robert-w-holley"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/holley-lecture.pdf", "path": "sources/holley-lecture_2026-07-27.pdf"}]},
+    {"id": "khorana-lecture", "title": "Nucleic Acid Synthesis in the Study of the Genetic Code", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["har-gobind-khorana"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1968/khorana/lecture/", "path": "sources/khorana-lecture_2026-07-27.html"}]},
+    {"id": "khorana-lecture-document", "title": "Nucleic Acid Synthesis in the Study of the Genetic Code", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["har-gobind-khorana"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/khorana-lecture.pdf", "path": "sources/khorana-lecture_2026-07-27.pdf"}]},
+    {"id": "nirenberg-lecture", "title": "The Genetic Code", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["marshall-w-nirenberg"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1968/nirenberg/lecture/", "path": "sources/nirenberg-lecture_2026-07-27.html"}]},
+    {"id": "nirenberg-lecture-document", "title": "The Genetic Code", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["marshall-w-nirenberg"], "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/nirenberg-lecture.pdf", "path": "sources/nirenberg-lecture_2026-07-27.pdf"}]}
+  ]
+}
