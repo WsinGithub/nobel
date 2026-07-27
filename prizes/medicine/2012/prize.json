@@ -1,0 +1,365 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2012",
+  "category": "medicine",
+  "year": 2012,
+  "title": "The Nobel Prize in Physiology or Medicine 2012",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2012 was awarded jointly to Sir John B. Gurdon and Shinya Yamanaka \"for the discovery that mature cells can be reprogrammed to become pluripotent\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-john-b-gurdon",
+      "name": "Sir John B. Gurdon",
+      "share": "1/2",
+      "motivation": "for the discovery that mature cells can be reprogrammed to become pluripotent",
+      "born": {
+        "date": "1933-10-02",
+        "country": "GB"
+      },
+      "died": {
+        "date": "2025-10-07"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Gurdon Institute",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Our lives begin when a fertilized egg divides and forms new cells that, in turn, also divide. These cells are identical in the beginning, but become increasingly varied over time. It was long thought that a mature or specialized cell could not return to an immature state, but this has now been proven incorrect. In 1962, John Gurdon removed the nucleus of a fertilized egg cell from a frog and replaced it with the nucleus of a cell taken from a tadpole's intestine. This modified egg cell grew into a new frog, proving that the mature cell still contained the genetic information needed to form all types of cells."
+      },
+      "facts_source_id": "gurdon-facts",
+      "role": {
+        "summary": "Showed by nuclear transfer in frog eggs that a differentiated cell nucleus retains the genetic information needed to direct development.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "gurdon-facts",
+          "press-release",
+          "scientific-background",
+          "gurdon-nobel-lecture",
+          "gurdon-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "shinya-yamanaka",
+      "name": "Shinya Yamanaka",
+      "share": "1/2",
+      "motivation": "for the discovery that mature cells can be reprogrammed to become pluripotent",
+      "born": {
+        "date": "1962-09-04",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Kyoto University",
+          "country": "JP"
+        },
+        {
+          "organization": "Gladstone Institutes",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Our lives begin when a fertilized egg divides and forms new cells that, in turn, also divide. These cells are identical in the beginning, but become increasingly varied over time. It was long thought that a mature or specialized cell could not return to an immature state, but this has now been proven incorrect. In 2006, Shinya Yamanaka succeeded in identifying a small number of genes within the genome of mice that proved decisive in this process. When activated, skin cells from mice could be reprogrammed to immature stem cells, which, in turn, can grow into different types of cells within the body."
+      },
+      "facts_source_id": "yamanaka-facts",
+      "role": {
+        "summary": "Identified a small set of genes that can reprogramme mature mouse skin cells into pluripotent stem cells.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "yamanaka-facts",
+          "press-release",
+          "scientific-background",
+          "yamanaka-nobel-lecture",
+          "yamanaka-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2012/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gurdon-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-john-b-gurdon"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2012/gurdon/facts/",
+          "path": "sources/gurdon-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "yamanaka-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "shinya-yamanaka"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2012/yamanaka/facts/",
+          "path": "sources/yamanaka-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physiology or Medicine 2012",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2012/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "They opened up a world of possibilities",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2012/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-medicineprize2012.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Discoveries concerning the reprogramming of differentiated cells to pluripotency",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2012/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2012.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The 2012 Nobel Prize in Physiology or Medicine - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2012/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gurdon-nobel-lecture",
+      "title": "The Egg and the Nucleus: A Battle for Supremacy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-john-b-gurdon"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2012/gurdon/lecture/",
+          "path": "sources/gurdon-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gurdon-nobel-lecture-transcript",
+      "title": "The Egg and the Nucleus: A Battle for Supremacy",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-john-b-gurdon"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/gurdon-lecture.pdf",
+          "path": "sources/gurdon-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gurdon-lecture-slides",
+      "title": "The Egg and the Nucleus: A Battle for Supremacy",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-john-b-gurdon"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/gurdon-lecture_slides.pdf",
+          "path": "sources/gurdon-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yamanaka-nobel-lecture",
+      "title": "The Winding Road to Pluripotency",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "shinya-yamanaka"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2012/yamanaka/lecture/",
+          "path": "sources/yamanaka-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "yamanaka-nobel-lecture-transcript",
+      "title": "The Winding Road to Pluripotency",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "shinya-yamanaka"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/yamanaka-lecture.pdf",
+          "path": "sources/yamanaka-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yamanaka-lecture-slides",
+      "title": "The Winding Road to Pluripotency",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "shinya-yamanaka"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/yamanaka-lecture_slides.pdf",
+          "path": "sources/yamanaka-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cell Reprogramming · Pluripotency",
+    "one_liner": "Mature cells can be reset to a pluripotent state, opening a foundation for regenerative medicine.",
+    "tags": [
+      "cell-reprogramming",
+      "pluripotency",
+      "stem-cells",
+      "regenerative-medicine"
+    ],
+    "sources": [
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-15834292c90c_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "A stem cell at the top of a mountain branches into specialised cell types in valleys below.",
+      "caption": "The Waddington landscape depicts how cells normally specialise and why reprogramming them back to pluripotency was transformative.",
+      "credit": "Illustration: Mattias Karlén. © The Nobel Committee for Physiology or Medicine, Karolinska Institutet"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Reprogramming mature cells to pluripotency",
+      "laureate_ids": [
+        "sir-john-b-gurdon",
+        "shinya-yamanaka"
+      ],
+      "story": {
+        "question": {
+          "text": "Can specialised cells return to an immature state from which different cell types can develop?",
+          "sources": [
+            "press-release",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Gurdon showed that a differentiated frog-cell nucleus can direct development after transfer to an egg, and Yamanaka showed that activating a small number of genes can reprogramme mature mouse skin cells into pluripotent stem cells.",
+          "sources": [
+            "press-release",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The discoveries changed the view of cell specialisation and provided new tools for understanding disease and developing diagnostics and therapies.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "presentation-speech"
+          ]
+        }
+      },
+      "tags": [
+        "cell-reprogramming",
+        "pluripotency",
+        "stem-cells"
+      ]
+    }
+  ]
+}

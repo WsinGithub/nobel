@@ -1,0 +1,382 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2012",
+  "category": "chemistry",
+  "year": 2012,
+  "title": "The Nobel Prize in Chemistry 2012",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2012 was awarded jointly to Robert J. Lefkowitz and Brian K. Kobilka \"for studies of G-protein-coupled receptors\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-j-lefkowitz",
+      "name": "Robert J. Lefkowitz",
+      "share": "1/2",
+      "motivation": "for studies of G-protein-coupled receptors",
+      "born": {
+        "date": "1943-04-15",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        },
+        {
+          "organization": "Duke University Medical Center",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Communication between the cells in your body are managed by substances called hormones. Each cell has a small receiver known as a receptor, which is able to receive hormones. In order to track these receptors, in 1968 Robert Lefkowitz attached a radioactive isotope of iodine to the hormone adrenaline. By tracking the radiation emitted by the isotope, he succeeded in finding a receptor for adrenaline and studied how it functions. It was later discovered that there is an entire family of receptors that look and act in similar ways–G-protein-coupled receptors. Approximately half of all medications used today make use of this kind of receptor."
+      },
+      "facts_source_id": "lefkowitz-facts",
+      "role": {
+        "summary": "Used radiolabelled hormones to identify and study receptors, including the beta-adrenergic receptor.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "lefkowitz-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "lefkowitz-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "brian-k-kobilka",
+      "name": "Brian K. Kobilka",
+      "share": "1/2",
+      "motivation": "for studies of G-protein-coupled receptors",
+      "born": {
+        "date": "1955-05-30",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Stanford University School of Medicine",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Communication between the cells in your body are managed by substances called hormones. Each cell has a small receiver known as a receptor, which is able to receive hormones. In the 1980s, Brian Kobilka successfully identified the gene that regulates the formation of the receptor for the hormone adrenaline. He and Robert Lefkowitz also discovered that the receptor was similar to receptors located in the eye that capture light. It was later discovered that there is an entire family of receptors that look and act in similar ways–G-protein-coupled receptors. Approximately half of all medications used today make use of this kind of receptor."
+      },
+      "facts_source_id": "kobilka-facts",
+      "role": {
+        "summary": "Isolated the beta-adrenergic receptor gene and later resolved an activated receptor's structure.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "kobilka-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "kobilka-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2012/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lefkowitz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-j-lefkowitz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/facts/",
+          "path": "sources/lefkowitz-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kobilka-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "brian-k-kobilka"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2012/kobilka/facts/",
+          "path": "sources/kobilka-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2012/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-19.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Chemistry 2012 - Popular information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2012/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2012-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific background: The Nobel Prize in Chemistry 2012",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2012/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2012-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2012/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lefkowitz-nobel-lecture",
+      "title": "A Brief History of G Protein Coupled Receptors",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-j-lefkowitz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/lecture/",
+          "path": "sources/lefkowitz-nobel-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lefkowitz-lecture-slides",
+      "title": "A Brief History of G Protein Coupled Receptors",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-j-lefkowitz"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/lefkowitz-lecture_slides.pdf",
+          "path": "sources/lefkowitz-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lefkowitz-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-j-lefkowitz"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/lefkowitz-lecture.pdf",
+          "path": "sources/lefkowitz-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kobilka-nobel-lecture",
+      "title": "The Structural Basis of G Protein Coupled Receptor Signaling",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "brian-k-kobilka"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2012/kobilka/lecture/",
+          "path": "sources/kobilka-nobel-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "kobilka-lecture-slides",
+      "title": "The Structural Basis of G Protein Coupled Receptor Signaling",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "brian-k-kobilka"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kobilka-lecture_slides.pdf",
+          "path": "sources/kobilka-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "G-Protein-Coupled Receptors",
+    "one_liner": "Discoveries that revealed how a major family of cell-surface receptors senses signals and activates cellular responses.",
+    "tags": [
+      "cell-signalling",
+      "receptors",
+      "structural-biology",
+      "pharmacology"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-449545b320b3_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "A cell-surface receptor triggers a chain of reactions inside a cell after binding a hormone, odour, or taste molecule.",
+      "caption": "A cell-surface receptor translates an external signal into a chain of reactions inside the cell.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Making cell-surface receptors observable",
+      "laureate_ids": [
+        "robert-j-lefkowitz"
+      ],
+      "story": {
+        "question": {
+          "text": "What are the hormone-sensitive receptors on cell surfaces, and how can their function be studied?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Lefkowitz attached a radioactive iodine isotope to hormones to trace receptors, including the beta-adrenergic receptor, and study how they function.",
+          "sources": [
+            "lefkowitz-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "lefkowitz-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "This work opened the way to identifying an important receptor family through which cells sense hormones and other signals.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Revealing the G-protein-coupled receptor family and its active structure",
+      "laureate_ids": [
+        "robert-j-lefkowitz",
+        "brian-k-kobilka"
+      ],
+      "story": {
+        "question": {
+          "text": "How are beta-adrenergic receptors built, related to other receptors, and activated to signal into a cell?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Kobilka isolated the gene for the beta-adrenergic receptor; its sequence revealed similarity to a light-sensitive receptor, establishing a wider receptor family. In 2011, Kobilka and his team captured the beta-adrenergic receptor in an activated state.",
+          "sources": [
+            "kobilka-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "kobilka-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The resulting molecular picture explains how G-protein-coupled receptors transmit signals and provides knowledge relevant to medicines that act through them.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

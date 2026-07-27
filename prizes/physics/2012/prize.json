@@ -1,0 +1,390 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2012",
+  "category": "physics",
+  "year": 2012,
+  "title": "The Nobel Prize in Physics 2012",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2012 was awarded jointly to Serge Haroche and David J. Wineland \"for ground-breaking experimental methods that enable measuring and manipulation of individual quantum systems\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "serge-haroche",
+      "name": "Serge Haroche",
+      "share": "1/2",
+      "motivation": "for ground-breaking experimental methods that enable measuring and manipulation of individual quantum systems",
+      "born": {
+        "date": "1944-09-11",
+        "country": "MA"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Collège de France",
+          "country": "FR"
+        },
+        {
+          "organization": "École Normale Supérieure",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "When it comes to the smallest components of our universe, our usual understanding of how the world works ceases to apply. We have entered the realm of quantum physics. For a long time, many quantum phenomena could only be examined theoretically. Starting in the 1980s, Serge Haroche has designed ingenious experiments to study quantum phenomena when matter and light interact. Haroche has been able to capture photons using another kind of trap–two mirrors which they can bounce between. This device allowed Haroche to study the photons by passing atoms through the trap."
+      },
+      "facts_source_id": "haroche-facts",
+      "role": {
+        "summary": "Developed cavity experiments that use atoms to measure and control trapped photons without destroying them.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "haroche-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "haroche-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "david-j-wineland",
+      "name": "David J. Wineland",
+      "share": "1/2",
+      "motivation": "for ground-breaking experimental methods that enable measuring and manipulation of individual quantum systems",
+      "born": {
+        "date": "1944-02-24",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "National Institute of Standards and Technology",
+          "country": "US"
+        },
+        {
+          "organization": "University of Colorado",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "When it comes to the smallest components of our universe, our usual understanding of how the world works ceases to apply. We have entered the realm of quantum physics. For a long time, many quantum phenomena could only be examined theoretically. Starting in the late 1970s, David Wineland has designed ingenious experiments to study quantum phenomena when matter and light interact. Using electric fields, Wineland has successfully captured electrically charged atoms, or ions, in a kind of trap and studied them with the help of small packets of light, or photons."
+      },
+      "facts_source_id": "wineland-facts",
+      "role": {
+        "summary": "Developed ion-trap experiments that control and measure individual ions with photons while preserving quantum states.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "wineland-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "wineland-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2012/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "haroche-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "serge-haroche"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2012/haroche/facts/",
+          "path": "sources/haroche-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "wineland-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "david-j-wineland"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2012/wineland/facts/",
+          "path": "sources/wineland-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "prize-announcement",
+      "title": "The Nobel Prize in Physics 2012",
+      "kind": "prize-announcement",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2012/prize-announcement/",
+          "path": "sources/prize-announcement_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The 2012 Nobel Prize in Physics",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2012/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-18.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Particle control in a quantum world",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2012/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2012.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific Background: Measuring and manipulating individual quantum systems",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2012/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2012.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2012/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "haroche-nobel-lecture",
+      "title": "Controlling Photons in a Box and Exploring the Quantum to Classical Boundary",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "serge-haroche"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2012/haroche/lecture/",
+          "path": "sources/haroche-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "haroche-lecture-slides",
+      "title": "Controlling Photons in a Box and Exploring the Quantum to Classical Boundary",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "serge-haroche"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/haroche-lecture_slides.pdf",
+          "path": "sources/haroche-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "haroche-lecture-document",
+      "title": "Controlling Photons in a Box and Exploring the Quantum to Classical Boundary",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "serge-haroche"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/haroche-lecture.pdf",
+          "path": "sources/haroche-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "wineland-nobel-lecture",
+      "title": "Superposition, Entanglement, and Raising Schroedinger's Cat",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "david-j-wineland"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2012/wineland/lecture/",
+          "path": "sources/wineland-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "wineland-lecture-slides",
+      "title": "Superposition, Entanglement, and Raising Schroedinger's Cat",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "david-j-wineland"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/wineland-lecture_slides.pdf",
+          "path": "sources/wineland-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "wineland-lecture-document",
+      "title": "Superposition, Entanglement, and Raising Schroedinger's Cat",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "david-j-wineland"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/wineland-lecture.pdf",
+          "path": "sources/wineland-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Particle Control in a Quantum World",
+    "one_liner": "Two complementary laboratory methods made it possible to measure and manipulate individual quantum systems without destroying their quantum character.",
+    "tags": [
+      "quantum-optics",
+      "quantum-control",
+      "ion-traps",
+      "cavity-qed"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-82a04a172636_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Illustration of a magician controlling a levitating red particle above a small pedestal.",
+      "caption": "Nobel Prize awarded for mastering particles. The laureates made trapped individual particles behave according to the rules of quantum physics.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Particle control in a quantum world",
+      "laureate_ids": [
+        "serge-haroche",
+        "david-j-wineland"
+      ],
+      "tags": [
+        "quantum-optics",
+        "quantum-measurement",
+        "quantum-control"
+      ],
+      "story": {
+        "question": {
+          "text": "How can individual quantum systems be observed and controlled without the interaction with the outside world destroying their fragile quantum properties?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Haroche and Wineland independently developed methods that measure and manipulate individual particles while preserving their quantum-mechanical nature: trapped photons probed by atoms and trapped ions controlled with photons.",
+          "sources": [
+            "summary",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "Their methods opened direct experimentation on individual quantum systems and enabled early steps toward quantum computers and much more precise optical clocks.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

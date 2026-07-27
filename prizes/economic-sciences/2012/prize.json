@@ -1,0 +1,425 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2012",
+  "category": "economic-sciences",
+  "year": 2012,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2012",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2012 was awarded jointly to Alvin E. Roth and Lloyd S. Shapley \"for the theory of stable allocations and the practice of market design\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "alvin-e-roth",
+      "name": "Alvin E. Roth",
+      "share": "1/2",
+      "motivation": "for the theory of stable allocations and the practice of market design",
+      "born": {
+        "date": "1951-12-18",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        },
+        {
+          "organization": "Harvard Business School",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "How to bring different players together in the best possible way is a key economic problem. Lloyd Shapley studied different matching methods theoretically and, beginning in the 1980s, Alvin Roth used Shapley's theoretical results to explain how markets function in practice. Through empirical studies and lab experiments, Roth demonstrated that stability was critical to successful matching methods. Roth has also developed systems for matching doctors with hospitals, school children with schools, and organ donors with patients."
+      },
+      "facts_source_id": "roth-facts",
+      "role": {
+        "summary": "Tested why matching markets succeed or fail and translated stable-matching theory into practical designs for doctors, schools and organ exchange.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "roth-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "roth-nobel-lecture",
+          "roth-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "lloyd-s-shapley",
+      "name": "Lloyd S. Shapley",
+      "share": "1/2",
+      "motivation": "for the theory of stable allocations and the practice of market design",
+      "born": {
+        "date": "1923-06-02",
+        "country": "US"
+      },
+      "died": {
+        "date": "2016-03-12",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "How to bring different players together in the best possible way is a key economic problem. From the 1960s onward, Lloyd Shapley used what is known as Cooperative Game Theory to study different matching methods. Within the framework of this theory, it is especially important that a stable match is found. A stable match entails that there are no two agents who would prefer one another over their current counterparts. In collaboration with other researchers, Shapley has succeeded in identifying methods that achieve this stability."
+      },
+      "facts_source_id": "shapley-facts",
+      "role": {
+        "summary": "Developed the cooperative-game-theory concepts and deferred-acceptance method that establish stable allocations in matching markets.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "shapley-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "shapley-nobel-lecture",
+          "shapley-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "roth-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "alvin-e-roth"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/roth/facts/",
+          "path": "sources/roth-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "shapley-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "lloyd-s-shapley"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/shapley/facts/",
+          "path": "sources/shapley-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press_02.pdf",
+          "path": "sources/press-release_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Stable matching: Theory, evidence, and practical design",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2012-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Scientific Background: Stable allocations and the practice of market design",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2012.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "roth-nobel-lecture",
+      "title": "The Theory and Practice of Market Design",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "alvin-e-roth"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/roth/lecture/",
+          "path": "sources/roth-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "roth-lecture-slides",
+      "title": "The Theory and Practice of Market Design",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "alvin-e-roth"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/roth-lecture_slides.pdf",
+          "path": "sources/roth-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "roth-lecture-document",
+      "title": "The Theory and Practice of Market Design",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "alvin-e-roth"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/roth-lecture.pdf",
+          "path": "sources/roth-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shapley-nobel-lecture",
+      "title": "Allocation Games - the Deferred Acceptance Algorithm",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "lloyd-s-shapley"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/shapley/lecture/",
+          "path": "sources/shapley-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "shapley-lecture-slides",
+      "title": "Allocation Games - the Deferred Acceptance Algorithm",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "lloyd-s-shapley"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/shapley-lecture_slides.pdf",
+          "path": "sources/shapley-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shapley-lecture-document",
+      "title": "Allocation Games - the Deferred Acceptance Algorithm",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "lloyd-s-shapley"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/shapley-lecture.pdf",
+          "path": "sources/shapley-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "roth-prize-presentation",
+      "kind": "prize-presentation",
+      "priority": "P2",
+      "laureate_ids": [
+        "alvin-e-roth"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/roth/prize-presentation/",
+          "path": "sources/roth-prize-presentation_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "shapley-prize-presentation",
+      "kind": "prize-presentation",
+      "priority": "P2",
+      "laureate_ids": [
+        "lloyd-s-shapley"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/shapley/prize-presentation/",
+          "path": "sources/shapley-prize-presentation_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "roth-banquet-speech",
+      "kind": "banquet-speech",
+      "priority": "P2",
+      "laureate_ids": [
+        "alvin-e-roth"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/roth/speech/",
+          "path": "sources/roth-banquet-speech_2026-07-27.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Stable Matching and Market Design",
+    "one_liner": "A theory and practice for assigning people to one another when prices cannot do the job, from medical residencies to schools and organ exchange.",
+    "tags": [
+      "market-design",
+      "matching-theory",
+      "game-theory"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-092eb35fd1bb_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram showing stable matching between doctors and hospitals under doctor- and hospital-proposing algorithms.",
+      "caption": "Matching doctors and hospitals under the two versions of the deferred-acceptance algorithm produces different stable allocations.",
+      "credit": "© Johan Jarnestad/The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Stable matching: Theory, evidence, and practical design",
+      "laureate_ids": [
+        "alvin-e-roth",
+        "lloyd-s-shapley"
+      ],
+      "tags": [
+        "stable-matching",
+        "market-design",
+        "deferred-acceptance"
+      ],
+      "story": {
+        "question": {
+          "text": "How can people be assigned to positions, schools and transplant opportunities when prices cannot allocate the available places and the parties have different preferences?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "Shapley and David Gale established a deferred-acceptance algorithm that produces stable matches, while Roth showed empirically why stability mattered in matching markets and used the theory to redesign practical systems.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "roth-nobel-lecture",
+            "shapley-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "Their work connected an abstract theory of stable allocations to durable market-design mechanisms for medical residencies, school choice and organ exchange.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
