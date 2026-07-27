@@ -70,10 +70,14 @@
 ## Workflow
 
 1. Save Summary and Facts snapshots.
-2. Extract P0 without paraphrasing official text.
-3. Run `.\scripts\nobel.cmd audit`.
-4. Add P1 sources, display, roles, and contributions only after P0 passes.
-5. Run `.\scripts\nobel.cmd check` to validate canonical data and regenerate
-   available derived views.
+2. Run the target `curate-report` and write P0 without paraphrasing official
+   text.
+3. Add P1 sources, display, roles, and contributions only after P0 passes.
+4. Run the target `curate-report` again before handoff.
+5. For a standalone prize or after every prize in a coordinated yearly batch
+   is accepted, run `.\scripts\nobel.cmd audit` once from the coordinating
+   task.
+6. Run `.\scripts\nobel.cmd check` only for a release/handoff or after code,
+   schema, or derived-pipeline changes.
 
 Prefer small, reviewable prize-level changes. Do not begin a full-corpus import until representative pilots continue to validate.

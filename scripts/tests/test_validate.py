@@ -27,7 +27,7 @@ class CountryMappingTests(unittest.TestCase):
 
     def test_every_saved_facts_snapshot_has_mapped_countries(self) -> None:
         facts_paths = sorted(
-            validate.PRIZE_ROOT.glob("*/*/sources/*facts_*.html")
+            validate.PRIZE_ROOT.glob("*/*/sources/*facts*.html")
         )
         self.assertGreater(len(facts_paths), 0)
         for path in facts_paths:
@@ -58,6 +58,25 @@ class CountryMappingTests(unittest.TestCase):
                 ],
             },
             "LIGO/VIRGO Collaboration, ; Example University, City, USA",
+        )
+
+    def test_affiliation_ending_in_a_city_does_not_infer_a_country(self) -> None:
+        validate.validate_affiliations(
+            {
+                "id": "sample-laureate",
+                "affiliations_at_award": [
+                    {
+                        "organization": (
+                            "Example Institute, Field Station, Altenberg"
+                        )
+                    },
+                    {"organization": "Example University", "country": "AT"},
+                ],
+            },
+            (
+                "Example Institute, Field Station, Altenberg; "
+                "Example University, Vienna, Austria"
+            ),
         )
 
     def test_life_event_omits_unavailable_country(self) -> None:

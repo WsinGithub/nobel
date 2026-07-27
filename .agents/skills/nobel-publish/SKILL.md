@@ -57,6 +57,10 @@ the remote branch SHA with the intended Web-only commit once before retrying.
 Normal Sites source pushes must be fast-forward updates. Do not force-push
 unless the user explicitly requests a source-history migration.
 
+If the canonical repository push times out, compare the remote branch SHA with
+the intended commit before retrying; a large evidence upload may finish after
+the local command times out.
+
 ## Background publishing
 
 When the user wants to keep the main task free, run the entire production
@@ -68,3 +72,7 @@ until it reports the final URL.
 Never stop the local preview for a build, kill unrelated Node processes, or
 delete Vite temporary directories. If a stage fails, fix that cause before one
 intentional retry. Do not change site access controls unless explicitly asked.
+In the managed desktop sandbox, a `PermissionError` writing deterministic
+outputs under `web/app/data/` or `web/public/prize-assets/` is a permission
+boundary, not a content failure: rerun the whole `prepare` command once with
+the required elevation instead of copying or renaming individual outputs.

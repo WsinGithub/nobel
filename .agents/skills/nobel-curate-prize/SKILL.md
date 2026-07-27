@@ -87,9 +87,23 @@ the remaining prizes, and assign the next prize when a completion event frees a
 slot. Prefer event-driven waiting over heartbeat polling. Reuse an old worker
 only when it retains unique unfinished files or research state.
 
-After every worker hands off, the coordinator checks the changed-path scope,
-resolves shared schema or script gaps once, and runs the corpus-wide gates.
-Do not let workers commit, publish, or modify shared files.
+After every worker hands off, the coordinator checks the changed-path scope and
+target report. After the complete batch hands off, resolve shared schema or
+script gaps once and run the corpus-wide gate once. Do not let workers commit,
+publish, or modify shared files.
+
+For a long chronological research run, use one year as the checkpoint:
+
+- Dispatch at most one worker per awarded category, with no more than four
+  workers active. Economic Sciences begins in 1969; before then, normally use
+  only Physics, Chemistry, and Medicine. Do not create placeholder dossiers for
+  a category in a year when no prize was awarded.
+- After every worker for the year is accepted, run `audit`, commit only that
+  year's prize directories plus any coordinator-owned deterministic fix, and
+  push the commit before starting the next year.
+- Do not run `check`, regenerate Web data, or deploy Sites for each
+  content-only yearly checkpoint. Run one release preflight and deployment only
+  at the requested phase boundary.
 
 The overview-image workflow may use the ignored
 `tmp/overview-images/<category>-<year>/` directory. The worker must remove that
