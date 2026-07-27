@@ -1,0 +1,115 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2003",
+  "category": "physics",
+  "year": 2003,
+  "title": "The Nobel Prize in Physics 2003",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2003 was awarded jointly to Alexei A. Abrikosov, Vitaly L. Ginzburg and Anthony J. Leggett \"for pioneering contributions to the theory of superconductors and superfluids\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "alexei-a-abrikosov",
+      "name": "Alexei Alexeyevich Abrikosov",
+      "share": "1/3",
+      "motivation": "for pioneering contributions to the theory of superconductors and superfluids",
+      "born": { "date": "1928-06-25", "country": "RU" },
+      "died": { "date": "2017-03-29" },
+      "affiliations_at_award": [
+        { "organization": "Argonne National Laboratory", "country": "US" }
+      ],
+      "work": {
+        "official_text": "When certain substances are cooled to extremely low temperatures, they become superconductors, conducting electrical current entirely without resistance. With one type of superconductivity, the magnetic field is forced away from the conductor, but with another type of superconductivity, the magnetic field is admitted into the conductor. The different types of superconductivity cannot be described with the same theory. At the end of the 1950s, Alexei Abrikosov formulated a theory for the second type of superconductor. He introduced a mathematical function that described vortexes whereby an external magnetic field can intrude into the conductor."
+      },
+      "facts_source_id": "alexei-a-abrikosov-facts",
+      "role": {
+        "summary": "Formulated the vortex theory that explains how type-II superconductors admit magnetic flux while remaining superconducting.",
+        "tags": ["conceptual"],
+        "sources": ["alexei-a-abrikosov-facts", "popular-information", "scientific-background", "alexei-a-abrikosov-nobel-lecture"]
+      }
+    },
+    {
+      "id": "vitaly-l-ginzburg",
+      "name": "Vitaly Lazarevich Ginzburg",
+      "share": "1/3",
+      "motivation": "for pioneering contributions to the theory of superconductors and superfluids",
+      "born": { "date": "1916-10-04", "country": "RU" },
+      "died": { "date": "2009-11-08" },
+      "affiliations_at_award": [
+        { "organization": "P.N. Lebedev Physical Institute", "country": "RU" }
+      ],
+      "work": {
+        "official_text": "When certain substances are cooled to extremely low temperatures, they become superconductors, conducting electrical current entirely without resistance. With one type of superconductivity, the magnetic field is forced away from the conductor, but with another type of superconductivity, the magnetic field is admitted into the conductor. In 1950 Vitaly Ginzburg and Lev Landau formulated a theory that incorporated a mathematical function to clarify the interplay between superconductivity and magnetism. The theory was intended for the first type of superconductivity, but it enabled a theory for the second type of superconductivity."
+      },
+      "facts_source_id": "vitaly-l-ginzburg-facts",
+      "role": {
+        "summary": "Co-formulated the order-parameter theory connecting superconductivity with magnetic fields, which enabled the type-II account.",
+        "tags": ["conceptual"],
+        "sources": ["vitaly-l-ginzburg-facts", "popular-information", "scientific-background", "vitaly-l-ginzburg-nobel-lecture"]
+      }
+    },
+    {
+      "id": "anthony-j-leggett",
+      "name": "Anthony J. Leggett",
+      "share": "1/3",
+      "motivation": "for pioneering contributions to the theory of superconductors and superfluids",
+      "born": { "date": "1938-03-26", "country": "GB" },
+      "died": { "date": "2026-03-08" },
+      "affiliations_at_award": [
+        { "organization": "University of Illinois", "country": "US" }
+      ],
+      "work": {
+        "official_text": "When certain substances are cooled to extremely low temperatures, they become superconductors, conducting electrical current entirely without resistance. This applies to helium-4, the most common form of helium, but for a long time the superfluidity of helium-3 was in dispute. The different types of helium are described by different quantum mechanical rules and equations under which helium-4 has a whole-number spin while helium-3 has a half-number spin. After it was discovered that at extremely low temperatures helium-3 also becomes superconducting, Anthony Leggett formulated a theory that explained this."
+      },
+      "facts_source_id": "anthony-j-leggett-facts",
+      "role": {
+        "summary": "Developed the theoretical account of the ordered superfluid state of helium-3.",
+        "tags": ["conceptual"],
+        "sources": ["anthony-j-leggett-facts", "popular-information", "scientific-background", "ceremony-speech", "anthony-j-leggett-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "alexei-a-abrikosov-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["alexei-a-abrikosov"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/abrikosov/facts/", "path": "sources/abrikosov-facts_2026-07-27.html" }] },
+    { "id": "vitaly-l-ginzburg-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["vitaly-l-ginzburg"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/ginzburg/facts/", "path": "sources/ginzburg-facts_2026-07-27.html" }] },
+    { "id": "anthony-j-leggett-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["anthony-j-leggett"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/leggett/facts/", "path": "sources/leggett-facts_2026-07-27.html" }] },
+    { "id": "press-release", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "popular-information", "title": "The 2003 Nobel Prize in Physics", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/popular-information/", "path": "sources/popular-information_2026-07-27.html" }] },
+    { "id": "scientific-background", "title": "Superfluids and Superconductors: Quantum Mechanics on a Macroscopic Scale", "kind": "scientific-background", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/advanced-information/", "path": "sources/advanced-information-page_2026-07-27.html" }, { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2013/06/advanced-physicsprize2003.pdf", "path": "sources/scientific-background_2026-07-27.pdf" }] },
+    { "id": "ceremony-speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html" }] },
+    { "id": "alexei-a-abrikosov-nobel-lecture", "title": "Type II Superconductors and the Vortex Lattice", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["alexei-a-abrikosov"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/abrikosov/lecture/", "path": "sources/abrikosov-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "alexei-a-abrikosov-lecture-document", "title": "Type II Superconductors and the Vortex Lattice", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["alexei-a-abrikosov"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/abrikosov-lecture.pdf", "path": "sources/abrikosov-nobel-lecture_2026-07-27.pdf" }] },
+    { "id": "vitaly-l-ginzburg-nobel-lecture", "title": "On Superconductivity and Superfluidity", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["vitaly-l-ginzburg"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/ginzburg/lecture/", "path": "sources/ginzburg-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "vitaly-l-ginzburg-lecture-document", "title": "On Superconductivity and Superfluidity", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["vitaly-l-ginzburg"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ginzburg-lecture.pdf", "path": "sources/ginzburg-nobel-lecture_2026-07-27.pdf" }] },
+    { "id": "anthony-j-leggett-nobel-lecture", "title": "Superfluid 3-He: The Early Days as Seen by a Theorist", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["anthony-j-leggett"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/2003/leggett/lecture/", "path": "sources/leggett-nobel-lecture-page_2026-07-27.html" }] },
+    { "id": "anthony-j-leggett-lecture-document", "title": "Superfluid 3-He: The Early Days as Seen by a Theorist", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["anthony-j-leggett"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/leggett-lecture.pdf", "path": "sources/leggett-nobel-lecture_2026-07-27.pdf" }] }
+  ],
+  "display": {
+    "label": "Macroscopic Quantum Order",
+    "one_liner": "Theories of superconducting vortices and superfluid helium-3 reveal how quantum order becomes visible at very low temperatures.",
+    "tags": ["superconductivity", "superfluidity", "quantum-physics", "low-temperature-physics"],
+    "sources": ["summary", "press-release", "popular-information", "scientific-background", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Order and vortices in type-II superconductors",
+      "laureate_ids": ["alexei-a-abrikosov", "vitaly-l-ginzburg"],
+      "story": {
+        "question": { "text": "How can superconductivity coexist with strong magnetic fields rather than being destroyed by them?", "sources": ["popular-information", "press-release"] },
+        "advance": { "text": "Ginzburg and Landau introduced an order parameter for superconductivity and magnetism; Abrikosov used that framework to describe vortices through which magnetic field penetrates type-II superconductors.", "sources": ["popular-information", "scientific-background"] },
+        "significance": { "text": "The resulting theory explains the technically important superconductors that remain superconducting in high magnetic fields and guides their analysis and development.", "sources": ["press-release", "popular-information"] }
+      }
+    },
+    {
+      "title": "The ordered superfluid state of helium-3",
+      "laureate_ids": ["anthony-j-leggett"],
+      "story": {
+        "question": { "text": "How do helium-3 atoms pair and organize when the liquid becomes superfluid at extremely low temperatures?", "sources": ["popular-information", "ceremony-speech"] },
+        "advance": { "text": "Leggett formulated the theory relating the properties of superfluid helium-3 to the multiple forms of order allowed by its complex order parameter.", "sources": ["ceremony-speech", "scientific-background"] },
+        "significance": { "text": "The theory provided a framework for interpreting measurements and systematic investigation of superfluid helium-3, with applications beyond the original liquid system.", "sources": ["press-release", "ceremony-speech"] }
+      }
+    }
+  ]
+}

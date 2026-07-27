@@ -1,0 +1,281 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2003",
+  "category": "medicine",
+  "year": 2003,
+  "title": "The Nobel Prize in Physiology or Medicine 2003",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2003 was awarded jointly to Paul C. Lauterbur and Sir Peter Mansfield \"for their discoveries concerning magnetic resonance imaging\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "paul-c-lauterbur",
+      "name": "Paul C. Lauterbur",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning magnetic resonance imaging",
+      "born": {
+        "date": "1929-05-06",
+        "country": "US"
+      },
+      "died": {
+        "date": "2007-03-27",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Illinois",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Protons and neutrons in the atomic nucleus behave like small spinning magnets. Accordingly, atoms and molecules assume a certain orientation in a magnetic field. This can be dislodged, however, by radio waves of certain frequencies that are characteristic for different atoms. By introducing variations in the magnetic field during the 1970s, Paul Lauterbur contributed to use of the phenomenon to create images of the human body’s interior. The incidence of hydrogen atoms is measured and differences in the water content of different tissues provides a basis for magnetic resonance imaging."
+      },
+      "facts_source_id": "lauterbur-facts",
+      "role": {
+        "summary": "Introduced magnetic-field gradients that made the origin of resonance signals spatially distinguishable for image reconstruction.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "lauterbur-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "sir-peter-mansfield",
+      "name": "Sir Peter Mansfield",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning magnetic resonance imaging",
+      "born": {
+        "date": "1933-10-09",
+        "country": "GB"
+      },
+      "died": {
+        "date": "2017-02-08"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Nottingham, School of Physics and Astronomy",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Protons and neutrons in the atomic nucleus behave like small spinning magnets. Accordingly, atoms and molecules assume a certain orientation in a magnetic field. This can be dislodged, however, by radio waves of certain frequencies that are characteristic for different atoms. By developing calculation methods during the 1970s, Peter Mansfield contributed to use of the phenomenon to create images of the human body’s interior. The incidence of hydrogen atoms is measured and differences in the water content of different tissues provides a basis for magnetic resonance imaging."
+      },
+      "facts_source_id": "mansfield-facts",
+      "role": {
+        "summary": "Developed signal-analysis and rapid-imaging methods that turned gradient-based magnetic resonance into a practical imaging technique.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "mansfield-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lauterbur-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["paul-c-lauterbur"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/lauterbur/facts/",
+          "path": "sources/lauterbur-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mansfield-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-peter-mansfield"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/mansfield/facts/",
+          "path": "sources/mansfield-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "title": "Perspectives: A chance attraction",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/perspectives/",
+          "path": "sources/perspectives_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "title": "The Nobel Prize in Physiology or Medicine 2003",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/7457-the-nobel-prize-in-physiology-or-medicine-2003-2003-3/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "title": "Award ceremony speech",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lauterbur-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "All Science is Interdisciplinary - from Magnetic Moments to Molecules to Men",
+      "laureate_ids": ["paul-c-lauterbur"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/lauterbur/lecture/",
+          "path": "sources/lauterbur-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "lauterbur-lecture-document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "title": "All Science is Interdisciplinary - from Magnetic Moments to Molecules to Men",
+      "laureate_ids": ["paul-c-lauterbur"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/lauterbur-lecture.pdf",
+          "path": "sources/lauterbur-lecture-document_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mansfield-nobel-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "Snap-Shot MRI",
+      "laureate_ids": ["sir-peter-mansfield"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/mansfield/lecture/",
+          "path": "sources/mansfield-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mansfield-lecture-document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "title": "Snap-Shot MRI",
+      "laureate_ids": ["sir-peter-mansfield"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mansfield-lecture.pdf",
+          "path": "sources/mansfield-lecture-document_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Magnetic Resonance Imaging",
+    "one_liner": "Magnetic-field gradients and rapid signal analysis transformed magnetic resonance into non-invasive medical imaging.",
+    "tags": ["mri", "medical-imaging", "magnetic-resonance"],
+    "sources": ["summary", "press-release", "popular-information", "scientific-background", "ceremony-speech"],
+    "figure": {
+      "path": "sources/press-release-overview-image_2026-07-27.jpg",
+      "source_id": "press-release",
+      "alt": "A patient positioned inside an MRI scanner.",
+      "caption": "MRI is used for imaging of all organs in the body.",
+      "credit": "Copyright © Nobel Prize Outreach 2026"
+    }
+  },
+  "contributions": [
+    {
+      "id": "from-resonance-signals-to-mri",
+      "title": "From resonance signals to practical magnetic resonance imaging",
+      "laureate_ids": ["paul-c-lauterbur", "sir-peter-mansfield"],
+      "tags": ["magnetic-resonance", "mri", "medical-imaging"],
+      "story": {
+        "question": {
+          "text": "How could magnetic resonance signals reveal where structures lie inside the body, rather than only their overall chemical properties?",
+          "sources": ["press-release", "popular-information", "scientific-background"]
+        },
+        "advance": {
+          "text": "Lauterbur introduced magnetic-field gradients to encode spatial origin and reconstruct two-dimensional images; Mansfield developed signal-analysis methods and very rapid gradient variation that made imaging practical.",
+          "sources": ["lauterbur-facts", "mansfield-facts", "press-release", "popular-information", "scientific-background", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "Together these advances established MRI as a non-invasive diagnostic method that can produce detailed images of organs and tissues without ionising radiation.",
+          "sources": ["press-release", "scientific-background", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

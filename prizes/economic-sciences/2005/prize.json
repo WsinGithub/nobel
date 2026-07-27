@@ -1,0 +1,283 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2005",
+  "category": "economic-sciences",
+  "year": 2005,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2005",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2005 was awarded jointly to Robert J. Aumann and Thomas C. Schelling \"for having enhanced our understanding of conflict and cooperation through game-theory analysis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-j-aumann",
+      "name": "Robert J. Aumann",
+      "share": "1/2",
+      "motivation": "for having enhanced our understanding of conflict and cooperation through game-theory analysis",
+      "born": {
+        "date": "1930-06-08",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Jerusalem",
+          "country": "IL"
+        }
+      ],
+      "work": {
+        "official_text": "Robert Aumann was awarded the Prize in Economic Sciences for his theory of repeated games, which enhances our understanding of the prerequisites for cooperation. Insights into these issues help explain economic conflicts, such as price wars and trade wars. He was educated at MIT in Boston, where he received his Ph. D. in 1955. After moving to Israel in 1956, he was a member of the mathematics faculty at the Hebrew University of Jerusalem."
+      },
+      "facts_source_id": "aumann-facts",
+      "role": {
+        "summary": "Developed the formal theory of infinitely repeated games, identifying which outcomes can be sustained over time in long-run relations.",
+        "tags": ["conceptual"],
+        "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+      }
+    },
+    {
+      "id": "thomas-c-schelling",
+      "name": "Thomas C. Schelling",
+      "share": "1/2",
+      "motivation": "for having enhanced our understanding of conflict and cooperation through game-theory analysis",
+      "born": {
+        "date": "1921-04-14",
+        "country": "US"
+      },
+      "died": {
+        "date": "2016-12-13",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Maryland",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Thomas Schelling specialized in the application of game theory to cases in which adversaries must repeatedly interact, especially in international trade, treaties and conflicts. His work prompted new developments in game theory and accelerated its use and application throughout the social sciences. Schelling’s analysis of strategic commitments has explained a wide range of phenomena, from the competitive strategies of firms to the delegation of political decision power."
+      },
+      "facts_source_id": "schelling-facts",
+      "role": {
+        "summary": "Used game theory to explain strategic commitment, credible retaliation, and coordination in conflicts and cooperation.",
+        "tags": ["conceptual"],
+        "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "aumann-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["robert-j-aumann"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/facts/",
+          "path": "sources/aumann-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "schelling-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["thomas-c-schelling"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/schelling/facts/",
+          "path": "sources/schelling-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Conflict and cooperation through the lens of game theory",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2005.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Robert Aumann’s and Thomas Schelling’s Contributions to Game Theory: Analyses of Conflict and Cooperation",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005-1.pdf",
+          "path": "sources/advanced-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "aumann-nobel-lecture",
+      "title": "War and Peace",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["robert-j-aumann"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/lecture/",
+          "path": "sources/aumann-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "aumann-lecture-document",
+      "title": "War and Peace",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["robert-j-aumann"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/aumann-lecture.pdf",
+          "path": "sources/aumann-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "schelling-nobel-lecture",
+      "title": "Presentation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["thomas-c-schelling"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/schelling/lecture/",
+          "path": "sources/schelling-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "schelling-lecture-document",
+      "title": "An Astonishing Sixty Years: The Legacy of Hiroshima",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["thomas-c-schelling"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/schelling-lecture.pdf",
+          "path": "sources/schelling-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Game theory: conflict and cooperation",
+    "one_liner": "Aumann and Schelling showed how strategic interaction can explain when conflicting parties cooperate, commit, coordinate, or sustain conflict.",
+    "tags": ["game-theory", "conflict", "cooperation", "strategic-interaction", "repeated-games", "strategic-commitment"],
+    "sources": ["summary", "press-release", "popular-information", "scientific-background", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Sustaining cooperation in long-run relationships",
+      "laureate_ids": ["robert-j-aumann"],
+      "tags": ["game-theory", "repeated-games", "cooperation", "long-run-relationships"],
+      "story": {
+        "question": {
+          "text": "Why can cooperation endure among parties with conflicting interests when their interaction continues over time?",
+          "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Aumann gave a full formal analysis of infinitely repeated games and identified which outcomes can be upheld in long-run relations.",
+          "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+        },
+        "significance": {
+          "text": "The theory clarifies the conditions that support cooperation and helps explain conflicts such as price and trade wars, as well as institutions for managing shared resources.",
+          "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "title": "Strategic commitment and coordination",
+      "laureate_ids": ["thomas-c-schelling"],
+      "tags": ["game-theory", "strategic-commitment", "coordination", "conflict-resolution"],
+      "story": {
+        "question": {
+          "text": "How can parties influence one another when every outcome depends on strategic expectations and choices?",
+          "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Schelling analyzed strategic commitment, retaliation, and coordination, showing how a party can change its position by changing the options it credibly has available.",
+          "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+        },
+        "significance": {
+          "text": "These insights transformed the study of conflict resolution and the avoidance of war, while also explaining strategic behavior in firms and political decision-making.",
+          "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]
+        }
+      }
+    }
+  ]
+}

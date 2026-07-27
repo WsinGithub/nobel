@@ -1,0 +1,192 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2004",
+  "category": "economic-sciences",
+  "year": 2004,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2004",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2004 was awarded jointly to Finn E. Kydland and Edward C. Prescott \"for their contributions to dynamic macroeconomics: the time consistency of economic policy and the driving forces behind business cycles\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "finn-e-kydland",
+      "name": "Finn E. Kydland",
+      "share": "1/2",
+      "motivation": "for their contributions to dynamic macroeconomics: the time consistency of economic policy and the driving forces behind business cycles",
+      "born": {
+        "date": "1943-12-01",
+        "country": "NO"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Carnegie Mellon University",
+          "country": "US"
+        },
+        {
+          "organization": "University of California, Santa Barbara",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Finn Kydland was awarded the Prize in Economic Sciences for contributions to two areas of dynamic macroeconomics: the time consistency of economic policy and the driving forces behind business cycle fluctuations. Kydland and fellow Laureate Edward Prescott, working separately and together, influenced the monetary and fiscal policies of governments and laid the basis for the increased independence of many central banks."
+      },
+      "facts_source_id": "kydland-facts",
+      "role": {
+        "summary": "With Prescott, established how credible policy rules and technology-driven models can explain macroeconomic outcomes over time.",
+        "tags": ["conceptual"],
+        "sources": ["kydland-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "kydland-nobel-lecture", "kydland-lecture-document", "kydland-lecture-slides"]
+      }
+    },
+    {
+      "id": "edward-c-prescott",
+      "name": "Edward C. Prescott",
+      "share": "1/2",
+      "motivation": "for their contributions to dynamic macroeconomics: the time consistency of economic policy and the driving forces behind business cycles",
+      "born": {
+        "date": "1940-12-26",
+        "country": "US"
+      },
+      "died": {
+        "date": "2022-11-06",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Arizona State University",
+          "country": "US"
+        },
+        {
+          "organization": "Federal Reserve Bank of Minneapolis",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Edward Prescott was awarded the Prize in Economic Sciences for contributions to two areas of dynamic macroeconomics: the time consistency of economic policy and the driving forces behind business cycle fluctuations. Prescott and fellow Laureate Finn Kydland, working separately and together, influenced the monetary and fiscal policies of governments and laid the basis for the increased independence of many central banks."
+      },
+      "facts_source_id": "prescott-facts",
+      "role": {
+        "summary": "With Kydland, developed dynamic macroeconomic frameworks for policy credibility and business-cycle fluctuations.",
+        "tags": ["conceptual"],
+        "sources": ["prescott-facts", "press-release", "popular-information", "scientific-background", "presentation-speech", "prescott-nobel-lecture", "prescott-lecture-document"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/summary/", "path": "sources/summary_2026-07-27.html"}]
+    },
+    {
+      "id": "kydland-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["finn-e-kydland"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/kydland/facts/", "path": "sources/kydland-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "prescott-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["edward-c-prescott"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/prescott/facts/", "path": "sources/prescott-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/press-release/", "path": "sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "popular-information",
+      "title": "The 2004 Prize in Economic Sciences",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/popular-information/", "path": "sources/popular-information_2026-07-27.html"}]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Finn Kydland and Edward Prescott's Contribution to Dynamic Macroeconomics: The Time Consistency of Economic Policy and the Driving Forces Behind Business Cycles",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/advanced-information/", "path": "sources/advanced-information_2026-07-27.html"},
+        {"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2004-1.pdf", "path": "sources/advanced-information_2026-07-27.pdf"}
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-27.html"}]
+    },
+    {
+      "id": "kydland-nobel-lecture",
+      "title": "Quantitative Aggregate Theory",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["finn-e-kydland"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/kydland/lecture/", "path": "sources/kydland-nobel-lecture-page_2026-07-27.html"}]
+    },
+    {
+      "id": "kydland-lecture-slides",
+      "title": "Quantitative Aggregate Theory",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": ["finn-e-kydland"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/kydland-slides.pdf", "path": "sources/kydland-lecture-slides_2026-07-27.pdf"}]
+    },
+    {
+      "id": "kydland-lecture-document",
+      "title": "Quantitative Aggregate Theory",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["finn-e-kydland"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/kydland-lecture.pdf", "path": "sources/kydland-lecture-document_2026-07-27.pdf"}]
+    },
+    {
+      "id": "prescott-nobel-lecture",
+      "title": "The Transformation of Macroeconomic Policy and Research",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["edward-c-prescott"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/prescott/lecture/", "path": "sources/prescott-nobel-lecture-page_2026-07-27.html"}]
+    },
+    {
+      "id": "prescott-lecture-document",
+      "title": "The Transformation of Macroeconomic Policy and Research",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["edward-c-prescott"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/prescott-lecture.pdf", "path": "sources/prescott-lecture-document_2026-07-27.pdf"}]
+    }
+  ],
+  "display": {
+    "label": "Dynamic Macroeconomics",
+    "one_liner": "How policy credibility and technology-driven fluctuations reshaped the analysis of macroeconomic stability and business cycles.",
+    "tags": ["dynamic-macroeconomics", "policy-credibility", "business-cycles"],
+    "sources": ["summary", "popular-information", "scientific-background"]
+  },
+  "contributions": [
+    {
+      "title": "Credible policy across time",
+      "laureate_ids": ["finn-e-kydland", "edward-c-prescott"],
+      "story": {
+        "question": {"text": "How can policymakers achieve low inflation and other long-run objectives when people anticipate that future policy may depart from its announced course?", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]},
+        "advance": {"text": "Kydland and Prescott showed that policy chosen without prior commitment can be time-inconsistent: rational expectations can make a later discretionary choice undermine the original objective.", "sources": ["kydland-facts", "prescott-facts", "press-release", "popular-information", "scientific-background", "prescott-lecture-document"]},
+        "significance": {"text": "Their analysis shifted attention from isolated policy actions to credible rules and institutions, helping establish a research programme on the design and political feasibility of economic policy.", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]}
+      }
+    },
+    {
+      "title": "Business cycles from technology and forward-looking decisions",
+      "laureate_ids": ["finn-e-kydland", "edward-c-prescott"],
+      "story": {
+        "question": {"text": "What forces can generate the co-movements in output, consumption, investment and work that characterize business cycles?", "sources": ["press-release", "popular-information", "scientific-background", "kydland-nobel-lecture"]},
+        "advance": {"text": "They integrated growth and business-cycle analysis in a model where fluctuations in technological development are transmitted through investment, relative prices and forward-looking household and firm decisions.", "sources": ["press-release", "popular-information", "scientific-background", "kydland-lecture-document", "kydland-lecture-slides", "prescott-lecture-document"]},
+        "significance": {"text": "The framework made supply-side shocks and microeconomic foundations central to modern macroeconomic modelling, and its methods became widely adopted in the study of business cycles.", "sources": ["press-release", "popular-information", "scientific-background", "presentation-speech"]}
+      }
+    }
+  ]
+}

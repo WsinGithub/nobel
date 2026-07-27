@@ -1,0 +1,293 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "economic-sciences/2003",
+  "category": "economic-sciences",
+  "year": 2003,
+  "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2003",
+  "summary": {
+    "statement": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2003 was divided equally between Robert F. Engle III \"for methods of analyzing economic time series with time-varying volatility (ARCH)\" and Clive W.J. Granger \"for methods of analyzing economic time series with common trends (cointegration)\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-f-engle-iii",
+      "name": "Robert F. Engle III",
+      "share": "1/2",
+      "motivation": "for methods of analyzing economic time series with time-varying volatility (ARCH)",
+      "born": {
+        "date": "1942-11-10",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "New York University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Robert Engle developed new statistical models of volatility that captures the tendency of stock prices and other financial variables to move between high and low volatility periods. These statistical models, in short called ARCH, have become essential tools of arbitrage pricing theory and practice. Engle joined the faculty of the University of California in 1975, wherefrom he retired in 2003. He currently teaches at New York University."
+      },
+      "facts_source_id": "engle-facts",
+      "role": {
+        "summary": "Developed ARCH models and practical tests for time-varying volatility in economic and financial time series.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "engle-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "engle-prize-lecture"
+        ]
+      }
+    },
+    {
+      "id": "clive-w-j-granger",
+      "name": "Clive W.J. Granger",
+      "share": "1/2",
+      "motivation": "for methods of analyzing economic time series with common trends (cointegration)",
+      "born": {
+        "date": "1934-09-04",
+        "country": "GB"
+      },
+      "died": {
+        "date": "2009-05-27",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, San Diego",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Most macroeconomic time series follow a stochastic trend, so that a temporary disturbance in, say, GDP has a long-lasting effect. These time series are called nonstationary. Clive Granger demonstrated that the statistical method used for stationary time series could yield wholly misleading results when applied to analysis of nonstationary data. He developed methods that can be used to analyze the relations between for example wealth and consumption and exchange rates and price levels."
+      },
+      "facts_source_id": "granger-facts",
+      "role": {
+        "summary": "Developed cointegration methods for valid inference about common trends and long-run economic relationships.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "granger-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "granger-prize-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "engle-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["robert-f-engle-iii"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/engle/facts/",
+          "path": "sources/engle-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "granger-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["clive-w-j-granger"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/granger/facts/",
+          "path": "sources/granger-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Statistical Methods for Economic Time Series",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Time-series Econometrics: Cointegration and Autoregressive Conditional Heteroskedasticity",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2003.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "engle-prize-lecture",
+      "title": "Risk and Volatility: Econometric Models and Financial Practice",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["robert-f-engle-iii"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/engle/lecture/",
+          "path": "sources/engle-prize-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "engle-lecture-document",
+      "title": "Risk and Volatility: Econometric Models and Financial Practice",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["robert-f-engle-iii"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/engle-lecture.pdf",
+          "path": "sources/engle-prize-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "granger-prize-lecture",
+      "title": "Time Series Analysis, Cointegration, and Applications",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["clive-w-j-granger"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/granger/lecture/",
+          "path": "sources/granger-prize-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "granger-lecture-document",
+      "title": "Time Series Analysis, Cointegration, and Applications",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["clive-w-j-granger"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/granger-lecture.pdf",
+          "path": "sources/granger-prize-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Economic Time-Series Methods",
+    "one_liner": "Methods for modelling changing volatility and identifying long-run relationships in economic time series.",
+    "tags": ["econometrics", "time-series", "statistics"],
+    "sources": ["summary", "press-release", "popular-information", "scientific-background", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Cointegration and common trends",
+      "laureate_ids": ["clive-w-j-granger"],
+      "story": {
+        "question": {
+          "text": "How can economists make valid inferences from nonstationary time series that share long-run equilibrium relationships?",
+          "sources": ["press-release", "popular-information", "scientific-background"]
+        },
+        "advance": {
+          "text": "Granger showed why stationary-series methods can mislead for nonstationary data and developed the concept and methods of cointegration, in which a combination of nonstationary series is stationary.",
+          "sources": ["granger-facts", "press-release", "popular-information", "scientific-background", "granger-prize-lecture"]
+        },
+        "significance": {
+          "text": "Cointegration made it possible to model short-run disturbances together with long-run equilibrium restrictions in relationships such as wealth and consumption, exchange rates and price levels, and interest rates.",
+          "sources": ["granger-facts", "press-release", "popular-information", "scientific-background", "presentation-speech"]
+        }
+      },
+      "tags": ["cointegration", "nonstationarity", "econometrics"]
+    },
+    {
+      "title": "ARCH and time-varying volatility",
+      "laureate_ids": ["robert-f-engle-iii"],
+      "story": {
+        "question": {
+          "text": "How can economic and financial time-series methods account for periods of high and low volatility rather than assuming constant uncertainty?",
+          "sources": ["press-release", "popular-information", "scientific-background"]
+        },
+        "advance": {
+          "text": "Engle developed ARCH models and an estimation and testing approach in which conditional variance depends systematically on previously realised errors.",
+          "sources": ["engle-facts", "press-release", "popular-information", "scientific-background", "engle-prize-lecture"]
+        },
+        "significance": {
+          "text": "ARCH and its extensions became core tools for modelling financial risk, including applications to pricing and value-at-risk assessments.",
+          "sources": ["engle-facts", "press-release", "popular-information", "scientific-background", "presentation-speech"]
+        }
+      },
+      "tags": ["arch", "volatility", "financial-econometrics"]
+    }
+  ]
+}

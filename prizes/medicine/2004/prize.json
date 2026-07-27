@@ -1,0 +1,374 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2004",
+  "category": "medicine",
+  "year": 2004,
+  "title": "The Nobel Prize in Physiology or Medicine 2004",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2004 was awarded jointly to Richard Axel and Linda B. Buck \"for their discoveries of odorant receptors and the organization of the olfactory system\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "richard-axel",
+      "name": "Richard Axel",
+      "share": "1/2",
+      "motivation": "for their discoveries of odorant receptors and the organization of the olfactory system",
+      "born": {
+        "date": "1946-07-02",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Columbia University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In 1991, Richard Axel and Linda Buck discovered how hundreds of genes in our DNA code for the odorant sensors located in the olfactory sensory neurons in our noses. Each receptor is a protein that changes when an odorant attaches itself to the receptor. This causes an electric signal to be sent to the brain. Small differences between different odorant sensors mean that certain odorants cause a signal to be released from a certain receptor. Smells are composed of a large number of different substances and we interpret the varying signals from our receptors as specific scents."
+      },
+      "facts_source_id": "axel-facts",
+      "role": {
+        "summary": "Co-discovered the odorant-receptor gene family and helped establish how receptor identity is organized in the olfactory system.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "axel-facts",
+          "press-release",
+          "axel-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "linda-b-buck",
+      "name": "Linda B. Buck",
+      "share": "1/2",
+      "motivation": "for their discoveries of odorant receptors and the organization of the olfactory system",
+      "born": {
+        "date": "1947-01-29",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Fred Hutchinson Cancer Research Center",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Together with Richard Axel in 1991, Linda Buck discovered how hundreds of genes in our DNA code for the odorant sensors located in the olfactory sensory neurons in our noses. Each receptor is a protein that changes when an odorant attaches itself to the receptor. This causes an electric signal to be sent to the brain. Small differences between different odorant sensors mean that certain odorants cause a signal to be released from a certain receptor. Smells are composed of a large number of different substances and we interpret the varying signals from our receptors as specific scents."
+      },
+      "facts_source_id": "buck-facts",
+      "role": {
+        "summary": "Co-discovered the odorant-receptor gene family and traced receptor-specific signals from sensory neurons into organized brain maps.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "buck-facts",
+          "press-release",
+          "buck-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2004/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "axel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-axel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2004/axel/facts/",
+          "path": "sources/axel-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "buck-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "linda-b-buck"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2004/buck/facts/",
+          "path": "sources/buck-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2004/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Physiology or Medicine 2004",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2004/popular-information/"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Odorant receptors and the organization of the olfactory system",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2004/7443-the-nobel-prize-in-physiology-or-medicine-2004-2004-7/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2004/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "axel-nobel-lecture",
+      "title": "Scents and Sensibility: A Molecular Logic of Olfactory Perception",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-axel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2004/axel/lecture/",
+          "path": "sources/axel-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "buck-nobel-lecture",
+      "title": "Unraveling the Sense of Smell",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "linda-b-buck"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2004/buck/lecture/",
+          "path": "sources/buck-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "axel-lecture-slides",
+      "title": "Scents and Sensibility: A Molecular Logic of Olfactory Perception",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-axel"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/axel-slides.pdf",
+          "path": "sources/axel-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "buck-lecture-slides",
+      "title": "Unraveling the Sense of Smell",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "linda-b-buck"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/buck-slides.pdf",
+          "path": "sources/buck-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "axel-lecture-document",
+      "title": "Scents and Sensibility: A Molecular Logic of Olfactory Perception",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-axel"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/axel-lecture.pdf",
+          "path": "sources/axel-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "buck-lecture-document",
+      "title": "Unraveling the Sense of Smell",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "linda-b-buck"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/buck-lecture.pdf",
+          "path": "sources/buck-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "How the Brain Reads Smell",
+    "one_liner": "Odorant receptors turn chemical cues into organized neural signals that the brain can recognize as scents.",
+    "tags": [
+      "olfaction",
+      "odorant-receptors",
+      "neural-coding"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information"
+    ],
+    "figure": {
+      "path": "sources/odorant-receptors_2026-07-27.jpg",
+      "source_id": "press-release",
+      "alt": "Diagram of odorant molecules binding receptors in the nasal epithelium, signals converging in olfactory-bulb glomeruli, and transmission to higher brain regions.",
+      "caption": "Distinct odorant receptors in sensory neurons route signals through glomeruli in the olfactory bulb to higher regions of the brain.",
+      "credit": "© The Nobel Committee for Physiology or Medicine"
+    }
+  },
+  "contributions": [
+    {
+      "title": "A molecular repertoire for recognizing odorants",
+      "laureate_ids": [
+        "richard-axel",
+        "linda-b-buck"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the nose recognize a vast diversity of odorant molecules?",
+          "sources": [
+            "press-release",
+            "axel-nobel-lecture",
+            "buck-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Axel and Buck identified a large family of genes encoding odorant receptors, providing a molecular explanation for a broad repertoire of odor detection.",
+          "sources": [
+            "press-release",
+            "axel-nobel-lecture",
+            "buck-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The receptor-gene discovery made the olfactory system accessible to molecular analysis and established the basis of combinatorial odor coding.",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        }
+      }
+    },
+    {
+      "title": "From receptor identity to a neural map of smell",
+      "laureate_ids": [
+        "richard-axel",
+        "linda-b-buck"
+      ],
+      "tags": [
+        "conceptual",
+        "empirical"
+      ],
+      "story": {
+        "question": {
+          "text": "How does information from receptor-specific sensory neurons remain organized as it reaches the brain?",
+          "sources": [
+            "press-release",
+            "popular-information"
+          ]
+        },
+        "advance": {
+          "text": "Their subsequent studies showed that cells carrying the same receptor converge on the same glomerulus and that receptor-specific signals are relayed into defined brain regions.",
+          "sources": [
+            "press-release",
+            "axel-nobel-lecture",
+            "buck-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The work connected molecular receptor identity to the spatial organization and neural representation of odours.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2004",
+  "category": "chemistry",
+  "year": 2004,
+  "title": "The Nobel Prize in Chemistry 2004",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2004 was awarded jointly to Aaron Ciechanover, Avram Hershko and Irwin Rose \"for the discovery of ubiquitin-mediated protein degradation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "aaron-ciechanover",
+      "name": "Aaron Ciechanover",
+      "share": "1/3",
+      "motivation": "for the discovery of ubiquitin-mediated protein degradation",
+      "born": { "date": "1947-10-01", "country": "IL" },
+      "affiliations_at_award": [
+        { "organization": "Technion - Israel Institute of Technology", "country": "IL" }
+      ],
+      "work": {
+        "official_text": "An important process in our cells is the production of proteins. But proteins must also be broken down. At the beginning of the 1980s, Aaron Ciechanover, Avram Hershko, and Irwin Rose showed that one protein, ubiquitin, has a special mission in this context. When it is time for a protein to be broken down, a ubiquitin molecule attaches itself to the protein. The ubiquitin molecule serves as a key that enters a proteasome, a protein complex that divides the protein into smaller pieces. These can be used in the construction of other substances in the cell."
+      },
+      "facts_source_id": "aaron-ciechanover-facts",
+      "role": {
+        "summary": "Co-discovered ubiquitin-mediated protein degradation.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["aaron-ciechanover-facts", "popular-information", "scientific-background"]
+      }
+    },
+    {
+      "id": "avram-hershko",
+      "name": "Avram Hershko",
+      "share": "1/3",
+      "motivation": "for the discovery of ubiquitin-mediated protein degradation",
+      "born": { "date": "1937-12-31", "country": "HU" },
+      "affiliations_at_award": [
+        { "organization": "Technion - Israel Institute of Technology", "country": "IL" }
+      ],
+      "work": {
+        "official_text": "An important process in our cells is the production of proteins. But proteins must also be broken down. At the beginning of the 1980s, Avram Hershko, Aaron Ciechanover and Irwin Rose showed that one protein, ubiquitin, has a special mission in this context. When it is time for a protein to be broken down, a ubiquitin molecule attaches itself to the protein. The ubiquitin molecule serves as a key that enters a proteasome, a protein complex that divides the protein into smaller pieces. These can be used in the construction of other substances in the cell."
+      },
+      "facts_source_id": "avram-hershko-facts",
+      "role": {
+        "summary": "Co-discovered ubiquitin-mediated protein degradation.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["avram-hershko-facts", "popular-information", "scientific-background"]
+      }
+    },
+    {
+      "id": "irwin-rose",
+      "name": "Irwin Rose",
+      "share": "1/3",
+      "motivation": "for the discovery of ubiquitin-mediated protein degradation",
+      "born": { "date": "1926-07-16", "country": "US" },
+      "died": { "date": "2015-06-03", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California, Irvine", "country": "US" }
+      ],
+      "work": {
+        "official_text": "An important process in our cells is the production of proteins. But proteins must also be broken down. At the beginning of the 1980s, Irwin Rose, Aaron Ciechanover, and Avram Hershko showed that one protein, ubiquitin, has a special mission in this context. When it is time for a protein to be broken down, a ubiquitin molecule attaches itself to the protein. The ubiquitin molecule serves as a key that enters a proteasome, a protein complex that divides the protein into smaller pieces. These can be used in the construction of other substances in the cell."
+      },
+      "facts_source_id": "irwin-rose-facts",
+      "role": {
+        "summary": "Co-discovered ubiquitin-mediated protein degradation.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["irwin-rose-facts", "popular-information", "scientific-background"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/summary/", "path": "sources/summary_2026-07-27.html" }] },
+    { "id": "aaron-ciechanover-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["aaron-ciechanover"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/ciechanover/facts/", "path": "sources/ciechanover-facts_2026-07-27.html" }] },
+    { "id": "avram-hershko-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["avram-hershko"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/hershko/facts/", "path": "sources/hershko-facts_2026-07-27.html" }] },
+    { "id": "irwin-rose-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["irwin-rose"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/rose/facts/", "path": "sources/rose-facts_2026-07-27.html" }] },
+    { "id": "press-release", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/press-release/", "path": "sources/press-release_2026-07-27.html" }] },
+    { "id": "popular-information", "kind": "popular-information", "priority": "P1", "title": "The Nobel Prize in Chemistry 2004 - Popular information", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/popular-information/", "path": "sources/popular-information_2026-07-27.html" }] },
+    { "id": "scientific-background", "kind": "scientific-background", "priority": "P1", "title": "Ubiquitin-mediated Proteolysis", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/advanced-information/", "path": "sources/advanced-information_2026-07-27.html" }, { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2004-1.pdf", "path": "sources/scientific-background_2026-07-27.pdf" }] },
+    { "id": "presentation-speech", "kind": "presentation-speech", "priority": "P1", "title": "The Nobel Prize in Chemistry 2004 - Presentation Speech", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/ceremony-speech/", "path": "sources/presentation-speech_2026-07-27.html" }] },
+    { "id": "aaron-ciechanover-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "Intracellular Protein Degradation: From a Vague Idea thru the Lysosome and the Ubiquitin-Proteasome System and onto Human Diseases and Drug Targeting", "laureate_ids": ["aaron-ciechanover"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/ciechanover/lecture/", "path": "sources/ciechanover-lecture_2026-07-27.html" }] },
+    { "id": "aaron-ciechanover-lecture-slides", "kind": "lecture-slides", "priority": "P0", "title": "Intracellular Protein Degradation: From a Vague Idea thru the Lysosome and the Ubiquitin-Proteasome System and onto Human Diseases and Drug Targeting", "laureate_ids": ["aaron-ciechanover"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ciechanover-slides.pdf", "path": "sources/ciechanover-lecture-slides_2026-07-27.pdf" }] },
+    { "id": "aaron-ciechanover-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "Intracellular Protein Degradation: From a Vague Idea thru the Lysosome and the Ubiquitin-Proteasome System and onto Human Diseases and Drug Targeting", "laureate_ids": ["aaron-ciechanover"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ciechanover-lecture.pdf", "path": "sources/ciechanover-lecture-document_2026-07-27.pdf" }] },
+    { "id": "avram-hershko-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "The Ubiquitin System for Protein Degradation and some of its Roles in the Control of the Cell Division Cycle", "laureate_ids": ["avram-hershko"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/hershko/lecture/", "path": "sources/hershko-lecture_2026-07-27.html" }] },
+    { "id": "avram-hershko-lecture-slides", "kind": "lecture-slides", "priority": "P0", "title": "The Ubiquitin System for Protein Degradation and some of its Roles in the Control of the Cell Division Cycle", "laureate_ids": ["avram-hershko"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hershko-slides.pdf", "path": "sources/hershko-lecture-slides_2026-07-27.pdf" }] },
+    { "id": "avram-hershko-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "The Ubiquitin System for Protein Degradation and some of its Roles in the Control of the Cell Division Cycle", "laureate_ids": ["avram-hershko"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hershko-lecture.pdf", "path": "sources/hershko-lecture-document_2026-07-27.pdf" }] },
+    { "id": "irwin-rose-nobel-lecture", "kind": "nobel-lecture", "priority": "P1", "title": "Ubiquitin at Fox Chase", "laureate_ids": ["irwin-rose"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/2004/rose/lecture/", "path": "sources/rose-lecture_2026-07-27.html" }] },
+    { "id": "irwin-rose-lecture-slides", "kind": "lecture-slides", "priority": "P0", "title": "Ubiquitin at Fox Chase", "laureate_ids": ["irwin-rose"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/rose-slides.pdf", "path": "sources/rose-lecture-slides_2026-07-27.pdf" }] },
+    { "id": "irwin-rose-lecture-document", "kind": "lecture-document", "priority": "P1", "title": "Ubiquitin at Fox Chase", "laureate_ids": ["irwin-rose"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/rose-lecture.pdf", "path": "sources/rose-lecture-document_2026-07-27.pdf" }] }
+  ],
+  "display": {
+    "label": "Ubiquitin-Mediated Protein Degradation",
+    "one_liner": "A molecular tagging system that directs unwanted proteins to the proteasome for breakdown.",
+    "tags": ["cell-biology", "protein-degradation", "ubiquitin"],
+    "sources": ["summary", "popular-information", "scientific-background"]
+  },
+  "contributions": [
+    {
+      "title": "Discovery of ubiquitin-mediated protein degradation",
+      "laureate_ids": ["aaron-ciechanover", "avram-hershko", "irwin-rose"],
+      "story": {
+        "question": { "text": "How can cells selectively remove proteins that are damaged, unwanted or no longer needed?", "sources": ["popular-information", "scientific-background"] },
+        "advance": { "text": "The laureates established that ubiquitin labels a protein for degradation and that the marked protein is broken into smaller pieces by the proteasome.", "sources": ["aaron-ciechanover-facts", "avram-hershko-facts", "irwin-rose-facts", "scientific-background"] },
+        "significance": { "text": "This regulated protein-degradation system is central to cellular quality control and helps explain the control of processes including cell division, DNA repair and immune defence.", "sources": ["press-release", "popular-information", "scientific-background"] }
+      }
+    }
+  ]
+}

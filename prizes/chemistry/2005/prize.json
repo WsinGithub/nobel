@@ -1,0 +1,487 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2005",
+  "category": "chemistry",
+  "year": 2005,
+  "title": "The Nobel Prize in Chemistry 2005",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2005 was awarded jointly to Yves Chauvin, Robert H. Grubbs and Richard R. Schrock \"for the development of the metathesis method in organic synthesis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "yves-chauvin",
+      "name": "Yves Chauvin",
+      "share": "1/3",
+      "motivation": "for the development of the metathesis method in organic synthesis",
+      "born": {
+        "date": "1930-10-10",
+        "country": "BE"
+      },
+      "died": {
+        "date": "2015-01-27",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Institut Français du Pétrole",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "Organic substances—a multitude of chemical compounds that contain the element carbon—are the basis of all life. Metathesis is an important type of chemical reaction in assembling or synthesizing organic substances. In metathesis double bonds between carbon atoms are broken and reorganized at the same time as atomic groups change place. In 1971 Yves Chauvin showed how such reactions proceed in detail, including how certain metallic compounds facilitate the process. Metathesis has enabled more effective and environmentally sound processes in industry."
+      },
+      "facts_source_id": "chauvin-facts",
+      "role": {
+        "summary": "Explained the catalytic mechanism that made olefin metathesis a chemically intelligible reaction.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "chauvin-facts",
+          "popular-information",
+          "advanced-information"
+        ]
+      }
+    },
+    {
+      "id": "robert-h-grubbs",
+      "name": "Robert H. Grubbs",
+      "share": "1/3",
+      "motivation": "for the development of the metathesis method in organic synthesis",
+      "born": {
+        "date": "1942-02-27",
+        "country": "US"
+      },
+      "died": {
+        "date": "2021-12-19",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "California Institute of Technology (Caltech)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Organic substances—a multitude of chemical compounds that contain the element carbon—are the basis of all life. Metathesis is an important type of chemical reaction in assembling or synthesizing organic substances. In metathesis double bonds between carbon atoms are broken and reorganized at the same time as atomic groups change place. Around 1992 Robert Grubbs discovered a metallic compound that effectively facilitates metathesis and is stable in the air. Metathesis has enabled more effective and environmentally sound processes in industry."
+      },
+      "facts_source_id": "grubbs-facts",
+      "role": {
+        "summary": "Developed an air-stable metal catalyst that made metathesis practical for broad organic synthesis.",
+        "tags": [
+          "engineering"
+        ],
+        "sources": [
+          "grubbs-facts",
+          "popular-information",
+          "advanced-information"
+        ]
+      }
+    },
+    {
+      "id": "richard-r-schrock",
+      "name": "Richard R. Schrock",
+      "share": "1/3",
+      "motivation": "for the development of the metathesis method in organic synthesis",
+      "born": {
+        "date": "1945-01-04",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Organic substances—a multitude of chemical compounds that contain the element carbon—are the basis of all life. Metathesis is an important type of chemical reaction in assembling or synthesizing organic substances. In metathesis double bonds between carbon atoms are broken and reorganized at the same time as atomic groups change place. In 1990 Richard Schrock succeeded in producing a metallic compound that effectively facilitates metathesis. Metathesis has enabled more effective and environmentally sound processes in industry."
+      },
+      "facts_source_id": "schrock-facts",
+      "role": {
+        "summary": "Produced well-defined metal catalysts that effectively drive olefin metathesis reactions.",
+        "tags": [
+          "engineering"
+        ],
+        "sources": [
+          "schrock-facts",
+          "popular-information",
+          "advanced-information"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "chauvin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "yves-chauvin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/chauvin/facts/",
+          "path": "sources/chauvin-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "grubbs-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-h-grubbs"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/grubbs/facts/",
+          "path": "sources/grubbs-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "schrock-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-r-schrock"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/schrock/facts/",
+          "path": "sources/schrock-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2005-1.pdf",
+          "path": "sources/popular-chemistryprize2005_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "advanced-information",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "title": "Development of the Metathesis Method in Organic Synthesis",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2005-1.pdf",
+          "path": "sources/advanced-chemistryprize2005_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "prize-announcement",
+      "kind": "prize-announcement",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/prize-announcement/",
+          "path": "sources/prize-announcement_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "illustrated-information",
+      "kind": "illustrated-information",
+      "priority": "P1",
+      "title": "The Nobel Prize in Chemistry 2005",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/9029-the-nobel-prize-in-chemistry-2005/",
+          "path": "sources/illustrated-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "chauvin-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "Olefin Metathesis: The Early Days",
+      "laureate_ids": [
+        "yves-chauvin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/chauvin/lecture/",
+          "path": "sources/chauvin-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "chauvin-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "title": "Olefin Metathesis: The Early Days",
+      "laureate_ids": [
+        "yves-chauvin"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/chauvin-lecture.pdf",
+          "path": "sources/chauvin-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "chauvin-lecture-slides",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "title": "Olefin Metathesis: The Early Days",
+      "laureate_ids": [
+        "yves-chauvin"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/chauvin-slides.pdf",
+          "path": "sources/chauvin-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "grubbs-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "Olefin Metathesis Catalysts for the Preparation of Molecules and Materials",
+      "laureate_ids": [
+        "robert-h-grubbs"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/grubbs/lecture/",
+          "path": "sources/grubbs-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "grubbs-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "title": "Olefin Metathesis Catalysts for the Preparation of Molecules and Materials",
+      "laureate_ids": [
+        "robert-h-grubbs"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/grubbs-lecture.pdf",
+          "path": "sources/grubbs-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "grubbs-lecture-slides",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "title": "Olefin Metathesis Catalysts for the Preparation of Molecules and Materials",
+      "laureate_ids": [
+        "robert-h-grubbs"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/grubbs-slides.pdf",
+          "path": "sources/grubbs-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "schrock-lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "title": "Multiple Metal-Carbon Bonds for Catalytic Metathesis Reactions",
+      "laureate_ids": [
+        "richard-r-schrock"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2005/schrock/lecture/",
+          "path": "sources/schrock-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "schrock-lecture-transcript",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "title": "Multiple Metal-Carbon Bonds for Catalytic Metathesis Reactions",
+      "laureate_ids": [
+        "richard-r-schrock"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/schrock-lecture.pdf",
+          "path": "sources/schrock-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "schrock-lecture-slides",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "title": "Multiple Metal-Carbon Bonds for Catalytic Metathesis Reactions",
+      "laureate_ids": [
+        "richard-r-schrock"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/schrock-slides.pdf",
+          "path": "sources/schrock-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Metathesis in Organic Synthesis",
+    "one_liner": "A catalytic method for swapping carbon-carbon double-bond partners opened more efficient routes to complex molecules and materials.",
+    "tags": [
+      "organic-synthesis",
+      "catalysis",
+      "metathesis",
+      "green-chemistry"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "advanced-information"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-a9ee7e2f1ee9_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Two propene molecules undergo olefin metathesis with the help of a catalyst.",
+      "caption": "Two propene molecules undergo olefin metathesis with a catalyst, producing butene and ethene.",
+      "credit": "© The Royal Swedish Academy of Sciences"
+    }
+  },
+  "contributions": [
+    {
+      "id": "metathesis-method-from-mechanism-to-catalysts",
+      "title": "From metathesis mechanism to useful catalysts",
+      "laureate_ids": [
+        "yves-chauvin",
+        "robert-h-grubbs",
+        "richard-r-schrock"
+      ],
+      "tags": [
+        "olefin-metathesis",
+        "catalysis",
+        "organic-synthesis"
+      ],
+      "story": {
+        "question": {
+          "text": "How can carbon-carbon double bonds exchange partners predictably to assemble new organic molecules?",
+          "sources": [
+            "popular-information",
+            "advanced-information"
+          ]
+        },
+        "advance": {
+          "text": "Chauvin explained how the reaction proceeds and the role of metal compounds; Schrock and Grubbs then developed effective catalysts, including Grubbs' air-stable catalyst.",
+          "sources": [
+            "chauvin-facts",
+            "grubbs-facts",
+            "schrock-facts",
+            "popular-information"
+          ]
+        },
+        "significance": {
+          "text": "The resulting metathesis method enabled more efficient, simpler and environmentally friendlier synthesis for pharmaceuticals, plastics and other materials.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "advanced-information"
+          ]
+        }
+      }
+    }
+  ]
+}

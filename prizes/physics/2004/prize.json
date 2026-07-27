@@ -1,0 +1,448 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2004",
+  "category": "physics",
+  "year": 2004,
+  "title": "The Nobel Prize in Physics 2004",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2004 was awarded jointly to David J. Gross, H. David Politzer and Frank Wilczek \"for the discovery of asymptotic freedom in the theory of the strong interaction\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "david-j-gross",
+      "name": "David J. Gross",
+      "share": "1/3",
+      "motivation": "for the discovery of asymptotic freedom in the theory of the strong interaction",
+      "born": {
+        "date": "1941-02-19",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of California, Kavli Institute for Theoretical Physics",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The atomic nucleus is held together by a powerful, strong interaction that binds together the protons and neutrons that comprise the nucleus. The strong interaction also holds together the quarks that make up protons and neutrons. This interaction is so strong that no free quarks have ever been observed. However, in 1973 David Gross, David Politzer, and Frank Wilczek came up with a theory postulating that when quarks come really close to one another, the attraction abates and they behave like free particles. This is called asymptotic freedom."
+      },
+      "facts_source_id": "gross-facts",
+      "role": {
+        "summary": "Co-developed the theoretical result that the strong interaction weakens when quarks are brought very close together.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "gross-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
+    },
+    {
+      "id": "h-david-politzer",
+      "name": "H. David Politzer",
+      "share": "1/3",
+      "motivation": "for the discovery of asymptotic freedom in the theory of the strong interaction",
+      "born": {
+        "date": "1949-08-31",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "California Institute of Technology (Caltech)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The atomic nucleus is held together by a powerful, strong interaction that binds together the protons and neutrons that comprise the nucleus. The strong interaction also holds together the quarks that make up protons and neutrons. This interaction is so strong that no free quarks have ever been observed. However, in 1973 David Politzer, David Gross, and Frank Wilczek came up with a theory postulating that when quarks come really close to one another, the attraction abates and they behave like free particles. This is called asymptotic freedom."
+      },
+      "facts_source_id": "politzer-facts",
+      "role": {
+        "summary": "Independently established the negative beta function that makes asymptotic freedom possible in the strong interaction.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "politzer-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
+    },
+    {
+      "id": "frank-wilczek",
+      "name": "Frank Wilczek",
+      "share": "1/3",
+      "motivation": "for the discovery of asymptotic freedom in the theory of the strong interaction",
+      "born": {
+        "date": "1951-05-15",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Massachusetts Institute of Technology (MIT)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The atomic nucleus is held together by a powerful, strong interaction that binds together the protons and neutrons that comprise the nucleus. The strong interaction also holds together the quarks that make up protons and neutrons. This interaction is so strong that no free quarks have ever been observed. However, in 1973 Frank Wilczek, David Gross, and David Politzer came up with a theory postulating that when quarks come really close to one another, the attraction abates and they behave like free particles. This is called asymptotic freedom."
+      },
+      "facts_source_id": "wilczek-facts",
+      "role": {
+        "summary": "Co-developed the theoretical discovery that quarks behave almost as free particles at sufficiently high energy.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "wilczek-facts",
+          "popular-information",
+          "scientific-background"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gross-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "david-j-gross"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/gross/facts/",
+          "path": "sources/gross-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "politzer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "h-david-politzer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/politzer/facts/",
+          "path": "sources/politzer-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "wilczek-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "frank-wilczek"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/wilczek/facts/",
+          "path": "sources/wilczek-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The strong force explained",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Asymptotic Freedom and Quantum ChromoDynamics: the Key to the Understanding of the Strong Nuclear Forces",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/advanced-information/",
+          "path": "sources/scientific-background_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2004-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "prize-announcement",
+      "kind": "prize-announcement",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/prize-announcement/",
+          "path": "sources/prize-announcement_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gross-nobel-lecture",
+      "title": "The Discovery of Asymptotic Freedom and the Emergence of QCD",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "david-j-gross"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/gross/lecture/",
+          "path": "sources/gross-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "gross-lecture-document",
+      "title": "David J. Gross Nobel Lecture document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "david-j-gross"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2024/10/gross-lecture-1.pdf",
+          "path": "sources/gross-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gross-lecture-slides",
+      "title": "The Discovery of Asymptotic Freedom and the Emergence of QCD",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "david-j-gross"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/gross-slides.pdf",
+          "path": "sources/gross-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "politzer-nobel-lecture",
+      "title": "The Dilemma of Attribution",
+      "kind": "lecture-page",
+      "priority": "P1",
+      "laureate_ids": [
+        "h-david-politzer"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/politzer/lecture/",
+          "path": "sources/politzer-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "politzer-lecture-document",
+      "title": "H. David Politzer Nobel Lecture document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "h-david-politzer"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/politzer-lecture.pdf",
+          "path": "sources/politzer-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "wilczek-nobel-lecture",
+      "title": "Asymptotic Freedom: From Paradox to Paradigm",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "frank-wilczek"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2004/wilczek/lecture/",
+          "path": "sources/wilczek-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "wilczek-lecture-document",
+      "title": "Frank Wilczek Nobel Lecture document",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "frank-wilczek"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/wilczek-lecture.pdf",
+          "path": "sources/wilczek-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "wilczek-lecture-slides",
+      "title": "Asymptotic Freedom: From Paradox to Paradigm",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "frank-wilczek"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/wilczek-slides.pdf",
+          "path": "sources/wilczek-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Asymptotic Freedom",
+    "one_liner": "The strong force weakens at short distances, allowing quarks to behave nearly as free particles at high energy.",
+    "tags": [
+      "quantum-chromodynamics",
+      "strong-interaction",
+      "particle-physics"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "press-release"
+    ],
+    "figure": {
+      "path": "sources/popular-information-overview-image-f63bd8ec5b99_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram of the four fundamental interactions, with quarks and gluons shown in the strong-force panel.",
+      "caption": "The four forces (or interactions) of Nature, their force carrying particles and the phenomena or particles affected by them. The three interactions that govern the microcosmos are all much stronger than gravity and have been unified through the Standard Model.",
+      "credit": "Illustration: Typoform; Copyright © Nobel Prize Outreach 2026"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Asymptotic freedom in the strong interaction",
+      "laureate_ids": [
+        "david-j-gross",
+        "h-david-politzer",
+        "frank-wilczek"
+      ],
+      "tags": [
+        "quantum-chromodynamics",
+        "strong-interaction",
+        "theoretical-physics"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the strong interaction bind quarks inside protons and neutrons while scattering experiments suggest that quarks can behave almost as free particles at very high energy?",
+          "sources": [
+            "popular-information",
+            "press-release"
+          ]
+        },
+        "advance": {
+          "text": "In 1973, the laureates showed that the beta function can be negative: as quarks approach one another and the energy rises, the colour interaction weakens. Their result supplied the foundation of Quantum ChromoDynamics.",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "press-release"
+          ]
+        },
+        "significance": {
+          "text": "Asymptotic freedom made high-energy QCD calculations possible, explained why quarks are confined at larger distances, and completed a central part of the Standard Model of particle physics.",
+          "sources": [
+            "popular-information",
+            "press-release",
+            "ceremony-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The popular information describes detailed tests of QCD, including particle-shower observations at high-energy accelerators that agree with calculations based on asymptotic freedom.",
+            "sources": [
+              "popular-information"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

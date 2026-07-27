@@ -1,0 +1,313 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/2005",
+  "category": "medicine",
+  "year": 2005,
+  "title": "The Nobel Prize in Physiology or Medicine 2005",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 2005 was awarded jointly to Barry J. Marshall and J. Robin Warren \"for their discovery of the bacterium Helicobacter pylori and its role in gastritis and peptic ulcer disease\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "barry-j-marshall",
+      "name": "Barry J. Marshall",
+      "share": "1/2",
+      "motivation": "for their discovery of the bacterium Helicobacter pylori and its role in gastritis and peptic ulcer disease",
+      "born": {
+        "date": "1951-09-30",
+        "country": "AU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "NHMRC Helicobacter pylori Research Laboratory, QEII Medical Centre",
+          "country": "AU"
+        },
+        {
+          "organization": "University of Western Australia",
+          "country": "AU"
+        }
+      ],
+      "work": {
+        "official_text": "Gastric ulcers are a common illness, but their cause was long unknown. It was discovered that the most common cause is bacterial infection. After Robin Warren discovered colonies of bacteria at gastric ulcer sites, he was contacted by his colleague Barry Marshall, who then successfully cultivated the previously unknown bacteria Helicobacter pylori. Warren and Marshall proved in 1982 that patients could only be cured if the bacteria were eliminated. This is now achieved by treatment with antibiotics, and gastric ulcers are no longer a chronic illness."
+      },
+      "facts_source_id": "marshall-facts",
+      "role": {
+        "summary": "Cultivated Helicobacter pylori from patient biopsies and, with Warren, established bacterial eradication as the route to curing peptic ulcer disease.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "marshall-facts",
+          "press-release",
+          "presentation-speech"
+        ]
+      }
+    },
+    {
+      "id": "j-robin-warren",
+      "name": "J. Robin Warren",
+      "share": "1/2",
+      "motivation": "for their discovery of the bacterium Helicobacter pylori and its role in gastritis and peptic ulcer disease",
+      "born": {
+        "date": "1937-06-11",
+        "country": "AU"
+      },
+      "died": {
+        "date": "2024-07-23",
+        "country": "AU"
+      },
+      "work": {
+        "official_text": "Gastric ulcers are a common illness, but their cause was long unknown. It was discovered that the most common cause is bacterial infection. After Robin Warren discovered colonies of bacteria at gastric ulcer sites, he was contacted by his colleague Barry Marshall, who then successfully cultivated the previously unknown bacteria Helicobacter pylori. Warren and Marshall proved in 1982 that patients could only be cured if the bacteria were eliminated. This is now achieved by treatment by antibiotics, and gastric ulcers are no longer a chronic disease."
+      },
+      "facts_source_id": "warren-facts",
+      "role": {
+        "summary": "Observed curved bacteria and the associated gastric-mucosal inflammation that provided the clinical starting point for the Helicobacter discovery.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "warren-facts",
+          "press-release",
+          "presentation-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2005/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "marshall-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "barry-j-marshall"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2005/marshall/facts/",
+          "path": "sources/marshall-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "warren-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "j-robin-warren"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2005/warren/facts/",
+          "path": "sources/warren-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physiology or Medicine 2005",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2005/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "The Nobel Prize in Physiology or Medicine 2005 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2005/ceremony-speech/",
+          "path": "sources/presentation-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "marshall-nobel-lecture",
+      "title": "Helicobacter Connections",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "barry-j-marshall"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2005/marshall/lecture/",
+          "path": "sources/marshall-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "marshall-nobel-lecture-document",
+      "title": "Helicobacter Connections",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "barry-j-marshall"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+          "path": "sources/marshall-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "marshall-lecture-slides",
+      "title": "Helicobacter Connections",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "barry-j-marshall"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/marshall-slides.pdf",
+          "path": "sources/marshall-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "warren-nobel-lecture",
+      "title": "Helicobacter - The Ease and Difficulty of a New Discovery",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "j-robin-warren"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2005/warren/lecture/",
+          "path": "sources/warren-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "warren-nobel-lecture-document",
+      "title": "Helicobacter - The Ease and Difficulty of a New Discovery",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "j-robin-warren"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/warren-lecture.pdf",
+          "path": "sources/warren-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "warren-lecture-slides",
+      "title": "Helicobacter - The Ease and Difficulty of a New Discovery",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "j-robin-warren"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/warren-slides.pdf",
+          "path": "sources/warren-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Helicobacter pylori and peptic ulcer disease",
+    "one_liner": "The discovery that Helicobacter pylori infection causes gastritis and peptic ulcers turned a chronic illness into one that can be cured by eradicating the bacterium.",
+    "tags": [
+      "helicobacter-pylori",
+      "peptic-ulcer-disease",
+      "bacterial-infection"
+    ],
+    "sources": [
+      "press-release",
+      "presentation-speech"
+    ],
+    "figure": {
+      "path": "sources/press-release-overview-image-d214965728b4_2026-07-27.jpg",
+      "source_id": "press-release",
+      "alt": "Diagram showing Helicobacter pylori infection of the stomach, inflammation of the gastric mucosa, and the development of duodenal and gastric ulcers.",
+      "caption": "Helicobacter pylori infection can cause inflammation and peptic ulcer disease.",
+      "credit": "© The Nobel Committee for Physiology or Medicine"
+    }
+  },
+  "contributions": [
+    {
+      "title": "From gastric bacteria to curable peptic ulcer disease",
+      "laureate_ids": [
+        "j-robin-warren",
+        "barry-j-marshall"
+      ],
+      "story": {
+        "question": {
+          "text": "Could gastritis and peptic ulcer disease, long attributed chiefly to stress, diet, or acid, instead arise from an infection of the stomach?",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Warren linked curved bacteria to gastric inflammation; Marshall cultivated Helicobacter pylori from patient biopsies, and together their clinical work connected the organism to gastritis and peptic ulcers.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "Eradicating Helicobacter pylori with antibiotics made peptic ulcer disease curable rather than a frequently relapsing chronic condition and stimulated wider research on infection, inflammation, and cancer.",
+          "sources": [
+            "press-release",
+            "presentation-speech"
+          ]
+        }
+      },
+      "tags": [
+        "helicobacter-pylori",
+        "gastritis",
+        "peptic-ulcer-disease",
+        "antibiotics"
+      ]
+    }
+  ]
+}

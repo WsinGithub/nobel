@@ -1,0 +1,367 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/2003",
+  "category": "chemistry",
+  "year": 2003,
+  "title": "The Nobel Prize in Chemistry 2003",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 2003 was awarded \"for discoveries concerning channels in cell membranes\" jointly with one half to Peter Agre \"for the discovery of water channels\" and with one half to Roderick MacKinnon \"for structural and mechanistic studies of ion channels\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "peter-agre",
+      "name": "Peter Agre",
+      "share": "1/2",
+      "motivation": "for the discovery of water channels",
+      "born": {
+        "date": "1949-01-30",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Johns Hopkins University School of Medicine",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One of the fundamental processes of life is the transportation of water molecules through the surface layer of the cells that comprise organisms. Channels that allow the passage of water but not other substances are crucial for processes such as the kidney’s capacity to recover water from urine. For a long time no one knew what these water canals looked like, but in 1990 Peter Agre succeeded in isolating a protein that he proved was the sought-after water canal. The protein was given the name aquaporin."
+      },
+      "facts_source_id": "agre-facts",
+      "role": {
+        "summary": "Identified and experimentally established aquaporin as the long-sought water channel in cell membranes.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "agre-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "agre-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "roderick-mackinnon",
+      "name": "Roderick MacKinnon",
+      "share": "1/2",
+      "motivation": "for structural and mechanistic studies of ion channels",
+      "born": {
+        "date": "1956-02-19",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Rockefeller University",
+          "country": "US"
+        },
+        {
+          "organization": "Howard Hughes Medical Institute",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "One of life's most fundamental processes is the transportation of charged atoms (ions) through the outer walls of the cells that make up living organisms. Known as ion channels, these pathways are vitally important to signal transfers in nerves and muscles, although just how they are constructed long remained a mystery. In 1998, using x-ray crystallography (that is, mapping molecule structures using the diffraction patterns that occur when x-rays pass through crystals), Roderick MacKinnon succeeded in demonstrating what a potassium ion channel looks like."
+      },
+      "facts_source_id": "mackinnon-facts",
+      "role": {
+        "summary": "Determined an ion-channel structure at atomic resolution and explained selective potassium-ion conduction.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "mackinnon-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "presentation-speech",
+          "mackinnon-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2003/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "agre-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "peter-agre"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2003/agre/facts/",
+          "path": "sources/agre-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mackinnon-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "roderick-mackinnon"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2003/mackinnon/facts/",
+          "path": "sources/mackinnon-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2003/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "The Nobel Prize in Chemistry 2003",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2003/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Membrane Channels",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2003/advanced-information/",
+          "path": "sources/advanced-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2003.pdf",
+          "path": "sources/advanced-chemistryprize2003_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2003/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "agre-nobel-lecture",
+      "title": "Aquaporin Water Channels",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-agre"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2003/agre/lecture/",
+          "path": "sources/agre-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "agre-lecture-transcript",
+      "title": "Aquaporin Water Channels",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "peter-agre"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/agre-lecture.pdf",
+          "path": "sources/agre-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mackinnon-nobel-lecture",
+      "title": "Potassium Channels and the Atomic Basis of Selective Ion Conduction",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "roderick-mackinnon"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2003/mackinnon/lecture/",
+          "path": "sources/mackinnon-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "mackinnon-lecture-transcript",
+      "title": "Potassium Channels and the Atomic Basis of Selective Ion Conduction",
+      "kind": "lecture-transcript",
+      "priority": "P1",
+      "laureate_ids": [
+        "roderick-mackinnon"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/mackinnon-lecture.pdf",
+          "path": "sources/mackinnon-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Membrane Channels",
+    "one_liner": "Water channels and ion channels reveal how cells selectively exchange the molecules and charged atoms that sustain life.",
+    "tags": [
+      "cell-membranes",
+      "aquaporins",
+      "ion-channels"
+    ],
+    "sources": [
+      "summary",
+      "popular-information",
+      "scientific-background"
+    ],
+    "figure": {
+      "path": "sources/popular-information-figure1_2026-07-27.jpg",
+      "source_id": "popular-information",
+      "alt": "Diagram of a cell membrane with a water channel on the left and an ion channel on the right, showing their selective passage of water molecules and ions.",
+      "caption": "Water and ion channels selectively connect the interior of a cell with its surroundings.",
+      "credit": "Illustration: Typoform"
+    }
+  },
+  "contributions": [
+    {
+      "id": "aquaporin-water-channels",
+      "title": "From an unknown membrane protein to aquaporin water channels",
+      "laureate_ids": [
+        "peter-agre"
+      ],
+      "tags": [
+        "aquaporins",
+        "water-transport",
+        "cell-membranes"
+      ],
+      "story": {
+        "question": {
+          "text": "What molecular structure lets water cross cell membranes rapidly while excluding other substances?",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Agre isolated a membrane protein, demonstrated that it was the sought-after water channel, and named it aquaporin.",
+          "sources": [
+            "agre-facts",
+            "press-release",
+            "popular-information",
+            "agre-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The discovery opened a new field for understanding water balance in cells and tissues, including the kidney’s recovery of water from urine.",
+          "sources": [
+            "agre-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "id": "atomic-structure-of-ion-channels",
+      "title": "Atomic structures explain ion-channel selectivity",
+      "laureate_ids": [
+        "roderick-mackinnon"
+      ],
+      "tags": [
+        "ion-channels",
+        "potassium-channels",
+        "x-ray-crystallography"
+      ],
+      "story": {
+        "question": {
+          "text": "How can ion channels rapidly conduct selected ions while excluding chemically similar ions and regulating passage through the membrane?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "MacKinnon used x-ray crystallography to reveal the structure of a potassium ion channel and the atomic basis of its selective conduction.",
+          "sources": [
+            "mackinnon-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "mackinnon-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The structures made the mechanisms of ion-channel selectivity and gating accessible at atomic resolution, clarifying processes fundamental to nerve and muscle signalling.",
+          "sources": [
+            "mackinnon-facts",
+            "popular-information",
+            "scientific-background",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

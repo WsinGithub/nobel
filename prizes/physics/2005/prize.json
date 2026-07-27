@@ -1,0 +1,523 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/2005",
+  "category": "physics",
+  "year": 2005,
+  "title": "The Nobel Prize in Physics 2005",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 2005 was divided, one half awarded to Roy J. Glauber \"for his contribution to the quantum theory of optical coherence\", the other half jointly to John L. Hall and Theodor W. Hänsch \"for their contributions to the development of laser-based precision spectroscopy, including the optical frequency comb technique\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "roy-j-glauber",
+      "name": "Roy J. Glauber",
+      "share": "1/2",
+      "motivation": "for his contribution to the quantum theory of optical coherence",
+      "born": {
+        "date": "1925-09-01",
+        "country": "US"
+      },
+      "died": {
+        "date": "2018-12-26",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "According to quantum physics, which was developed at the beginning of the 20th century, light and other electromagnetic radiation appear in the form of quanta, packets with fixed energies, which can be described as both waves and as particles, photons. However, no real in-depth theory of light based on quantum theory existed before Roy Glauber established the foundation for quantum optics in 1963. This required the development of the laser. Its concentrated and coherent light gave rise to more quantum physical phenomena than regular light."
+      },
+      "facts_source_id": "glauber-facts",
+      "role": {
+        "summary": "Established the quantum theory of optical coherence that became the foundation of quantum optics.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "glauber-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "glauber-nobel-lecture",
+          "glauber-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "john-l-hall",
+      "name": "John L. Hall",
+      "share": "1/4",
+      "motivation": "for their contributions to the development of laser-based precision spectroscopy, including the optical frequency comb technique",
+      "born": {
+        "date": "1934-08-21",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Colorado, JILA",
+          "country": "US"
+        },
+        {
+          "organization": "National Institute of Standards and Technology",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "According to quantum physics, light and other electromagnetic radiation appear in the form of quanta, packets with fixed energies, which also correspond to energy transitions in atoms. Consequently, determining the frequency of light waves provides information about the atoms’ properties, benchmarks for time and length, and the possibility of determining physical constants. Around the year 2000, John Hall and Theodor Hänsch developed the frequency comb technique, in which laser light with a series of equidistant frequencies is used to measure frequencies with great precision."
+      },
+      "facts_source_id": "hall-facts",
+      "role": {
+        "summary": "With Theodor Hänsch, developed frequency-comb methods that make optical frequencies measurable with extreme precision.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "hall-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "hall-nobel-lecture",
+          "hall-lecture-slides"
+        ]
+      }
+    },
+    {
+      "id": "theodor-w-hansch",
+      "name": "Theodor W. Hänsch",
+      "share": "1/4",
+      "motivation": "for their contributions to the development of laser-based precision spectroscopy, including the optical frequency comb technique",
+      "born": {
+        "date": "1941-10-30",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Max Planck Institute of Quantum Optics",
+          "country": "DE"
+        },
+        {
+          "organization": "Ludwig-Maximilians-Universität München",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "According to quantum physics, light and other electromagnetic radiation appear in the form of quanta, packets with fixed energies, which also correspond to energy transitions in atoms. Consequently, determining the frequency of light waves provides information about the atoms’ properties, benchmarks for time and length, and the possibility of determining physical constants. Around the year 2000, Theodor Hänsch and John Hall developed the frequency comb technique, in which laser light with a series of equidistant frequencies is used to measure frequencies with great precision."
+      },
+      "facts_source_id": "hansch-facts",
+      "role": {
+        "summary": "With John Hall, developed the optical frequency-comb technique for laser-based precision spectroscopy.",
+        "tags": [
+          "conceptual",
+          "engineering"
+        ],
+        "sources": [
+          "hansch-facts",
+          "press-release",
+          "popular-information",
+          "scientific-background",
+          "hansch-nobel-lecture",
+          "hansch-lecture-slides"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "glauber-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "roy-j-glauber"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/glauber/facts/",
+          "path": "sources/glauber-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hall-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-l-hall"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/hall/facts/",
+          "path": "sources/hall-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hansch-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "theodor-w-hansch"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/hansch/facts/",
+          "path": "sources/hansch-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "prize-announcement",
+      "title": "The Nobel Prize in Physics 2005",
+      "kind": "prize-announcement",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/prize-announcement/",
+          "path": "sources/prize-announcement_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "press-release",
+      "title": "The Nobel Prize in Physics 2005",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/press-release/",
+          "path": "sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "What limits the measurable?",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/popular-information/",
+          "path": "sources/popular-information_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2005-1.pdf",
+          "path": "sources/popular-information_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-background",
+      "title": "Quantum-mechanical theory of optical coherence – Laser-based precision spectroscopy and optical frequency comb techniques",
+      "kind": "scientific-background",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/advanced-information/",
+          "path": "sources/advanced-information-page_2026-07-27.html"
+        },
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2005-1.pdf",
+          "path": "sources/scientific-background_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "glauber-nobel-lecture",
+      "title": "One Hundred Years of Light Quanta",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "roy-j-glauber"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/glauber/lecture/",
+          "path": "sources/glauber-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "glauber-lecture-slides",
+      "title": "One Hundred Years of Light Quanta",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "roy-j-glauber"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/glauber-slides.pdf",
+          "path": "sources/glauber-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "glauber-lecture-document",
+      "title": "One Hundred Years of Light Quanta",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "roy-j-glauber"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/glauber-lecture.pdf",
+          "path": "sources/glauber-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hall-nobel-lecture",
+      "title": "Defining and Measuring Optical Frequencies: The Optical Clock Opportunity \u0096 and More",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-l-hall"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/hall/lecture/",
+          "path": "sources/hall-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hall-lecture-slides",
+      "title": "Defining and Measuring Optical Frequencies: The Optical Clock Opportunity \u0096 and More",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-l-hall"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hall-slides.pdf",
+          "path": "sources/hall-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hall-lecture-document",
+      "title": "Defining and Measuring Optical Frequencies: The Optical Clock Opportunity \u0096 and More",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-l-hall"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hall-lecture.pdf",
+          "path": "sources/hall-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hansch-nobel-lecture",
+      "title": "Passion for Precision",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "theodor-w-hansch"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/2005/hansch/lecture/",
+          "path": "sources/hansch-nobel-lecture-page_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "hansch-lecture-slides",
+      "title": "Passion for Precision",
+      "kind": "lecture-slides",
+      "priority": "P0",
+      "laureate_ids": [
+        "theodor-w-hansch"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hansch-slides.pdf",
+          "path": "sources/hansch-lecture-slides_2026-07-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hansch-lecture-document",
+      "title": "Passion for Precision",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "theodor-w-hansch"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hansch-lecture.pdf",
+          "path": "sources/hansch-nobel-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Quantum Optics and the Frequency Comb",
+    "one_liner": "Quantum optics explains the detection of light quanta; optical frequency combs make light frequencies precise, countable standards.",
+    "tags": [
+      "quantum-optics",
+      "optical-coherence",
+      "frequency-comb",
+      "precision-spectroscopy"
+    ],
+    "sources": [
+      "summary",
+      "press-release",
+      "popular-information",
+      "scientific-background"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Quantum theory of optical coherence",
+      "laureate_ids": [
+        "roy-j-glauber"
+      ],
+      "tags": [
+        "quantum-optics",
+        "optical-coherence"
+      ],
+      "story": {
+        "question": {
+          "text": "How can optical observations and the detection of light be described when light is made of quanta as well as exhibiting wave behaviour?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "In 1963, Roy Glauber developed a quantum-theoretical description of optical coherence and photoelectric detection, providing the basis for quantum optics.",
+          "sources": [
+            "glauber-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The theory explains phenomena such as photon bunching and supplies the framework for experiments in which the quantum character of light is most apparent.",
+          "sources": [
+            "popular-information",
+            "scientific-background",
+            "glauber-nobel-lecture"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Laser-based precision spectroscopy and the optical frequency comb",
+      "laureate_ids": [
+        "john-l-hall",
+        "theodor-w-hansch"
+      ],
+      "tags": [
+        "precision-spectroscopy",
+        "frequency-comb",
+        "optical-clocks"
+      ],
+      "story": {
+        "question": {
+          "text": "How can very high optical frequencies be compared directly with established frequency standards and measured with extreme precision?",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "advance": {
+          "text": "John Hall and Theodor Hänsch developed optical frequency-comb techniques in which evenly spaced laser frequencies provide a ruler for precise optical-frequency measurement.",
+          "sources": [
+            "hall-facts",
+            "hansch-facts",
+            "press-release",
+            "popular-information",
+            "scientific-background"
+          ]
+        },
+        "significance": {
+          "text": "The technique enables fifteen-digit frequency measurements and opens tests of nature's constants, highly accurate clocks, and improved GPS technology.",
+          "sources": [
+            "press-release",
+            "popular-information",
+            "scientific-background",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
