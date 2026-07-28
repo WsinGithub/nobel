@@ -1,0 +1,177 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1919",
+  "category": "physics",
+  "year": 1919,
+  "title": "The Nobel Prize in Physics 1919",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1919 was awarded to Johannes Stark \"for his discovery of the Doppler effect in canal rays and the splitting of spectral lines in electric fields\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "johannes-stark",
+      "name": "Johannes Stark",
+      "share": "1/1",
+      "motivation": "for his discovery of the Doppler effect in canal rays and the splitting of spectral lines in electric fields",
+      "born": {
+        "date": "1874-04-15",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1957-06-21",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Greifswald University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "If an electrical charge is placed between two metal plates in a glass tube filled with rarefied gas, charged atoms—ions—rush through the tube at high speed. Johannes Stark studied the light that the ions emitted. In 1905 he showed that a Doppler effect occurred: the frequency of the light was higher for light emitted in the direction of the atoms’ movement that for light emitted in the opposite direction. In 1914 Stark also discovered the Stark effect: lines in a spectrum are split up into several lines under the influence of an electrical field."
+      },
+      "facts_source_id": "johannes-stark-facts",
+      "role": {
+        "summary": "Experimentally showed the canal-ray Doppler effect and discovered electric-field splitting of spectral lines.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "johannes-stark-facts",
+          "johannes-stark-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1919/summary/",
+          "path": "sources/nobel-prize-physics-1919-summary-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "johannes-stark-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "johannes-stark"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1919/stark/facts/",
+          "path": "sources/johannes-stark-facts-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "johannes-stark-nobel-lecture",
+      "title": "Structural and Spectral Changes of Chemical Atoms",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "johannes-stark"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1919/stark/lecture/",
+          "path": "sources/johannes-stark-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1919/ceremony-speech/",
+          "path": "sources/ceremony-speech-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "johannes-stark-biographical",
+      "title": "Johannes Stark - Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "johannes-stark"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1919/stark/biographical/",
+          "path": "sources/johannes-stark-biographical-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Spectra in electric fields",
+    "one_liner": "Stark used fast canal-ray ions and strong electric fields to show how motion and fields alter the light emitted by atoms.",
+    "tags": [
+      "spectroscopy",
+      "canal-rays",
+      "doppler-effect",
+      "stark-effect",
+      "atomic-physics"
+    ],
+    "sources": [
+      "johannes-stark-facts",
+      "johannes-stark-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Spectral signatures of moving ions and electric fields",
+      "laureate_ids": [
+        "johannes-stark"
+      ],
+      "tags": [
+        "spectroscopy",
+        "canal-rays",
+        "doppler-effect",
+        "stark-effect",
+        "atomic-physics"
+      ],
+      "story": {
+        "question": {
+          "text": "How do the motion of ions and an external electric field change the spectral light emitted by atoms?",
+          "sources": [
+            "johannes-stark-facts",
+            "johannes-stark-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Stark observed a Doppler effect in light from fast canal-ray ions and found that an electric field splits spectral lines into several lines.",
+          "sources": [
+            "johannes-stark-facts"
+          ]
+        },
+        "significance": {
+          "text": "The lecture relates these observations to experimental investigation of atomic structure and to the spectra of positive atomic ions.",
+          "sources": [
+            "johannes-stark-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1919",
+  "category": "medicine",
+  "year": 1919,
+  "title": "The Nobel Prize in Physiology or Medicine 1919",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1919 was awarded to Jules Bordet \"for his discoveries relating to immunity\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "jules-bordet",
+      "name": "Jules Bordet",
+      "share": "1/1",
+      "motivation": "for his discoveries relating to immunity",
+      "born": {
+        "date": "1870-06-13",
+        "country": "BE"
+      },
+      "died": {
+        "date": "1961-04-06",
+        "country": "BE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Brussels University",
+          "country": "BE"
+        }
+      ],
+      "work": {
+        "official_text": "Our immune system protects us from attacks by microorganisms and poisonous substances. The blood includes factors or bodies that destroy bacteria. Through studies of cholera in 1896, Jules Bordet showed that this depends on the collaboration of two types of factors in the blood: antibodies formed by immunization against specific bacteria and complement proteins that also exist in blood that is not immunized. Antibodies and complement proteins are bound to one another, which can be used to detect certain diseases, including syphilis."
+      },
+      "facts_source_id": "bordet-facts",
+      "role": {
+        "summary": "Established experimentally that bacteriolysis depends on specific antibodies acting with complement, and explained their use in detecting disease.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "bordet-facts",
+          "ceremony-speech",
+          "speedread"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1919/summary/",
+          "path": "sources/nobel-prize-medicine-1919-summary-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "bordet-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "jules-bordet"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1919/bordet/facts/",
+          "path": "sources/bordet-facts-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1919/ceremony-speech/",
+          "path": "sources/medicine-1919-ceremony-speech-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "bordet-nobel-lecture",
+      "title": "No Lecture was delivered by Professor J. Bordet.",
+      "kind": "lecture-unavailable",
+      "priority": "P1",
+      "laureate_ids": [
+        "jules-bordet"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1919/bordet/lecture/",
+          "path": "sources/bordet-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "bordet-biographical",
+      "title": "Jules Bordet – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "jules-bordet"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1919/bordet/biographical/",
+          "path": "sources/bordet-biographical-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read: Complementary forces",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1919/speedread/",
+          "path": "sources/medicine-1919-speedread-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Antibodies and complement in immunity",
+    "one_liner": "Bordet showed that specific antibodies and complement proteins work together to destroy bacteria and made their interaction useful for disease detection.",
+    "tags": [
+      "immunity",
+      "antibodies",
+      "complement",
+      "bacteriolysis"
+    ],
+    "sources": [
+      "bordet-facts",
+      "ceremony-speech",
+      "speedread"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Antibody–complement cooperation in bacteriolysis",
+      "laureate_ids": [
+        "jules-bordet"
+      ],
+      "tags": [
+        "immunity",
+        "antibodies",
+        "complement",
+        "bacteriolysis"
+      ],
+      "story": {
+        "question": {
+          "text": "How does immune serum destroy bacteria, and how can its activity be studied outside the animal body?",
+          "sources": [
+            "ceremony-speech",
+            "speedread"
+          ]
+        },
+        "advance": {
+          "text": "Bordet’s cholera studies showed that bacteriolysis requires cooperation between antibodies formed by immunization and heat-sensitive complement present in normal serum.",
+          "sources": [
+            "bordet-facts",
+            "ceremony-speech",
+            "speedread"
+          ]
+        },
+        "significance": {
+          "text": "The official sources describe how complement fixation with specific antibodies could be used to identify disease, including the development of a test for syphilis.",
+          "sources": [
+            "bordet-facts",
+            "ceremony-speech",
+            "speedread"
+          ]
+        }
+      }
+    }
+  ]
+}
