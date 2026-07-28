@@ -1,0 +1,99 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1935",
+  "category": "medicine",
+  "year": 1935,
+  "title": "The Nobel Prize in Physiology or Medicine 1935",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1935 was awarded to Hans Spemann \"for his discovery of the organizer effect in embryonic development\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "hans-spemann",
+      "name": "Hans Spemann",
+      "share": "1/1",
+      "motivation": "for his discovery of the organizer effect in embryonic development",
+      "born": { "date": "1869-06-27", "country": "DE" },
+      "died": { "date": "1941-09-12", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "University of Freiburg im Breisgau", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "From the beginning an organism evolves from one cell, which divides and becomes new cells that in turn divide. They form an embryo—a group of cells with different parts, out of which the brain, mouth, skeleton, intestine and other parts are formed. Around 1920 Hans Spemann succeeded in using fine pipettes or loops of children’s hair to move around different parts of a frog embryo. He demonstrated that certain groups of cells adapt themselves to their surroundings while others, such as the bilaterian mouth, have an organizing effect on their surroundings."
+      },
+      "facts_source_id": "spemann-facts",
+      "role": {
+        "summary": "Used embryo transplantation experiments to establish the organizer effect in developmental processes.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["spemann-facts", "presentation-speech", "spemann-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1935/summary/", "path": "sources/nobel-prize-medicine-1935-summary-official-indexed-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "spemann-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["hans-spemann"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1935/spemann/facts/", "path": "sources/spemann-facts-official-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1935/ceremony-speech/", "path": "sources/medicine-1935-ceremony-speech-official-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "spemann-nobel-lecture",
+      "title": "The Organizer-Effect in Embryonic Development",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["hans-spemann"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1935/spemann/lecture/", "path": "sources/spemann-nobel-lecture-page-official-indexed-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The organizer effect in embryonic development",
+    "one_liner": "Spemann showed that transplanted embryonic tissue can organize the formation of a secondary embryo.",
+    "tags": ["embryonic-development", "organizer-effect", "experimental-embryology", "transplantation"],
+    "sources": ["spemann-facts", "presentation-speech", "spemann-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "organizer-effect-in-embryonic-development",
+      "title": "The organizer effect in embryonic development",
+      "laureate_ids": ["hans-spemann"],
+      "tags": ["embryonic-development", "organizer-effect", "experimental-embryology", "transplantation"],
+      "story": {
+        "question": {
+          "text": "How do cells and tissue rudiments influence the developmental fate of their surroundings?",
+          "sources": ["presentation-speech", "spemann-nobel-lecture"]
+        },
+        "advance": {
+          "text": "Spemann transplanted embryonic tissue and showed that the anterior lip of the blastopore could organize a new brain and spinal cord from surrounding host tissue.",
+          "sources": ["presentation-speech", "spemann-facts", "spemann-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech describes the organizer effect as revealing laws and relationships that encompass the biological world and as opening a route to understanding normal and abnormal development.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

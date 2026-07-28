@@ -1,0 +1,147 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1935",
+  "category": "chemistry",
+  "year": 1935,
+  "title": "The Nobel Prize in Chemistry 1935",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1935 was awarded jointly to Frédéric Joliot and Irène Joliot-Curie \"in recognition of their synthesis of new radioactive elements\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "frederic-joliot",
+      "name": "Frédéric Joliot",
+      "share": "1/2",
+      "motivation": "in recognition of their synthesis of new radioactive elements",
+      "born": { "date": "1900-03-19", "country": "FR" },
+      "died": { "date": "1958-08-14", "country": "FR" },
+      "affiliations_at_award": [
+        { "organization": "Institut du Radium", "country": "FR" }
+      ],
+      "work": {
+        "official_text": "Radiation from radioactive substances also became an important tool in investigating atoms. When Frédéric Joliot and Irene Joliot-Curie bombarded a thin piece of aluminum with alpha particles (helium atom nuclei) in 1934, a new kind of radiation was discovered that left traces inside an apparatus known as a cloud chamber. The pair discovered that the radiation from the aluminum continued even after the source of radiation was removed. This was because aluminum atoms had been converted into a radioactive isotope of phosphorus. That meant that, for the first time in history, a radioactive element had been created artificially."
+      },
+      "facts_source_id": "frederic-joliot-facts",
+      "role": {
+        "summary": "Co-discovered artificial radioactivity by showing that alpha-particle bombardment could produce a radioactive phosphorus isotope.",
+        "tags": ["empirical"],
+        "sources": ["frederic-joliot-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "irene-joliot-curie",
+      "name": "Irène Joliot-Curie",
+      "share": "1/2",
+      "motivation": "in recognition of their synthesis of new radioactive elements",
+      "born": { "date": "1897-09-12", "country": "FR" },
+      "died": { "date": "1956-03-17", "country": "FR" },
+      "affiliations_at_award": [
+        { "organization": "Institut du Radium", "country": "FR" }
+      ],
+      "work": {
+        "official_text": "Radiation from radioactive substances also became an important tool in investigating atoms. When Irene Joliot-Curie and Frédéric Joliot bombarded a thin piece of aluminum with alpha particles (helium atom nuclei) in 1934, a new kind of radiation was discovered that left traces inside an apparatus known as a cloud chamber. The pair discovered that the radiation from the aluminum continued even after the source of radiation was removed. This was because aluminum atoms had been converted into a radioactive isotope of phosphorus. That meant that, for the first time in history, a radioactive element had been created artificially."
+      },
+      "facts_source_id": "irene-joliot-curie-facts",
+      "role": {
+        "summary": "Co-discovered artificial radioactivity by showing that alpha-particle bombardment could produce a radioactive phosphorus isotope.",
+        "tags": ["empirical"],
+        "sources": ["irene-joliot-curie-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1935/summary/", "path": "sources/nobel-prize-chemistry-1935-summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "frederic-joliot-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["frederic-joliot"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1935/joliot-fred/facts/", "path": "sources/frederic-joliot-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "irene-joliot-curie-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["irene-joliot-curie"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1935/joliot-curie/facts/", "path": "sources/irene-joliot-curie-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1935/ceremony-speech/", "path": "sources/award-ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "irene-joliot-curie-nobel-lecture",
+      "title": "Artificial Production of Radioactive Elements",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["irene-joliot-curie"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1935/joliot-curie/lecture/", "path": "sources/irene-joliot-curie-lecture-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "frederic-joliot-nobel-lecture",
+      "title": "Chemical Evidence of the Transmutation of Elements",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["frederic-joliot"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1935/joliot-fred/lecture/", "path": "sources/frederic-joliot-lecture-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "frederic-joliot-lecture-document",
+      "title": "Chemical Evidence of the Transmutation of Elements",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["frederic-joliot"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/joliot-fred-lecture.pdf", "path": "sources/frederic-joliot-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Artificial Radioactivity",
+    "one_liner": "The Joliot-Curies showed that alpha-particle bombardment could transform ordinary atoms into radioactive isotopes.",
+    "tags": ["artificial-radioactivity", "radioisotopes", "nuclear-chemistry", "alpha-particles"],
+    "sources": ["frederic-joliot-facts", "irene-joliot-curie-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Artificial production of radioactive elements",
+      "laureate_ids": ["frederic-joliot", "irene-joliot-curie"],
+      "tags": ["artificial-radioactivity", "radioisotopes", "nuclear-chemistry", "alpha-particles"],
+      "story": {
+        "question": {
+          "text": "Can one element be transformed into another through external intervention?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "They bombarded aluminium with alpha particles and showed that it had been converted into a radioactive isotope of phosphorus.",
+          "sources": ["frederic-joliot-facts", "irene-joliot-curie-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "For the first time in history, a radioactive element had been created artificially.",
+          "sources": ["frederic-joliot-facts", "irene-joliot-curie-facts"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1935",
+  "category": "physics",
+  "year": 1935,
+  "title": "The Nobel Prize in Physics 1935",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1935 was awarded to James Chadwick \"for the discovery of the neutron\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-chadwick",
+      "name": "James Chadwick",
+      "share": "1/1",
+      "motivation": "for the discovery of the neutron",
+      "born": { "date": "1891-10-20", "country": "GB" },
+      "died": { "date": "1974-07-24", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "Liverpool University", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "When Herbert Becker and Walter Bothe directed alpha particles (helium nuclei) at beryllium in 1930, a strong, penetrating radiation was emitted. One hypothesis was that this could be high-energy electromagnetic radiation. In 1932, however, James Chadwick proved that it consisted of a neutral particle with about the same mass as a proton. Ernest Rutherford had earlier proposed that such a particle might exist in atomic nuclei. Its existence now proven, it was called a “neutron”."
+      },
+      "facts_source_id": "james-chadwick-facts",
+      "role": {
+        "summary": "Demonstrated that beryllium radiation consisted of neutrons and determined the particle's mass.",
+        "tags": ["empirical"],
+        "sources": ["james-chadwick-facts", "presentation-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1935/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "james-chadwick-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["james-chadwick"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1935/chadwick/facts/", "path": "sources/james-chadwick-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1935/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "chadwick-nobel-lecture",
+      "title": "The Neutron and Its Properties",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["james-chadwick"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1935/chadwick/lecture/", "path": "sources/chadwick-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "chadwick-lecture-document",
+      "title": "The Neutron and Its Properties",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["james-chadwick"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/chadwick-lecture.pdf", "path": "sources/chadwick-nobel-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Discovery of the neutron",
+    "one_liner": "Experiments on beryllium radiation established the neutron as a neutral constituent of atomic nuclei.",
+    "tags": ["neutron", "nuclear-physics", "atomic-structure"],
+    "sources": ["james-chadwick-facts", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Experimental discovery of the neutron",
+      "laureate_ids": ["james-chadwick"],
+      "tags": ["neutron", "nuclear-physics", "beryllium-radiation"],
+      "story": {
+        "question": {
+          "text": "What was the highly penetrating radiation emitted when beryllium was bombarded with helium nuclei?",
+          "sources": ["james-chadwick-facts", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Chadwick tested the energy exchange expected if the radiation consisted of neutrons and found agreement with experiment; he then determined the neutron's mass from nuclear collisions.",
+          "sources": ["presentation-speech"]
+        },
+        "significance": {
+          "text": "The result established the neutron, with nearly the mass of a proton, as a constituent of atomic nuclei and removed the need to suppose compensatory electrons in nuclei.",
+          "sources": ["james-chadwick-facts", "presentation-speech"]
+        }
+      }
+    }
+  ]
+}

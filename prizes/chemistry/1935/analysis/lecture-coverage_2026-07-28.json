@@ -1,0 +1,49 @@
+{
+  "checked_on": "2026-07-28",
+  "assets": [
+    {
+      "laureate_id": "frederic-joliot",
+      "official_lecture_page": "https://www.nobelprize.org/prizes/chemistry/1935/joliot-fred/lecture/",
+      "assets": [
+        {
+          "format": "slides",
+          "status": "unavailable",
+          "basis": "The official lecture page's indexed text lists only 'Read the Nobel Lecture' as a PDF; no lecture slide deck or PPT asset is listed."
+        },
+        {
+          "format": "manuscript-document",
+          "status": "available-link-only",
+          "title": "Chemical Evidence of the Transmutation of Elements",
+          "url": "https://www.nobelprize.org/uploads/2018/06/joliot-fred-lecture.pdf",
+          "basis": "The official lecture page identifies this as a 30 kB PDF, not a presentation deck."
+        },
+        {
+          "format": "video",
+          "status": "unavailable-for-lecture",
+          "basis": "No lecture video is listed on the inspected official lecture page."
+        }
+      ]
+    },
+    {
+      "laureate_id": "irene-joliot-curie",
+      "official_lecture_page": "https://www.nobelprize.org/prizes/chemistry/1935/joliot-curie/lecture/",
+      "assets": [
+        {
+          "format": "slides",
+          "status": "unavailable",
+          "basis": "No lecture slide deck or PPT asset is listed in the inspected official lecture page's indexed text."
+        },
+        {
+          "format": "manuscript-document",
+          "status": "unavailable",
+          "basis": "The official lecture is available as an HTML page; no official manuscript-document URL was identified from the inspected official indexed text."
+        },
+        {
+          "format": "video",
+          "status": "unavailable-for-lecture",
+          "basis": "No lecture video is listed on the inspected official lecture page."
+        }
+      ]
+    }
+  ]
+}
