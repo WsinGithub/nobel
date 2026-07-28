@@ -1,0 +1,305 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1953",
+  "category": "medicine",
+  "year": 1953,
+  "title": "The Nobel Prize in Physiology or Medicine 1953",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1953 was divided equally between Hans Adolf Krebs \u0022for his discovery of the citric acid cycle\u0022 and Fritz Albert Lipmann \u0022for his discovery of co-enzyme A and its importance for intermediary metabolism\u0022",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "hans-adolf-krebs",
+      "name": "Hans Adolf Krebs",
+      "share": "1/2",
+      "motivation": "for his discovery of the citric acid cycle",
+      "born": {
+        "date": "1900-08-25",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1981-11-22",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Sheffield University",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Nutrients are broken down in our cells to release energy for the construction of cells. After Albert Szent-Györgyi identified several important reactions in these metabolic processes, in 1937 Hans Krebs was able to present a complete picture of an important part of metabolism—the citric acid cycle. In this process, which is cyclical and has several steps, nutrients are converted to other molecules with a large amount of chemical energy. The latter are ultimately converted into adenosine triphosphate (ATP), which provides chemical energy to facilitate other biochemical processes in the cell."
+      },
+      "role": {
+        "summary": "Integrated isolated metabolic reactions into the citric acid cycle and established its role in cellular energy metabolism.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "hans-krebs-facts",
+          "ceremony-speech",
+          "hans-krebs-lecture-document"
+        ]
+      },
+      "facts_source_id": "hans-krebs-facts"
+    },
+    {
+      "id": "fritz-albert-lipmann",
+      "name": "Fritz Albert Lipmann",
+      "share": "1/2",
+      "motivation": "for his discovery of co-enzyme A and its importance for intermediary metabolism",
+      "born": {
+        "date": "1899-06-12",
+        "country": "RU"
+      },
+      "died": {
+        "date": "1986-07-24",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard Medical School",
+          "country": "US"
+        },
+        {
+          "organization": "Massachusetts General Hospital",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In 1937 Hans Krebs presented a complete picture of an important part of metabolism—the citric acid cycle. In this process, which has several steps, nutrients are converted to other molecules with a large amount of chemical energy. An important piece of the process was still missing—a substance that along with a protein forms an enzyme that facilitates an important step. In 1946 the substance was discovered by Fritz Lipmann, who described its role plays and gave it the name coenzyme A."
+      },
+      "role": {
+        "summary": "Discovered coenzyme A and established its role in carrying activated two-carbon units through intermediary metabolism.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "fritz-lipmann-facts",
+          "ceremony-speech",
+          "fritz-lipmann-lecture-document"
+        ]
+      },
+      "facts_source_id": "fritz-lipmann-facts"
+    }
+  ],
+  "display": {
+    "label": "Citric acid cycle and coenzyme A",
+    "one_liner": "Krebs mapped the central cycle of cellular oxidation, while Lipmann identified coenzyme A as a key carrier in intermediary metabolism.",
+    "tags": [
+      "cellular-metabolism",
+      "citric-acid-cycle",
+      "coenzyme-a",
+      "biochemistry"
+    ],
+    "sources": [
+      "hans-krebs-facts",
+      "fritz-lipmann-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "citric-acid-cycle",
+      "title": "The citric acid cycle",
+      "laureate_ids": [
+        "hans-adolf-krebs"
+      ],
+      "tags": [
+        "cellular-metabolism",
+        "citric-acid-cycle",
+        "energy-metabolism"
+      ],
+      "story": {
+        "question": {
+          "text": "How are the many known reactions of nutrient oxidation connected into a coherent cellular pathway?",
+          "sources": [
+            "hans-krebs-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Krebs linked the reactions into a cyclic process in which carbon compounds are oxidized and the starting four-carbon compound is regenerated.",
+          "sources": [
+            "ceremony-speech",
+            "hans-krebs-lecture-document"
+          ]
+        },
+        "significance": {
+          "text": "The cycle provided a unified framework for understanding how cells release and transfer energy from nutrients.",
+          "sources": [
+            "hans-krebs-facts",
+            "ceremony-speech"
+          ]
+        }
+      }
+    },
+    {
+      "id": "coenzyme-a",
+      "title": "Coenzyme A in intermediary metabolism",
+      "laureate_ids": [
+        "fritz-albert-lipmann"
+      ],
+      "tags": [
+        "cellular-metabolism",
+        "coenzyme-a",
+        "acetylation"
+      ],
+      "story": {
+        "question": {
+          "text": "What substance carries and activates the two-carbon units that enter central metabolism?",
+          "sources": [
+            "fritz-lipmann-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Lipmann discovered coenzyme A and showed how activated acetate is transferred through intermediary metabolic reactions.",
+          "sources": [
+            "ceremony-speech",
+            "fritz-lipmann-lecture-document"
+          ]
+        },
+        "significance": {
+          "text": "Coenzyme A supplied a missing molecular link between nutrient breakdown, biosynthesis and the citric acid cycle.",
+          "sources": [
+            "fritz-lipmann-facts",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1953/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "hans-krebs-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "hans-adolf-krebs"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1953/krebs/facts/",
+          "path": "sources/hans-krebs-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "fritz-lipmann-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "fritz-albert-lipmann"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1953/lipmann/facts/",
+          "path": "sources/fritz-lipmann-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "ceremony-speech",
+      "title": "Presentation Speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1953/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "hans-krebs-lecture",
+      "kind": "nobel-lecture",
+      "title": "The Citric Acid Cycle",
+      "priority": "P1",
+      "laureate_ids": [
+        "hans-adolf-krebs"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1953/krebs/lecture/",
+          "path": "sources/hans-krebs-lecture_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "hans-krebs-lecture-document",
+      "kind": "lecture-document",
+      "title": "The Citric Acid Cycle",
+      "priority": "P1",
+      "laureate_ids": [
+        "hans-adolf-krebs"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf",
+          "path": "sources/hans-krebs-lecture_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fritz-lipmann-lecture",
+      "kind": "nobel-lecture",
+      "title": "Development of the Acetylation Problem: A Personal Account",
+      "priority": "P1",
+      "laureate_ids": [
+        "fritz-albert-lipmann"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1953/lipmann/lecture/",
+          "path": "sources/fritz-lipmann-lecture_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "fritz-lipmann-lecture-document",
+      "kind": "lecture-document",
+      "title": "Development of the Acetylation Problem: A Personal Account",
+      "priority": "P1",
+      "laureate_ids": [
+        "fritz-albert-lipmann"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/lipmann-lecture.pdf",
+          "path": "sources/fritz-lipmann-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ]
+}

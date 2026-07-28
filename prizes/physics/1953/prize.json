@@ -1,0 +1,142 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1953",
+  "category": "physics",
+  "year": 1953,
+  "title": "The Nobel Prize in Physics 1953",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1953 was awarded to Frits Zernike \"for his demonstration of the phase contrast method, especially for his invention of the phase contrast microscope\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "frits-zernike",
+      "name": "Frits Zernike",
+      "share": "1/1",
+      "motivation": "for his demonstration of the phase contrast method, especially for his invention of the phase contrast microscope",
+      "born": {
+        "date": "1888-07-16",
+        "country": "NL"
+      },
+      "died": {
+        "date": "1966-03-10",
+        "country": "NL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Groningen University",
+          "country": "NL"
+        }
+      ],
+      "work": {
+        "official_text": "When light passes through a transparent object, there is a change in the phase of the light waves, the position of the wave crests’ in relation to one another. Our eye does not perceive this, but in the beginning of the 1930s, Frits Zernike developed a way to make it visible. A light beam is passed through an object while a reference beam goes by it. When the beams are brought together, they are strengthened or canceled out because of phase displacement, and the object is outlined more clearly in contrast to its surroundings. The phase contrast microscope became particularly important in the study of living cells."
+      },
+      "facts_source_id": "zernike-facts",
+      "role": {
+        "summary": "Developed phase-contrast microscopy by converting otherwise imperceptible phase differences into visible intensity contrasts.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1953/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "zernike-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["frits-zernike"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1953/zernike/facts/",
+          "path": "sources/zernike-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Presentation Speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1953/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "zernike-nobel-lecture",
+      "title": "How I Discovered Phase Contrast",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["frits-zernike"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1953/zernike/lecture/",
+          "path": "sources/zernike-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "zernike-lecture-document",
+      "title": "How I Discovered Phase Contrast",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["frits-zernike"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/zernike-lecture.pdf",
+          "path": "sources/zernike-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Phase Contrast Microscopy",
+    "one_liner": "Zernike made transparent specimens visible by translating phase differences in light into image contrast.",
+    "tags": ["optics", "microscopy", "phase-contrast", "living-cells"],
+    "sources": ["ceremony-speech", "zernike-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Making transparent specimens visible",
+      "laureate_ids": ["frits-zernike"],
+      "tags": ["optics", "microscopy", "phase-contrast"],
+      "story": {
+        "question": {
+          "text": "How could colourless, transparent microscopic objects be distinguished from their surroundings without relying on staining?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Zernike showed how phase differences between the direct and object rays could be transformed into visible intensity contrast by a phase plate in the microscope.",
+          "sources": ["ceremony-speech"]
+        },
+        "significance": {
+          "text": "The method made formerly invisible particles appear in contrast to their surroundings and enabled the study of transparent microscopic objects, including living cells.",
+          "sources": ["ceremony-speech", "zernike-facts"]
+        }
+      }
+    }
+  ]
+}

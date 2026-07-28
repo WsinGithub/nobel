@@ -1,0 +1,97 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1953",
+  "category": "chemistry",
+  "year": 1953,
+  "title": "The Nobel Prize in Chemistry 1953",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1953 was awarded to Hermann Staudinger \"for his discoveries in the field of macromolecular chemistry\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "hermann-staudinger",
+      "name": "Hermann Staudinger",
+      "share": "1/1",
+      "motivation": "for his discoveries in the field of macromolecular chemistry",
+      "born": { "date": "1881-03-23", "country": "DE" },
+      "died": { "date": "1965-09-08", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "University of Freiburg", "country": "DE" },
+        { "organization": "Staatliches Institut für makromolekulare Chemie (State Research Institute for Macromolecular Chemistry)", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "The world around us is made of atoms combined to form molecules. In the early 1900s chemists debated how large these molecules could become. In the early 1920s Herman Staudinger claimed they could be very large; tens or even hundreds of thousands of atoms in size. He showed how small molecules can join to form long chains and so become very large molecules—polymers. The result was the basis for the development of synthetic materials like plastics."
+      },
+      "facts_source_id": "staudinger-facts",
+      "role": {
+        "summary": "Proposed giant chain-like molecules and supplied extensive experimental proof for the macromolecular theory.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["staudinger-facts", "ceremony-speech", "popular-information"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1953/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }]
+    },
+    {
+      "id": "staudinger-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["hermann-staudinger"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1953/staudinger/facts/", "path": "sources/staudinger-facts-browser-text_2026-07-28.html" }]
+    },
+    {
+      "id": "popular-information",
+      "title": "Speed read: Connecting on a grand scale",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1953/speedread/", "path": "sources/speedread-browser-text_2026-07-28.html" }]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1953/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }]
+    },
+    {
+      "id": "staudinger-nobel-lecture",
+      "title": "Macromolecular Chemistry",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["hermann-staudinger"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1953/staudinger/lecture/", "path": "sources/staudinger-nobel-lecture-page-browser-text_2026-07-28.html" }]
+    },
+    {
+      "id": "staudinger-lecture-document",
+      "title": "Macromolecular Chemistry",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["hermann-staudinger"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/staudinger-lecture.pdf" }]
+    }
+  ],
+  "display": {
+    "label": "The foundations of polymer science",
+    "one_liner": "Staudinger established that plastics, rubber and cellulose are giant chain molecules, creating the foundations of macromolecular chemistry.",
+    "tags": ["macromolecular-chemistry", "polymers", "plastics", "chain-molecules"],
+    "sources": ["staudinger-facts", "popular-information", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Macromolecular chemistry of giant chain molecules",
+      "laureate_ids": ["hermann-staudinger"],
+      "tags": ["macromolecular-chemistry", "polymers", "chain-molecules", "plastics"],
+      "story": {
+        "question": { "text": "How can materials such as rubber, cellulose and plastics be built from molecules far larger than conventional chemical theory allowed?", "sources": ["popular-information", "ceremony-speech"] },
+        "advance": { "text": "Staudinger proposed that extraordinarily large molecules are giant chains of short repeating molecular units and supplied extensive experimental proof for the macromolecular theory.", "sources": ["popular-information", "ceremony-speech", "staudinger-facts"] },
+        "significance": { "text": "The theory provided the basis for the development of synthetic materials such as plastics and for studying biological macromolecules including proteins and DNA.", "sources": ["staudinger-facts", "popular-information"] }
+      }
+    }
+  ]
+}
