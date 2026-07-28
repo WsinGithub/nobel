@@ -1,0 +1,128 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1944",
+  "category": "chemistry",
+  "year": 1944,
+  "title": "The Nobel Prize in Chemistry 1944",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1944 was awarded to Otto Hahn \"for his discovery of the fission of heavy nuclei\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "otto-hahn",
+      "name": "Otto Hahn",
+      "share": "1/1",
+      "motivation": "for his discovery of the fission of heavy nuclei",
+      "born": { "date": "1879-03-08", "country": "DE" },
+      "died": { "date": "1968-07-28", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Kaiser-Wilhelm-Institut (now Max-Planck Institut) für Chemie", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "The discovery of the neutron in 1932 provided a powerful new tool for investigating atoms. When Otto Hahn and Fritz Strassman irradiated uranium with neutrons in 1939, they created barium, which was far too light an element to be a decay product of uranium. Hahn's long-time colleague, Lise Meitner, and her nephew, Otto Frisch, tackled the problem from a theoretical standpoint and proved that the uranium nucleus had been split. The phenomenon, later called “fission”, proved important in developing nuclear weapons and energy."
+      },
+      "facts_source_id": "otto-hahn-facts",
+      "role": {
+        "summary": "Used radiochemical identification to show that neutron-irradiated uranium produced barium, establishing the experimental basis for nuclear fission.",
+        "tags": ["empirical"],
+        "sources": ["otto-hahn-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1944/summary/", "path": "sources/nobel-prize-chemistry-1944-summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "otto-hahn-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["otto-hahn"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1944/hahn/facts/", "path": "sources/otto-hahn-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "otto-hahn-nobel-lecture",
+      "title": "From the Natural Transmutations of Uranium to Its Artificial Fission",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["otto-hahn"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1944/hahn/lecture/", "path": "sources/otto-hahn-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "otto-hahn-lecture-document",
+      "title": "From the Natural Transmutations of Uranium to Its Artificial Fission",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["otto-hahn"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hahn-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "otto-hahn-biographical",
+      "title": "Otto Hahn – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": ["otto-hahn"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1944/hahn/biographical/", "path": "sources/otto-hahn-biographical-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech: The Nobel Prize in Chemistry 1944",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1944/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1944-ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "otto-hahn-banquet-speech",
+      "title": "Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["otto-hahn"],
+      "representations": [
+        { "format": "html", "language": "de", "url": "https://www.nobelprize.org/prizes/chemistry/1944/hahn/speech/", "path": "sources/otto-hahn-banquet-speech-browser-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Chemical Evidence for Nuclear Fission",
+    "one_liner": "Otto Hahn’s chemical identification of barium after neutron irradiation showed that heavy uranium nuclei could split.",
+    "tags": ["nuclear-chemistry", "nuclear-fission", "radiochemistry", "uranium"],
+    "sources": ["otto-hahn-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Chemical identification of fission products",
+      "laureate_ids": ["otto-hahn"],
+      "tags": ["nuclear-chemistry", "nuclear-fission", "radiochemistry", "uranium"],
+      "story": {
+        "question": {
+          "text": "What products are formed when neutrons act on the heaviest atomic nuclei?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Hahn and Fritz Strassmann found that a uranium reaction product behaved chemically as barium, showing that the heavy nucleus could split into much lighter parts.",
+          "sources": ["otto-hahn-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The result opened nuclear-fission research; Meitner and Frisch supplied its theoretical explanation, and the phenomenon became important for nuclear energy and weapons.",
+          "sources": ["otto-hahn-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

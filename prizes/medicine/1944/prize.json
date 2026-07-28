@@ -1,0 +1,158 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1944",
+  "category": "medicine",
+  "year": 1944,
+  "title": "The Nobel Prize in Physiology or Medicine 1944",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1944 was awarded jointly to Joseph Erlanger and Herbert Spencer Gasser \"for their discoveries relating to the highly differentiated functions of single nerve fibres\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "joseph-erlanger",
+      "name": "Joseph Erlanger",
+      "share": "1/2",
+      "motivation": "for their discoveries relating to the highly differentiated functions of single nerve fibres",
+      "born": { "date": "1874-01-05", "country": "US" },
+      "died": { "date": "1965-12-05", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Washington University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Our bodily functions are governed by our nervous system, which consists of many nerve cells with extensions, or nerve fibers, that form a system of connections between the brain and spinal cord and the rest of the body. Signals in the nervous system are conveyed by weak electrical currents and by chemical substances. During the 1920s Joseph Erlanger and Herbert Gasser studied the properties and distribution of nerve fibers. They divided nerve fibers into two different types with different thicknesses and showed that the thicker fibers convey nerve impulses faster."
+      },
+      "facts_source_id": "erlanger-facts",
+      "role": {
+        "summary": "Co-investigated how the properties and conduction of single nerve fibers differ.",
+        "tags": ["empirical"],
+        "sources": ["erlanger-facts", "presentation-speech", "erlanger-nobel-lecture"]
+      }
+    },
+    {
+      "id": "herbert-spencer-gasser",
+      "name": "Herbert Spencer Gasser",
+      "share": "1/2",
+      "motivation": "for their discoveries relating to the highly differentiated functions of single nerve fibres",
+      "born": { "date": "1888-07-05", "country": "US" },
+      "died": { "date": "1963-05-11", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Rockefeller Institute for Medical Research", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Our bodily functions are governed by our nervous system, which consists of many nerve cells with extensions, or nerve fibers, that form a system of connections between the brain and spinal cord and the rest of the body. Signals in the nervous system are conveyed by weak electrical currents and by chemical substances. During the 1920s Herbert Gasser and Joseph Erlanger studied the properties and distribution of nerve fibers. They divided nerve fibers into two different types with different thicknesses and showed that the thicker fibers convey nerve impulses faster."
+      },
+      "facts_source_id": "gasser-facts",
+      "role": {
+        "summary": "Co-investigated how the properties and conduction of single nerve fibers differ.",
+        "tags": ["empirical"],
+        "sources": ["gasser-facts", "presentation-speech", "gasser-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1944/summary/", "path": "sources/nobel-prize-medicine-1944-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "erlanger-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["joseph-erlanger"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1944/erlanger/facts/", "path": "sources/erlanger-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "gasser-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["herbert-spencer-gasser"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1944/gasser/facts/", "path": "sources/gasser-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1944/ceremony-speech/" }
+      ]
+    },
+    {
+      "id": "erlanger-nobel-lecture",
+      "title": "Some Observations on the Responses of Single Nerve Fibers",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["joseph-erlanger"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1944/erlanger/lecture/", "path": "sources/erlanger-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "erlanger-lecture-document",
+      "title": "Some Observations on the Responses of Single Nerve Fibers",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["joseph-erlanger"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/erlanger-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "gasser-nobel-lecture",
+      "title": "Mammalian Nerve Fibers",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["herbert-spencer-gasser"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1944/gasser/lecture/", "path": "sources/gasser-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "gasser-lecture-document",
+      "title": "Mammalian Nerve Fibers",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["herbert-spencer-gasser"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/gasser-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Nerve fibres and signal speed",
+    "one_liner": "Erlanger and Gasser showed that nerve fibres differ in thickness and that thicker fibres conduct impulses faster.",
+    "tags": ["nerve-fibres", "nerve-conduction", "electrophysiology"],
+    "sources": ["erlanger-facts", "gasser-facts", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "id": "differentiated-functions-of-single-nerve-fibres",
+      "title": "Differentiated functions of single nerve fibres",
+      "laureate_ids": ["joseph-erlanger", "herbert-spencer-gasser"],
+      "tags": ["nerve-fibres", "nerve-conduction", "electrophysiology"],
+      "story": {
+        "question": {
+          "text": "How do the properties and functions of individual nerve fibres differ?",
+          "sources": ["erlanger-facts", "gasser-facts", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Erlanger and Gasser studied the properties and distribution of nerve fibers, distinguished two types with different thicknesses, and showed that thicker fibers convey impulses faster.",
+          "sources": ["erlanger-facts", "gasser-facts", "presentation-speech", "erlanger-nobel-lecture", "gasser-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech describes this work as a synthesis in nerve physiology built from differentiated properties of nerve fibres and a technique that made the results robust.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

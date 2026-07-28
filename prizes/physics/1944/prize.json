@@ -1,0 +1,50 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1944",
+  "category": "physics",
+  "year": 1944,
+  "title": "The Nobel Prize in Physics 1944",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1944 was awarded to Isidor Isaac Rabi \"for his resonance method for recording the magnetic properties of atomic nuclei\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "isidor-isaac-rabi",
+      "name": "Isidor Isaac Rabi",
+      "share": "1/1",
+      "motivation": "for his resonance method for recording the magnetic properties of atomic nuclei",
+      "born": {"date": "1898-07-29", "country": "PL"},
+      "died": {"date": "1988-01-11", "country": "US"},
+      "affiliations_at_award": [{"organization": "Columbia University", "country": "US"}],
+      "work": {"official_text": "Protons and neutrons in nuclei act like small, rotating magnets. Atoms and molecules therefore align in a magnetic field. In 1938, Isaac Isidor Rabi passed a beam of molecules through a magnetic field. When the beam was exposed to radio waves, the direction of rotation could be changed, but only in certain stages, in accordance with quantum mechanics. When the atoms returned to their original positions, they emitted electromagnetic radiation with uniquely characteristic frequencies."},
+      "facts_source_id": "rabi-facts",
+      "role": {"summary": "Used molecular beams and radio-frequency resonance to measure the magnetic properties of atomic nuclei.", "tags": ["empirical", "engineering"], "sources": ["rabi-facts", "presentation-speech"]}
+    }
+  ],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1944/summary/", "path": "sources/summary_2026-07-28.html"}]},
+    {"id": "rabi-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["isidor-isaac-rabi"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1944/rabi/facts/", "path": "sources/rabi-facts_2026-07-28.html"}]},
+    {"id": "presentation-speech", "title": "Award ceremony speech", "kind": "presentation-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1944/ceremony-speech/", "path": "sources/presentation-speech_2026-07-28.html"}]},
+    {"id": "rabi-nobel-lecture", "title": "Nobel Prize lecture", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["isidor-isaac-rabi"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1944/rabi/lecture/", "path": "sources/rabi-nobel-lecture_2026-07-28.html"}]}
+  ],
+  "display": {
+    "label": "Nuclear Magnetic Resonance",
+    "one_liner": "Radio-frequency resonance in molecular beams made the magnetic properties of atomic nuclei measurable with exceptional precision.",
+    "tags": ["nuclear-magnetism", "molecular-beams", "radio-frequency", "quantum-physics"],
+    "sources": ["rabi-facts", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Radio-frequency resonance method for nuclear magnetic measurements",
+      "laureate_ids": ["isidor-isaac-rabi"],
+      "tags": ["nuclear-magnetism", "molecular-beams", "radio-frequency-resonance"],
+      "story": {
+        "question": {"text": "How can the precessional frequencies and magnetic factors of atomic nuclei be observed and measured?", "sources": ["presentation-speech"]},
+        "advance": {"text": "Rabi passed molecular beams through a magnetic field containing a radio-frequency loop; resonance changed the atoms’ orientations and produced a detectable minimum whose frequency could be measured precisely.", "sources": ["rabi-facts", "presentation-speech"]},
+        "significance": {"text": "The method recorded the magnetic properties of atomic nuclei through their characteristic resonance frequencies.", "sources": ["summary", "rabi-facts", "presentation-speech"]},
+        "validation": [{"text": "The presentation speech explains that the detector registered a marked resonance minimum at the radio frequency associated with the atomic or nuclear precession.", "sources": ["presentation-speech"]}]
+      }
+    }
+  ]
+}
