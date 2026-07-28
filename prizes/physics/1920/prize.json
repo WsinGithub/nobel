@@ -1,0 +1,186 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1920",
+  "category": "physics",
+  "year": 1920,
+  "title": "The Nobel Prize in Physics 1920",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1920 was awarded to Charles Edouard Guillaume \"in recognition of the service he has rendered to precision measurements in Physics by his discovery of anomalies in nickel steel alloys\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "charles-edouard-guillaume",
+      "name": "Charles Edouard Guillaume",
+      "share": "1/1",
+      "motivation": "in recognition of the service he has rendered to precision measurements in Physics by his discovery of anomalies in nickel steel alloys",
+      "born": {
+        "date": "1861-02-15",
+        "country": "CH"
+      },
+      "died": {
+        "date": "1938-06-13",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Bureau International des Poids et Mesures (International Bureau of Weights and Measures)",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "Precise measurement plays an important role in science. To provide a basis for precise measurements, the metric system and a German legal meter were instituted to define lengths. However, different materials expand differently when temperatures change, which limits the ability to make very precise measurements. In 1896 Charles-Edouard Guillaume succeeded in finding an alloy of nickel and steel that registered almost no change in length and volume as a result of temperature changes. The invar nickel-steel alloy had a significant effect on scientific instruments and incandescent light bulbs."
+      },
+      "facts_source_id": "guillaume-facts",
+      "role": {
+        "summary": "Experimentally identified the near temperature-invariant behaviour of invar nickel-steel and enabled its use in precision measurement.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "guillaume-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1920/summary/",
+          "path": "sources/summary-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "guillaume-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "charles-edouard-guillaume"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1920/guillaume/facts/",
+          "path": "sources/guillaume-facts-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1920/ceremony-speech/",
+          "path": "sources/ceremony-speech-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "guillaume-nobel-lecture",
+      "title": "Invar and Elinvar",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-edouard-guillaume"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1920/guillaume/lecture/",
+          "path": "sources/guillaume-nobel-lecture-page-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "guillaume-lecture-document",
+      "title": "Invar and Elinvar",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-edouard-guillaume"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/guillaume-lecture.pdf",
+          "path": "sources/guillaume-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Invar Nickel-Steel Alloy",
+    "one_liner": "A nickel-steel alloy that scarcely changes size with temperature, improving precision measurement.",
+    "tags": [
+      "metrology",
+      "materials-science",
+      "thermal-expansion",
+      "invar"
+    ],
+    "sources": [
+      "guillaume-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Temperature-stable invar nickel-steel",
+      "laureate_ids": [
+        "charles-edouard-guillaume"
+      ],
+      "tags": [
+        "metrology",
+        "nickel-steel",
+        "thermal-expansion",
+        "invar"
+      ],
+      "story": {
+        "question": {
+          "text": "How could standards and instruments remain reliable when ordinary materials change volume as temperature varies?",
+          "sources": [
+            "guillaume-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Guillaume’s sustained measurements of nickel-steel alloys led to invar, whose temperature coefficient is practically zero and which changes almost not at all in length and volume with temperature.",
+          "sources": [
+            "guillaume-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The alloy improved precision instruments and was important in geodesy, incandescent lamps, and more accurate clock adjustment.",
+          "sources": [
+            "guillaume-facts",
+            "ceremony-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech states that Guillaume’s systematic studies confirmed Le Chatelier’s allotropic theory for binary and ternary alloys.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

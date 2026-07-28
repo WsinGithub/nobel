@@ -1,0 +1,160 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1920",
+  "category": "medicine",
+  "year": 1920,
+  "title": "The Nobel Prize in Physiology or Medicine 1920",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1920 was awarded to Schack August Steenberg Krogh \"for his discovery of the capillary motor regulating mechanism\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "schack-august-steenberg-krogh",
+      "name": "Schack August Steenberg Krogh",
+      "share": "1/1",
+      "motivation": "for his discovery of the capillary motor regulating mechanism",
+      "born": {
+        "date": "1874-11-15",
+        "country": "DK"
+      },
+      "died": {
+        "date": "1949-09-13",
+        "country": "DK"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Copenhagen University",
+          "country": "DK"
+        }
+      ],
+      "work": {
+        "official_text": "One of the circulatory system's most important functions is carrying oxygen to muscles. Krogh developed methods for precisely measuring blood oxygen levels and explained how oxygen supply to muscles is regulated based on workload. Previously, it was thought that it was the blood's rate of flow that increased during exertion. During the 1910s, however, Krogh showed that it was rather oxygen flow that was regulated by the opening of smaller blood vessels, capillaries. When resting, relatively few capillaries are open."
+      },
+      "facts_source_id": "krogh-facts",
+      "role": {
+        "summary": "Established experimentally that capillary opening regulates the oxygen-supplying surface of working muscle.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "krogh-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1920/summary/",
+          "path": "sources/nobel-prize-medicine-1920-summary-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "krogh-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "schack-august-steenberg-krogh"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1920/krogh/facts/",
+          "path": "sources/krogh-facts-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1920/ceremony-speech/",
+          "path": "sources/medicine-1920-ceremony-speech-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "krogh-nobel-lecture",
+      "title": "A Contribution to the Physiology of the Capillaries",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "schack-august-steenberg-krogh"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1920/krogh/lecture/",
+          "path": "sources/krogh-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Capillary regulation of oxygen supply",
+    "one_liner": "Krogh showed that working muscle gains oxygen-exchange surface as capillaries open in response to demand.",
+    "tags": [
+      "capillaries",
+      "circulation",
+      "oxygen-transport",
+      "muscle-physiology"
+    ],
+    "sources": [
+      "krogh-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Regulation of the capillary exchange surface",
+      "laureate_ids": [
+        "schack-august-steenberg-krogh"
+      ],
+      "tags": [
+        "capillaries",
+        "circulation",
+        "oxygen-transport",
+        "muscle-physiology"
+      ],
+      "story": {
+        "question": {
+          "text": "How does muscle receive enough oxygen as its workload changes?",
+          "sources": [
+            "krogh-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Krogh combined precise blood-oxygen measurement with microscopic observations to show that oxygen flow is regulated by the opening of capillaries rather than simply by faster blood flow.",
+          "sources": [
+            "krogh-facts",
+            "ceremony-speech",
+            "krogh-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The ceremony speech identifies the capillaro-motor mechanism as a system that controls the surface across which materials pass between blood and tissue.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

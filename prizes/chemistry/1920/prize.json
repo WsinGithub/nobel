@@ -1,0 +1,109 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1920",
+  "category": "chemistry",
+  "year": 1920,
+  "title": "The Nobel Prize in Chemistry 1920",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1920 was awarded to Walther Hermann Nernst \"in recognition of his work in thermochemistry\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "walther-hermann-nernst",
+      "name": "Walther Hermann Nernst",
+      "share": "1/1",
+      "motivation": "in recognition of his work in thermochemistry",
+      "born": { "date": "1864-06-25", "country": "PL" },
+      "died": { "date": "1941-11-18", "country": "PL" },
+      "affiliations_at_award": [
+        { "organization": "Berlin University", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "During chemical reactions, atoms and molecules regroup and form new constellations. In most cases chemical reactions are not complete without an ensuing chemical equilibrium that depends on the temperature. In almost all chemical reactions heat is released or absorbed. In 1912 Walther Nernst was able to formulate the third law of thermodynamics, which made it possible to calculate chemical equilibriums on the basis of the heat exchange. He achieved this by studying conditions at very low temperatures."
+      },
+      "facts_source_id": "walther-nernst-facts",
+      "role": {
+        "summary": "Formulated the heat theorem from low-temperature thermochemical research and established a basis for calculating chemical equilibria from heat data.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["walther-nernst-facts", "ceremony-speech", "walther-nernst-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1920/summary/", "path": "sources/nobel-prize-chemistry-1920-summary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "walther-nernst-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["walther-hermann-nernst"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1920/nernst/facts/", "path": "sources/walther-nernst-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1920/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1920-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "walther-nernst-nobel-lecture",
+      "title": "Studies in Chemical Thermodynamics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["walther-hermann-nernst"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1920/nernst/lecture/", "path": "sources/walther-nernst-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "walther-nernst-lecture-document",
+      "title": "Studies in Chemical Thermodynamics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["walther-hermann-nernst"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/nernst-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The heat theorem",
+    "one_liner": "Walther Hermann Nernst linked low-temperature heat measurements to chemical affinity, making chemical equilibria calculable from thermochemical data.",
+    "tags": ["thermochemistry", "chemical-equilibrium", "third-law", "low-temperature"],
+    "sources": ["walther-nernst-facts", "ceremony-speech", "walther-nernst-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "heat-theorem-and-chemical-equilibria",
+      "title": "The heat theorem and chemical equilibria",
+      "laureate_ids": ["walther-hermann-nernst"],
+      "tags": ["thermochemistry", "chemical-equilibrium", "third-law", "low-temperature"],
+      "story": {
+        "question": {
+          "text": "How could chemical affinity and chemical equilibrium be calculated from thermochemical data?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Nernst formulated the heat theorem from low-temperature thermochemical research, making it possible to calculate chemical equilibria on the basis of heat exchange.",
+          "sources": ["walther-nernst-facts", "ceremony-speech", "walther-nernst-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech says this made it possible to calculate in advance conditions under which a reaction could yield sufficient product for a practical production method.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
