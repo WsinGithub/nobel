@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1960",
+  "category": "chemistry",
+  "year": 1960,
+  "title": "The Nobel Prize in Chemistry 1960",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1960 was awarded to Willard Frank Libby \"for his method to use carbon-14 for age determination in archaeology, geology, geophysics, and other branches of science\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "willard-frank-libby",
+      "name": "Willard Frank Libby",
+      "share": "1/1",
+      "motivation": "for his method to use carbon-14 for age determination in archaeology, geology, geophysics, and other branches of science",
+      "born": { "date": "1908-12-17", "country": "US" },
+      "died": { "date": "1980-09-08", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Carbon is a fundamental component in all living material. In nature there are two variants, or isotopes: carbon-12, which is stable, and carbon-14, which is radioactive. Carbon-14 forms in the atmosphere when acted upon by cosmic radiation and then deteriorates. When an organism dies and the supply of carbon from the atmosphere ceases, the content of carbon-14 declines through radioactive decay at a fixed rate. In 1949 Willard Libby developed a method for applying this to determine the age of fossils and archeological relics."
+      },
+      "facts_source_id": "libby-facts",
+      "role": {
+        "summary": "Developed the experimental carbon-14 method for determining the age of materials of biological origin.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1960/summary/", "path": "sources/summary-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "libby-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["willard-frank-libby"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1960/libby/facts/", "path": "sources/libby-facts-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1960/ceremony-speech/", "path": "sources/ceremony-speech-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "libby-nobel-lecture",
+      "title": "Radiocarbon Dating",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["willard-frank-libby"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1960/libby/lecture/", "path": "sources/libby-nobel-lecture-page-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "libby-lecture-document",
+      "title": "Radiocarbon Dating",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["willard-frank-libby"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/libby-lecture.pdf", "path": "sources/libby-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Dating organic remains with carbon-14",
+    "one_liner": "Libby made radioactive carbon a clock for determining the age of biological materials, transforming archaeology and Earth sciences.",
+    "tags": ["radiocarbon-dating", "radioactivity", "archaeology", "geochronology"],
+    "sources": ["ceremony-speech", "libby-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Radiocarbon dating of biological materials",
+      "laureate_ids": ["willard-frank-libby"],
+      "tags": ["radiocarbon-dating", "radioactivity", "geochronology"],
+      "story": {
+        "question": {
+          "text": "How can the age of materials of biological origin be determined?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Libby developed a method that measures carbon-14 activity to determine the age of biological materials.",
+          "sources": ["ceremony-speech", "libby-facts"]
+        },
+        "significance": {
+          "text": "The method became indispensable in archaeology, geology, geophysics and other sciences.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

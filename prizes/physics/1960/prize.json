@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1960",
+  "category": "physics",
+  "year": 1960,
+  "title": "The Nobel Prize in Physics 1960",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1960 was awarded to Donald Arthur Glaser \"for the invention of the bubble chamber\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "donald-arthur-glaser",
+      "name": "Donald Arthur Glaser",
+      "share": "1/1",
+      "motivation": "for the invention of the bubble chamber",
+      "born": { "date": "1926-09-21", "country": "US" },
+      "died": { "date": "2013-02-28", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California, Berkeley", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Our ability to study the smallest components of our world took a giant leap forward when C.T.R. Wilson invented the cloud chamber, where the trails of charged particles can be observed. Donald Glaser's invention of the bubble chamber in 1952 made it possible to study particles with higher energies. When charged particles rush forward through the chamber filled with a liquid at near-boiling point, they ionize atoms they pass by. When the pressure inside the chamber is then reduced, bubbles form around these charged atoms. The particles' tracks can then be photographed and analyzed."
+      },
+      "facts_source_id": "glaser-facts",
+      "role": {
+        "summary": "Invented and developed the bubble chamber, making high-energy particle tracks visible for experimental study.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["glaser-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1960/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "glaser-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["donald-arthur-glaser"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1960/glaser/facts/", "path": "sources/glaser-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1960/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "glaser-nobel-lecture",
+      "title": "Elementary Particles and Bubble Chambers",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["donald-arthur-glaser"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1960/glaser/lecture/", "path": "sources/glaser-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "glaser-lecture-document",
+      "title": "Elementary Particles and Bubble Chambers",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["donald-arthur-glaser"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2017/05/glaser-lecture.pdf", "path": "sources/glaser-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Making Particle Tracks Visible",
+    "one_liner": "Glaser's bubble chamber made the tracks of high-energy charged particles visible, photographable and analyzable.",
+    "tags": ["bubble-chamber", "particle-physics", "experimental-physics", "detector-technology"],
+    "sources": ["glaser-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "The bubble chamber",
+      "laureate_ids": ["donald-arthur-glaser"],
+      "tags": ["bubble-chamber", "particle-physics", "experimental-physics", "detector-technology"],
+      "story": {
+        "question": {
+          "text": "How could researchers observe and study the tracks of high-energy atomic particles in a medium that could bring them to rest?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Glaser developed the bubble chamber, in which charged particles ionize atoms in a near-boiling liquid and pressure reduction forms bubbles along their tracks.",
+          "sources": ["glaser-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The method enabled high-energy particle tracks to be photographed and analyzed, giving nuclear researchers an instrument for exploiting large atomic accelerators.",
+          "sources": ["glaser-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

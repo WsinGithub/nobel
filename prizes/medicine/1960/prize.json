@@ -1,0 +1,143 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1960",
+  "category": "medicine",
+  "year": 1960,
+  "title": "The Nobel Prize in Physiology or Medicine 1960",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1960 was awarded jointly to Sir Frank Macfarlane Burnet and Peter Brian Medawar \"for discovery of acquired immunological tolerance\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Acquired immunological tolerance",
+    "one_liner": "Burnet proposed that immune recognition of self is acquired during fetal life, and Medawar showed experimentally that early exposure could make later grafts acceptable.",
+    "tags": ["immunology", "tissue-transplantation", "self-recognition", "immunological-tolerance"],
+    "sources": ["ceremony-speech"]
+  },
+  "laureates": [
+    {
+      "id": "sir-frank-macfarlane-burnet",
+      "name": "Sir Frank Macfarlane Burnet",
+      "share": "1/2",
+      "motivation": "for discovery of acquired immunological tolerance",
+      "born": {"date": "1899-09-03", "country": "AU"},
+      "died": {"date": "1985-08-31", "country": "AU"},
+      "affiliations_at_award": [{"organization": "Walter and Eliza Hall Institute for Medical Research", "country": "AU"}],
+      "work": {
+        "official_text": "Our immune system protects us against attacks by microorganisms and rejects foreign tissue. Part of our immunity has a hereditary basis, but part of it is acquired and is not present in the fetus. In 1949 Macfarlane Burnet theorized that the ability to distinguish between one’s own and foreign tissue is not hereditary but is acquired during the fetus stage. The theory was substantiated when Peter Medawar succeeded in performing transplants of tissue between different mouse fetuses. The results had significance for organ transplants."
+      },
+      "role": {
+        "summary": "Formulated the fetal-acquisition account of self recognition that predicted acquired immunological tolerance.",
+        "tags": ["conceptual"],
+        "sources": ["ceremony-speech", "burnet-lecture"]
+      },
+      "facts_source_id": "burnet-facts"
+    },
+    {
+      "id": "peter-brian-medawar",
+      "name": "Peter Brian Medawar",
+      "share": "1/2",
+      "motivation": "for discovery of acquired immunological tolerance",
+      "born": {"date": "1915-02-28", "country": "BR"},
+      "died": {"date": "1987-10-02", "country": "GB"},
+      "affiliations_at_award": [{"organization": "University College", "country": "GB"}],
+      "work": {
+        "official_text": "Our immune system protects us against attacks by microorganisms and rejects foreign tissue. Part of our immunity has a hereditary basis, but part of it is acquired and is not present in the fetus. After Macfarlane Burnet theorized that the ability to distinguish between one’s own and foreign tissue is acquired during the fetus stage, Peter Medawar successfully transplanted tissue between mouse fetuses without rejection in 1951. He could perform new transplants on the mice when they became adults, something that did not work when the transplants were not performed during the fetus stage. The results had significance for organ transplants."
+      },
+      "role": {
+        "summary": "Tested the prediction in fetal mice and demonstrated specific tolerance to later grafts from the early donor pattern.",
+        "tags": ["empirical"],
+        "sources": ["ceremony-speech", "medawar-lecture"]
+      },
+      "facts_source_id": "medawar-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "acquired-immunological-tolerance",
+      "title": "Acquired immunological tolerance",
+      "laureate_ids": ["sir-frank-macfarlane-burnet", "peter-brian-medawar"],
+      "tags": ["immunology", "tissue-transplantation", "self-recognition"],
+      "story": {
+        "question": {
+          "text": "How can an immune system distinguish self from foreign substances while avoiding destructive reactions against its own tissues?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Burnet predicted that fetal exposure could make a foreign pattern be recognized as self, and Medawar and co-workers demonstrated this by introducing foreign tissue into mouse embryos and testing later graft acceptance.",
+          "sources": ["ceremony-speech"]
+        },
+        "significance": {
+          "text": "The observation provided a powerful research tool, opened direct study of immunologically active tissue, and pointed toward the practical challenge of organ replacement.",
+          "sources": ["ceremony-speech"]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech states that the observation had been amply confirmed and expanded in various directions.",
+            "sources": ["ceremony-speech"]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1960/summary/", "path": "sources/summary_2026-07-28.html"}]
+    },
+    {
+      "id": "burnet-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-frank-macfarlane-burnet"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1960/burnet/facts/", "path": "sources/burnet-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "medawar-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["peter-brian-medawar"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1960/medawar/facts/", "path": "sources/medawar-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1960/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html"}]
+    },
+    {
+      "id": "burnet-lecture",
+      "title": "Immunological Recognition of Self",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-frank-macfarlane-burnet"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1960/burnet/lecture/", "path": "sources/burnet-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "burnet-lecture-document",
+      "title": "Immunological Recognition of Self",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["sir-frank-macfarlane-burnet"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/burnet-lecture.pdf", "path": "sources/burnet-lecture_2026-07-28.pdf"}]
+    },
+    {
+      "id": "medawar-lecture",
+      "title": "Immunological Tolerance",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["peter-brian-medawar"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1960/medawar/lecture/", "path": "sources/medawar-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "speedread",
+      "title": "The Nobel Prize in Physiology or Medicine 1960 - Speed read",
+      "kind": "speedread",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1960/speedread/", "path": "sources/speedread_2026-07-28.html"}]
+    }
+  ]
+}
