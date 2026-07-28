@@ -1,0 +1,128 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1948",
+  "category": "chemistry",
+  "year": 1948,
+  "title": "The Nobel Prize in Chemistry 1948",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1948 was awarded to Arne Wilhelm Kaurin Tiselius \"for his research on electrophoresis and adsorption analysis, especially for his discoveries concerning the complex nature of the serum proteins\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "arne-wilhelm-kaurin-tiselius",
+      "name": "Arne Wilhelm Kaurin Tiselius",
+      "share": "1/1",
+      "motivation": "for his research on electrophoresis and adsorption analysis, especially for his discoveries concerning the complex nature of the serum proteins",
+      "born": { "date": "1902-08-10", "country": "SE" },
+      "died": { "date": "1971-10-29", "country": "SE" },
+      "affiliations_at_award": [
+        { "organization": "Uppsala University", "country": "SE" }
+      ],
+      "work": {
+        "official_text": "If an electrical charge is laid over a sheet of damp paper on which lie a few drops of a solution containing electrically charged molecules, then the molecules will begin to migrate along the electric field. During the 1930s Arne Tiselius developed a method called electrophoresis, which makes use of this phenomenon to separate different substances from one another. This is possible because different molecules migrate at different speeds, depending on the strength of the charge. This method is an important tool in chemical analysis."
+      },
+      "facts_source_id": "tiselius-facts",
+      "role": {
+        "summary": "Developed and refined electrophoretic and adsorption-analysis methods for separating and characterizing macromolecules, especially serum proteins.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["tiselius-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1948/summary/", "path": "sources/nobel-prize-chemistry-1948-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "tiselius-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["arne-wilhelm-kaurin-tiselius"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1948/tiselius/facts/", "path": "sources/tiselius-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "tiselius-nobel-lecture",
+      "title": "Electrophoresis and Adsorption Analysis as Aids in Investigations of Large Molecular Weight Substances and Their Breakdown Products",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["arne-wilhelm-kaurin-tiselius"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1948/tiselius/lecture/", "path": "sources/tiselius-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "tiselius-lecture-document",
+      "title": "Electrophoresis and Adsorption Analysis as Aids in Investigations of Large Molecular Weight Substances and Their Breakdown Products",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["arne-wilhelm-kaurin-tiselius"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/tiselius-lecture.pdf", "path": "sources/tiselius-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "tiselius-biographical",
+      "title": "Arne Tiselius – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": ["arne-wilhelm-kaurin-tiselius"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1948/tiselius/biographical/", "path": "sources/tiselius-biographical_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "tiselius-banquet-speech",
+      "title": "Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["arne-wilhelm-kaurin-tiselius"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1948/tiselius/speech/", "path": "sources/tiselius-banquet-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1948/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1948-presentation-speech_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Electrophoresis and Adsorption Analysis",
+    "one_liner": "Arne Tiselius developed methods that separated and characterized large molecules, revealing the complex composition of serum proteins.",
+    "tags": ["electrophoresis", "adsorption-analysis", "serum-proteins", "chemical-analysis"],
+    "sources": ["tiselius-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Electrophoretic and adsorption analysis of macromolecules",
+      "laureate_ids": ["arne-wilhelm-kaurin-tiselius"],
+      "tags": ["electrophoresis", "adsorption-analysis", "macromolecules", "serum-proteins", "chemical-analysis"],
+      "story": {
+        "question": {
+          "text": "How can large molecules be separated and purified without changing their nature during analysis?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Tiselius studied the complications of electrophoresis, developed and refined a rational method and its equipment, and established adsorption-analysis methods for separating substances of medium molecular weight.",
+          "sources": ["ceremony-speech"]
+        },
+        "significance": {
+          "text": "These methods enabled more certain characterization of proteins and became widely used in biochemical and medical research.",
+          "sources": ["tiselius-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

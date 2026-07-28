@@ -1,0 +1,183 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1948",
+  "category": "physics",
+  "year": 1948,
+  "title": "The Nobel Prize in Physics 1948",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1948 was awarded to Patrick Maynard Stuart Blackett \"for his development of the Wilson cloud chamber method, and his discoveries therewith in the fields of nuclear physics and cosmic radiation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "patrick-maynard-stuart-blackett",
+      "name": "Patrick Maynard Stuart Blackett",
+      "share": "1/1",
+      "motivation": "for his development of the Wilson cloud chamber method, and his discoveries therewith in the fields of nuclear physics and cosmic radiation",
+      "born": {
+        "date": "1897-11-18",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1974-07-13",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Victoria University",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "The cloud chamber is an instrument in which tiny electrically-charged particles that pass through super-saturated air leave trails behind them. Patrick Blackett used the cloud chamber for groundbreaking studies of particles from the cosmos and from nuclear reactions. In 1932 Blackett and Giuseppe Occhialini connected the cloud chamber to a Geiger counter, which detects the passage of a particle. In this way a picture could be captured precisely when a particle passed by. Blackett showed, among other things, that with the application of high energy, pairs of electrons and positrons could be formed out of light particles, photons."
+      },
+      "facts_source_id": "blackett-facts",
+      "role": {
+        "summary": "Developed cloud-chamber methods that made particle tracks and cosmic-ray events measurable.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "blackett-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1948/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "blackett-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "patrick-maynard-stuart-blackett"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1948/blackett/facts/",
+          "path": "sources/blackett-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1948/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "blackett-nobel-lecture",
+      "title": "Cloud Chamber Researches in Nuclear Physics and Cosmic Radiation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "patrick-maynard-stuart-blackett"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1948/blackett/lecture/",
+          "path": "sources/blackett-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "blackett-lecture-document",
+      "title": "Cloud Chamber Researches in Nuclear Physics and Cosmic Radiation",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "patrick-maynard-stuart-blackett"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/blackett-lecture.pdf",
+          "path": "sources/blackett-lecture-document_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cloud-Chamber Physics",
+    "one_liner": "Improved cloud-chamber techniques made nuclear and cosmic-ray particle tracks visible and measurable.",
+    "tags": [
+      "experimental-physics",
+      "nuclear-physics",
+      "cosmic-rays",
+      "cloud-chambers"
+    ],
+    "sources": [
+      "summary",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Triggered cloud-chamber research",
+      "laureate_ids": [
+        "patrick-maynard-stuart-blackett"
+      ],
+      "tags": [
+        "cloud-chambers",
+        "cosmic-rays",
+        "nuclear-physics",
+        "pair-creation"
+      ],
+      "story": {
+        "question": {
+          "text": "How could rare particle events in nuclear physics and cosmic radiation be recorded clearly enough to study?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Blackett developed the Wilson cloud-chamber method and, with Occhialini, used Geiger counters to trigger an automatic chamber when a cosmic ray passed through it.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The much more efficient method enabled observations of nuclear disruptions, electron pairs and cosmic-ray showers, making it central to cosmic-ray research.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The award presentation identifies the observations of electron pairs produced by hard gamma rays and the subsequent experimental establishment of annihilation radiation.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1948",
+  "category": "medicine",
+  "year": 1948,
+  "title": "The Nobel Prize in Physiology or Medicine 1948",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1948 was awarded to Paul Hermann Müller \"for his discovery of the high efficiency of DDT as a contact poison against several arthropods\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "paul-hermann-muller",
+      "name": "Paul Hermann Müller",
+      "share": "1/1",
+      "motivation": "for his discovery of the high efficiency of DDT as a contact poison against several arthropods",
+      "born": {
+        "date": "1899-01-12",
+        "country": "CH"
+      },
+      "died": {
+        "date": "1965-10-12",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Laboratorium der Farben-Fabriken J.R. Geigy A.G. (Laboratory of the J.R. Geigy Dye-Factory Co.)",
+          "country": "CH"
+        }
+      ],
+      "work": {
+        "official_text": "Several serious diseases are spread by insects. For example, malaria is spread by mosquitoes. Typhus fever is spread by lice in clothing, and epidemics have broken out when hygiene is neglected, particularly in connection with wars. In 1942 Paul Müller discovered that the substance DDT was effective in killing insects. With the aid of DDT, people could curb the spread of malaria and halt an epidemic of typhus. It would turn out, however, that DDT had serious after effects. It became concentrated in the food chain and injured other animals and people."
+      },
+      "role": {
+        "summary": "Identified DDT's persistent contact action and developed ways to apply it against disease-carrying insects.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "muller-facts",
+          "presentation-speech",
+          "muller-lecture"
+        ]
+      },
+      "facts_source_id": "muller-facts"
+    }
+  ],
+  "display": {
+    "label": "DDT as a contact insecticide",
+    "one_liner": "Müller's discovery made DDT a powerful tool against insect vectors of malaria and typhus, while its later harms became clear.",
+    "tags": [
+      "ddt",
+      "insecticides",
+      "malaria",
+      "typhus"
+    ],
+    "sources": [
+      "muller-facts",
+      "presentation-speech",
+      "muller-lecture"
+    ]
+  },
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1948/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "muller-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-hermann-muller"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1948/muller/facts/",
+          "path": "sources/muller_facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "summary-page",
+      "kind": "official-page",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1948/summary/",
+          "path": "sources/prize-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "muller-facts-page",
+      "kind": "official-page",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-hermann-muller"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1948/muller/facts/",
+          "path": "sources/muller-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "muller-lecture",
+      "title": "Dichloro-Diphenyl-Trichloroethane and Newer Insecticides",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-hermann-muller"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1948/muller/lecture/",
+          "path": "sources/muller_lecture_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "muller-lecture-page",
+      "kind": "official-page",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-hermann-muller"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1948/muller/lecture/",
+          "path": "sources/muller_lecture_page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "muller-lecture-document",
+      "title": "Dichloro-Diphenyl-Trichloroethane and Newer Insecticides",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-hermann-muller"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/muller-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1948/ceremony-speech/",
+          "path": "sources/presentation_speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "muller-banquet-speech",
+      "title": "Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-hermann-muller"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "de",
+          "url": "https://www.nobelprize.org/prizes/medicine/1948/muller/speech/",
+          "path": "sources/muller_banquet_speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "muller-portrait",
+      "title": "Paul Hermann Müller portrait",
+      "kind": "laureate-portrait",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-hermann-muller"
+      ],
+      "representations": [
+        {
+          "format": "jpg",
+          "language": "en",
+          "url": "https://www.nobelprize.org/images/muller-13059-portrait-medium.jpg",
+          "path": "sources/overview-muller-13059-2026-07-28.jpg"
+        }
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "id": "ddt-contact-insecticide",
+      "title": "DDT contact insecticide",
+      "laureate_ids": [
+        "paul-hermann-muller"
+      ],
+      "tags": [
+        "ddt",
+        "insecticides",
+        "disease-vectors"
+      ],
+      "story": {
+        "question": {
+          "text": "Could a persistent contact insecticide be used against insects that transmit disease?",
+          "sources": [
+            "presentation-speech",
+            "muller-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Müller established DDT's high contact activity and persistence, then developed its application as solutions, emulsions and dusts.",
+          "sources": [
+            "presentation-speech",
+            "muller-lecture"
+          ]
+        },
+        "significance": {
+          "text": "DDT was used to curb malaria and halt typhus epidemics, although the official Facts account notes serious later effects from its concentration in the food chain.",
+          "sources": [
+            "muller-facts",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
