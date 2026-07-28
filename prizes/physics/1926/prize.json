@@ -1,0 +1,183 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1926",
+  "category": "physics",
+  "year": 1926,
+  "title": "The Nobel Prize in Physics 1926",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1926 was awarded to Jean Baptiste Perrin \"for his work on the discontinuous structure of matter, and especially for his discovery of sedimentation equilibrium\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "jean-baptiste-perrin",
+      "name": "Jean Baptiste Perrin",
+      "share": "1/1",
+      "motivation": "for his work on the discontinuous structure of matter, and especially for his discovery of sedimentation equilibrium",
+      "born": {
+        "date": "1870-09-30",
+        "country": "FR"
+      },
+      "died": {
+        "date": "1942-04-17",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Sorbonne University",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "During the 1880s atoms and molecules became important scientific concepts, but whether or not they actually had a physical existence was still a matter of dispute. Jean Perrin maintained that if molecules were real, particles blended into a liquid should not all sink to the bottom but should distribute themselves throughout the liquid. In 1908 he could substantiate this through experimentation. He also substantiated Einstein’s theory that Brownian motion—the random movement of small particles in a liquid—was due to collisions between the particles and molecules in the liquid."
+      },
+      "facts_source_id": "jean-baptiste-perrin-facts",
+      "role": {
+        "summary": "Experimentally established sedimentation equilibrium and Brownian motion as evidence for the physical reality of molecules.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "jean-baptiste-perrin-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1926/summary/",
+          "path": "sources/nobel-prize-physics-1926-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "jean-baptiste-perrin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "jean-baptiste-perrin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1926/perrin/facts/",
+          "path": "sources/jean-baptiste-perrin-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1926/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "jean-baptiste-perrin-biographical",
+      "title": "Jean Baptiste Perrin – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "jean-baptiste-perrin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1926/perrin/biographical/",
+          "path": "sources/jean-baptiste-perrin-biographical_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "jean-baptiste-perrin-nobel-lecture",
+      "title": "Discontinuous Structure of Matter",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "jean-baptiste-perrin"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1926/perrin/lecture/",
+          "path": "sources/jean-baptiste-perrin-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Molecular reality",
+    "one_liner": "Perrin used sedimentation equilibrium and Brownian motion to establish experimental evidence for the molecular structure of matter.",
+    "tags": [
+      "molecular-physics",
+      "brownian-motion",
+      "sedimentation-equilibrium",
+      "avogadro-number"
+    ],
+    "sources": [
+      "jean-baptiste-perrin-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Experimental evidence for molecular reality",
+      "laureate_ids": [
+        "jean-baptiste-perrin"
+      ],
+      "tags": [
+        "molecular-physics",
+        "brownian-motion",
+        "sedimentation-equilibrium",
+        "avogadro-number"
+      ],
+      "story": {
+        "question": {
+          "text": "Could atoms and molecules be shown to have a physical existence?",
+          "sources": [
+            "jean-baptiste-perrin-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Perrin showed experimentally that suspended particles distribute through a liquid and substantiated Einstein’s account of Brownian motion as collisions with molecules.",
+          "sources": [
+            "jean-baptiste-perrin-facts"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech says that Perrin’s measurements gave values for Avogadro’s number consistent with kinetic theory and with one another, settling the dispute over the real existence of molecules.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The official lecture reports that varying the grains, liquids, densities, and temperature gave mutually consistent values for Avogadro’s number, and that the Brownian-motion measurements agreed with Einstein’s kinetic theory.",
+            "sources": [
+              "jean-baptiste-perrin-nobel-lecture"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1926",
+  "category": "medicine",
+  "year": 1926,
+  "title": "The Nobel Prize in Physiology or Medicine 1926",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1926 was awarded to Johannes Andreas Grib Fibiger \"for his discovery of the Spiroptera carcinoma\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "johannes-andreas-grib-fibiger",
+      "name": "Johannes Andreas Grib Fibiger",
+      "share": "1/1",
+      "motivation": "for his discovery of the Spiroptera carcinoma",
+      "born": {
+        "date": "1867-04-23",
+        "country": "DK"
+      },
+      "died": {
+        "date": "1928-01-30",
+        "country": "DK"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Copenhagen University",
+          "country": "DK"
+        }
+      ],
+      "work": {
+        "official_text": "In cancer, cells grow and multiply beyond normal limits. Johannes Fibiger suspected that a roundworm caused cancer in rats. After he declared that cockroaches served as an intermediate host for the worm, he indicated in 1913 that rats that had ingested worm larvae by eating cockroaches developed cancer. However, it later turned out that the primary cause of the cancer was a lack of vitamin A instead, and that the worm larvae only caused damage to tissue, where the cancer could begin developing."
+      },
+      "facts_source_id": "fibiger-facts",
+      "role": {
+        "summary": "Used animal-feeding experiments to investigate a suspected parasite link to cancer in rats.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "fibiger-facts",
+          "presentation-speech",
+          "fibiger-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1926/summary/",
+          "path": "sources/nobel-prize-medicine-1926-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "fibiger-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "johannes-andreas-grib-fibiger"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1926/fibiger/facts/",
+          "path": "sources/fibiger-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1926/ceremony-speech/",
+          "path": "sources/medicine-1926-ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "fibiger-nobel-lecture",
+      "title": "Investigations on Spiroptera Carcinoma and the Experimental Induction of Cancer",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "johannes-andreas-grib-fibiger"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1926/fibiger/lecture/",
+          "path": "sources/fibiger-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "fibiger-lecture-document",
+      "title": "Investigations on Spiroptera Carcinoma and the Experimental Induction of Cancer",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "johannes-andreas-grib-fibiger"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fibiger-lecture.pdf",
+          "path": "sources/fibiger-nobel-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Experimental cancer induction claim",
+    "one_liner": "Fibiger linked a rat roundworm to cancer in animal experiments; the Nobel Facts page notes vitamin A deficiency was the primary cause.",
+    "tags": [
+      "cancer-research",
+      "experimental-oncology",
+      "parasites",
+      "vitamin-a-deficiency"
+    ],
+    "sources": [
+      "fibiger-facts",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "experimental-cancer-induction-by-spiroptera",
+      "title": "Experimental cancer induction by Spiroptera",
+      "laureate_ids": [
+        "johannes-andreas-grib-fibiger"
+      ],
+      "tags": [
+        "cancer-research",
+        "experimental-oncology",
+        "parasites"
+      ],
+      "story": {
+        "question": {
+          "text": "Could cancer be produced experimentally in animals?",
+          "sources": [
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Fibiger fed healthy mice cockroaches containing Spiroptera larvae and reported cancerous growths in their stomachs.",
+          "sources": [
+            "fibiger-facts",
+            "presentation-speech",
+            "fibiger-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech says the reported experimental production of cancer supplied a method for investigating previously obscure questions about the illness.",
+          "sources": [
+            "presentation-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The Nobel Facts page states that vitamin A deficiency was the primary cause of the cancer, while the worm larvae caused tissue damage where cancer could begin developing.",
+            "sources": [
+              "fibiger-facts"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

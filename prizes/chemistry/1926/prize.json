@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1926",
+  "category": "chemistry",
+  "year": 1926,
+  "title": "The Nobel Prize in Chemistry 1926",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1926 was awarded to The (Theodor) Svedberg \"for his work on disperse systems\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "the-theodor-svedberg",
+      "name": "The (Theodor) Svedberg",
+      "share": "1/1",
+      "motivation": "for his work on disperse systems",
+      "born": { "date": "1884-08-30", "country": "SE" },
+      "died": { "date": "1971-02-25", "country": "SE" },
+      "affiliations_at_award": [
+        { "organization": "Uppsala University", "country": "SE" }
+      ],
+      "work": {
+        "official_text": "Einstein’s theory of Brownian motion—the random movements of small particles in a liquid—explained that the movements are due to collisions between particles and molecules. Theodor Svedberg’s studies helped confirm the theory and thus provided evidence of the physical existence of molecules. In 1925 he also developed the ultracentrifuge, which spins mixtures of different substances at very high speeds. The heavier elements are pulled to the outer edge, and various measurements then allow the calculation of the weight of different molecules."
+      },
+      "facts_source_id": "the-svedberg-facts",
+      "role": {
+        "summary": "Experimentally studied disperse systems and developed the ultracentrifuge for determining molecular weights.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["the-svedberg-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1926/summary/", "path": "sources/nobel-prize-chemistry-1926-summary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "the-svedberg-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["the-theodor-svedberg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1926/svedberg/facts/", "path": "sources/the-svedberg-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1926/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1926-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "the-svedberg-nobel-lecture",
+      "title": "The Ultracentrifuge",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["the-theodor-svedberg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1926/svedberg/lecture/", "path": "sources/the-svedberg-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "the-svedberg-lecture-document",
+      "title": "The Ultracentrifuge",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["the-theodor-svedberg"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/svedberg-lecture.pdf", "path": "sources/svedberg-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Disperse systems and ultracentrifugation",
+    "one_liner": "Svedberg’s studies of colloidal systems supported the molecular theory of matter and introduced ultracentrifugation for measuring molecular weight.",
+    "tags": ["colloid-chemistry", "brownian-motion", "ultracentrifugation", "molecular-weight"],
+    "sources": ["the-svedberg-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Disperse systems and the ultracentrifuge",
+      "laureate_ids": ["the-theodor-svedberg"],
+      "tags": ["colloid-chemistry", "brownian-motion", "ultracentrifugation", "molecular-weight"],
+      "story": {
+        "question": {
+          "text": "How can the behavior of colloidal particles help establish the reality and size of molecules?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Svedberg’s studies supported the Brownian-motion account of molecular collisions, and his ultracentrifuge made it possible to calculate molecular weight from the distribution of substances in rapidly rotating solutions.",
+          "sources": ["the-svedberg-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The presentation speech describes applications to proteins and other life-related substances, and identifies colloid research as important to chemistry, physiology, medicine, and industry.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
