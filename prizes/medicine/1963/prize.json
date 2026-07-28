@@ -1,0 +1,188 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1963",
+  "category": "medicine",
+  "year": 1963,
+  "title": "The Nobel Prize in Physiology or Medicine 1963",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1963 was awarded jointly to Sir John Carew Eccles, Alan Lloyd Hodgkin and Andrew Fielding Huxley \u0022for their discoveries concerning the ionic mechanisms involved in excitation and inhibition in the peripheral and central portions of the nerve cell membrane\u0022",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Ionic mechanisms of nerve signalling",
+    "one_liner": "Hodgkin and Huxley established the ionic basis of the nerve impulse, while Eccles explained excitation and inhibition across synapses.",
+    "tags": ["neuroscience", "nerve-impulses", "ion-channels", "synaptic-transmission"],
+    "sources": ["eccles-facts", "hodgkin-facts", "huxley-facts", "ceremony-speech"]
+  },
+  "laureates": [
+    {
+      "id": "sir-john-carew-eccles",
+      "name": "Sir John Carew Eccles",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the ionic mechanisms involved in excitation and inhibition in the peripheral and central portions of the nerve cell membrane",
+      "born": {"date": "1903-01-27", "country": "AU"},
+      "died": {"date": "1997-05-02", "country": "CH"},
+      "affiliations_at_award": [{"organization": "Australian National University", "country": "AU"}],
+      "work": {
+        "official_text": "The nervous system in people and animals consists of many different cells. In cells, signals are conveyed by small electrical currents and by chemical substances. By measuring small variations in electrical charges at contact surfaces between nerve cells, or synapses, in the early 1950s John Eccles showed how nerve impulses are conveyed from one cell to another. The synapses are of different types, which has either a stimulating or inhibiting effect. A nerve cell receives signals from many different synapses, and the effect is determined by which type prevails."
+      },
+      "role": {
+        "summary": "Measured synaptic potentials and established distinct ionic mechanisms for excitation and inhibition.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["eccles-facts", "eccles-lecture", "ceremony-speech"]
+      },
+      "facts_source_id": "eccles-facts"
+    },
+    {
+      "id": "alan-lloyd-hodgkin",
+      "name": "Alan Lloyd Hodgkin",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the ionic mechanisms involved in excitation and inhibition in the peripheral and central portions of the nerve cell membrane",
+      "born": {"date": "1914-02-05", "country": "GB"},
+      "died": {"date": "1998-12-20", "country": "GB"},
+      "affiliations_at_award": [{"organization": "University of Cambridge", "country": "GB"}],
+      "work": {
+        "official_text": "The nervous system in people and animals consists of many different cells. In cells, signals are conveyed by small electrical currents and by chemical substances. By measuring changes in electrical charges in a very large nerve fiber from a species of octopus, Alan Hodgkin and Andrew Huxley were able to show how nerve impulses are exchanged between cells. In 1952 they could demonstrate that a fundamental mechanism involves the passage of sodium and potassium ions in opposite directions in and out through the cell wall, which gives rise to electrical charges."
+      },
+      "role": {
+        "summary": "Measured membrane currents and, with Huxley, established the sodium and potassium mechanisms of the action potential.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["hodgkin-facts", "hodgkin-lecture", "ceremony-speech"]
+      },
+      "facts_source_id": "hodgkin-facts"
+    },
+    {
+      "id": "andrew-fielding-huxley",
+      "name": "Andrew Fielding Huxley",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the ionic mechanisms involved in excitation and inhibition in the peripheral and central portions of the nerve cell membrane",
+      "born": {"date": "1917-11-22", "country": "GB"},
+      "died": {"date": "2012-05-30", "country": "GB"},
+      "affiliations_at_award": [{"organization": "University College", "country": "GB"}],
+      "work": {
+        "official_text": "The nervous system in people and animals consists of many different cells. In cells, signals are conveyed by small electrical currents and by chemical substances. By measuring changes in electrical charges in a very large nerve fiber from a species of octopus, Andrew Huxley and Alan Hodgkin were able to show how nerve impulses are exchanged between cells. In 1952 they could demonstrate that a fundamental mechanism involves the passage of sodium and potassium ions in opposite directions in and out through the cell wall, which gives rise to electrical charges."
+      },
+      "role": {
+        "summary": "Combined quantitative analysis with membrane-current experiments to formulate the ionic model of nerve excitation.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["huxley-facts", "huxley-lecture", "ceremony-speech"]
+      },
+      "facts_source_id": "huxley-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "synaptic-excitation-and-inhibition",
+      "title": "Synaptic excitation and inhibition",
+      "laureate_ids": ["sir-john-carew-eccles"],
+      "tags": ["synapses", "excitation", "inhibition"],
+      "story": {
+        "question": {"text": "How do synapses excite or inhibit a receiving nerve cell?", "sources": ["ceremony-speech"]},
+        "advance": {"text": "Eccles measured postsynaptic electrical changes and distinguished excitatory from inhibitory synaptic action.", "sources": ["eccles-facts", "eccles-lecture"]},
+        "significance": {"text": "The work established a cellular mechanism for integrating competing signals in the nervous system.", "sources": ["eccles-facts", "ceremony-speech"]}
+      }
+    },
+    {
+      "id": "ionic-basis-of-the-action-potential",
+      "title": "Ionic basis of the action potential",
+      "laureate_ids": ["alan-lloyd-hodgkin", "andrew-fielding-huxley"],
+      "tags": ["action-potential", "sodium", "potassium", "membrane-current"],
+      "story": {
+        "question": {"text": "Which membrane processes generate and propagate a nerve impulse?", "sources": ["ceremony-speech"]},
+        "advance": {"text": "Hodgkin and Huxley measured membrane currents and showed that sodium and potassium ions move in opposite directions during excitation.", "sources": ["hodgkin-facts", "huxley-facts"]},
+        "significance": {"text": "Their quantitative account became a foundation for understanding electrical signalling in excitable cells.", "sources": ["hodgkin-lecture", "huxley-lecture", "ceremony-speech"]}
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1963/summary/", "path": "sources/summary_2026-07-28.html"}]
+    },
+    {
+      "id": "eccles-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-john-carew-eccles"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1963/eccles/facts/", "path": "sources/eccles-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "hodgkin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["alan-lloyd-hodgkin"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1963/hodgkin/facts/", "path": "sources/hodgkin-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "huxley-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["andrew-fielding-huxley"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1963/huxley/facts/", "path": "sources/huxley-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1963/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html"}]
+    },
+    {
+      "id": "speedread",
+      "title": "The Nobel Prize in Physiology or Medicine 1963 - Speed read",
+      "kind": "speedread",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1963/speedread/", "path": "sources/speedread_2026-07-28.html"}]
+    },
+    {
+      "id": "eccles-lecture",
+      "title": "The Ionic Mechanism of Postsynaptic Inhibition",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-john-carew-eccles"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1963/eccles/lecture/", "path": "sources/eccles-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "eccles-lecture-document",
+      "title": "The Ionic Mechanism of Postsynaptic Inhibition",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["sir-john-carew-eccles"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2016/07/eccles-lecture.pdf", "path": "sources/eccles-lecture_2026-07-28.pdf"}]
+    },
+    {
+      "id": "hodgkin-lecture",
+      "title": "The Ionic Basis of Nervous Conduction",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["alan-lloyd-hodgkin"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1963/hodgkin/lecture/", "path": "sources/hodgkin-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "hodgkin-lecture-document",
+      "title": "The Ionic Basis of Nervous Conduction",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["alan-lloyd-hodgkin"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hodgkin-lecture.pdf", "path": "sources/hodgkin-lecture_2026-07-28.pdf"}]
+    },
+    {
+      "id": "huxley-lecture",
+      "title": "The Quantitative Analysis of Excitation and Conduction in Nerve",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["andrew-fielding-huxley"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1963/huxley/lecture/", "path": "sources/huxley-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "huxley-lecture-document",
+      "title": "The Quantitative Analysis of Excitation and Conduction in Nerve",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["andrew-fielding-huxley"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/huxley-lecture.pdf", "path": "sources/huxley-lecture_2026-07-28.pdf"}]
+    }
+  ]
+}

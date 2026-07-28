@@ -1,0 +1,93 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1963",
+  "category": "physics",
+  "year": 1963,
+  "title": "The Nobel Prize in Physics 1963",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1963 was divided, one half awarded to Eugene Paul Wigner \"for his contributions to the theory of the atomic nucleus and the elementary particles, particularly through the discovery and application of fundamental symmetry principles\", the other half jointly to Maria Goeppert Mayer and J. Hans D. Jensen \"for their discoveries concerning nuclear shell structure\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "eugene-paul-wigner",
+      "name": "Eugene Paul Wigner",
+      "share": "1/2",
+      "motivation": "for his contributions to the theory of the atomic nucleus and the elementary particles, particularly through the discovery and application of fundamental symmetry principles",
+      "born": { "date": "1902-11-17", "country": "HU" },
+      "died": { "date": "1995-01-01", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Princeton University", "country": "US" }],
+      "work": { "official_text": "After discovery of the neutron, it became evident that the atomic nucleus is made up of nucleons—protons and neutrons—that are affected by a cohesive force. In 1933 Eugene Wigner discovered that the force binding the nucleons together is very weak when the distance between them is great, but very strong when the nucleons are close to one another as in the atomic nucleus. Wigner also described several characteristics of the nucleons and the nuclear force, including the fact that the force between two nucleons is the same, regardless of whether they are protons or neutrons." },
+      "facts_source_id": "wigner-facts",
+      "role": { "summary": "Developed symmetry methods and applied them to nuclear forces and elementary particles.", "tags": ["conceptual"], "sources": ["ceremony-speech", "wigner-facts"] }
+    },
+    {
+      "id": "maria-goeppert-mayer",
+      "name": "Maria Goeppert Mayer",
+      "share": "1/4",
+      "motivation": "for their discoveries concerning nuclear shell structure",
+      "born": { "date": "1906-06-28", "country": "PL" },
+      "died": { "date": "1972-02-20", "country": "US" },
+      "affiliations_at_award": [{ "organization": "University of California", "country": "US" }],
+      "work": { "official_text": "According to modern physics, an atom consists of a nucleus made up of nucleons—protons and neutrons—surrounded by electrons distributed within shells with a fixed number of electrons. It became apparent that atomic nuclei in which the number of nucleons corresponded to full electron shells are especially stable. In 1949 Maria Goeppert Mayer and Hans Jensen developed a model in which nucleons were distributed in shells with different energy levels. The model reflected observations of directions in which nucleons rotated around their own axes and around the center of the nucleus." },
+      "facts_source_id": "mayer-facts",
+      "role": { "summary": "Established the nuclear shell model's account of closed shells and higher magic numbers.", "tags": ["conceptual"], "sources": ["ceremony-speech", "mayer-facts"] }
+    },
+    {
+      "id": "j-hans-d-jensen",
+      "name": "J. Hans D. Jensen",
+      "share": "1/4",
+      "motivation": "for their discoveries concerning nuclear shell structure",
+      "born": { "date": "1907-06-25", "country": "DE" },
+      "died": { "date": "1973-02-11", "country": "DE" },
+      "affiliations_at_award": [{ "organization": "University of Heidelberg", "country": "DE" }],
+      "work": { "official_text": "According to modern physics, an atom consists of a nucleus made up of nucleons—protons and neutrons—surrounded by electrons distributed within shells with a fixed number of electrons. It became apparent that atomic nuclei in which the number of nucleons corresponded to full electron shells are especially stable. In 1949 Hans Jensen and Maria Goeppert Mayer developed a model in which nucleons were distributed in shells with different energy levels. The model reflected observations of directions in which nucleons rotated around their own axes and around the center of the nucleus." },
+      "facts_source_id": "jensen-facts",
+      "role": { "summary": "Co-developed and applied the nuclear shell model to organise and predict nuclear properties.", "tags": ["conceptual"], "sources": ["ceremony-speech", "jensen-facts"] }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }] },
+    { "id": "wigner-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["eugene-paul-wigner"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/wigner/facts/", "path": "sources/wigner-facts-browser-text_2026-07-28.html" }] },
+    { "id": "mayer-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["maria-goeppert-mayer"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/mayer/facts/", "path": "sources/mayer-facts-browser-text_2026-07-28.html" }] },
+    { "id": "jensen-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["j-hans-d-jensen"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/jensen/facts/", "path": "sources/jensen-facts-browser-text_2026-07-28.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }] },
+    { "id": "wigner-nobel-lecture", "title": "Events, Laws of Nature, and Invariance Principles", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["eugene-paul-wigner"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/wigner/lecture/", "path": "sources/wigner-nobel-lecture-page-browser-text_2026-07-28.html" }] },
+    { "id": "wigner-lecture-document", "title": "Events, Laws of Nature, and Invariance Principles", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["eugene-paul-wigner"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/wigner-lecture.pdf", "path": "sources/wigner-lecture_2026-07-28.pdf" }] },
+    { "id": "mayer-nobel-lecture", "title": "The Shell Model", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["maria-goeppert-mayer"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/mayer/lecture/", "path": "sources/mayer-nobel-lecture-page-browser-text_2026-07-28.html" }] },
+    { "id": "mayer-lecture-document", "title": "The Shell Model", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["maria-goeppert-mayer"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/mayer-lecture.pdf", "path": "sources/mayer-lecture_2026-07-28.pdf" }] },
+    { "id": "jensen-nobel-lecture", "title": "Glimpses at the History of the Nuclear Structure Theory", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["j-hans-d-jensen"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/jensen/lecture/", "path": "sources/jensen-nobel-lecture-page-browser-text_2026-07-28.html" }] },
+    { "id": "jensen-lecture-document", "title": "Glimpses at the History of the Nuclear Structure Theory", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["j-hans-d-jensen"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/jensen-lecture.pdf", "path": "sources/jensen-lecture_2026-07-28.pdf" }] },
+    { "id": "wigner-prize-presentation", "title": "Eugene Wigner – Prize presentation", "kind": "prize-presentation", "priority": "P1", "laureate_ids": ["eugene-paul-wigner"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/wigner/prize-presentation/", "path": "sources/wigner-prize-presentation-browser-text_2026-07-28.html" }] },
+    { "id": "mayer-prize-presentation", "title": "Maria Goeppert Mayer – Prize presentation", "kind": "prize-presentation", "priority": "P1", "laureate_ids": ["maria-goeppert-mayer"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/mayer/prize-presentation/", "path": "sources/mayer-prize-presentation-browser-text_2026-07-28.html" }] },
+    { "id": "jensen-prize-presentation", "title": "J. Hans D. Jensen – Prize presentation", "kind": "prize-presentation", "priority": "P1", "laureate_ids": ["j-hans-d-jensen"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1963/jensen/prize-presentation/", "path": "sources/jensen-prize-presentation-browser-text_2026-07-28.html" }] }
+  ],
+  "display": {
+    "label": "Symmetry and Nuclear Shells",
+    "one_liner": "Wigner's symmetry principles and Goeppert Mayer and Jensen's shell model made the structure of atomic nuclei more intelligible.",
+    "tags": ["nuclear-physics", "symmetry-principles", "nuclear-shell-model"],
+    "sources": ["ceremony-speech", "wigner-facts", "mayer-facts", "jensen-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Symmetry principles for nuclei and elementary particles",
+      "laureate_ids": ["eugene-paul-wigner"],
+      "tags": ["nuclear-physics", "elementary-particles", "symmetry-principles"],
+      "story": {
+        "question": { "text": "How could the essential properties of nuclei be understood when knowledge of nuclear forces remained incomplete?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Wigner developed symmetry methods and applied them to nuclear forces, including the proton-neutron symmetry of the force between two nucleons.", "sources": ["ceremony-speech", "wigner-facts"] },
+        "significance": { "text": "His methods and results became an indispensable guide for interpreting experimental research on elementary particles.", "sources": ["ceremony-speech"] }
+      }
+    },
+    {
+      "title": "The nuclear shell model",
+      "laureate_ids": ["maria-goeppert-mayer", "j-hans-d-jensen"],
+      "tags": ["nuclear-physics", "nuclear-shell-model", "magic-numbers"],
+      "story": {
+        "question": { "text": "Why are nuclei with particular numbers of protons or neutrons especially stable, and how can the higher magic numbers be explained?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Goeppert Mayer and Jensen developed the shell model, including the effect of a nucleon's spin direction relative to its motion around the nucleus.", "sources": ["ceremony-speech", "mayer-facts", "jensen-facts"] },
+        "significance": { "text": "The model correlated nuclear properties, systematised extensive evidence, and predicted phenomena concerning nuclear ground and low excited states.", "sources": ["ceremony-speech"] }
+      }
+    }
+  ]
+}

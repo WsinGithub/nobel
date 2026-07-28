@@ -1,0 +1,166 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1963",
+  "category": "chemistry",
+  "year": 1963,
+  "title": "The Nobel Prize in Chemistry 1963",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1963 was awarded jointly to Karl Ziegler and Giulio Natta \"for their discoveries in the field of the chemistry and technology of high polymers\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "karl-ziegler",
+      "name": "Karl Ziegler",
+      "share": "1/2",
+      "motivation": "for their discoveries in the field of the chemistry and technology of high polymers",
+      "born": { "date": "1898-11-26", "country": "DE" },
+      "died": { "date": "1973-08-12", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Max-Planck-Institut für Kohlenforschung", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "Synthetic materials like plastics are common in today's world. Plastic consists of very large molecules comprised of long chains of smaller molecules. In 1953 Karl Ziegler developed a method for creating these molecular chains using aluminum compounds as catalysts, which sped up the reaction without forming part of the end-products. The aluminum's electrons are grouped so that active molecules are drawn to them and wedge themselves in between the molecular chain and the aluminum atom. Thus, the chain is lengthened step by step."
+      },
+      "facts_source_id": "ziegler-facts",
+      "role": {
+        "summary": "Developed controllable organoaluminium-based catalyst methods for growing long, less-branched polymer chains.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["speedread", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "giulio-natta",
+      "name": "Giulio Natta",
+      "share": "1/2",
+      "motivation": "for their discoveries in the field of the chemistry and technology of high polymers",
+      "born": { "date": "1903-02-26", "country": "IT" },
+      "died": { "date": "1979-05-02", "country": "IT" },
+      "affiliations_at_award": [
+        { "organization": "Institute of Technology", "country": "IT" }
+      ],
+      "work": {
+        "official_text": "Synthetic materials like plastics are common in today's world. Plastic consists of very large molecules comprised of long chains of smaller molecules. After Karl Ziegler developed a method for creating these molecular chains using catalysts—substances that hasten the chemical process without affecting the end-products—Giulio Natta developed it further. In 1955 he discovered a catalyst that formed molecular chains with their parts oriented in certain directions. This made it possible to produce rubbery and textile-like materials."
+      },
+      "facts_source_id": "natta-facts",
+      "role": {
+        "summary": "Extended Ziegler-catalyst chemistry to make stereoregular polymer chains with controlled side-group orientation.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["speedread", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1963/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ziegler-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["karl-ziegler"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1963/ziegler/facts/", "path": "sources/ziegler-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "natta-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["giulio-natta"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1963/natta/facts/", "path": "sources/natta-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read: Converting catalysts",
+      "kind": "other",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1963/speedread/", "path": "sources/speedread-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1963/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ziegler-nobel-lecture",
+      "title": "Consequences and Development of an Invention",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["karl-ziegler"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1963/ziegler/lecture/", "path": "sources/ziegler-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ziegler-lecture-document",
+      "title": "Consequences and Development of an Invention",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["karl-ziegler"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ziegler-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "natta-nobel-lecture",
+      "title": "From the stereospecific polymerization to the asymmetric autocatalytic synthesis of macromolecules",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["giulio-natta"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1963/natta/lecture/", "path": "sources/natta-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "natta-lecture-document",
+      "title": "From the stereospecific polymerization to the asymmetric autocatalytic synthesis of macromolecules",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["giulio-natta"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/natta-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Controlling polymer chains",
+    "one_liner": "Ziegler and Natta brought catalytic control to polymer growth and structure, enabling stronger and more versatile plastics.",
+    "tags": ["polymers", "catalysis", "polymerization", "stereochemistry"],
+    "sources": ["speedread", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Catalytic control of polymer growth and structure",
+      "laureate_ids": ["karl-ziegler", "giulio-natta"],
+      "tags": ["polymers", "catalysis", "polymerization", "stereochemistry"],
+      "story": {
+        "question": {
+          "text": "How could polymer chains be made more predictably, without the random branching and irregular orientations that limited their properties?",
+          "sources": ["speedread"]
+        },
+        "advance": {
+          "text": "Ziegler developed catalyst combinations that produced long, less-branched polyethylene chains under less intense conditions; Natta developed the approach to control the orientation of attachments and make stereoregular polymers.",
+          "sources": ["speedread", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "Their breakthroughs enabled cheaper, stronger and more versatile plastics, including new fibres and synthetic versions of rubber.",
+          "sources": ["speedread", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
