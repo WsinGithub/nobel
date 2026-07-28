@@ -1,0 +1,203 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1958",
+  "category": "medicine",
+  "year": 1958,
+  "title": "The Nobel Prize in Physiology or Medicine 1958",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1958 was divided, one half jointly to George Wells Beadle and Edward Lawrie Tatum \"for their discovery that genes act by regulating definite chemical events\" and the other half to Joshua Lederberg \"for his discoveries concerning genetic recombination and the organization of the genetic material of bacteria\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Genes, enzymes, and bacterial recombination",
+    "one_liner": "Experiments with fungal and bacterial mutants showed how genes direct biochemical steps and how bacterial genes can recombine and be transferred.",
+    "tags": ["genetics", "biochemical-genetics", "enzymes", "bacterial-genetics", "recombination"],
+    "sources": ["ceremony-speech", "tatum-lecture"]
+  },
+  "laureates": [
+    {
+      "id": "george-wells-beadle",
+      "name": "George Wells Beadle",
+      "share": "1/4",
+      "motivation": "for their discovery that genes act by regulating definite chemical events",
+      "born": {"date": "1903-10-22", "country": "US"},
+      "died": {"date": "1989-06-09", "country": "US"},
+      "affiliations_at_award": [{"organization": "California Institute of Technology (Caltech)", "country": "US"}],
+      "work": {
+        "official_text": "Organisms' metabolism–the chemical processes within its cells–are regulated by substances called enzymes. George Beadle and Edward Tatum proved in 1941 that our genetic code‚ our genes, govern the formation of enzymes. They exposed a type of mold to x-rays, causing mutations, or changes in its genes. They later succeeded in proving that this led to definite changes in enzyme formation. The conclusion was that each enzyme corresponds to a particular gene."
+      },
+      "role": {
+        "summary": "With Tatum, developed the Neurospora mutation experiments that made gene-controlled chemical steps experimentally tractable.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["ceremony-speech", "beadle-lecture"]
+      },
+      "facts_source_id": "beadle-facts"
+    },
+    {
+      "id": "edward-lawrie-tatum",
+      "name": "Edward Lawrie Tatum",
+      "share": "1/4",
+      "motivation": "for their discovery that genes act by regulating definite chemical events",
+      "born": {"date": "1909-12-14", "country": "US"},
+      "died": {"date": "1975-11-05", "country": "US"},
+      "affiliations_at_award": [{"organization": "Rockefeller Institute for Medical Research", "country": "US"}],
+      "work": {
+        "official_text": "Organisms' metabolism–the chemical processes within its cells–are regulated by substances called enzymes. Edward Tatum and George Beadle proved in 1941 that our genetic code‚ our genes, govern the formation of enzymes. They exposed a type of mold to x-rays, causing mutations, or changes in its genes. They later succeeded in proving that this led to definite changes in enzyme formation. The conclusion was that each enzyme corresponds to a particular gene."
+      },
+      "role": {
+        "summary": "Co-developed biochemical genetics with Beadle and extended the approach to bacteria, enabling the recombination experiments with Lederberg.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["ceremony-speech", "tatum-lecture"]
+      },
+      "facts_source_id": "tatum-facts"
+    },
+    {
+      "id": "joshua-lederberg",
+      "name": "Joshua Lederberg",
+      "share": "1/2",
+      "motivation": "for his discoveries concerning genetic recombination and the organization of the genetic material of bacteria",
+      "born": {"date": "1925-05-23", "country": "US"},
+      "died": {"date": "2008-02-02", "country": "US"},
+      "affiliations_at_award": [{"organization": "University of Wisconsin", "country": "US"}],
+      "work": {
+        "official_text": "It was long thought that bacteria multiply by dividing, so that all bacteria have the same genetic make-up. Joshua Lederberg and Edward Tatum demonstrated in 1946 that bacteria's genes can also change in a way similar to that of sexual reproduction seen in more complex organisms. Bacteria can go through a phase in which two bacteria exchange genetic material with one another by passing pieces of DNA across a bridge-like connection. Lederberg also proved the phenomenon known as transduction, in which DNA is transferred between bacteria via bacteriophages."
+      },
+      "role": {
+        "summary": "Established bacterial genetic recombination and showed through transduction that introduced genetic material can alter bacterial heredity.",
+        "tags": ["empirical"],
+        "sources": ["ceremony-speech", "lederberg-lecture"]
+      },
+      "facts_source_id": "lederberg-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "gene-control-of-biochemical-reactions",
+      "title": "Gene control of biochemical reactions",
+      "laureate_ids": ["george-wells-beadle", "edward-lawrie-tatum"],
+      "tags": ["biochemical-genetics", "enzymes", "neurospora", "mutation"],
+      "story": {
+        "question": {
+          "text": "How can the many effects of genes be made accessible to a direct experimental analysis of their function?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Using X-ray-induced mutations in Neurospora, Beadle and Tatum showed that biosynthesis proceeds through definite chemical steps that genes regulate through enzyme formation.",
+          "sources": ["ceremony-speech", "tatum-lecture"]
+        },
+        "significance": {
+          "text": "The approach became a foundation of modern genetics and a major tool for resolving the stages of cellular synthesis and metabolism.",
+          "sources": ["ceremony-speech"]
+        },
+        "validation": [
+          {
+            "text": "Tatum's lecture states that the experimental expectations were supported by the production and isolation of biochemical mutant strains across many microorganisms.",
+            "sources": ["tatum-lecture"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bacterial-recombination-and-transduction",
+      "title": "Bacterial recombination and transduction",
+      "laureate_ids": ["edward-lawrie-tatum", "joshua-lederberg"],
+      "tags": ["bacterial-genetics", "recombination", "transduction", "genetic-material"],
+      "story": {
+        "question": {
+          "text": "Can bacteria exchange and reorganize hereditary material in ways analogous to sexual reproduction?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Tatum and Lederberg found recombinant offspring from bacterial strains; Lederberg then showed that transduction can introduce genetic material that changes a bacterial cell's constitution.",
+          "sources": ["ceremony-speech", "tatum-lecture"]
+        },
+        "significance": {
+          "text": "Bacterial genetics became an extensive field and transduction made experimental manipulation of an organism's genetic material possible.",
+          "sources": ["ceremony-speech"]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech records that studies of transduction and related phenomena were being pursued in laboratories around the world.",
+            "sources": ["ceremony-speech"]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1958/summary/", "path": "sources/summary_2026-07-28.html"}]
+    },
+    {
+      "id": "beadle-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["george-wells-beadle"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1958/beadle/facts/", "path": "sources/beadle-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "tatum-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["edward-lawrie-tatum"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1958/tatum/facts/", "path": "sources/tatum-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "lederberg-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["joshua-lederberg"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1958/lederberg/facts/", "path": "sources/lederberg-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1958/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html"}]
+    },
+    {
+      "id": "beadle-lecture",
+      "title": "Genes and Chemical Reactions in Neurospora",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["george-wells-beadle"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1958/beadle/lecture/", "path": "sources/beadle-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "beadle-lecture-document",
+      "title": "Genes and Chemical Reactions in Neurospora",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["george-wells-beadle"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/beadle-lecture.pdf", "path": "sources/beadle-lecture_2026-07-28.pdf"}]
+    },
+    {
+      "id": "tatum-lecture",
+      "title": "A Case History in Biological Research",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["edward-lawrie-tatum"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1958/tatum/lecture/", "path": "sources/tatum-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "lederberg-lecture",
+      "title": "A View of Genetics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["joshua-lederberg"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1958/lederberg/lecture/", "path": "sources/lederberg-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "lederberg-lecture-document",
+      "title": "A View of Genetics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["joshua-lederberg"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/lederberg_lecture.pdf", "path": "sources/lederberg-lecture_2026-07-28.pdf"}]
+    }
+  ]
+}

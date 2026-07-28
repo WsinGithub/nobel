@@ -1,0 +1,208 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1958",
+  "category": "physics",
+  "year": 1958,
+  "title": "The Nobel Prize in Physics 1958",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1958 was awarded jointly to Pavel Alekseyevich Cherenkov, Il´ja Mikhailovich Frank and Igor Yevgenyevich Tamm \"for the discovery and the interpretation of the Cherenkov effect\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "pavel-alekseyevich-cherenkov",
+      "name": "Pavel Alekseyevich Cherenkov",
+      "share": "1/3",
+      "motivation": "for the discovery and the interpretation of the Cherenkov effect",
+      "born": { "date": "1904-07-28", "country": "RU" },
+      "died": { "date": "1990-01-06", "country": "RU" },
+      "affiliations_at_award": [
+        { "organization": "P.N. Lebedev Physical Institute", "country": "RU" }
+      ],
+      "work": {
+        "official_text": "In certain media the speed of light is lower than in a vacuum and particles can travel faster than light. One result of this was discovered in 1934 by Pavel Cherenkov, when he saw a bluish light around a radioactive preparation placed in water. Igor Tamm and Ilya Frank explained the phenomenon in 1937. On their way through a medium, charged particles disturb electrons in the medium. When these resume their position, they emit light. Normally this does not produce any light that can be observed, but if the particle moves faster than light, a kind of backwash of light appears."
+      },
+      "facts_source_id": "cerenkov-facts",
+      "role": {
+        "summary": "Experimentally identified and systematically characterized the radiation later named the Cherenkov effect.",
+        "tags": ["empirical"],
+        "sources": ["cerenkov-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "il-ja-mikhailovich-frank",
+      "name": "Il´ja Mikhailovich Frank",
+      "share": "1/3",
+      "motivation": "for the discovery and the interpretation of the Cherenkov effect",
+      "born": { "date": "1908-10-23", "country": "RU" },
+      "died": { "date": "1990-06-22", "country": "RU" },
+      "affiliations_at_award": [
+        { "organization": "Lomonosov Moscow State University", "country": "RU" },
+        { "organization": "P.N. Lebedev Physical Institute", "country": "RU" }
+      ],
+      "work": {
+        "official_text": "In certain media the speed of light is lower than in a vacuum and particles can travel faster than light. One result of this was discovered in 1934 by Pavel Cherenkov, when he saw a bluish light around a radioactive preparation placed in water. Ilya Frank and Igor Tamm explained the phenomenon in 1937. On their way through a medium, charged particles disturb electrons in the medium. When these resume their position, they emit light. Normally this does not produce any light that can be observed, but if the particle moves faster than light, a kind of backwash of light appears."
+      },
+      "facts_source_id": "frank-facts",
+      "role": {
+        "summary": "Co-authored the 1937 theoretical explanation of the radiation observed by Cherenkov.",
+        "tags": ["conceptual"],
+        "sources": ["frank-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "igor-yevgenyevich-tamm",
+      "name": "Igor Yevgenyevich Tamm",
+      "share": "1/3",
+      "motivation": "for the discovery and the interpretation of the Cherenkov effect",
+      "born": { "date": "1895-07-08", "country": "RU" },
+      "died": { "date": "1971-04-12", "country": "RU" },
+      "affiliations_at_award": [
+        { "organization": "Lomonosov Moscow State University", "country": "RU" },
+        { "organization": "P.N. Lebedev Physical Institute", "country": "RU" }
+      ],
+      "work": {
+        "official_text": "In certain media the speed of light is lower than in a vacuum and particles can travel faster than light. One result of this was discovered in 1934 by Pavel Cherenkov, when he saw a bluish light around a radioactive preparation placed in water. Igor Tamm and Ilya Frank explained the phenomenon in 1937. On their way through a medium, charged particles disturb electrons in the medium. When these resume their position, they emit light. Normally this does not produce any light that can be observed, but if the particle moves faster than light, a kind of backwash of light appears."
+      },
+      "facts_source_id": "tamm-facts",
+      "role": {
+        "summary": "Co-authored the 1937 theoretical explanation of the radiation observed by Cherenkov.",
+        "tags": ["conceptual"],
+        "sources": ["tamm-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1958/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "cerenkov-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["pavel-alekseyevich-cherenkov"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1958/cerenkov/facts/", "path": "sources/cerenkov-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "frank-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["il-ja-mikhailovich-frank"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1958/frank/facts/", "path": "sources/frank-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "tamm-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["igor-yevgenyevich-tamm"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1958/tamm/facts/", "path": "sources/tamm-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1958/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "cerenkov-nobel-lecture",
+      "title": "Radiation of Particles Moving at a Velocity Exceeding That of Light, and Some of the Possibilities for Their Use in Experimental Physics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["pavel-alekseyevich-cherenkov"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1958/cerenkov/lecture/", "path": "sources/cerenkov-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "cerenkov-lecture-document",
+      "title": "Radiation of Particles Moving at a Velocity Exceeding That of Light, and Some of the Possibilities for Their Use in Experimental Physics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["pavel-alekseyevich-cherenkov"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/cerenkov-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "frank-nobel-lecture",
+      "title": "Optics of Light Sources Moving in Refractive Media",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["il-ja-mikhailovich-frank"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1958/frank/lecture/", "path": "sources/frank-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "frank-lecture-document",
+      "title": "Optics of Light Sources Moving in Refractive Media",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["il-ja-mikhailovich-frank"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2017/12/frank-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "tamm-nobel-lecture",
+      "title": "General Characteristics of Radiation Emitted by Systems Moving with Super-Light Velocities with Some Applications to Plasma Physics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["igor-yevgenyevich-tamm"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1958/tamm/lecture/", "path": "sources/tamm-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "tamm-lecture-document",
+      "title": "General Characteristics of Radiation Emitted by Systems Moving with Super-Light Velocities with Some Applications to Plasma Physics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["igor-yevgenyevich-tamm"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/tamm-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cherenkov Light and Particle Detection",
+    "one_liner": "A blue glow from particles outrunning light in a medium became a precise way to identify and measure high-speed particles.",
+    "tags": ["cherenkov-effect", "particle-physics", "radiation", "particle-detectors"],
+    "sources": ["cerenkov-facts", "frank-facts", "tamm-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Discovery and interpretation of the Cherenkov effect",
+      "laureate_ids": ["pavel-alekseyevich-cherenkov", "il-ja-mikhailovich-frank", "igor-yevgenyevich-tamm"],
+      "tags": ["cherenkov-effect", "particle-physics", "radiation", "particle-detectors"],
+      "story": {
+        "question": {
+          "text": "What caused the weak blue radiation observed when radiation passed through liquids?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Cherenkov established the radiation's properties experimentally, while Frank and Tamm supplied a mathematically rigorous explanation: a charged particle moving faster than light in a medium produces a light-wave analogue of a bow wave.",
+          "sources": ["cerenkov-facts", "frank-facts", "tamm-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The effect enabled detectors that register suitably fast particles and measure their velocity from the radiation cone, becoming an important tool for research on elementary particles and matter.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

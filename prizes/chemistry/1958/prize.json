@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1958",
+  "category": "chemistry",
+  "year": 1958,
+  "title": "The Nobel Prize in Chemistry 1958",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1958 was awarded to Frederick Sanger \"for his work on the structure of proteins, especially that of insulin\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "frederick-sanger",
+      "name": "Frederick Sanger",
+      "share": "1/1",
+      "motivation": "for his work on the structure of proteins, especially that of insulin",
+      "born": { "date": "1918-08-13", "country": "GB" },
+      "died": { "date": "2013-11-19", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Cambridge", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Proteins, which are molecules made up of chains of amino acids, play a pivotal role in life processes in our cells. One important protein is insulin, a hormone that regulates sugar content in blood. Beginning in the 1940s, Frederick Sanger studied the composition of the insulin molecule. He used acids to break the molecule into smaller parts, which were separated from one another with the help of electrophoresis and chromatography. Further analyses determined the amino acid sequences in the molecule’s two chains, and in 1955 Sanger identified how the chains are linked together."
+      },
+      "facts_source_id": "sanger-facts",
+      "role": {
+        "summary": "Developed and applied chemical, chromatographic and electrophoretic methods to determine insulin’s two amino-acid chains and their links.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["ceremony-speech", "sanger-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1958/summary/", "path": "sources/summary-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "sanger-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["frederick-sanger"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1958/sanger/facts/", "path": "sources/sanger-facts-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1958/ceremony-speech/", "path": "sources/ceremony-speech-official_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "sanger-nobel-lecture",
+      "title": "The Chemistry of Insulin",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["frederick-sanger"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1958/sanger/lecture/", "path": "sources/sanger-nobel-lecture-page-official_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "sanger-lecture-document",
+      "title": "The Chemistry of Insulin",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["frederick-sanger"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/sanger-lecture.pdf", "path": "sources/sanger-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Sequencing insulin’s amino-acid chains",
+    "one_liner": "Sanger established insulin’s chain sequences and linkages, showing that a protein’s chemical structure could be determined in detail.",
+    "tags": ["protein-structure", "insulin", "amino-acid-sequencing", "chromatography"],
+    "sources": ["ceremony-speech", "sanger-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "title": "Determining the structure of insulin",
+      "laureate_ids": ["frederick-sanger"],
+      "tags": ["protein-structure", "insulin", "amino-acid-sequencing", "chromatography"],
+      "story": {
+        "question": {
+          "text": "How can the exact building plan of a complex protein be determined when its amino-acid chains cannot be directly seen?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Sanger marked chain ends, separated and identified partially degraded insulin fragments using chromatography and electrophoresis, and reconstructed the amino-acid sequence of each of insulin’s two chains and their sulphur bridges.",
+          "sources": ["ceremony-speech", "sanger-nobel-lecture"]
+        },
+        "significance": {
+          "text": "Insulin became the first protein whose structure had been determined, and the procedure could be applied to efforts to determine protein structures more generally.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
