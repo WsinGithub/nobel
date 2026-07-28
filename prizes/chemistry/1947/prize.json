@@ -1,0 +1,137 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1947",
+  "category": "chemistry",
+  "year": 1947,
+  "title": "The Nobel Prize in Chemistry 1947",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1947 was awarded to Sir Robert Robinson \"for his investigations on plant products of biological importance, especially the alkaloids\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-robert-robinson",
+      "name": "Sir Robert Robinson",
+      "share": "1/1",
+      "motivation": "for his investigations on plant products of biological importance, especially the alkaloids",
+      "born": { "date": "1886-09-13", "country": "GB" },
+      "died": { "date": "1975-02-08", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Oxford", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Alkaloids are a group of nitrogenous substances that are formed in plants and often have a powerful effect on the human body. They include quinine, cocaine, morphine, strychnine and atropine. Robert Robinson showed that amino acids play an important role in plants’ formation of alkaloids. In 1917 he succeeded in synthesizing the troponin alkaloid from three simpler molecules. Previous methods of producing the substance involved complicated reactions in many steps. Robinson’s results had significant implications for chemistry, biology and medicine."
+      },
+      "facts_source_id": "robinson-facts",
+      "role": {
+        "summary": "Elucidated alkaloid structures and biogenesis, using tropinone synthesis to demonstrate a biomimetic route to complex natural products.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["speedread", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1947/summary/", "path": "sources/nobel-prize-chemistry-1947-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "robinson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-robert-robinson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1947/robinson/facts/", "path": "sources/robinson-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Nature's assembly instructions",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1947/speedread/", "path": "sources/nobel-prize-chemistry-1947-speedread_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1947/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1947-presentation-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "robinson-nobel-lecture",
+      "title": "Some Polycyclic Natural Products",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-robert-robinson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1947/robinson/lecture/", "path": "sources/robinson-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "robinson-lecture-document",
+      "title": "Some Polycyclic Natural Products",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["sir-robert-robinson"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/robinson-lecture.pdf", "path": "sources/robinson-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "robinson-biographical",
+      "title": "Sir Robert Robinson – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": ["sir-robert-robinson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1947/robinson/biographical/", "path": "sources/robinson-biographical_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "robinson-banquet-speech",
+      "title": "Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["sir-robert-robinson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1947/robinson/speech/", "path": "sources/robinson-banquet-speech_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Nature's Assembly Instructions",
+    "one_liner": "Robert Robinson revealed how plants assemble complex alkaloids from precursor molecules and used that insight to synthesize them.",
+    "tags": ["alkaloids", "natural-products", "organic-chemistry", "tropinone-synthesis"],
+    "sources": ["speedread", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Structural and biosynthetic chemistry of alkaloids",
+      "laureate_ids": ["sir-robert-robinson"],
+      "tags": ["alkaloids", "natural-products", "organic-chemistry", "tropinone-synthesis"],
+      "story": {
+        "question": {
+          "text": "How are the complex alkaloids of plants assembled, and how can their structures be revealed and recreated?",
+          "sources": ["speedread", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Robinson unravelled alkaloid structures and used the synthesis of tropinone from three precursor molecules to show a route resembling molecular assembly in living systems.",
+          "sources": ["speedread", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The work changed approaches to natural-product synthesis and had implications for chemistry, biology and medicine.",
+          "sources": ["speedread", "robinson-facts"]
+        }
+      }
+    }
+  ]
+}

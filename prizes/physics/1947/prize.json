@@ -1,0 +1,220 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1947",
+  "category": "physics",
+  "year": 1947,
+  "title": "The Nobel Prize in Physics 1947",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1947 was awarded to Sir Edward Victor Appleton \"for his investigations of the physics of the upper atmosphere especially for the discovery of the so-called Appleton layer\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-edward-victor-appleton",
+      "name": "Sir Edward Victor Appleton",
+      "share": "1/1",
+      "motivation": "for his investigations of the physics of the upper atmosphere especially for the discovery of the so-called Appleton layer",
+      "born": {
+        "date": "1892-09-06",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1965-04-21",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Department of Scientific and Industrial Research",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "When radio signals were sent across the Atlantic at the beginning of the 20th century, it became apparent that the radio waves followed the earth’s curvature. Physicists assumed that the radio waves were being reflected from a layer in the atmosphere where the sun’s ultraviolet light had liberated electrons from their atoms. By studying the superposition, or interference, of radio waves that had taken different paths, Edward Appleton established the existence of this layer—the ionosphere—in 1924. In 1927 he demonstrated that an additional layer existed outside the one discovered previously. Appleton’s methods also came to have implications for the development of radar."
+      },
+      "facts_source_id": "appleton-facts",
+      "role": {
+        "summary": "Used radio-wave experiments to establish ionospheric layers and develop methods that informed radar.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "appleton-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1947/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "appleton-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-edward-victor-appleton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1947/appleton/facts/",
+          "path": "sources/appleton-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1947/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "appleton-nobel-lecture",
+      "title": "The Ionosphere",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-edward-victor-appleton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1947/appleton/lecture/",
+          "path": "sources/appleton-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "appleton-lecture-document",
+      "title": "The Ionosphere",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-edward-victor-appleton"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/01/appleton-lecture-new.pdf",
+          "path": "sources/appleton-lecture-document_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appleton-biographical",
+      "title": "Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-edward-victor-appleton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1947/appleton/biographical/",
+          "path": "sources/appleton-biographical_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "appleton-banquet-speech",
+      "title": "Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-edward-victor-appleton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1947/appleton/speech/",
+          "path": "sources/appleton-banquet-speech_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Ionospheric Radio Sounding",
+    "one_liner": "Radio-wave interference and echoes revealed ionized layers high in Earth’s atmosphere.",
+    "tags": [
+      "atmospheric-physics",
+      "ionosphere",
+      "radio-physics",
+      "radar"
+    ],
+    "sources": [
+      "summary",
+      "ceremony-speech",
+      "appleton-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Radio sounding of the ionosphere",
+      "laureate_ids": [
+        "sir-edward-victor-appleton"
+      ],
+      "tags": [
+        "ionosphere",
+        "radio-waves",
+        "atmospheric-physics",
+        "radar"
+      ],
+      "story": {
+        "question": {
+          "text": "How do radio waves travel beyond the horizon, and what do their paths reveal about the upper atmosphere?",
+          "sources": [
+            "ceremony-speech",
+            "appleton-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Appleton used frequency variation, interference and echo methods to establish a reflecting ionospheric layer and to show that a higher, strongly reflecting layer also exists.",
+          "sources": [
+            "ceremony-speech",
+            "appleton-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The methods made upper-atmosphere conditions measurable for radio communication and helped establish techniques that the presentation speech identifies as precursors of radar.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech describes the observed interference between direct and reflected waves, the inferred layer heights, and later ionospheric forecasting stations.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

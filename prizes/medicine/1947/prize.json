@@ -1,0 +1,179 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1947",
+  "category": "medicine",
+  "year": 1947,
+  "title": "The Nobel Prize in Physiology or Medicine 1947",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1947 was divided, one half jointly to Carl Ferdinand Cori and Gerty Theresa Cori, née Radnitz \"for their discovery of the course of the catalytic conversion of glycogen\" and the other half to Bernardo Alberto Houssay \"for his discovery of the part played by the hormone of the anterior pituitary lobe in the metabolism of sugar\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "carl-ferdinand-cori",
+      "name": "Carl Ferdinand Cori",
+      "share": "1/4",
+      "motivation": "for their discovery of the course of the catalytic conversion of glycogen",
+      "born": { "date": "1896-12-05", "country": "CZ" },
+      "died": { "date": "1984-10-20", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Washington University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Carl and Gerty Cori took an interest in how the body utilizes energy. In 1929, they described what is known as the Cori cycle; an important part of metabolism. Lactic acid forms when we use our muscles, which is then converted into glycogen in the liver. Glycogen, in turn, is converted into glucose, which is absorbed by muscle cells. The pair continued to investigate how glycogen is broken down into glucose and, in 1938-1939, were able to both identify the enzyme that initiates the decomposition and also to use the process to create glycogen in a test tube."
+      },
+      "role": {
+        "summary": "With Gerty Cori, elucidated glycogen–glucose conversion through enzyme studies and test-tube glycogen synthesis.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["carl-cori-facts", "presentation-speech", "carl-cori-lecture"]
+      },
+      "facts_source_id": "carl-cori-facts"
+    },
+    {
+      "id": "gerty-theresa-cori",
+      "name": "Gerty Theresa Cori, née Radnitz",
+      "share": "1/4",
+      "motivation": "for their discovery of the course of the catalytic conversion of glycogen",
+      "born": { "date": "1896-08-15", "country": "CZ" },
+      "died": { "date": "1957-10-26", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Washington University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Gerty and Carl Cori took an interest in how the body utilizes energy. In 1929, they described what is known as the Cori cycle; an important part of metabolism. Lactic acid forms when we use our muscles, which is then converted into glycogen in the liver. Glycogen, in turn, is converted into glucose, which is absorbed by muscle cells. The pair continued to investigate how glycogen is broken down into glucose and, in 1938-1939, were able to both identify the enzyme that initiates the decomposition and also to use the process to create glycogen in a test tube."
+      },
+      "role": {
+        "summary": "With Carl Cori, established enzyme-mediated glycogen conversion and its reconstruction in a test tube.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["gerty-cori-facts", "presentation-speech", "gerty-cori-lecture"]
+      },
+      "facts_source_id": "gerty-cori-facts"
+    },
+    {
+      "id": "bernardo-alberto-houssay",
+      "name": "Bernardo Alberto Houssay",
+      "share": "1/2",
+      "motivation": "for his discovery of the part played by the hormone of the anterior pituitary lobe in the metabolism of sugar",
+      "born": { "date": "1887-04-10", "country": "AR" },
+      "died": { "date": "1971-09-21", "country": "AR" },
+      "affiliations_at_award": [
+        { "organization": "Instituto de Biologia y Medicina Experimental (Institute for Biology and Experimental Medicine)", "country": "AR" }
+      ],
+      "work": {
+        "official_text": "For the body to obtain energy, it must be able to convert sugar. The hormone insulin, which is formed in the pancreas, plays an important role in this process. This is also true of the pituitary gland in the brain. In the early 1940s, Bernardo Houssay conducted experiments on dogs and toads to study the pituitary gland’s role in this context. After parts of the pituitary were surgically removed from dogs, they became very sensitive to low doses of insulin. This indicated that a hormone is formed in the front portions of the pituitary gland that counteracts and balances the effects of insulin."
+      },
+      "role": {
+        "summary": "Used animal experiments to establish the anterior pituitary’s counterbalancing role in insulin-regulated sugar metabolism.",
+        "tags": ["empirical"],
+        "sources": ["bernardo-houssay-facts", "presentation-speech", "bernardo-houssay-lecture"]
+      },
+      "facts_source_id": "bernardo-houssay-facts"
+    }
+  ],
+  "display": {
+    "label": "Sugar metabolism: glycogen, glucose and hormones",
+    "one_liner": "The Coris mapped reversible enzyme-driven glycogen conversion, while Houssay showed how the anterior pituitary helps regulate sugar metabolism.",
+    "tags": ["glycogen", "glucose", "enzymes", "hormones", "diabetes"],
+    "sources": ["presentation-speech", "carl-cori-facts", "gerty-cori-facts", "bernardo-houssay-facts"]
+  },
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1947/summary/", "path": "sources/summary_2026-07-28.html" }]
+    },
+    {
+      "id": "carl-cori-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["carl-ferdinand-cori"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1947/cori-cf/facts/", "path": "sources/carl_cori_facts_2026-07-28.html" }]
+    },
+    {
+      "id": "gerty-cori-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["gerty-theresa-cori"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/", "path": "sources/gerty_cori_facts_2026-07-28.html" }]
+    },
+    {
+      "id": "bernardo-houssay-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["bernardo-alberto-houssay"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1947/houssay/facts/", "path": "sources/bernardo_houssay_facts_2026-07-28.html" }]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1947/ceremony-speech/", "path": "sources/presentation_speech_2026-07-28.html" }]
+    },
+    {
+      "id": "carl-cori-lecture",
+      "title": "Polysaccharide Phosphorylase",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["carl-ferdinand-cori"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1947/cori-cf/lecture/", "path": "sources/carl_cori_lecture_2026-07-28.html" }]
+    },
+    {
+      "id": "carl-cori-lecture-document",
+      "title": "Polysaccharide Phosphorylase",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["carl-ferdinand-cori"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/cori-lecture.pdf", "path": "sources/carl_cori_lecture_2026-07-28.pdf" }]
+    },
+    {
+      "id": "gerty-cori-lecture",
+      "title": "Polysaccharide Phosphorylase",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["gerty-theresa-cori"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1947/cori-gt/lecture/", "path": "sources/gerty_cori_lecture_2026-07-28.html" }]
+    },
+    {
+      "id": "gerty-cori-lecture-document",
+      "title": "Polysaccharide Phosphorylase",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["gerty-theresa-cori"],
+      "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/cori-lecture-1.pdf", "path": "sources/gerty_cori_lecture_2026-07-28.pdf" }]
+    },
+    {
+      "id": "bernardo-houssay-lecture",
+      "title": "The Role of the Hypophysis in Carbohydrate Metabolism and in Diabetes",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["bernardo-alberto-houssay"],
+      "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1947/houssay/lecture/", "path": "sources/bernardo_houssay_lecture_2026-07-28.html" }]
+    }
+  ],
+  "contributions": [
+    {
+      "id": "cori-glycogen-conversion",
+      "title": "Enzyme-mediated glycogen conversion",
+      "laureate_ids": ["carl-ferdinand-cori", "gerty-theresa-cori"],
+      "tags": ["glycogen", "glucose", "phosphorylase", "enzymes"],
+      "story": {
+        "question": { "text": "How are glucose and glycogen interconverted in the body?", "sources": ["presentation-speech"] },
+        "advance": { "text": "The Coris elucidated the enzymatic reactions between glucose and glycogen, including phosphorylase-driven reversible conversion and glycogen synthesis in a test tube.", "sources": ["presentation-speech", "carl-cori-facts", "gerty-cori-facts"] },
+        "significance": { "text": "Their work clarified a central part of sugar metabolism and connected enzymatic mechanisms to physiological control.", "sources": ["presentation-speech"] }
+      }
+    },
+    {
+      "id": "houssay-pituitary-sugar-metabolism",
+      "title": "Anterior-pituitary control of sugar metabolism",
+      "laureate_ids": ["bernardo-alberto-houssay"],
+      "tags": ["pituitary", "insulin", "diabetes", "sugar-metabolism"],
+      "story": {
+        "question": { "text": "What role does the anterior pituitary play in the body’s regulation of sugar?", "sources": ["bernardo-houssay-facts", "presentation-speech"] },
+        "advance": { "text": "Houssay’s animal experiments showed that removal of pituitary tissue increased insulin sensitivity, establishing an anterior-pituitary factor that counteracts insulin’s effects.", "sources": ["bernardo-houssay-facts", "presentation-speech", "bernardo-houssay-lecture"] },
+        "significance": { "text": "The work placed pituitary hormones within the physiological control of carbohydrate metabolism and diabetes.", "sources": ["presentation-speech", "bernardo-houssay-lecture"] }
+      }
+    }
+  ]
+}
