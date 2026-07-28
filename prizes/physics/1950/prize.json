@@ -1,0 +1,195 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1950",
+  "category": "physics",
+  "year": 1950,
+  "title": "The Nobel Prize in Physics 1950",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1950 was awarded to Cecil Frank Powell \"for his development of the photographic method of studying nuclear processes and his discoveries regarding mesons made with this method\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "cecil-frank-powell",
+      "name": "Cecil Frank Powell",
+      "share": "1/1",
+      "motivation": "for his development of the photographic method of studying nuclear processes and his discoveries regarding mesons made with this method",
+      "born": {
+        "date": "1903-12-05",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1969-08-09",
+        "country": "IT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Bristol University",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Charged particles moving through photographic emulsions leave tracks that can be examined in the images developed afterward. Cecil Powell made improvements to this technique in order to study radiation and nuclear reactions. In 1947 he discovered that incident cosmic ray particles could react with atomic nuclei in the emulsion, creating other, short-lived particles. These particles turned out to be pi-mesons, the particles proposed by Yukawa as mediating the strong force binding protons and neutrons in nuclei."
+      },
+      "facts_source_id": "powell-facts",
+      "role": {
+        "summary": "Developed nuclear-emulsion methods and used them to investigate cosmic radiation and mesons.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "powell-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1950/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "powell-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "cecil-frank-powell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1950/powell/facts/",
+          "path": "sources/powell-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1950/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "powell-nobel-lecture",
+      "title": "The Cosmic Radiation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "cecil-frank-powell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1950/powell/lecture/",
+          "path": "sources/powell-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "powell-lecture-document",
+      "title": "The Cosmic Radiation",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "cecil-frank-powell"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/powell-lecture.pdf",
+          "path": "sources/powell-lecture-document_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "award-video",
+      "title": "The Nobel Prize Award Ceremony 1950",
+      "kind": "award-video",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1950/award-video/",
+          "path": "sources/award-video_2026-07-28.html"
+        },
+        {
+          "format": "video",
+          "language": "en",
+          "url": "https://nobel-videocdn01.azureedge.net/video/award_1950_stockholm_01_496.mp4"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Photographic Nuclear Tracks",
+    "one_liner": "Improved nuclear emulsions made cosmic-ray particle tracks and mesons observable.",
+    "tags": [
+      "nuclear-physics",
+      "cosmic-rays",
+      "particle-physics",
+      "photographic-emulsions"
+    ],
+    "sources": [
+      "summary",
+      "ceremony-speech",
+      "powell-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Photographic method for nuclear processes and meson discoveries",
+      "laureate_ids": [
+        "cecil-frank-powell"
+      ],
+      "tags": [
+        "nuclear-emulsions",
+        "cosmic-rays",
+        "mesons"
+      ],
+      "story": {
+        "question": {
+          "text": "How can charged particles and rare nuclear processes in cosmic radiation be recorded and analysed?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Powell and his collaborators improved photographic emulsions, research techniques and optical equipment for analysing particle traces, then used the plates to investigate cosmic radiation and mesons.",
+          "sources": [
+            "ceremony-speech",
+            "powell-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The improved photographic method became an effective tool for nuclear physics and cosmic-ray research, supporting discoveries of mesons and other nuclear phenomena.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

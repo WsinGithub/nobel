@@ -1,0 +1,176 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1950",
+  "category": "chemistry",
+  "year": 1950,
+  "title": "The Nobel Prize in Chemistry 1950",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1950 was awarded jointly to Otto Paul Hermann Diels and Kurt Alder \"for their discovery and development of the diene synthesis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "otto-paul-hermann-diels",
+      "name": "Otto Paul Hermann Diels",
+      "share": "1/2",
+      "motivation": "for their discovery and development of the diene synthesis",
+      "born": { "date": "1876-01-23", "country": "DE" },
+      "died": { "date": "1954-03-07", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Kiel University", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "The element carbon is the component in a large and varied family of chemical compounds—organic compounds. Diens are compounds of carbon and hydrogen that contain two double bonds, i.e., where two carbon atoms share two pairs of paired electrons. In 1928 Otto Diels and Kurt Alder discovered a reaction in which one dien was changed into a ring-shaped molecule with six carbon atoms. The reaction became very significant within the chemical industry. For example, it served as a link in the production of plastic and synthetic rubber."
+      },
+      "facts_source_id": "diels-facts",
+      "role": {
+        "summary": "Co-discovered and developed diene synthesis as a general method for forming six-membered carbon rings.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["diels-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "kurt-alder",
+      "name": "Kurt Alder",
+      "share": "1/2",
+      "motivation": "for their discovery and development of the diene synthesis",
+      "born": { "date": "1902-07-10", "country": "PL" },
+      "died": { "date": "1958-06-20", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Cologne University", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "The element carbon is the component in a large and varied family of chemical compounds—organic compounds. Diens are compounds of carbon and hydrogen that contain two double bonds, i.e., where two carbon atoms share two pairs of paired electrons. In 1928 Kurt Alder and Otto Diels discovered a reaction in which one dien was changed into a ring-shaped molecule with six carbon atoms. The reaction became very significant within the chemical industry. For example, it served as a link in the production of plastic and synthetic rubber."
+      },
+      "facts_source_id": "alder-facts",
+      "role": {
+        "summary": "Co-discovered and developed diene synthesis as a general method for forming six-membered carbon rings.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["alder-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1950/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "diels-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["otto-paul-hermann-diels"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1950/diels/facts/", "path": "sources/diels-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "alder-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["kurt-alder"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1950/alder/facts/", "path": "sources/alder-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "popular-information",
+      "title": "Speed read: Closing the circle",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1950/speedread/", "path": "sources/speed-read_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1950/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "diels-nobel-lecture",
+      "title": "Description and Importance of the Aromatic Basic Skeleton of the Steroids",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["otto-paul-hermann-diels"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1950/diels/lecture/", "path": "sources/diels-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "diels-lecture-document",
+      "title": "Description and Importance of the Aromatic Basic Skeleton of the Steroids",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["otto-paul-hermann-diels"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/diels-lecture.pdf", "path": "sources/diels-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "alder-nobel-lecture",
+      "title": "Diene Synthesis and Related Reaction Types",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["kurt-alder"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1950/alder/lecture/", "path": "sources/alder-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "alder-lecture-document",
+      "title": "Diene Synthesis and Related Reaction Types",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["kurt-alder"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/alder-lecture.pdf", "path": "sources/alder-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "award-video",
+      "title": "The Nobel Prize Award Ceremony 1950",
+      "kind": "award-video",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1950/award-video/", "path": "sources/award-video_2026-07-28.html" },
+        { "format": "video", "language": "en", "url": "https://nobel-videocdn01.azureedge.net/video/award_1950_stockholm_01_496.mp4" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Diene Synthesis",
+    "one_liner": "Otto Diels and Kurt Alder developed the reaction that joins a diene and a dienophile to form a six-membered carbon ring.",
+    "tags": ["diels-alder-reaction", "diene-synthesis", "organic-chemistry", "six-membered-rings"],
+    "sources": ["popular-information", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Discovery and development of diene synthesis",
+      "laureate_ids": ["otto-paul-hermann-diels", "kurt-alder"],
+      "tags": ["diene-synthesis", "organic-synthesis", "cyclic-compounds", "chemical-industry"],
+      "story": {
+        "question": {
+          "text": "How can two unsaturated carbon compounds be combined to make a six-membered ring rather than a longer chain?",
+          "sources": ["ceremony-speech", "popular-information"]
+        },
+        "advance": {
+          "text": "Diels and Alder gave the correct interpretation of the reaction and established it as a general synthetic method for forming six-membered carbon rings.",
+          "sources": ["ceremony-speech", "popular-information"]
+        },
+        "significance": {
+          "text": "Diene synthesis became an important working method in organic chemistry, enabling the preparation of complex structures that were otherwise difficult or impossible to make.",
+          "sources": ["ceremony-speech", "popular-information"]
+        }
+      }
+    }
+  ]
+}

@@ -25,6 +25,7 @@ class CountryMappingTests(unittest.TestCase):
         self.assertEqual(validate.COUNTRY_CODES["Brazil"], "BR")
         self.assertEqual(validate.COUNTRY_CODES["Denmark"], "DK")
         self.assertEqual(validate.COUNTRY_CODES["Italy"], "IT")
+        self.assertEqual(validate.COUNTRY_CODES["Jamaica"], "JM")
         self.assertEqual(validate.COUNTRY_CODES["Lebanon"], "LB")
 
     def test_every_saved_facts_snapshot_has_mapped_countries(self) -> None:
