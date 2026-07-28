@@ -1,0 +1,157 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1952",
+  "category": "physics",
+  "year": 1952,
+  "title": "The Nobel Prize in Physics 1952",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1952 was awarded jointly to Felix Bloch and Edward Mills Purcell \"for their development of new methods for nuclear magnetic precision measurements and discoveries in connection therewith\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "felix-bloch",
+      "name": "Felix Bloch",
+      "share": "1/2",
+      "motivation": "for their development of new methods for nuclear magnetic precision measurements and discoveries in connection therewith",
+      "born": { "date": "1905-10-23", "country": "CH" },
+      "died": { "date": "1983-09-10", "country": "CH" },
+      "affiliations_at_award": [
+        { "organization": "Stanford University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Protons and neutrons in nuclei act like small, rotating magnets. Atoms and molecules therefore align in a magnetic field. Radio waves can disturb their direction of rotation, but only in certain stages, in accordance with quantum mechanics. When the atoms return to their original positions, they emit electromagnetic radio waves with frequencies characteristic of different elements and isotopes. In 1946, Felix Bloch and Edward Purcell developed methods for precise measurement, making it possible to study different materials’ compositions."
+      },
+      "facts_source_id": "bloch-facts",
+      "role": {
+        "summary": "Developed the nuclear-induction method by carrying an insight from magnetic-moment measurement into experimental nuclear resonance.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["ceremony-speech"]
+      }
+    },
+    {
+      "id": "edward-mills-purcell",
+      "name": "Edward Mills Purcell",
+      "share": "1/2",
+      "motivation": "for their development of new methods for nuclear magnetic precision measurements and discoveries in connection therewith",
+      "born": { "date": "1912-08-30", "country": "US" },
+      "died": { "date": "1997-03-07", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Harvard University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Protons and neutrons in nuclei act like small, rotating magnets. Atoms and molecules therefore align in a magnetic field. Radio waves can disturb their direction of rotation, but only in certain stages, in accordance with quantum mechanics. When the atoms return to their original positions, they emit electromagnetic radio waves with frequencies characteristic of different elements and isotopes. In 1946, Edward Purcell and Felix Bloch developed methods for precise measurement, making it possible to study different materials’ compositions."
+      },
+      "facts_source_id": "purcell-facts",
+      "role": {
+        "summary": "Developed nuclear-resonance absorption, enabling highly sensitive study of crystals, fluids, and nuclear magnetic moments.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1952/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "bloch-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["felix-bloch"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1952/bloch/facts/", "path": "sources/bloch-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "purcell-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["edward-mills-purcell"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1952/purcell/facts/", "path": "sources/purcell-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1952/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "bloch-nobel-lecture",
+      "title": "The Principle of Nuclear Induction",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["felix-bloch"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1952/bloch/lecture/", "path": "sources/bloch-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "bloch-lecture-document",
+      "title": "The Principle of Nuclear Induction",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["felix-bloch"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bloch-lecture-1.pdf", "path": "sources/bloch-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "purcell-nobel-lecture",
+      "title": "Research in Nuclear Magnetism",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["edward-mills-purcell"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1952/purcell/lecture/", "path": "sources/purcell-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "purcell-lecture-document",
+      "title": "Research in Nuclear Magnetism",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["edward-mills-purcell"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/purcell-lecture.pdf", "path": "sources/purcell-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Measuring Nuclear Magnetism",
+    "one_liner": "Felix Bloch and Edward Mills Purcell developed nuclear magnetic resonance methods that made the composition of materials measurable with radio waves.",
+    "tags": ["nuclear-magnetic-resonance", "nuclear-magnetism", "magnetic-resonance", "precision-measurement"],
+    "sources": ["ceremony-speech", "bloch-facts", "purcell-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Nuclear magnetic resonance methods",
+      "laureate_ids": ["felix-bloch", "edward-mills-purcell"],
+      "tags": ["nuclear-magnetic-resonance", "nuclear-magnetism", "radio-waves", "precision-measurement"],
+      "story": {
+        "question": {
+          "text": "How could the very weak magnetism of atomic nuclei be registered precisely enough to identify the atoms and isotopes in a material?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Bloch and Purcell developed methods for nuclear magnetic resonance that extended such measurement to solid, liquid, and gaseous substances; Bloch's approach used nuclear induction and Purcell's used nuclear-resonance absorption.",
+          "sources": ["ceremony-speech"]
+        },
+        "significance": {
+          "text": "The methods enabled sensitive in-situ analysis of a material's atoms and isotopes without perceptibly affecting its form or crystalline structure.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

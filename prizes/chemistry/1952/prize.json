@@ -1,0 +1,106 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1952",
+  "category": "chemistry",
+  "year": 1952,
+  "title": "The Nobel Prize in Chemistry 1952",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1952 was awarded jointly to Archer John Porter Martin and Richard Laurence Millington Synge \"for their invention of partition chromatography\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "archer-john-porter-martin",
+      "name": "Archer John Porter Martin",
+      "share": "1/2",
+      "motivation": "for their invention of partition chromatography",
+      "born": { "date": "1910-03-01", "country": "GB" },
+      "died": { "date": "2002-07-28", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "National Institute for Medical Research", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "When a drop of a liquid containing a mixture of various substances is placed on paper, the liquid begins to spread out on the paper. The various substances in the mixture spread at different speeds, however, which gives rise to marks on the paper with different colors. In the 1940s Archer Martin and Richard Synge used this and similar phenomena in gas mixtures, for example, to develop different types of chromatography—methods for separating substances in mixtures and for determining the composition of mixtures."
+      },
+      "facts_source_id": "martin-facts-browser-text-facts",
+      "role": {
+        "summary": "Co-invented partition chromatography and extended its usefulness to separations involving gases, vapours and very large molecules.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["martin-facts-browser-text-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "richard-laurence-millington-synge",
+      "name": "Richard Laurence Millington Synge",
+      "share": "1/2",
+      "motivation": "for their invention of partition chromatography",
+      "born": { "date": "1914-10-28", "country": "GB" },
+      "died": { "date": "1994-08-18", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "Rowett Research Institute", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "When a drop of a liquid containing a mixture of various substances is placed on paper, the liquid begins to spread out on the paper. The various substances in the mixture spread at different speeds, however, which gives rise to marks on the paper with different colors. In the 1940s Richard Synge and Archer Martin used this and similar phenomena in gas mixtures, for example, to develop different types of chromatography—methods for separating substances in mixtures and for determining the composition of mixtures."
+      },
+      "facts_source_id": "synge-facts-browser-text-facts",
+      "role": {
+        "summary": "Co-invented partition chromatography and demonstrated its value for resolving molecular fragments in studies of complex biological substances.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["synge-facts-browser-text-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [
+      { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1952/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }
+    ] },
+    { "id": "martin-facts-browser-text-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["archer-john-porter-martin"], "representations": [
+      { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1952/martin/facts/", "path": "sources/martin-facts-browser-text_2026-07-28.html" }
+    ] },
+    { "id": "synge-facts-browser-text-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["richard-laurence-millington-synge"], "representations": [
+      { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1952/synge/facts/", "path": "sources/synge-facts-browser-text_2026-07-28.html" }
+    ] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [
+      { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1952/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }
+    ] },
+    { "id": "martin-nobel-lecture", "title": "The Development of Partition Chromatography", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["archer-john-porter-martin"], "representations": [
+      { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1952/martin/lecture/", "path": "sources/martin-nobel-lecture-page-browser-text_2026-07-28.html" }
+    ] },
+    { "id": "martin-lecture-document", "title": "The Development of Partition Chromatography", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["archer-john-porter-martin"], "representations": [
+      { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/martin-lecture.pdf" }
+    ] },
+    { "id": "synge-nobel-lecture", "title": "Applications of Partition Chromatography", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["richard-laurence-millington-synge"], "representations": [
+      { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1952/synge/lecture/", "path": "sources/synge-nobel-lecture-page-browser-text_2026-07-28.html" }
+    ] },
+    { "id": "synge-lecture-document", "title": "Applications of Partition Chromatography", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["richard-laurence-millington-synge"], "representations": [
+      { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/synge-lecture.pdf" }
+    ] }
+  ],
+  "display": {
+    "label": "Partition chromatography",
+    "one_liner": "Martin and Synge turned the different partitioning of substances between liquids into a powerful method for separating complex mixtures.",
+    "tags": ["chromatography", "analytical-chemistry", "separation-science", "biochemistry"],
+    "sources": ["martin-facts-browser-text-facts", "synge-facts-browser-text-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Partition chromatography for complex mixtures",
+      "laureate_ids": ["archer-john-porter-martin", "richard-laurence-millington-synge"],
+      "tags": ["chromatography", "analytical-chemistry", "separation-science", "biochemistry"],
+      "story": {
+        "question": {
+          "text": "How can the individual components of an extremely complicated mixture be separated and identified from a very small sample?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Martin and Synge developed partition chromatography, in which substances distribute differently between a stationary liquid phase and a moving liquid phase; on filter paper this resolves a mixture into separate moving spots.",
+          "sources": ["martin-facts-browser-text-facts", "synge-facts-browser-text-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The method enabled researchers to trace and isolate substances, study metabolic pathways and analyse fragments of proteins and carbohydrates that had previously been exceptionally difficult to resolve.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

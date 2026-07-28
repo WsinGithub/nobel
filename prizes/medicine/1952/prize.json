@@ -1,0 +1,184 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1952",
+  "category": "medicine",
+  "year": 1952,
+  "title": "The Nobel Prize in Physiology or Medicine 1952",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1952 was awarded to Selman Abraham Waksman \"for his discovery of streptomycin, the first antibiotic effective against tuberculosis\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Streptomycin against tuberculosis",
+    "one_liner": "Systematic study of soil microorganisms led to streptomycin, an effective medicine against tuberculosis.",
+    "tags": [
+      "streptomycin",
+      "tuberculosis",
+      "antibiotics",
+      "soil-microorganisms"
+    ],
+    "sources": [
+      "selman-waksman-facts",
+      "ceremony-speech",
+      "selman-waksman-lecture"
+    ],
+    "figure": {
+      "path": "sources/overview-waksman-landscape_2026-07-28.jpg",
+      "source_id": "summary",
+      "alt": "Black-and-white close-up portrait of Selman Abraham Waksman wearing round spectacles.",
+      "caption": "Selman Abraham Waksman, recipient of the 1952 Nobel Prize in Physiology or Medicine for the discovery of streptomycin.",
+      "credit": "Photo from the Nobel Foundation archive."
+    }
+  },
+  "laureates": [
+    {
+      "id": "selman-abraham-waksman",
+      "name": "Selman Abraham Waksman",
+      "share": "1/1",
+      "motivation": "for his discovery of streptomycin, the first antibiotic effective against tuberculosis",
+      "born": {
+        "date": "1888-07-22",
+        "country": "UA"
+      },
+      "died": {
+        "date": "1973-08-16",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Rutgers University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "After Robert Koch discovered that tuberculosis is caused by a bacterium, the hunt for a cure began. In 1939 Selman Waksman and colleagues began systematic studies of how microorganisms in soil affect tubercle bacteria. They found that their growth was impeded by another bacterium, Streptomyces grisues. In 1943 Waksman's colleague, Albert Schatz, isolated streptomycin from this bacterium, which proved an effective medicine against tuberculosis."
+      },
+      "role": {
+        "summary": "Led systematic research on soil microorganisms that identified the source of streptomycin.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "selman-waksman-facts",
+          "ceremony-speech"
+        ]
+      },
+      "facts_source_id": "selman-waksman-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "soil-microorganisms-and-streptomycin",
+      "title": "Soil microorganisms and streptomycin",
+      "laureate_ids": [
+        "selman-abraham-waksman"
+      ],
+      "tags": [
+        "streptomycin",
+        "tuberculosis",
+        "antibiotics",
+        "soil-microorganisms"
+      ],
+      "story": {
+        "question": {
+          "text": "Could soil microorganisms provide a treatment for the bacterium that causes tuberculosis?",
+          "sources": [
+            "selman-waksman-facts"
+          ]
+        },
+        "advance": {
+          "text": "Waksman and colleagues systematically studied how soil microorganisms affected tubercle bacteria; the growth was impeded by another bacterium, and Albert Schatz isolated streptomycin from it in 1943.",
+          "sources": [
+            "selman-waksman-facts"
+          ]
+        },
+        "significance": {
+          "text": "Streptomycin proved an effective medicine against tuberculosis, and the presentation speech says it had already saved thousands of lives.",
+          "sources": [
+            "selman-waksman-facts",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1952/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "selman-waksman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "selman-abraham-waksman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1952/waksman/facts/",
+          "path": "sources/selman-waksman-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Presentation Speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1952/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "selman-waksman-lecture",
+      "title": "Streptomycin: Background, Isolation, Properties, and Utilization",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "selman-abraham-waksman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1952/waksman/lecture/",
+          "path": "sources/selman-waksman-lecture_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "selman-waksman-lecture-document",
+      "title": "Streptomycin: Background, Isolation, Properties, and Utilization",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "selman-abraham-waksman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/waksman-lecture.pdf",
+          "path": "sources/selman-waksman-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ]
+}
