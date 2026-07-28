@@ -1,0 +1,181 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1917",
+  "category": "physics",
+  "year": 1917,
+  "title": "The Nobel Prize in Physics 1917",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1917 was awarded to Charles Glover Barkla \"for his discovery of the characteristic Röntgen radiation of the elements\"",
+    "notes": [
+      {
+        "text": "Charles Glover Barkla received his Nobel Prize one year later, in 1918. During the selection process in 1917, the Nobel Committee for Physics decided that none of the year's nominations met the criteria as outlined in the will of Alfred Nobel. According to the Nobel Foundation's statutes, the Nobel Prize can in such a case be reserved until the following year, and this statute was then applied. Charles Glover Barkla therefore received his Nobel Prize for 1917 one year later, in 1918.",
+        "sources": [
+          "summary"
+        ]
+      }
+    ],
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "charles-glover-barkla",
+      "name": "Charles Glover Barkla",
+      "share": "1/1",
+      "motivation": "for his discovery of the characteristic Röntgen radiation of the elements",
+      "born": {
+        "date": "1877-06-07",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1944-10-23",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Edinburgh University",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "Following the discovery of X-rays, it was soon established that an irradiated compound emitted secondary X-rays. In secondary spectra, lines appeared corresponding to different wavelengths. Around 1906, Charles Barkla showed that each element’s secondary spectrum was unique, irrespective of temperature, structure, and chemical composition. Its spectrum was therefore a characteristic property of an atom and thus became an important tool in atomic research."
+      },
+      "facts_source_id": "charles-glover-barkla-facts",
+      "role": {
+        "summary": "Experimentally established that each element produces a characteristic secondary X-radiation independent of its chemical composition.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "charles-glover-barkla-facts",
+          "presentation"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1917/summary/",
+          "path": "sources/nobel-prize-physics-1917-summary-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "charles-glover-barkla-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "charles-glover-barkla"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1917/barkla/facts/",
+          "path": "sources/charles-glover-barkla-facts-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation",
+      "title": "Presentation",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1917/press-release/",
+          "path": "sources/presentation-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "charles-glover-barkla-nobel-lecture",
+      "title": "Characteristic Röntgen Radiation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-glover-barkla"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1917/barkla/lecture/",
+          "path": "sources/charles-glover-barkla-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "charles-glover-barkla-lecture-document",
+      "title": "Characteristic Röntgen Radiation",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-glover-barkla"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/barkla-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Characteristic X-ray spectra",
+    "one_liner": "Barkla showed that each element gives a distinct secondary X-ray spectrum, making X-radiation a tool for atomic research.",
+    "tags": [
+      "x-rays",
+      "spectroscopy",
+      "characteristic-radiation",
+      "atomic-physics"
+    ],
+    "sources": [
+      "charles-glover-barkla-facts",
+      "presentation"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Characteristic X-radiation of the elements",
+      "laureate_ids": [
+        "charles-glover-barkla"
+      ],
+      "tags": [
+        "x-rays",
+        "spectroscopy",
+        "characteristic-radiation",
+        "atomic-physics"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the secondary X-radiation from an irradiated substance be distinguished from the incident radiation, and what determines its spectrum?",
+          "sources": [
+            "presentation"
+          ]
+        },
+        "advance": {
+          "text": "Barkla showed that each element’s secondary spectrum was unique irrespective of temperature, structure, and chemical composition, making it a characteristic property of the atom.",
+          "sources": [
+            "charles-glover-barkla-facts"
+          ]
+        },
+        "significance": {
+          "text": "The official presentation describes characteristic X-radiation as a phenomenon of extraordinary importance that gave fundamental results for understanding the inner structure of atoms.",
+          "sources": [
+            "presentation"
+          ]
+        }
+      }
+    }
+  ]
+}
