@@ -1,0 +1,175 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1945",
+  "category": "physics",
+  "year": 1945,
+  "title": "The Nobel Prize in Physics 1945",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1945 was awarded to Wolfgang Pauli \"for the discovery of the Exclusion Principle, also called the Pauli Principle\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "wolfgang-pauli",
+      "name": "Wolfgang Pauli",
+      "share": "1/1",
+      "motivation": "for the discovery of the Exclusion Principle, also called the Pauli Principle",
+      "born": {
+        "date": "1900-04-25",
+        "country": "AT"
+      },
+      "died": {
+        "date": "1958-12-15",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Princeton University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In Niels Bohr’s model of the atom, electrons move in fixed orbits around a nucleus. As this model developed, electrons were assigned certain quantum numbers corresponding to distinct states of energy and movement. In 1925, Wolfgang Pauli introduced two new numbers and formulated the Pauli principle, which proposed that no two electrons in an atom could have identical sets of quantum numbers. It was later discovered that protons and neutrons in nuclei could also be assigned quantum numbers and that Pauli’s principle applied here too."
+      },
+      "facts_source_id": "pauli-facts",
+      "role": {
+        "summary": "Formulated the exclusion principle, a fundamental quantum rule governing the allowed states of electrons and nucleons.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "pauli-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1945/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "pauli-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "wolfgang-pauli"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1945/pauli/facts/",
+          "path": "sources/pauli-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1945/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "pauli-nobel-lecture",
+      "title": "Exclusion Principle and Quantum Mechanics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "wolfgang-pauli"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1945/pauli/lecture/",
+          "path": "sources/pauli-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "pauli-lecture-document",
+      "title": "Exclusion Principle and Quantum Mechanics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "wolfgang-pauli"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/pauli-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Pauli Exclusion Principle",
+    "one_liner": "The exclusion principle established the quantum rule that no two identical fermions can occupy the same fully defined state.",
+    "tags": [
+      "quantum-mechanics",
+      "atomic-physics",
+      "nuclear-physics",
+      "exclusion-principle"
+    ],
+    "sources": [
+      "summary",
+      "ceremony-speech",
+      "pauli-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "The exclusion principle in quantum theory",
+      "laureate_ids": [
+        "wolfgang-pauli"
+      ],
+      "tags": [
+        "quantum-mechanics",
+        "atomic-structure",
+        "fermions"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the allowed electronic configurations of atoms be specified within the emerging quantum theory?",
+          "sources": [
+            "ceremony-speech",
+            "pauli-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Pauli showed that four quantum numbers are needed to define an electron state and formulated the rule that no more than one electron can occupy a completely defined state.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The principle made electronic configurations intelligible and became an indispensable complement to quantum theory, applying also to protons and neutrons.",
+          "sources": [
+            "ceremony-speech",
+            "summary"
+          ]
+        }
+      }
+    }
+  ]
+}

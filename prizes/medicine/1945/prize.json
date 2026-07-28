@@ -1,0 +1,227 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1945",
+  "category": "medicine",
+  "year": 1945,
+  "title": "The Nobel Prize in Physiology or Medicine 1945",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1945 was awarded jointly to Sir Alexander Fleming, Ernst Boris Chain and Sir Howard Walter Florey \"for the discovery of penicillin and its curative effect in various infectious diseases\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-alexander-fleming",
+      "name": "Sir Alexander Fleming",
+      "share": "1/3",
+      "motivation": "for the discovery of penicillin and its curative effect in various infectious diseases",
+      "born": { "date": "1881-08-06", "country": "GB" },
+      "died": { "date": "1955-03-11", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "London University", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Among microorganisms, life is a constant battle for survival. Alexander Fleming became interested in this. He used to leave bowls with bacteria cultures standing by his worktable. In 1928 he saw that in addition to bacteria, a mold fungus had begun to grow in a bowl and that the bacteria's growth had been impeded in the vicinity of the mold. He concluded that the mold contained a substance that was effective against bacteria. The substance was given the name penicillin and became the basis for medication to treat bacterial infections."
+      },
+      "facts_source_id": "fleming-facts",
+      "role": {
+        "summary": "Observed penicillin's antibacterial effect and established its potential against bacterial infection.",
+        "tags": ["empirical"],
+        "sources": ["fleming-facts", "presentation-speech", "fleming-nobel-lecture"]
+      }
+    },
+    {
+      "id": "ernst-boris-chain",
+      "name": "Ernst Boris Chain",
+      "share": "1/3",
+      "motivation": "for the discovery of penicillin and its curative effect in various infectious diseases",
+      "born": { "date": "1906-06-19", "country": "DE" },
+      "died": { "date": "1979-08-12", "country": "IE" },
+      "affiliations_at_award": [
+        { "organization": "University of Oxford", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "After Alexander Fleming’s 1928 discovery that a certain mold produced a substance called penicillin that inhibited the growth of bacteria, it was not a major leap to think that penicillin could be used as a pharmaceutical. However, the substance proved to be unstable and difficult to produce in pure form. Ernst Boris Chain, Howard Florey, and their colleagues succeeded in systematically producing a pure form of penicillin at the beginning of the 1940s and in investigating its properties in more detail. Additional efforts led to a pharmaceutical that could be produced in larger quantities."
+      },
+      "facts_source_id": "chain-facts",
+      "role": {
+        "summary": "Co-led Oxford's biochemical work to purify penicillin and investigate its properties.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["chain-facts", "presentation-speech", "chain-nobel-lecture"]
+      }
+    },
+    {
+      "id": "sir-howard-walter-florey",
+      "name": "Sir Howard Walter Florey",
+      "share": "1/3",
+      "motivation": "for the discovery of penicillin and its curative effect in various infectious diseases",
+      "born": { "date": "1898-09-24", "country": "AU" },
+      "died": { "date": "1968-02-21", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Oxford", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "After Alexander Fleming’s 1928 discovery that a certain mold produced a substance called penicillin that inhibited the growth of bacteria, it was not a major leap to think that penicillin could be used as a pharmaceutical. However, the substance proved to be unstable and difficult to produce in pure form. Howard Florey, Ernst Boris Chain, and their colleagues succeeded in systematically producing a pure form of penicillin at the beginning of the 1940s and in investigating its properties in more detail. Additional efforts led to a pharmaceutical that could be produced in larger quantities."
+      },
+      "facts_source_id": "florey-facts",
+      "role": {
+        "summary": "Co-led the Oxford programme that purified penicillin and established its therapeutic use.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["florey-facts", "presentation-speech", "florey-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1945/summary/", "path": "sources/nobel-prize-medicine-1945-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "fleming-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-alexander-fleming"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/", "path": "sources/fleming-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "chain-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["ernst-boris-chain"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1945/chain/facts/", "path": "sources/chain-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "florey-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-howard-walter-florey"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1945/florey/facts/", "path": "sources/florey-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1945/ceremony-speech/", "path": "sources/nobel-prize-medicine-1945-ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "fleming-nobel-lecture",
+      "title": "Penicillin",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-alexander-fleming"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/lecture/", "path": "sources/fleming-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "fleming-lecture-document",
+      "title": "Penicillin",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["sir-alexander-fleming"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf", "path": "sources/fleming-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "chain-nobel-lecture",
+      "title": "The Chemical Structure of the Penicillins",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["ernst-boris-chain"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1945/chain/lecture/", "path": "sources/chain-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "chain-lecture-document",
+      "title": "The Chemical Structure of the Penicillins",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["ernst-boris-chain"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/chain-lecture.pdf", "path": "sources/chain-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "florey-nobel-lecture",
+      "title": "Penicillin",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-howard-walter-florey"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1945/florey/lecture/", "path": "sources/florey-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "florey-lecture-document",
+      "title": "Penicillin",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["sir-howard-walter-florey"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/florey-lecture.pdf", "path": "sources/florey-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Penicillin: from mold to medicine",
+    "one_liner": "Fleming's observation and the Oxford team's purification work turned penicillin into a treatment for bacterial infections.",
+    "tags": ["penicillin", "antibiotics", "bacteria", "infectious-diseases"],
+    "sources": ["fleming-facts", "chain-facts", "florey-facts", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "id": "discovery-of-penicillin",
+      "title": "Discovery of penicillin's antibacterial action",
+      "laureate_ids": ["sir-alexander-fleming"],
+      "tags": ["penicillin", "bacteria", "antibiotics"],
+      "story": {
+        "question": {
+          "text": "Could a substance produced by a mould inhibit disease-causing bacteria?",
+          "sources": ["fleming-facts", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Fleming observed that mould inhibited bacterial growth, identified the antibacterial substance as penicillin, and showed activity against several bacteria.",
+          "sources": ["fleming-facts", "presentation-speech", "fleming-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The observation supplied the starting point for a medicine effective against bacterial infections.",
+          "sources": ["fleming-facts", "presentation-speech"]
+        }
+      }
+    },
+    {
+      "id": "oxford-development-of-penicillin",
+      "title": "Purification and therapeutic development of penicillin",
+      "laureate_ids": ["ernst-boris-chain", "sir-howard-walter-florey"],
+      "tags": ["penicillin", "purification", "therapeutics", "infectious-diseases"],
+      "story": {
+        "question": {
+          "text": "How could unstable penicillin be purified and made useful as a treatment?",
+          "sources": ["chain-facts", "florey-facts", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Chain, Florey, and colleagues produced a purer penicillin preparation, investigated its properties, and developed the work toward a pharmaceutical available in larger quantities.",
+          "sources": ["chain-facts", "florey-facts", "presentation-speech", "chain-nobel-lecture", "florey-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech describes the resulting treatment as established for important infectious diseases and as a model of biochemical, bacteriological, and clinical research working together.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

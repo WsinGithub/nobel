@@ -1,0 +1,148 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1945",
+  "category": "chemistry",
+  "year": 1945,
+  "title": "The Nobel Prize in Chemistry 1945",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1945 was awarded to Artturi Ilmari Virtanen \"for his research and inventions in agricultural and nutrition chemistry, especially for his fodder preservation method\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "artturi-ilmari-virtanen",
+      "name": "Artturi Ilmari Virtanen",
+      "share": "1/1",
+      "motivation": "for his research and inventions in agricultural and nutrition chemistry, especially for his fodder preservation method",
+      "born": { "date": "1895-01-15", "country": "FI" },
+      "died": { "date": "1973-11-11", "country": "FI" },
+      "affiliations_at_award": [
+        { "organization": "University of Helsinki", "country": "FI" }
+      ],
+      "work": {
+        "official_text": "Access to nutritious food year round, especially in countries with cold winters, requires that the nutrients in food are preserved. Artturi Virtanen studied the chemistry of nutrients, including that in processes for dairy products. In 1932 he developed a method for better preserving the nutrients in hay. Using hydrochloric and sulfuric acids, he impeded certain processes, preserving the grass' proteins and vitamins. This helped cows produce more nutritious milk year round without imported fodder."
+      },
+      "facts_source_id": "virtanen-facts",
+      "role": {
+        "summary": "Developed and validated a controlled acid-preservation method that kept green fodder nutritious for livestock.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["virtanen-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1945/summary/",
+          "path": "sources/nobel-prize-chemistry-1945-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "virtanen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["artturi-ilmari-virtanen"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1945/virtanen/facts/",
+          "path": "sources/virtanen-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1945/ceremony-speech/",
+          "path": "sources/nobel-prize-chemistry-1945-ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "virtanen-nobel-lecture",
+      "title": "The Biological Fixation of Nitrogen and the Preservation of Fodder in Agriculture, and Their Importance to Human Nutrition",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["artturi-ilmari-virtanen"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1945/virtanen/lecture/",
+          "path": "sources/virtanen-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "virtanen-lecture-document",
+      "title": "The Biological Fixation of Nitrogen and the Preservation of Fodder in Agriculture, and Their Importance to Human Nutrition",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["artturi-ilmari-virtanen"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/virtanen-lecture.pdf",
+          "path": "sources/virtanen-lecture_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "virtanen-banquet-speech",
+      "title": "Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["artturi-ilmari-virtanen"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1945/virtanen/speech/",
+          "path": "sources/virtanen-banquet-speech_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Preserving Fodder’s Nutrients",
+    "one_liner": "Virtanen developed controlled acid preservation that kept green fodder nutritious for livestock through the winter.",
+    "tags": ["agricultural-chemistry", "nutrition-chemistry", "fodder-preservation", "silage"],
+    "sources": ["virtanen-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "AIV fodder preservation",
+      "laureate_ids": ["artturi-ilmari-virtanen"],
+      "tags": ["fodder-preservation", "silage", "agricultural-chemistry", "nutrition"],
+      "story": {
+        "question": {
+          "text": "How could green fodder retain its nutritional value for livestock through the winter?",
+          "sources": ["virtanen-facts", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Virtanen developed the AIV method, using controlled hydrochloric and sulfuric acid treatment to suppress damaging plant respiration and fermentation in stored fodder.",
+          "sources": ["virtanen-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The method reduced protein and vitamin losses, enabling year-round production of more nutritious milk without imported fodder.",
+          "sources": ["virtanen-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
