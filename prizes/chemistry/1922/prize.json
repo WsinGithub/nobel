@@ -1,0 +1,142 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1922",
+  "category": "chemistry",
+  "year": 1922,
+  "title": "The Nobel Prize in Chemistry 1922",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1922 was awarded to Francis William Aston \"for his discovery, by means of his mass spectrograph, of isotopes, in a large number of non-radioactive elements, and for his enunciation of the whole-number rule\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "francis-william-aston",
+      "name": "Francis William Aston",
+      "share": "1/1",
+      "motivation": "for his discovery, by means of his mass spectrograph, of isotopes, in a large number of non-radioactive elements, and for his enunciation of the whole-number rule",
+      "born": {
+        "date": "1877-09-01",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1945-11-20",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Cambridge",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "After it became clear that elements could have different isotopes, i.e., occur in different variants with different atomic weights, Francis Aston developed the mass spectrograph in 1919 to map the different isotopes. In the mass spectrograph, beams of atoms were generated in a tube with the aid of an electrical field. When the beams passed through an electrical and magnetic field, the lighter isotopes were bent more than the heavier ones. Aston came to the conclusion that the weight of the isotopes was very close to whole-number multiples of a unit."
+      },
+      "facts_source_id": "francis-william-aston-facts",
+      "role": {
+        "summary": "Developed a more precise mass spectrograph and used it to demonstrate isotopes in non-radioactive elements and the whole-number rule.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["francis-william-aston-facts", "ceremony-speech", "francis-william-aston-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1922/summary/",
+          "path": "sources/nobel-prize-chemistry-1922-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "francis-william-aston-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["francis-william-aston"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1922/aston/facts/",
+          "path": "sources/francis-william-aston-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1922/ceremony-speech/",
+          "path": "sources/nobel-prize-chemistry-1922-ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "francis-william-aston-nobel-lecture",
+      "title": "Mass Spectra and Isotopes",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["francis-william-aston"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1922/aston/lecture/",
+          "path": "sources/francis-william-aston-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "francis-william-aston-lecture-document",
+      "title": "Mass Spectra and Isotopes",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["francis-william-aston"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/aston-lecture.pdf",
+          "path": "sources/aston-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Mass spectrograph and isotopes",
+    "one_liner": "Francis William Aston used the mass spectrograph to reveal isotopes in non-radioactive elements and formulate the whole-number rule.",
+    "tags": ["isotopes", "mass-spectrography", "atomic-mass", "physical-chemistry"],
+    "sources": ["francis-william-aston-facts", "ceremony-speech", "francis-william-aston-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "title": "Resolving isotopes with the mass spectrograph",
+      "laureate_ids": ["francis-william-aston"],
+      "tags": ["isotopes", "mass-spectrography", "atomic-mass", "physical-chemistry"],
+      "story": {
+        "question": {
+          "text": "How could isotopes in non-radioactive elements be demonstrated when chemical methods could not separate them?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Aston developed a more precise mass spectrograph, using focused charged atom rays and mass spectrograms to demonstrate that many elements are mixtures of isotopes and to formulate the whole-number rule.",
+          "sources": ["francis-william-aston-facts", "ceremony-speech", "francis-william-aston-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech describes these discoveries as fundamental to chemical science and as resolving the long-standing problem of nonintegral atomic weights through isotopic composition.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

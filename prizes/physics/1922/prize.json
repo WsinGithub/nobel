@@ -1,0 +1,221 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1922",
+  "category": "physics",
+  "year": 1922,
+  "title": "The Nobel Prize in Physics 1922",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1922 was awarded to Niels Henrik David Bohr \"for his services in the investigation of the structure of atoms and of the radiation emanating from them\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "niels-henrik-david-bohr",
+      "name": "Niels Henrik David Bohr",
+      "share": "1/1",
+      "motivation": "for his services in the investigation of the structure of atoms and of the radiation emanating from them",
+      "born": {
+        "date": "1885-10-07",
+        "country": "DK"
+      },
+      "died": {
+        "date": "1962-11-18",
+        "country": "DK"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Copenhagen University",
+          "country": "DK"
+        }
+      ],
+      "work": {
+        "official_text": "The discovery of the electron and radioactivity in the late 19th century led to different models being proposed for the atom’s structure. In 1913, Niels Bohr proposed a theory for the hydrogen atom, based on quantum theory that some physical quantities only take discrete values. Electrons move around a nucleus, but only in prescribed orbits, and If electrons jump to a lower-energy orbit, the difference is sent out as radiation. Bohr’s model explained why atoms only emit light of fixed wavelengths, and later incorporated the theories on light quanta."
+      },
+      "facts_source_id": "niels-bohr-facts",
+      "role": {
+        "summary": "Developed a quantum theory of atomic structure in which electron transitions account for emitted radiation.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "niels-bohr-facts",
+          "award-ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1922/summary/",
+          "path": "sources/nobel-prize-physics-1922-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "niels-bohr-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "niels-henrik-david-bohr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1922/bohr/facts/",
+          "path": "sources/niels-bohr-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "award-ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1922/ceremony-speech/",
+          "path": "sources/award-ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "niels-bohr-nobel-lecture",
+      "title": "The Structure of the Atom",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "niels-henrik-david-bohr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1922/bohr/lecture/",
+          "path": "sources/niels-bohr-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "niels-bohr-lecture-document",
+      "title": "The Structure of the Atom",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "niels-henrik-david-bohr"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf",
+          "path": "sources/niels-bohr-lecture_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "niels-bohr-biographical",
+      "title": "Niels Bohr – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "niels-henrik-david-bohr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1922/bohr/biographical/",
+          "path": "sources/niels-bohr-biographical_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "niels-bohr-documentary",
+      "title": "Niels Bohr – Documentary",
+      "kind": "documentary-video",
+      "priority": "P2",
+      "laureate_ids": [
+        "niels-henrik-david-bohr"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1922/bohr/documentary/",
+          "path": "sources/niels-bohr-documentary_2026-07-28.html"
+        },
+        {
+          "format": "mp4",
+          "language": "zxx",
+          "url": "https://nobel-videocdn01.azureedge.net/video/docu_1922_phy_bohr_03_496.mp4"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Quantum Atomic Structure",
+    "one_liner": "Bohr used quantum theory to explain how discrete electron transitions produce the characteristic radiation of atoms.",
+    "tags": [
+      "atomic-structure",
+      "quantum-physics",
+      "electron-transitions",
+      "spectroscopy"
+    ],
+    "sources": [
+      "niels-bohr-facts",
+      "award-ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Quantum theory of the hydrogen atom",
+      "laureate_ids": [
+        "niels-henrik-david-bohr"
+      ],
+      "tags": [
+        "atomic-structure",
+        "hydrogen",
+        "quantum-theory",
+        "spectroscopy"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the discrete spectral lines emitted by atoms be explained without abandoning the nuclear atom?",
+          "sources": [
+            "award-ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Bohr proposed a quantum theory for hydrogen in which electrons occupy prescribed orbits and radiation is emitted when an electron jumps to a lower-energy orbit.",
+          "sources": [
+            "niels-bohr-facts"
+          ]
+        },
+        "significance": {
+          "text": "The model explained why atoms emit light at fixed wavelengths and later incorporated theories of light quanta.",
+          "sources": [
+            "niels-bohr-facts"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech says Bohr calculated the Rydberg constant from known quantities; the difference from observation was one percent and had been reduced by later measurements.",
+            "sources": [
+              "award-ceremony-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
