@@ -1,0 +1,184 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1957",
+  "category": "medicine",
+  "year": 1957,
+  "title": "The Nobel Prize in Physiology or Medicine 1957",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1957 was awarded to Daniel Bovet \"for his discoveries relating to synthetic compounds that inhibit the action of certain body substances, and especially their action on the vascular system and the skeletal muscles\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Synthetic antagonists of biological amines",
+    "one_liner": "Daniel Bovet developed synthetic compounds that selectively block biological amines, opening the way to antihistamines and clinically useful muscle relaxants.",
+    "tags": [
+      "pharmacology",
+      "antihistamines",
+      "neuromuscular-transmission",
+      "drug-development"
+    ],
+    "sources": [
+      "ceremony-speech",
+      "bovet-lecture"
+    ],
+    "figure": {
+      "path": "sources/bovet-portrait_2026-07-28.jpg",
+      "source_id": "summary",
+      "alt": "Black-and-white portrait of Daniel Bovet in formal dress.",
+      "caption": "Daniel Bovet, recipient of the 1957 Nobel Prize in Physiology or Medicine.",
+      "credit": "Photo from the Nobel Foundation archive."
+    }
+  },
+  "laureates": [
+    {
+      "id": "daniel-bovet",
+      "name": "Daniel Bovet",
+      "share": "1/1",
+      "motivation": "for his discoveries relating to synthetic compounds that inhibit the action of certain body substances, and especially their action on the vascular system and the skeletal muscles",
+      "born": {
+        "date": "1907-03-23",
+        "country": "CH"
+      },
+      "died": {
+        "date": "1992-04-08",
+        "country": "IT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Istituto Superiore di Sanità (Chief Institute of Public Health)",
+          "country": "IT"
+        }
+      ],
+      "work": {
+        "official_text": "Hormones and signal substances are chemical materials that convey signals governing different parts of the body. These substances include histamines, which are involved in allergic reactions, and it can be difficult to moderate their effects. Daniel Bovet looked for substances that block histamines, and in 1937 he found the first antihistamine, which later led to other antihistamine formulations to relieve allergies. Bovet also produced additional substances that block signal substances in other ways and have a numbing effect, among other things."
+      },
+      "role": {
+        "summary": "Developed and biologically tested synthetic antagonists of biological amines, including the first antihistamine and compounds that produced muscle relaxation.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "bovet-lecture"
+        ]
+      },
+      "facts_source_id": "bovet-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "synthetic-antagonists-of-biological-amines",
+      "title": "Synthetic antagonists of biological amines",
+      "laureate_ids": [
+        "daniel-bovet"
+      ],
+      "tags": [
+        "pharmacology",
+        "antihistamines",
+        "neuromuscular-transmission",
+        "drug-development"
+      ],
+      "story": {
+        "question": {
+          "text": "How could the actions of biological amines at peripheral organs be selectively inhibited with compounds suitable for physiological research and medicine?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Bovet and co-workers systematically varied chemical structures, developed biological tests, and made hundreds of synthetic compounds; this work produced specific antagonists, including the first antihistamine in 1937 and simpler compounds with more useful effects than the natural alkaloids.",
+          "sources": [
+            "ceremony-speech",
+            "bovet-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The work led to antihistamines for allergic symptoms and general muscle relaxants that enabled lighter anaesthesia and reduced risks during complex surgery.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1957/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "bovet-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "daniel-bovet"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1957/bovet/facts/",
+          "path": "sources/bovet-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Presentation Speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1957/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "bovet-lecture",
+      "title": "The Relationships between Isosterism and Competitive Phenomena in the Field of Drug Therapy of the Autonomic Nervous System and that of the Neuromuscular Transmission",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "daniel-bovet"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1957/bovet/lecture/",
+          "path": "sources/bovet-lecture_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "bovet-lecture-document",
+      "title": "The relationships between isosterism and competitive phenomena in the field of drug therapy of the autonomic nervous system and that of the neuromuscular transmission",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "daniel-bovet"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/bovet-lecture.pdf",
+          "path": "sources/bovet-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ]
+}

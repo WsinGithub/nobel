@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1957",
+  "category": "chemistry",
+  "year": 1957,
+  "title": "The Nobel Prize in Chemistry 1957",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1957 was awarded to Lord (Alexander R.) Todd \"for his work on nucleotides and nucleotide co-enzymes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "lord-alexander-r-todd",
+      "name": "Lord (Alexander R.) Todd",
+      "share": "1/1",
+      "motivation": "for his work on nucleotides and nucleotide co-enzymes",
+      "born": { "date": "1907-10-02", "country": "GB" },
+      "died": { "date": "1997-01-10", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Cambridge", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "The substances known as deoxyribonucleic acid (DNA) and ribonucleic acid (RNA) are found in nearly all cells in almost all organisms. The building blocks of DNA and RNA consist of nucleotides. In turn, these consist of what scientists call a nitrogen base, a sugar molecule, and one or more phosphate groups. Around 1940, Alexander Todd began to examine the composition of nucleotides more closely. Using chemical methods, Todd split nucleotides apart and compared their parts with substances that had been constructed from known components in a way that was already understood."
+      },
+      "facts_source_id": "todd-facts",
+      "role": {
+        "summary": "Established the outlines of nucleotide and nucleic-acid structure through degradative and synthetic chemistry, including new phosphorylation methods.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["ceremony-speech", "todd-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1957/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "todd-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["lord-alexander-r-todd"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1957/todd/facts/", "path": "sources/todd-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1957/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "todd-nobel-lecture",
+      "title": "Synthesis in the Study of Nucleotides",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["lord-alexander-r-todd"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1957/todd/lecture/", "path": "sources/todd-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "todd-lecture-document",
+      "title": "Synthesis in the Study of Nucleotides",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["lord-alexander-r-todd"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/todd-lecture.pdf", "path": "sources/todd-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Establishing nucleotide structure through synthesis",
+    "one_liner": "Todd combined structural analysis with synthesis to establish the chemical architecture of nucleotides and nucleotide coenzymes.",
+    "tags": ["nucleotides", "nucleic-acids", "organic-synthesis", "phosphorylation"],
+    "sources": ["ceremony-speech", "todd-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "title": "Nucleotide and nucleotide coenzyme chemistry",
+      "laureate_ids": ["lord-alexander-r-todd"],
+      "tags": ["nucleotides", "nucleic-acids", "organic-synthesis", "phosphorylation"],
+      "story": {
+        "question": {
+          "text": "How are the building-stones of nucleic acids connected, and how can their structure be established?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Todd used degradative and synthetic chemical methods to establish the outlines of nucleic-acid structure and developed methods for introducing phosphoric acid (phosphorylation).",
+          "sources": ["ceremony-speech", "todd-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The work laid a foundation for later biochemical and biological research and opened synthetic routes to nucleotide coenzymes and modified coenzymes.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
