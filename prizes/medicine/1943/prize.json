@@ -1,0 +1,279 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1943",
+  "category": "medicine",
+  "year": 1943,
+  "title": "The Nobel Prize in Physiology or Medicine 1943",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1943 was divided equally between Henrik Carl Peter Dam \"for his discovery of vitamin K\" and Edward Adelbert Doisy \"for his discovery of the chemical nature of vitamin K\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Vitamin K and blood coagulation",
+    "one_liner": "Henrik Dam identified vitamin K as necessary for blood coagulation, and Edward Doisy established its chemical nature and synthesis.",
+    "tags": [
+      "vitamin-k",
+      "blood-coagulation",
+      "biochemistry"
+    ],
+    "sources": [
+      "dam-facts",
+      "doisy-facts",
+      "presentation-speech"
+    ]
+  },
+  "laureates": [
+    {
+      "id": "henrik-dam",
+      "name": "Henrik Carl Peter Dam",
+      "share": "1/2",
+      "motivation": "for his discovery of vitamin K",
+      "born": {
+        "date": "1895-02-21",
+        "country": "DK"
+      },
+      "died": {
+        "date": "1976-04-17",
+        "country": "DK"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Polytechnic Institute",
+          "country": "DK"
+        }
+      ],
+      "work": {
+        "official_text": "In addition to carbohydrates, proteins and fats, our bodies need vitamins to function well. When Henrik Dam conducted experiments on chickens that were given food with a low fat content, he noted that they suffered from bleeding that took a long time to stop. In 1934 he showed that an addition of hempseed counteracted the bleeding and concluded that the seed contained a substance, vitamin K, that was needed for the blood to coagulate. This knowledge became especially important in treating bleeding among small children."
+      },
+      "facts_source_id": "dam-facts",
+      "role": {
+        "summary": "Experimentally identified vitamin K as a factor needed for blood coagulation.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "dam-facts",
+          "presentation-speech",
+          "dam-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "edward-doisy",
+      "name": "Edward Adelbert Doisy",
+      "share": "1/2",
+      "motivation": "for his discovery of the chemical nature of vitamin K",
+      "born": {
+        "date": "1893-11-13",
+        "country": "US"
+      },
+      "died": {
+        "date": "1986-10-23",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Saint Louis University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "In addition to carbohydrates, proteins and fats, our bodies need vitamins to function well. Henrik Dam’s revelation that a substance he called vitamin K was needed for blood to coagulate was followed by a number of investigations into how this substance can be obtained. In 1939 Edward Doisy succeeded in producing two variants of vitamin K in pure form, allowing him to determine its structure and to produce it by artificial means. This became especially important in treating bleeding among small children."
+      },
+      "facts_source_id": "doisy-facts",
+      "role": {
+        "summary": "Prepared vitamin K variants in pure form and determined their structure for synthetic production.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "doisy-facts",
+          "presentation-speech"
+        ]
+      }
+    }
+  ],
+  "contributions": [
+    {
+      "id": "vitamin-k-and-blood-coagulation",
+      "title": "Vitamin K and blood coagulation",
+      "laureate_ids": [
+        "henrik-dam"
+      ],
+      "tags": [
+        "vitamin-k",
+        "blood-coagulation"
+      ],
+      "story": {
+        "question": {
+          "text": "What factor prevented the bleeding observed in chicks fed a diet extremely poor in fat?",
+          "sources": [
+            "dam-facts",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Dam found that hempseed counteracted the bleeding and concluded that it contained vitamin K, a substance needed for blood coagulation.",
+          "sources": [
+            "dam-facts",
+            "presentation-speech",
+            "dam-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The official account links this knowledge to treatment of bleeding among small children and to the understanding of prothrombin formation.",
+          "sources": [
+            "dam-facts",
+            "presentation-speech"
+          ]
+        }
+      }
+    },
+    {
+      "id": "chemical-nature-and-synthesis-of-vitamin-k",
+      "title": "Chemical nature and synthesis of vitamin K",
+      "laureate_ids": [
+        "edward-doisy"
+      ],
+      "tags": [
+        "vitamin-k",
+        "biochemistry",
+        "synthesis"
+      ],
+      "story": {
+        "question": {
+          "text": "How could vitamin K be obtained and chemically characterised after its role in blood coagulation was identified?",
+          "sources": [
+            "doisy-facts",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Doisy produced two variants of vitamin K in pure form, determined their structure, and produced the vitamin by artificial means.",
+          "sources": [
+            "doisy-facts",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech says that the work greatly facilitated medical use of vitamin K and made available a valuable remedy for prevention and treatment of haemorrhages.",
+          "sources": [
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1943/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "dam-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "henrik-dam"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1943/dam/facts/",
+          "path": "sources/dam-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "doisy-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "edward-doisy"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1943/doisy/facts/",
+          "path": "sources/doisy-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1943/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "dam-nobel-lecture",
+      "title": "The Discovery of Vitamin K, Its Biological Functions and Therapeutical Application",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "henrik-dam"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1943/dam/lecture/",
+          "path": "sources/dam-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "dam-lecture-document",
+      "title": "The Discovery of Vitamin K, Its Biological Functions and Therapeutical Application",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "henrik-dam"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/dam-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "doisy-nobel-lecture",
+      "title": "Nobel Prize lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "edward-doisy"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1943/doisy/lecture/",
+          "path": "sources/doisy-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    }
+  ]
+}

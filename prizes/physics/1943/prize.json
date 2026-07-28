@@ -1,0 +1,157 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1943",
+  "category": "physics",
+  "year": 1943,
+  "title": "The Nobel Prize in Physics 1943",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1943 was awarded to Otto Stern \"for his contribution to the development of the molecular ray method and his discovery of the magnetic moment of the proton\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "otto-stern",
+      "name": "Otto Stern",
+      "share": "1/1",
+      "motivation": "for his contribution to the development of the molecular ray method and his discovery of the magnetic moment of the proton",
+      "born": {
+        "date": "1888-02-17",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1969-08-17",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Carnegie Institute of Technology",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Otto Stern developed the molecular ray method, which involves emitting molecules through a small opening in a container, whereby they form a beam in a vacuum. Between 1919 and 1922, together with Walther Gerlach, Stern demonstrated the orientation of the particles in the beam, an observation which confirmed the theory of quantum mechanics. In 1933, Stern and colleagues determined the magnetic moment of a proton."
+      },
+      "facts_source_id": "stern-facts",
+      "role": {
+        "summary": "Developed molecular-beam experiments and used them to determine the proton's magnetic moment.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "stern-facts"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1943/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "stern-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "otto-stern"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1943/stern/facts/",
+          "path": "sources/stern-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "stern-nobel-lecture",
+      "title": "The Molecular Beam Method",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "otto-stern"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1943/stern/lecture/"
+        }
+      ]
+    },
+    {
+      "id": "stern-lecture-document",
+      "title": "The Molecular Beam Method",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "otto-stern"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/stern-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Molecular Beam Method",
+    "one_liner": "Molecular beams made the orientation and magnetic properties of individual particles experimentally measurable.",
+    "tags": [
+      "molecular-beams",
+      "proton-magnetic-moment",
+      "quantum-mechanics",
+      "experimental-physics"
+    ],
+    "sources": [
+      "stern-facts"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Molecular-beam method and the proton magnetic moment",
+      "laureate_ids": [
+        "otto-stern"
+      ],
+      "tags": [
+        "molecular-beams",
+        "proton-magnetic-moment",
+        "experimental-methods"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the orientation and magnetic properties of individual particles be measured in controlled experiments?",
+          "sources": [
+            "stern-facts"
+          ]
+        },
+        "advance": {
+          "text": "Stern developed the molecular ray method and, with Walther Gerlach, demonstrated the orientation of particles in a molecular beam; Stern and colleagues later determined the magnetic moment of a proton.",
+          "sources": [
+            "stern-facts"
+          ]
+        },
+        "significance": {
+          "text": "The experiments supplied an observation confirming quantum mechanics and made the proton magnetic moment measurable.",
+          "sources": [
+            "stern-facts",
+            "summary"
+          ]
+        }
+      }
+    }
+  ]
+}

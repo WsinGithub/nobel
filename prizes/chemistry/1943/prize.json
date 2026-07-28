@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1943",
+  "category": "chemistry",
+  "year": 1943,
+  "title": "The Nobel Prize in Chemistry 1943",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1943 was awarded to George de Hevesy \"for his work on the use of isotopes as tracers in the study of chemical processes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "george-de-hevesy",
+      "name": "George de Hevesy",
+      "share": "1/1",
+      "motivation": "for his work on the use of isotopes as tracers in the study of chemical processes",
+      "born": { "date": "1885-08-01", "country": "HU" },
+      "died": { "date": "1966-07-05", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Stockholm University", "country": "SE" }
+      ],
+      "work": {
+        "official_text": "Tracking various elements through different processes is important in understanding how organisms work. After failing to separate an isotope of radium from lead in 1913, George de Hevesy realized that lead could be marked using the isotope. Radium is radioactive, and by measuring radiation emitted from it, he could study lead's journey through different processes. De Hevesy published the first studies to use the method in 1923. The method has since come to play a key role in chemistry and biology."
+      },
+      "facts_source_id": "hevesy-facts",
+      "role": {
+        "summary": "Turned the inseparability of radioactive and inactive lead isotopes into a quantitative tracer method for following chemical processes.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["hevesy-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1943/summary/", "path": "sources/nobel-prize-chemistry-1943-summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hevesy-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["george-de-hevesy"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1943/hevesy/facts/", "path": "sources/george-de-hevesy-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hevesy-nobel-lecture",
+      "title": "Some Applications of Isotopic Indicators",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["george-de-hevesy"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1943/hevesy/lecture/", "path": "sources/george-de-hevesy-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hevesy-lecture-document",
+      "title": "Some Applications of Isotopic Indicators",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["george-de-hevesy"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hevesy-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1943/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1943-ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Isotopes as Chemical Tracers",
+    "one_liner": "George de Hevesy used the radiation from isotopes to follow an element through chemical and biological processes.",
+    "tags": ["isotopes", "radiochemistry", "tracer-methods", "chemical-processes"],
+    "sources": ["hevesy-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "The isotopic tracer method",
+      "laureate_ids": ["george-de-hevesy"],
+      "tags": ["isotopes", "radiochemistry", "tracer-methods"],
+      "story": {
+        "question": {
+          "text": "How can the course of an element be followed when its isotopic forms cannot be chemically separated?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "De Hevesy used radiation from a radioactive isotope as a marker for its chemically indistinguishable inactive counterpart, making minute quantities measurable during reactions and physical processes.",
+          "sources": ["ceremony-speech"]
+        },
+        "significance": {
+          "text": "The method made it possible to track elements in chemical systems and became important in chemistry and biology.",
+          "sources": ["hevesy-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
