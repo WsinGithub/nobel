@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1954",
+  "category": "chemistry",
+  "year": 1954,
+  "title": "The Nobel Prize in Chemistry 1954",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1954 was awarded to Linus Carl Pauling \"for his research into the nature of the chemical bond and its application to the elucidation of the structure of complex substances\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "linus-pauling",
+      "name": "Linus Pauling",
+      "share": "1/1",
+      "motivation": "for his research into the nature of the chemical bond and its application to the elucidation of the structure of complex substances",
+      "born": { "date": "1901-02-28", "country": "US" },
+      "died": { "date": "1994-08-19", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "California Institute of Technology (Caltech)", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The development of quantum mechanics during the 1920s had a great impact not only on the field of physics, but also on chemistry. During the 1930s Linus Pauling was among the pioneers who used quantum mechanics to understand and describe chemical bonding–that is, the way atoms join together to form molecules. Pauling worked in a broad range of areas within chemistry. For example, he worked on the structures of biologically important chemical compounds. In 1951 he published the structure of the alpha helix, which is an important basic component of many proteins."
+      },
+      "facts_source_id": "pauling-facts",
+      "role": {
+        "summary": "Developed and applied quantum-mechanical bond methods, then used bond constraints to predict protein structure including the alpha helix.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["pauling-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1954/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "pauling-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["linus-pauling"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1954/pauling/facts/", "path": "sources/pauling-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1954/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "pauling-nobel-lecture",
+      "title": "Modern Structural Chemistry",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["linus-pauling"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1954/pauling/lecture/", "path": "sources/pauling-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "pauling-lecture-document",
+      "title": "Modern Structural Chemistry",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["linus-pauling"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/pauling-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The Chemical Bond and Molecular Structure",
+    "one_liner": "Linus Pauling used quantum mechanics to explain chemical bonding and applied those ideas to complex molecular and protein structures.",
+    "tags": ["chemical-bond", "quantum-mechanics", "molecular-structure", "alpha-helix", "protein-structure"],
+    "sources": ["pauling-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Quantum-mechanical understanding of chemical bonds and structure",
+      "laureate_ids": ["linus-pauling"],
+      "tags": ["chemical-bond", "quantum-mechanics", "x-ray-crystallography", "protein-structure", "alpha-helix"],
+      "story": {
+        "question": {
+          "text": "How could quantum mechanics be made useful for understanding chemical bonds and molecular structure?",
+          "sources": ["pauling-facts", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Pauling developed and applied approximate quantum-mechanical methods for chemical bonds, and applied bond types, atomic distances and bond directions to molecular and protein structures.",
+          "sources": ["pauling-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The official Facts page identifies his 1951 alpha-helix structure as a basic component of many proteins, while the presentation speech describes the approach as an important principle for protein structure.",
+          "sources": ["pauling-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

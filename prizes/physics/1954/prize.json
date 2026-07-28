@@ -1,0 +1,167 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1954",
+  "category": "physics",
+  "year": 1954,
+  "title": "The Nobel Prize in Physics 1954",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1954 was divided equally between Max Born \"for his fundamental research in quantum mechanics, especially for his statistical interpretation of the wavefunction\" and Walther Bothe \"for the coincidence method and his discoveries made therewith\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "max-born",
+      "name": "Max Born",
+      "share": "1/2",
+      "motivation": "for his fundamental research in quantum mechanics, especially for his statistical interpretation of the wavefunction",
+      "born": { "date": "1882-12-11", "country": "PL" },
+      "died": { "date": "1970-01-05", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Edinburgh University", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "In Niels Bohr’s theory of the atom, electrons absorb and emit radiation of fixed wavelengths when jumping between orbits around a nucleus. The theory provided a good description of the spectrum created by the hydrogen atom, but needed to be developed to suit more complicated atoms and molecules. Following Werner Heisenberg’s initial work around 1925, Max Born contributed to the further development of quantum mechanics. He also proved that Schrödinger’s wave equation could be interpreted as giving statistical (rather than exact) predictions of variables."
+      },
+      "facts_source_id": "born-facts",
+      "role": {
+        "summary": "Gave the mathematical formulation to Heisenberg’s theory and interpreted the wave as determining probabilities of measurement results.",
+        "tags": ["conceptual"],
+        "sources": ["ceremony-speech"]
+      }
+    },
+    {
+      "id": "walther-bothe",
+      "name": "Walther Bothe",
+      "share": "1/2",
+      "motivation": "for the coincidence method and his discoveries made therewith",
+      "born": { "date": "1891-01-08", "country": "DE" },
+      "died": { "date": "1957-02-08", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "University of Heidelberg", "country": "DE" },
+        { "organization": "Max-Planck-Institut für medizinische Forschung", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "In a counter tube, particles passing through the tube generate an electric pulse. In 1925 Walter Bothe connected two counter tubes together so that only simultaneous passages were registered. This meant that either the passages were caused by particles that originated from the same event or by a particle that moved so fast that the time for movement between the tubes was negligible. Bothe used the method to show that energy is conserved in impacts between particles and photons and to study cosmic radiation."
+      },
+      "facts_source_id": "bothe-facts",
+      "role": {
+        "summary": "Developed and applied coincidence counting with counter tubes to test individual collisions and investigate cosmic radiation.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1954/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "born-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["max-born"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1954/born/facts/", "path": "sources/born-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "bothe-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["walther-bothe"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1954/bothe/facts/", "path": "sources/bothe-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1954/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "born-nobel-lecture",
+      "title": "The Statistical Interpretations of Quantum Mechanics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["max-born"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1954/born/lecture/", "path": "sources/born-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "born-lecture-document",
+      "title": "The Statistical Interpretations of Quantum Mechanics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["max-born"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf", "path": "sources/born-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "bothe-nobel-lecture",
+      "title": "The Coincidence Method",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["walther-bothe"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1954/bothe/lecture/", "path": "sources/bothe-nobel-lecture-page_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Probability and Coincidence",
+    "one_liner": "Born established the probabilistic interpretation of quantum mechanics, while Bothe developed coincidence measurements for atomic and cosmic-ray physics.",
+    "tags": ["quantum-mechanics", "wavefunction", "probability", "coincidence-method", "cosmic-rays"],
+    "sources": ["ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Statistical interpretation of quantum mechanics",
+      "laureate_ids": ["max-born"],
+      "tags": ["quantum-mechanics", "wavefunction", "probability"],
+      "story": {
+        "question": {
+          "text": "How can positions and velocities of particles be described when their corresponding wave is known?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Born found that the waves determine the probability of measurement results, giving quantum mechanics a statistical description.",
+          "sources": ["ceremony-speech"]
+        },
+        "significance": {
+          "text": "For atomic phenomena, this probabilistic account was fundamental rather than a negligible uncertainty of prediction.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    },
+    {
+      "title": "Coincidence measurements of elementary processes",
+      "laureate_ids": ["walther-bothe"],
+      "tags": ["coincidence-method", "counter-tubes", "cosmic-rays"],
+      "story": {
+        "question": {
+          "text": "Are the energy and impulse rules valid for every collision between a light particle and an electron, or only on average?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Bothe used two counter tubes registering simultaneous collisions to show that these rules hold for every individual collision.",
+          "sources": ["ceremony-speech"]
+        },
+        "significance": {
+          "text": "The method became an important aid for investigating cosmic radiation and nuclear reactions.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

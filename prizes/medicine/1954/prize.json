@@ -1,0 +1,339 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1954",
+  "category": "medicine",
+  "year": 1954,
+  "title": "The Nobel Prize in Physiology or Medicine 1954",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1954 was awarded jointly to John Franklin Enders, Thomas Huckle Weller and Frederick Chapman Robbins \"for their discovery of the ability of poliomyelitis viruses to grow in cultures of various types of tissue\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "john-franklin-enders",
+      "name": "John Franklin Enders",
+      "share": "1/3",
+      "motivation": "for their discovery of the ability of poliomyelitis viruses to grow in cultures of various types of tissue",
+      "born": {
+        "date": "1897-02-10",
+        "country": "US"
+      },
+      "died": {
+        "date": "1985-09-08",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard Medical School",
+          "country": "US"
+        },
+        {
+          "organization": "Research Division of Infectious Diseases, Children's Medical Center",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Many infectious diseases are caused by viruses—very small biological particles. A virus lacks metabolism of its own and cannot multiply without infecting a living cell. For a long time the prevailing opinion was that viruses could not be cultured in a laboratory. However, in 1949 John Enders, Frederick Robbins, and Thomas Weller succeeded in culturing the virus that causes polio in human muscle and tissue in a laboratory setting. This became an important step on the road toward a vaccine against polio."
+      },
+      "facts_source_id": "john-f-enders-facts-2026-07-28-facts",
+      "role": {
+        "summary": "Directed the Boston team that reported successful poliovirus cultivation in test-tube cultures of human tissues.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "joint-lecture-document"
+        ]
+      }
+    },
+    {
+      "id": "thomas-huckle-weller",
+      "name": "Thomas Huckle Weller",
+      "share": "1/3",
+      "motivation": "for their discovery of the ability of poliomyelitis viruses to grow in cultures of various types of tissue",
+      "born": {
+        "date": "1915-06-15",
+        "country": "US"
+      },
+      "died": {
+        "date": "2008-08-23",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Research Division of Infectious Diseases, Children's Medical Center",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Many infectious diseases are caused by viruses—very small biological particles. A virus lacks metabolism of its own and cannot multiply without infecting a living cell. For a long time the prevailing opinion was that viruses could not be cultured in a laboratory. However, in 1949 Frederick Robbins, John Enders, and Thomas Weller succeeded in culturing the virus that causes polio in human muscle and tissue in a laboratory setting. This became an important step on the road toward a vaccine against polio."
+      },
+      "facts_source_id": "thomas-h-weller-facts-2026-07-28-facts",
+      "role": {
+        "summary": "Co-reported the team's tissue-culture experiments that showed poliovirus growth beyond nerve tissue.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "joint-lecture-document"
+        ]
+      }
+    },
+    {
+      "id": "frederick-chapman-robbins",
+      "name": "Frederick Chapman Robbins",
+      "share": "1/3",
+      "motivation": "for their discovery of the ability of poliomyelitis viruses to grow in cultures of various types of tissue",
+      "born": {
+        "date": "1916-08-25",
+        "country": "US"
+      },
+      "died": {
+        "date": "2003-08-04",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Western Reserve University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Many infectious diseases are caused by viruses—very small biological particles. A virus lacks metabolism of its own and cannot multiply without infecting a living cell. For a long time the prevailing opinion was that viruses could not be cultured in a laboratory. However, in 1949 Thomas Weller, John Enders, and Frederick Robbins succeeded in culturing the virus that causes polio in human muscle and tissue in a laboratory setting. This became an important step on the road toward a vaccine against polio."
+      },
+      "facts_source_id": "frederick-c-robbins-facts-2026-07-28-facts",
+      "role": {
+        "summary": "Co-reported the team's tissue-culture experiments that made poliovirus isolation and study practicable.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "joint-lecture-document"
+        ]
+      }
+    }
+  ],
+  "display": {
+    "label": "Growing poliovirus in tissue culture",
+    "one_liner": "Enders, Weller and Robbins showed that poliomyelitis virus could grow in human tissue cultures, making it far more accessible for study and vaccine development.",
+    "tags": [
+      "poliomyelitis",
+      "virology",
+      "tissue-culture",
+      "vaccines"
+    ],
+    "sources": [
+      "ceremony-speech",
+      "joint-lecture-document"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "poliovirus-tissue-culture",
+      "title": "Cultivation of poliomyelitis viruses in tissue culture",
+      "laureate_ids": [
+        "john-franklin-enders",
+        "thomas-huckle-weller",
+        "frederick-chapman-robbins"
+      ],
+      "tags": [
+        "poliomyelitis",
+        "virology",
+        "tissue-culture"
+      ],
+      "story": {
+        "question": {
+          "text": "How could poliomyelitis virus be isolated and studied without relying on laboratory animals?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "The team grew poliovirus in test-tube cultures of human tissues, including cells derived from skin, muscle and intestines.",
+          "sources": [
+            "ceremony-speech",
+            "joint-lecture-document"
+          ]
+        },
+        "significance": {
+          "text": "The practicable tissue-culture method became a standard tool for virus research and had applications in diagnosis, epidemiology and vaccine production.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1954/summary/",
+          "path": "sources/summary-2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "john-f-enders-facts-2026-07-28-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-franklin-enders"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1954/enders/facts/",
+          "path": "sources/john-f-enders-facts-2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "thomas-h-weller-facts-2026-07-28-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "thomas-huckle-weller"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1954/weller/facts/",
+          "path": "sources/thomas-h-weller-facts-2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "frederick-c-robbins-facts-2026-07-28-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "frederick-chapman-robbins"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1954/robbins/facts/",
+          "path": "sources/frederick-c-robbins-facts-2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "ceremony-speech",
+      "title": "Presentation Speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1954/ceremony-speech/",
+          "path": "sources/ceremony-speech-2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "enders-lecture",
+      "kind": "nobel-lecture",
+      "title": "The Cultivation of the Poliomyelitis Viruses in Tissue Culture",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-franklin-enders"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1954/enders/lecture/",
+          "path": "sources/john-f-enders-lecture-2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "weller-lecture",
+      "kind": "nobel-lecture",
+      "title": "The Cultivation of the Poliomyelitis Viruses in Tissue Culture",
+      "priority": "P1",
+      "laureate_ids": [
+        "thomas-huckle-weller"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1954/weller/lecture/",
+          "path": "sources/thomas-h-weller-lecture-2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "robbins-lecture",
+      "kind": "nobel-lecture",
+      "title": "The Cultivation of the Poliomyelitis Viruses in Tissue Culture",
+      "priority": "P1",
+      "laureate_ids": [
+        "frederick-chapman-robbins"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1954/robbins/lecture/",
+          "path": "sources/frederick-c-robbins-lecture-2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "joint-lecture-document",
+      "kind": "lecture-document",
+      "title": "The Cultivation of the Poliomyelitis Viruses in Tissue Culture",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-franklin-enders",
+        "thomas-huckle-weller",
+        "frederick-chapman-robbins"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/enders-robbins-weller-lecture.pdf",
+          "path": "sources/enders-robbins-weller-lecture-2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "award-video",
+      "kind": "award-video",
+      "title": "The Nobel Prize Award Ceremony 1954",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1954/award-video/",
+          "path": "sources/award-video-2026-07-28.html"
+        },
+        {
+          "format": "video",
+          "language": "en",
+          "url": "https://nobel-videocdn01.azureedge.net/video/award_1954_stockholm_01_496.mp4"
+        }
+      ]
+    }
+  ]
+}
