@@ -1,0 +1,268 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1923",
+  "category": "medicine",
+  "year": 1923,
+  "title": "The Nobel Prize in Physiology or Medicine 1923",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1923 was awarded jointly to Frederick Grant Banting and John James Rickard Macleod \"for the discovery of insulin\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "frederick-grant-banting",
+      "name": "Frederick Grant Banting",
+      "share": "1/2",
+      "motivation": "for the discovery of insulin",
+      "born": {
+        "date": "1891-11-14",
+        "country": "CA"
+      },
+      "died": {
+        "date": "1941-02-21",
+        "country": "CA"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Toronto",
+          "country": "CA"
+        }
+      ],
+      "work": {
+        "official_text": "Diabetes is the body's inability to metabolize sugar correctly. Doctors realized that diabetes is caused by a lack of insulin, which is formed in parts of the pancreas, but could not prove it. Frederick Banting suspected that another substance formed in the pancreas, trypsin, broke down the insulin. In John MacLeod's laboratory in 1921, Frederick Banting and Charles Best treated dogs so that they no longer produced trypsin. Insulin could then be extracted and used to treat diabetes."
+      },
+      "facts_source_id": "banting-facts",
+      "role": {
+        "summary": "Conceived the trypsin hypothesis and carried out the early pancreatic-extract experiments with Charles Best.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "banting-facts",
+          "presentation-speech",
+          "banting-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "john-james-rickard-macleod",
+      "name": "John James Rickard Macleod",
+      "share": "1/2",
+      "motivation": "for the discovery of insulin",
+      "born": {
+        "date": "1876-09-06",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1935-03-16",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Toronto",
+          "country": "CA"
+        }
+      ],
+      "work": {
+        "official_text": "Diabetes is the body's inability to metabolize sugar correctly. Doctors realized that diabetes is caused by a lack of insulin, which is formed in parts of the pancreas, but could not prove it. Frederick Banting suspected that another substance formed in the pancreas, trypsin, broke down the insulin. In John Macleod's laboratory in 1921, Frederick Banting and Charles Best treated dogs so that they no longer produced trypsin. Insulin could then be extracted and used to treat diabetes."
+      },
+      "facts_source_id": "macleod-facts",
+      "role": {
+        "summary": "Provided the University of Toronto laboratory and guided the experiments that established insulin's physiological effects.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "macleod-facts",
+          "presentation-speech",
+          "macleod-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1923/summary/",
+          "path": "sources/nobel-prize-medicine-1923-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "banting-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "frederick-grant-banting"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1923/banting/facts/",
+          "path": "sources/banting-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "macleod-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "john-james-rickard-macleod"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1923/macleod/facts/",
+          "path": "sources/macleod-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1923/ceremony-speech/",
+          "path": "sources/medicine-1923-ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "banting-nobel-lecture",
+      "title": "Diabetes and Insulin",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "frederick-grant-banting"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1923/banting/lecture/",
+          "path": "sources/banting-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "macleod-nobel-lecture",
+      "title": "The Physiology of Insulin and Its Source in the Animal Body",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "john-james-rickard-macleod"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1923/macleod/lecture/",
+          "path": "sources/macleod-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "banting-other-resources",
+      "title": "Other resources",
+      "kind": "other-resources",
+      "priority": "P1",
+      "laureate_ids": [
+        "frederick-grant-banting"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1923/banting/other-resources/",
+          "path": "sources/banting-other-resources_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "banting-photo-gallery",
+      "title": "Frederick G. Banting photo gallery",
+      "kind": "illustrated-information",
+      "priority": "P2",
+      "laureate_ids": [
+        "frederick-grant-banting"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1923/banting/photo-gallery/",
+          "path": "sources/banting-photo-gallery_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Discovery of insulin",
+    "one_liner": "Banting and Macleod's work enabled insulin to be extracted from the pancreas and used to treat diabetes.",
+    "tags": [
+      "diabetes",
+      "endocrinology",
+      "insulin",
+      "pancreas"
+    ],
+    "sources": [
+      "banting-facts",
+      "macleod-facts",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "extracting-insulin-for-diabetes-treatment",
+      "title": "Extracting insulin for diabetes treatment",
+      "laureate_ids": [
+        "frederick-grant-banting",
+        "john-james-rickard-macleod"
+      ],
+      "tags": [
+        "diabetes",
+        "endocrinology",
+        "insulin",
+        "pancreas"
+      ],
+      "story": {
+        "question": {
+          "text": "Could an effective pancreatic extract supply the hormone lacking in diabetes?",
+          "sources": [
+            "banting-facts",
+            "macleod-facts",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Banting proposed avoiding trypsin's destructive effect; with Charles Best, he made extracts in Macleod's laboratory, where the early experiments in diabetic dogs succeeded.",
+          "sources": [
+            "banting-facts",
+            "presentation-speech",
+            "banting-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech reports that insulin reduced blood sugar and glycosuria in the first patient and subsequently came into use in practically all countries with favourable results.",
+          "sources": [
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

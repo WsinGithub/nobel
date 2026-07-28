@@ -1,0 +1,119 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1923",
+  "category": "chemistry",
+  "year": 1923,
+  "title": "The Nobel Prize in Chemistry 1923",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1923 was awarded to Fritz Pregl \"for his invention of the method of micro-analysis of organic substances\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "fritz-pregl",
+      "name": "Fritz Pregl",
+      "share": "1/1",
+      "motivation": "for his invention of the method of micro-analysis of organic substances",
+      "born": { "date": "1869-09-03" },
+      "died": { "date": "1930-12-13", "country": "AT" },
+      "affiliations_at_award": [
+        { "organization": "Graz University", "country": "AT" }
+      ],
+      "work": {
+        "official_text": "In nature organisms are composed of an enormously varied quantity of chemical compounds, with the element carbon as a common component. Determining the composition of these chemical compounds is a matter of great importance within chemistry. During the 1910s Fritz Pregl developed methods for doing this. Through an ingenious apparatus and methodology, he made it possible to precisely determine the composition of much smaller amounts of a substance than had been possible before. This was especially important in physiological contexts."
+      },
+      "facts_source_id": "pregl-facts",
+      "role": {
+        "summary": "Developed practical micro-analytical apparatus and methods that made precise organic elemental analysis possible with much smaller samples.",
+        "tags": ["engineering", "empirical"],
+        "sources": ["pregl-facts", "presentation-speech", "pregl-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1923/summary/", "path": "sources/nobel-prize-chemistry-1923-summary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "pregl-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["fritz-pregl"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1923/pregl/facts/", "path": "sources/pregl-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Chemistry 1923 — Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1923/ceremony-speech/", "path": "sources/chemistry-1923-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "pregl-nobel-lecture",
+      "title": "Quantitative Micro-Analysis of Organic Substances",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["fritz-pregl"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1923/pregl/lecture/", "path": "sources/pregl-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "pregl-banquet-speech",
+      "title": "Fritz Pregl — Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P2",
+      "laureate_ids": ["fritz-pregl"],
+      "representations": [
+        { "format": "html", "language": "de", "url": "https://www.nobelprize.org/prizes/chemistry/1923/pregl/speech/", "path": "sources/pregl-banquet-speech-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "pregl-documentary",
+      "title": "Fritz Pregl — Documentary",
+      "kind": "documentary",
+      "priority": "P2",
+      "laureate_ids": ["fritz-pregl"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1923/pregl/documentary/", "path": "sources/pregl-documentary-page-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Organic micro-analysis",
+    "one_liner": "Fritz Pregl made accurate elemental analysis of organic substances possible with quantities far smaller than earlier methods required.",
+    "tags": ["organic-chemistry", "microanalysis", "elemental-analysis", "analytical-methods"],
+    "sources": ["pregl-facts", "presentation-speech", "pregl-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "quantitative-organic-microanalysis",
+      "title": "Quantitative organic micro-analysis",
+      "laureate_ids": ["fritz-pregl"],
+      "tags": ["organic-chemistry", "microanalysis", "elemental-analysis", "analytical-methods"],
+      "story": {
+        "question": {
+          "text": "How could the elemental composition of scarce organic substances be determined accurately when conventional analysis required more material than was available?",
+          "sources": ["pregl-facts", "presentation-speech", "pregl-nobel-lecture"]
+        },
+        "advance": {
+          "text": "Pregl developed apparatus and methods for quantitative organic microanalysis that retained accuracy while reducing the quantity required for elemental determinations to only a few milligrams.",
+          "sources": ["pregl-facts", "presentation-speech", "pregl-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech explains that the method enabled investigation of scarce materials and opened prospects especially for biochemistry, including enzymes, vitamins, and hormones.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

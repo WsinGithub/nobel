@@ -1,0 +1,233 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1923",
+  "category": "physics",
+  "year": 1923,
+  "title": "The Nobel Prize in Physics 1923",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1923 was awarded to Robert Andrews Millikan \"for his work on the elementary charge of electricity and on the photoelectric effect\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-andrews-millikan",
+      "name": "Robert Andrews Millikan",
+      "share": "1/1",
+      "motivation": "for his work on the elementary charge of electricity and on the photoelectric effect",
+      "born": {
+        "date": "1868-03-22",
+        "country": "US"
+      },
+      "died": {
+        "date": "1953-12-19",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "California Institute of Technology (Caltech)",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "During the 1890s the theory that electricity was conveyed by a miniscule unit, the electron, gained acceptance. In 1910 Robert Millikan succeeded in precisely determining the magnitude of the electron’s charge. Small electrically charged drops of oil were suspended between two metal plates where they were subjected to the downward force of gravity and the upward attraction of an electrical field. By measuring how the various drops of oil moved about, Millikan showed that their charge always was a multiple of a precisely determined charge—the electron’s charge."
+      },
+      "facts_source_id": "robert-a-millikan-facts",
+      "role": {
+        "summary": "Precisely measured the electron's charge with oil drops and demonstrated that electric charge occurs in equal units.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "robert-a-millikan-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1923/summary/",
+          "path": "sources/nobel-prize-physics-1923-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "robert-a-millikan-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-andrews-millikan"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1923/millikan/facts/",
+          "path": "sources/robert-a-millikan-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1923/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "robert-a-millikan-nobel-lecture",
+      "title": "The Electron and the Light-Quant from the Experimental Point of View",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-andrews-millikan"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1923/millikan/lecture/",
+          "path": "sources/robert-a-millikan-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "robert-a-millikan-lecture-document",
+      "title": "The Electron and the Light-Quant from the Experimental Point of View",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-andrews-millikan"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/millikan-lecture.pdf",
+          "path": "sources/robert-a-millikan-lecture_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "robert-a-millikan-biographical",
+      "title": "Robert A. Millikan - Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-andrews-millikan"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1923/millikan/biographical/",
+          "path": "sources/robert-a-millikan-biographical_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Quantized electric charge",
+    "one_liner": "Millikan's oil-drop experiments precisely measured the electron's charge and showed that electric charge appears in equal units.",
+    "tags": [
+      "electron",
+      "electric-charge",
+      "oil-drop-experiment",
+      "photoelectric-effect"
+    ],
+    "sources": [
+      "robert-a-millikan-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Measurement of the elementary charge",
+      "laureate_ids": [
+        "robert-andrews-millikan"
+      ],
+      "tags": [
+        "electron",
+        "electric-charge",
+        "oil-drop-experiment",
+        "quantization"
+      ],
+      "story": {
+        "question": {
+          "text": "Does electricity have an atomic structure made of equal units of charge?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Millikan precisely determined the electron's charge by measuring electrically charged oil drops suspended between metal plates.",
+          "sources": [
+            "robert-a-millikan-facts"
+          ]
+        },
+        "significance": {
+          "text": "The measurements showed that a drop's charge was always a multiple of a precisely determined charge, the electron's charge.",
+          "sources": [
+            "robert-a-millikan-facts"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech reports measurements of individual ion charges to one part in a thousand and complementary tests with cathode, alpha, and beta rays.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Experimental test of the photoelectric equation",
+      "laureate_ids": [
+        "robert-andrews-millikan"
+      ],
+      "tags": [
+        "photoelectric-effect",
+        "planck-constant",
+        "quantum-physics",
+        "experimental-physics"
+      ],
+      "story": {
+        "question": {
+          "text": "Can experiment test Einstein's photoelectric equation?",
+          "sources": [
+            "robert-a-millikan-biographical",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Millikan experimentally verified Einstein's photoelectric equation and made the first direct photoelectric determination of Planck's constant h.",
+          "sources": [
+            "robert-a-millikan-biographical"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech states that a different result would have left Einstein's law without value and Bohr's theory without support.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
