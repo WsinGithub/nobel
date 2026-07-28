@@ -1,0 +1,143 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1918",
+  "category": "chemistry",
+  "year": 1918,
+  "title": "The Nobel Prize in Chemistry 1918",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1918 was awarded to Fritz Haber \"for the synthesis of ammonia from its elements\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "fritz-haber",
+      "name": "Fritz Haber",
+      "share": "1/1",
+      "motivation": "for the synthesis of ammonia from its elements",
+      "born": { "date": "1868-12-09", "country": "PL" },
+      "died": { "date": "1934-01-29", "country": "CH" },
+      "affiliations_at_award": [
+        {
+          "organization": "Kaiser-Wilhelm-Institut (now Fritz-Haber-Institut) für physikalische Chemie und Electrochemie",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "One of the most important plant fertilizers is nitrogen. Air is mostly nitrogen, but plants can only utilize nitrogen when it is part of chemical compounds. In about 1913 Fritz Haber developed a method for producing ammonia from nitrogen and hydrogen, which could be used to manufacture artificial fertilizer. When nitrogen and hydrogen gases pass through an apparatus at a controlled temperature, pressure, and flow rate, and in the presence of a catalyst, ammonia is formed in an energy-efficient process."
+      },
+      "facts_source_id": "fritz-haber-facts",
+      "role": {
+        "summary": "Developed an industrially workable synthesis of ammonia from nitrogen and hydrogen using equilibrium principles, high pressure, catalysts, and a circulating-gas process.",
+        "tags": ["conceptual", "engineering", "empirical"],
+        "sources": ["fritz-haber-facts", "ceremony-speech", "fritz-haber-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1918/summary/",
+          "path": "sources/nobel-prize-chemistry-1918-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "fritz-haber-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["fritz-haber"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1918/haber/facts/",
+          "path": "sources/fritz-haber-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1918/ceremony-speech/",
+          "path": "sources/chemistry-1918-ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "fritz-haber-nobel-lecture",
+      "title": "The Synthesis of Ammonia from Its Elements",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["fritz-haber"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1918/haber/lecture/",
+          "path": "sources/fritz-haber-nobel-lecture-page_2026-07-28.html"
+        },
+        {
+          "format": "html",
+          "language": "de",
+          "url": "https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1918/haber-lecture_ty.html",
+          "path": "sources/haber-nobel-lecture-de_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "fritz-haber-lecture-document",
+      "title": "The Synthesis of Ammonia from Its Elements",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["fritz-haber"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/haber-lecture.pdf",
+          "path": "sources/haber-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Synthesizing ammonia from air",
+    "one_liner": "Fritz Haber developed a method that combines nitrogen and hydrogen to make ammonia, creating a practical source of nitrogen fertilizer.",
+    "tags": ["ammonia-synthesis", "nitrogen-fixation", "catalysis", "chemical-equilibrium"],
+    "sources": ["fritz-haber-facts", "ceremony-speech", "fritz-haber-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "industrial-ammonia-synthesis",
+      "title": "Industrial synthesis of ammonia from nitrogen and hydrogen",
+      "laureate_ids": ["fritz-haber"],
+      "tags": ["ammonia-synthesis", "nitrogen-fixation", "catalysis", "chemical-equilibrium"],
+      "story": {
+        "question": {
+          "text": "How could atmospheric nitrogen be combined directly with hydrogen to produce ammonia for nitrogenous fertilizer?",
+          "sources": ["ceremony-speech", "fritz-haber-nobel-lecture"]
+        },
+        "advance": {
+          "text": "Haber developed a process for synthesizing ammonia from nitrogen and hydrogen, using controlled temperature, high pressure, catalysts, and a circulating-gas apparatus.",
+          "sources": ["fritz-haber-facts", "ceremony-speech", "fritz-haber-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech describes the method as an industrial solution for producing nitrogenous fertilizer and as a means of improving agriculture and human nutrition.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1918",
+  "category": "physics",
+  "year": 1918,
+  "title": "The Nobel Prize in Physics 1918",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1918 was awarded to Max Karl Ernst Ludwig Planck \"in recognition of the services he rendered to the advancement of Physics by his discovery of energy quanta\"",
+    "notes": [
+      {
+        "text": "Max Planck received his Nobel Prize one year later, in 1919. During the selection process in 1918, the Nobel Committee for Physics decided that none of the year's nominations met the criteria as outlined in the will of Alfred Nobel. According to the Nobel Foundation's statutes, the Nobel Prize can in such a case be reserved until the following year, and this statute was then applied. Max Planck therefore received his Nobel Prize for 1918 one year later, in 1919.",
+        "sources": [
+          "summary"
+        ]
+      }
+    ],
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "max-karl-ernst-ludwig-planck",
+      "name": "Max Karl Ernst Ludwig Planck",
+      "share": "1/1",
+      "motivation": "in recognition of the services he rendered to the advancement of Physics by his discovery of energy quanta",
+      "born": {
+        "date": "1858-04-23",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1947-10-04",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Berlin University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "When a black body is heated, electromagnetic radiation is emitted with a spectrum corresponding to the temperature of the body, and not to its composition. Calculating the form of the spectrum using then-known physical laws gave an unreasonable result; the radiation in the high-frequency area of the spectrum became infinite. Max Planck solved this problem in 1900 by introducing the theory of \"quanta\", that is, that radiation consists of quanta with specific energies determined by a new fundamental constant, thereafter called Planck's constant."
+      },
+      "facts_source_id": "max-planck-facts",
+      "role": {
+        "summary": "Introduced energy quanta and the fundamental constant now called Planck's constant to account for black-body radiation.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "max-planck-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1918/summary/",
+          "path": "sources/nobel-prize-physics-1918-summary-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "max-planck-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "max-karl-ernst-ludwig-planck"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1918/planck/facts/",
+          "path": "sources/max-planck-facts-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1918/ceremony-speech/",
+          "path": "sources/ceremony-speech-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "max-planck-nobel-lecture",
+      "title": "The Genesis and Present State of Development of the Quantum Theory",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "max-karl-ernst-ludwig-planck"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1918/planck/lecture/",
+          "path": "sources/max-planck-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "max-planck-lecture-document",
+      "title": "The Genesis and Present State of Development of the Quantum Theory",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "max-karl-ernst-ludwig-planck"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/planck-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "max-planck-documentary",
+      "title": "Max Planck - Documentary",
+      "kind": "documentary",
+      "priority": "P1",
+      "laureate_ids": [
+        "max-karl-ernst-ludwig-planck"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1918/planck/documentary/"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The quantum of action",
+    "one_liner": "Planck introduced energy quanta to explain black-body radiation, establishing the constant that became fundamental to quantum physics.",
+    "tags": [
+      "quantum-physics",
+      "energy-quanta",
+      "black-body-radiation",
+      "plancks-constant"
+    ],
+    "sources": [
+      "max-planck-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Energy quanta for black-body radiation",
+      "laureate_ids": [
+        "max-karl-ernst-ludwig-planck"
+      ],
+      "tags": [
+        "quantum-physics",
+        "energy-quanta",
+        "black-body-radiation",
+        "plancks-constant"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the spectrum emitted by a heated black body be calculated without the high-frequency radiation becoming infinite?",
+          "sources": [
+            "max-planck-facts"
+          ]
+        },
+        "advance": {
+          "text": "Planck introduced quanta: radiation consists of specific energies determined by a new fundamental constant, later called Planck's constant.",
+          "sources": [
+            "max-planck-facts"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech calls Planck's radiation theory a lodestar for modern physical research and describes its support across specific heat, photoelectric effects, spectral analysis, and physical chemistry.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
