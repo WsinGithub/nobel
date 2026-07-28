@@ -1,0 +1,197 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1929",
+  "category": "physics",
+  "year": 1929,
+  "title": "The Nobel Prize in Physics 1929",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1929 was awarded to Prince Louis-Victor Pierre Raymond de Broglie \"for his discovery of the wave nature of electrons\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "louis-de-broglie",
+      "name": "Prince Louis-Victor Pierre Raymond de Broglie",
+      "share": "1/1",
+      "motivation": "for his discovery of the wave nature of electrons",
+      "born": {
+        "date": "1892-08-15",
+        "country": "FR"
+      },
+      "died": {
+        "date": "1987-03-19",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Sorbonne University, Institut Henri Poincaré",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "In the beginning of the 20th century, quantum physics evolved from the idea that energy is conveyed in only certain fixed amounts. An early finding indicated that light can be regarded as both waves and particles. In 1924 Louis de Broglie introduced the idea that particles, such as electrons, could be described not only as particles but also as waves. This was substantiated by the way streams of electrons were reflected against crystals and spread through thin metal foils. The idea had great significance for the continued evolution of quantum mechanics."
+      },
+      "facts_source_id": "broglie-facts",
+      "role": {
+        "summary": "Formulated the matter-wave hypothesis that electrons and other particles have wave properties.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "broglie-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1929/summary/",
+          "path": "sources/nobel-prize-physics-1929-summary-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "broglie-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "louis-de-broglie"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1929/broglie/facts/",
+          "path": "sources/louis-de-broglie-facts-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1929/ceremony-speech/",
+          "path": "sources/ceremony-speech-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "broglie-nobel-lecture",
+      "title": "The Wave Nature of the Electron",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "louis-de-broglie"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1929/broglie/lecture/",
+          "path": "sources/louis-de-broglie-nobel-lecture-page-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "broglie-lecture-document",
+      "title": "The Wave Nature of the Electron",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "louis-de-broglie"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2016/04/broglie-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "broglie-documentary",
+      "title": "Louis de Broglie - Documentary",
+      "kind": "documentary",
+      "priority": "P1",
+      "laureate_ids": [
+        "louis-de-broglie"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1929/broglie/documentary/"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Matter Waves",
+    "one_liner": "De Broglie proposed that electrons and other particles have a wave nature, a foundational idea for quantum mechanics.",
+    "tags": [
+      "quantum-physics",
+      "matter-waves",
+      "electron-diffraction",
+      "wave-mechanics"
+    ],
+    "sources": [
+      "broglie-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Matter-wave hypothesis",
+      "laureate_ids": [
+        "louis-de-broglie"
+      ],
+      "tags": [
+        "quantum-physics",
+        "matter-waves",
+        "electron-diffraction",
+        "wave-mechanics"
+      ],
+      "story": {
+        "question": {
+          "text": "Could matter, like light, display both corpuscular and wave-like behavior?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "In 1924 Louis de Broglie introduced the idea that particles, such as electrons, could be described not only as particles but also as waves.",
+          "sources": [
+            "broglie-facts"
+          ]
+        },
+        "significance": {
+          "text": "The Facts page states that the idea had great significance for the continued evolution of quantum mechanics.",
+          "sources": [
+            "broglie-facts"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech says that experimental results from electron beams reflected by crystals and passing through thin sheets fully substantiated the theory.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

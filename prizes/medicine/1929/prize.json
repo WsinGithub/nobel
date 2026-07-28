@@ -1,0 +1,138 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1929",
+  "category": "medicine",
+  "year": 1929,
+  "title": "The Nobel Prize in Physiology or Medicine 1929",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1929 was divided equally between Christiaan Eijkman \"for his discovery of the antineuritic vitamin\" and Sir Frederick Gowland Hopkins \"for his discovery of the growth-stimulating vitamins\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "christiaan-eijkman",
+      "name": "Christiaan Eijkman",
+      "share": "1/2",
+      "motivation": "for his discovery of the antineuritic vitamin",
+      "born": { "date": "1858-08-11", "country": "NL" },
+      "died": { "date": "1930-11-05", "country": "NL" },
+      "affiliations_at_award": [
+        { "organization": "Utrecht University", "country": "NL" }
+      ],
+      "work": {
+        "official_text": "Symptoms of beriberi include muscular atrophy and paralysis. In Dutch colonies in Asia, Christian Eijkmann was given the task of finding the causes of the illness. By chance, he noted that hens that were fed milled rice were afflicted by similar symptoms. Further research led in 1897 to the conclusion that there was a substance in the husk of rice that counteracted the illness. These vital substances came to be called vitamins. The substance that counteracts beriberi subsequently was designated vitamin B1."
+      },
+      "facts_source_id": "eijkman-facts",
+      "role": {
+        "summary": "Used feeding experiments in hens to show that rice husk contains a factor that counteracts polyneuritis.",
+        "tags": ["empirical"],
+        "sources": ["eijkman-facts", "presentation-speech", "eijkman-nobel-lecture"]
+      }
+    },
+    {
+      "id": "sir-frederick-hopkins",
+      "name": "Sir Frederick Gowland Hopkins",
+      "share": "1/2",
+      "motivation": "for his discovery of the growth-stimulating vitamins",
+      "born": { "date": "1861-06-20", "country": "GB" },
+      "died": { "date": "1947-05-16", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Cambridge", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "People and animals need basic nutrients such as carbohydrates, proteins and fats to live and function properly. However, when Frederick Hopkins began looking into the issue, there were several indications that we also need other substances. When he fed young rats only pure nutrients, their growth stopped, but all it took was a small amount of milk for them to start growing again. The conclusion reported around 1910 was that these unknown substances are necessary in small amounts for life processes. The substances came to be known as vitamins."
+      },
+      "facts_source_id": "hopkins-facts",
+      "role": {
+        "summary": "Used controlled rat-feeding experiments to establish that small, previously unknown dietary factors are necessary for growth.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["hopkins-facts", "presentation-speech", "hopkins-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1929/summary/", "path": "sources/nobel-prize-medicine-1929-summary-official-indexed-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "eijkman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["christiaan-eijkman"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1929/eijkman/facts/", "path": "sources/eijkman-facts-official-indexed-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hopkins-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-frederick-hopkins"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1929/hopkins/facts/", "path": "sources/hopkins-facts-official-indexed-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Physiology or Medicine 1929 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1929/ceremony-speech/", "path": "sources/medicine-1929-ceremony-speech-official-indexed-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "eijkman-nobel-lecture",
+      "title": "Antineuritic Vitamin and Beriberi",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["christiaan-eijkman"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1929/eijkman/lecture/", "path": "sources/eijkman-nobel-lecture-page-official-indexed-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hopkins-nobel-lecture",
+      "title": "The Earlier History of Vitamin Research",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-frederick-hopkins"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1929/hopkins/lecture/", "path": "sources/hopkins-nobel-lecture-page-official-indexed-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Vitamins as essential dietary factors",
+    "one_liner": "Eijkman linked rice husk to protection against beriberi, while Hopkins showed that minute dietary factors are necessary for normal growth.",
+    "tags": ["vitamins", "nutrition", "beriberi", "deficiency-diseases"],
+    "sources": ["eijkman-facts", "hopkins-facts", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "id": "vitamins-as-essential-dietary-factors",
+      "title": "Vitamins as essential dietary factors",
+      "laureate_ids": ["christiaan-eijkman", "sir-frederick-hopkins"],
+      "tags": ["vitamins", "nutrition", "beriberi", "deficiency-diseases"],
+      "story": {
+        "question": {
+          "text": "Why could diets containing the known major nutrients still fail to prevent disease or support normal growth?",
+          "sources": ["eijkman-facts", "hopkins-facts", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Eijkman connected polyneuritis in hens to polished rice and found a protective substance in rice husk, while Hopkins found that a small amount of milk restored growth in rats fed pure nutrients.",
+          "sources": ["eijkman-facts", "hopkins-facts", "presentation-speech"]
+        },
+        "significance": {
+          "text": "The presentation speech describes the antineuritic and growth-promoting vitamin discoveries as foundation stones of the science of vitamins.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

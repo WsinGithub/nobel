@@ -1,0 +1,73 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1929",
+  "category": "chemistry",
+  "year": 1929,
+  "title": "The Nobel Prize in Chemistry 1929",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1929 was awarded jointly to Arthur Harden and Hans Karl August Simon von Euler-Chelpin \"for their investigations on the fermentation of sugar and fermentative enzymes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "arthur-harden",
+      "name": "Arthur Harden",
+      "share": "1/2",
+      "motivation": "for their investigations on the fermentation of sugar and fermentative enzymes",
+      "born": { "date": "1865-10-12", "country": "GB" },
+      "died": { "date": "1940-06-17", "country": "GB" },
+      "affiliations_at_award": [{ "organization": "London University", "country": "GB" }],
+      "work": { "official_text": "The fermentation of sugar into alcohol is the basis for bread as well as beer and wine. After Eduard Buchner discovered that fermentation is driven by chemical substances, enzymes formed by yeast fungi, details involved in the process still needed to be clarified. At first it was believed that fermentation was caused by a uniform enzyme, but when Arthur Harden filtered yeast extract through a very fine filter, he found two different substances, both of which were essential to the fermentation process: the real enzyme and a coenzyme. He showed that phosphoric acid also plays an important role in the process." },
+      "facts_source_id": "arthur-harden-facts",
+      "role": {
+        "summary": "Separated yeast extract into the essential enzyme and coenzyme components and established the role of phosphoric acid in fermentation.",
+        "tags": ["empirical"],
+        "sources": ["arthur-harden-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "hans-karl-august-simon-von-euler-chelpin",
+      "name": "Hans Karl August Simon von Euler-Chelpin",
+      "share": "1/2",
+      "motivation": "for their investigations on the fermentation of sugar and fermentative enzymes",
+      "born": { "date": "1873-02-15", "country": "DE" },
+      "died": { "date": "1964-11-06", "country": "SE" },
+      "affiliations_at_award": [{ "organization": "Stockholm University", "country": "SE" }],
+      "work": { "official_text": "The fermentation of sugar to form alcohol is the basis for bread, beer, and wine. Once Eduard Buchner discovered that fermentation is powered by chemical substances, yeast enzymes, which are formed by yeast fungi, the task became to elucidate the details of the process. After Arthur Harden demonstrated that the process requires both a main yeast enzyme and a coenzyme and that phosphoric acid plays an important role in the process, Hans von Euler-Chelpin and his associates were able to develop an even more detailed understanding of the process in the 1910s and 1920s." },
+      "facts_source_id": "hans-von-euler-chelpin-facts",
+      "role": {
+        "summary": "Extended the study of fermentative enzymes and clarified the phosphate-linked mechanism of sugar fermentation.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["hans-von-euler-chelpin-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1929/summary/", "path": "sources/nobel-prize-chemistry-1929-summary-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "arthur-harden-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["arthur-harden"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1929/harden/facts/", "path": "sources/arthur-harden-facts-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "hans-von-euler-chelpin-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["hans-karl-august-simon-von-euler-chelpin"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1929/euler-chelpin/facts/", "path": "sources/hans-von-euler-chelpin-facts-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1929/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1929-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "arthur-harden-nobel-lecture", "title": "The Function of Phosphate in Alcoholic Fermentation", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["arthur-harden"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1929/harden/lecture/", "path": "sources/arthur-harden-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "arthur-harden-lecture-document", "title": "The Function of Phosphate in Alcoholic Fermentation", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["arthur-harden"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/harden-lecture.pdf" }] },
+    { "id": "hans-von-euler-chelpin-nobel-lecture", "title": "Fermentation of Sugars and Fermentative Enzymes", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["hans-karl-august-simon-von-euler-chelpin"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1929/euler-chelpin/lecture/", "path": "sources/hans-von-euler-chelpin-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "hans-von-euler-chelpin-lecture-document", "title": "Fermentation of Sugars and Fermentative Enzymes", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["hans-karl-august-simon-von-euler-chelpin"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/euler-chelpin-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "The Enzymes of Sugar Fermentation",
+    "one_liner": "Harden and von Euler-Chelpin revealed how enzymes, coenzymes and phosphate cooperate to ferment sugar into alcohol.",
+    "tags": ["biochemistry", "enzymes", "coenzymes", "fermentation", "phosphate"],
+    "sources": ["arthur-harden-facts", "hans-von-euler-chelpin-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Enzyme and phosphate chemistry of sugar fermentation",
+      "laureate_ids": ["arthur-harden", "hans-karl-august-simon-von-euler-chelpin"],
+      "tags": ["biochemistry", "enzymes", "coenzymes", "fermentation", "phosphate"],
+      "story": {
+        "question": { "text": "How does sugar fermentation proceed through enzymes and phosphate-containing intermediates?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Harden showed that yeast extract requires an enzyme and a coenzyme and that phosphate is essential; von Euler and his collaborators developed the phosphate-linked account of the process further.", "sources": ["arthur-harden-facts", "hans-von-euler-chelpin-facts", "ceremony-speech"] },
+        "significance": { "text": "The work supplied a more detailed account of fermentation and connected its reaction mechanism to carbohydrate metabolism in plant and animal organisms.", "sources": ["ceremony-speech"] }
+      }
+    }
+  ]
+}
