@@ -1,0 +1,219 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1946",
+  "category": "physics",
+  "year": 1946,
+  "title": "The Nobel Prize in Physics 1946",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1946 was awarded to Percy Williams Bridgman \"for the invention of an apparatus to produce extremely high pressures, and for the discoveries he made therewith in the field of high pressure physics\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "percy-williams-bridgman",
+      "name": "Percy Williams Bridgman",
+      "share": "1/1",
+      "motivation": "for the invention of an apparatus to produce extremely high pressures, and for the discoveries he made therewith in the field of high pressure physics",
+      "born": {
+        "date": "1882-04-21",
+        "country": "US"
+      },
+      "died": {
+        "date": "1961-08-20",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "At very high pressures, matter takes on other properties and forms than under ordinary conditions. When Percy Bridgman set out to study optical phenomena under high pressure in 1905, some of the equipment broke apart. When he was going to repair it, he came up with an idea for a sealing device that proved to be more effective than expected. This led him to further develop equipment that could produce extremely high pressures. This allowed the examination of the altered structure and properties of various substances and materials under high pressure."
+      },
+      "facts_source_id": "bridgman-facts",
+      "role": {
+        "summary": "Designed ultra-high-pressure apparatus and used it to investigate how materials change under extreme compression.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "presentation-speech",
+          "bridgman-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1946/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "bridgman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "percy-williams-bridgman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1946/bridgman/facts/",
+          "path": "sources/bridgman-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1946/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "bridgman-nobel-lecture",
+      "title": "General Survey of Certain Results in the Field of High-Pressure Physics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "percy-williams-bridgman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1946/bridgman/lecture/",
+          "path": "sources/bridgman-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "bridgman-lecture-document",
+      "title": "General Survey of Certain Results in the Field of High-Pressure Physics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "percy-williams-bridgman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/bridgman-lecture.pdf",
+          "path": "sources/bridgman-lecture-document_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "bridgman-biographical",
+      "title": "Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "percy-williams-bridgman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1946/bridgman/biographical/",
+          "path": "sources/bridgman-biographical_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "bridgman-banquet-speech",
+      "title": "Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "percy-williams-bridgman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1946/bridgman/speech/",
+          "path": "sources/bridgman-banquet-speech_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "High-Pressure Physics",
+    "one_liner": "A new high-pressure apparatus made the changing properties of matter under extreme compression experimentally accessible.",
+    "tags": [
+      "high-pressure-physics",
+      "materials-physics",
+      "experimental-apparatus"
+    ],
+    "sources": [
+      "summary",
+      "presentation-speech",
+      "bridgman-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Apparatus and measurements for high-pressure physics",
+      "laureate_ids": [
+        "percy-williams-bridgman"
+      ],
+      "tags": [
+        "high-pressure-physics",
+        "materials-physics",
+        "experimental-methods"
+      ],
+      "story": {
+        "question": {
+          "text": "How can pressure be raised beyond leakage-limited experimental ranges so that the properties of materials can be investigated?",
+          "sources": [
+            "presentation-speech",
+            "bridgman-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Bridgman developed a pressure-sealing method that tightened as pressure increased, then extended the apparatus and measurement techniques for much higher-pressure experiments.",
+          "sources": [
+            "presentation-speech",
+            "bridgman-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The apparatus made altered structures and physical properties of substances under very high pressure accessible to systematic investigation.",
+          "sources": [
+            "summary",
+            "presentation-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech describes higher attainable pressures and investigations of phase changes, compressibility, electrical resistance and other properties of materials.",
+            "sources": [
+              "presentation-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

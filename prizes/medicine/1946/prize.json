@@ -1,0 +1,129 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1946",
+  "category": "medicine",
+  "year": 1946,
+  "title": "The Nobel Prize in Physiology or Medicine 1946",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1946 was awarded to Hermann Joseph Muller \"for the discovery of the production of mutations by means of X-ray irradiation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "hermann-joseph-muller",
+      "name": "Hermann Joseph Muller",
+      "share": "1/1",
+      "motivation": "for the discovery of the production of mutations by means of X-ray irradiation",
+      "born": { "date": "1890-12-21", "country": "US" },
+      "died": { "date": "1967-04-05", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Indiana University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "In order to explain how organisms' genes can change, allowing species to evolve and new species to arise, a new term was coined in the late 1880s–mutation. Mutation involves sudden changes in an organism's genetic code. Herman Muller studied the hereditary characteristics of fruit flies and, in 1927, discovered that the number of genetic mutations observed in fruit flies increased when they were exposed to x-rays. He found that the higher the dose of x-rays and other ionizing radiation the flies were exposed to, the greater the number of mutations that occurred."
+      },
+      "facts_source_id": "muller-facts",
+      "role": {
+        "summary": "Established experimentally that X-ray irradiation increases heritable mutations in fruit flies.",
+        "tags": ["empirical"],
+        "sources": ["muller-facts", "presentation-speech", "muller-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1946/summary/", "path": "sources/nobel-prize-medicine-1946-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "muller-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["hermann-joseph-muller"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1946/muller/facts/", "path": "sources/muller-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1946/ceremony-speech/", "path": "sources/nobel-prize-medicine-1946-ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "muller-nobel-lecture",
+      "title": "The Production of Mutations",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["hermann-joseph-muller"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1946/muller/lecture/", "path": "sources/muller-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "muller-lecture-document",
+      "title": "The Production of Mutations",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["hermann-joseph-muller"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/muller-lecture.pdf", "path": "sources/muller-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "muller-biographical",
+      "title": "Hermann J. Muller – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": ["hermann-joseph-muller"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1946/muller/biographical/", "path": "sources/muller-biographical_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "muller-banquet-speech",
+      "title": "Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": ["hermann-joseph-muller"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1946/muller/speech/", "path": "sources/muller-banquet-speech_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "X-ray-induced mutations",
+    "one_liner": "Muller showed that X-ray irradiation raises the frequency of hereditary mutations in fruit flies.",
+    "tags": ["mutations", "x-rays", "radiation", "genetics"],
+    "sources": ["muller-facts", "presentation-speech", "muller-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "x-ray-induced-mutations",
+      "title": "Production of mutations by X-ray irradiation",
+      "laureate_ids": ["hermann-joseph-muller"],
+      "tags": ["mutations", "x-rays", "radiation", "genetics"],
+      "story": {
+        "question": {
+          "text": "Can radiation induce heritable mutations?",
+          "sources": ["muller-facts", "muller-nobel-lecture"]
+        },
+        "advance": {
+          "text": "Muller found that fruit flies exposed to X-rays had more genetic mutations, with mutation numbers increasing as the dose of X-rays and other ionizing radiation increased.",
+          "sources": ["muller-facts", "muller-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech identifies the discovery as opening new lines of research across modern heredity, applied genetics, evolution, medicine, and disease theory.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

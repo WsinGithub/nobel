@@ -1,0 +1,96 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1946",
+  "category": "chemistry",
+  "year": 1946,
+  "title": "The Nobel Prize in Chemistry 1946",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1946 was divided, one half awarded to James Batcheller Sumner \"for his discovery that enzymes can be crystallized\", the other half jointly to John Howard Northrop and Wendell Meredith Stanley \"for their preparation of enzymes and virus proteins in a pure form\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-batcheller-sumner",
+      "name": "James Batcheller Sumner",
+      "share": "1/2",
+      "motivation": "for his discovery that enzymes can be crystallized",
+      "born": { "date": "1887-11-19", "country": "US" },
+      "died": { "date": "1955-08-12", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Cornell University", "country": "US" }],
+      "work": { "official_text": "At the end of the 19th century, it became clear that biochemical processes do not necessarily require living cells, but are driven by special substances, enzymes, formed in cells. However, it remained to be seen how pure forms of these enzymes could be isolated. James Sumner studied the enzyme urease, which breaks down urea into ammonia and carbon dioxide. In 1926 he succeeded in isolating crystals with high activity from a kind of bean. Continued research indicated that the crystals were composed of a pure form of urease and that urease is a protein." },
+      "facts_source_id": "sumner-facts",
+      "role": {
+        "summary": "Crystallized urease and established that the isolated enzyme was a protein.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["sumner-facts", "speedread", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "john-howard-northrop",
+      "name": "John Howard Northrop",
+      "share": "1/4",
+      "motivation": "for their preparation of enzymes and virus proteins in a pure form",
+      "born": { "date": "1891-07-05", "country": "US" },
+      "died": { "date": "1987-05-27", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Rockefeller Institute for Medical Research", "country": "US" }],
+      "work": { "official_text": "At the end of the 19th century, it became clear that biochemical processes do not necessarily require living cells, but are driven by special substances, enzymes, formed in cells. However, it remained to be seen how pure forms of these enzymes could be isolated. After James Sumner succeeded in isolating a pure form of urease, John Northrop carried out additional research into other enzymes. Around 1929 he managed to produce pure crystals of pepsin, trypsin and chymotrypsin enzymes, which are active in the digestive process. Northrop’s research showed that these enzymes are also proteins." },
+      "facts_source_id": "northrop-facts",
+      "role": {
+        "summary": "Prepared crystalline digestive enzymes and established their protein nature through further studies.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["northrop-facts", "speedread", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "wendell-meredith-stanley",
+      "name": "Wendell Meredith Stanley",
+      "share": "1/4",
+      "motivation": "for their preparation of enzymes and virus proteins in a pure form",
+      "born": { "date": "1904-08-16", "country": "US" },
+      "died": { "date": "1971-06-15", "country": "ES" },
+      "affiliations_at_award": [{ "organization": "Rockefeller Institute for Medical Research", "country": "US" }],
+      "work": { "official_text": "Many infectious diseases are caused by viruses—very small biological particles. They are far too small to be visible under a microscope and could only be identified with the help of the symptoms they cause. Wendell Stanley studied the tobacco mosaic virus, which attacks the leaves of tobacco plants. From considerable quantities of infected tobacco leaves, he succeeded in extracting the virus in the form of pure crystals in 1935. Through further research, Stanley was able to show that the tobacco mosaic virus is composed of protein and ribonucleic acid, or RNA." },
+      "facts_source_id": "stanley-facts",
+      "role": {
+        "summary": "Isolated crystalline tobacco mosaic virus and showed its protein-and-RNA composition.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["stanley-facts", "speedread", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/summary/", "path": "sources/nobel-prize-chemistry-1946-summary_2026-07-28.html" }] },
+    { "id": "sumner-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["james-batcheller-sumner"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/sumner/facts/", "path": "sources/sumner-facts_2026-07-28.html" }] },
+    { "id": "northrop-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["john-howard-northrop"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/northrop/facts/", "path": "sources/northrop-facts_2026-07-28.html" }] },
+    { "id": "stanley-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["wendell-meredith-stanley"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/stanley/facts/", "path": "sources/stanley-facts_2026-07-28.html" }] },
+    { "id": "speedread", "title": "Speed read: Preparing pure proteins", "kind": "popular-information", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/speedread/", "path": "sources/nobel-prize-chemistry-1946-speedread_2026-07-28.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "presentation-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1946-ceremony-speech_2026-07-28.html" }] },
+    { "id": "sumner-nobel-lecture", "title": "The Chemical Nature of Enzymes", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["james-batcheller-sumner"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/sumner/lecture/", "path": "sources/sumner-nobel-lecture-page_2026-07-28.html" }] },
+    { "id": "sumner-lecture-document", "title": "The Chemical Nature of Enzymes", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["james-batcheller-sumner"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/sumner-lecture.pdf", "path": "sources/sumner-lecture_2026-07-28.pdf" }] },
+    { "id": "northrop-nobel-lecture", "title": "The Preparation of Pure Enzymes and Virus Proteins", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["john-howard-northrop"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/northrop/lecture/", "path": "sources/northrop-nobel-lecture-page_2026-07-28.html" }] },
+    { "id": "northrop-lecture-document", "title": "The Preparation of Pure Enzymes and Virus Proteins", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["john-howard-northrop"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/northrop-lecture.pdf", "path": "sources/northrop-lecture_2026-07-28.pdf" }] },
+    { "id": "stanley-nobel-lecture", "title": "The Isolation and Properties of Crystalline Tobacco Mosaic Virus", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["wendell-meredith-stanley"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/stanley/lecture/", "path": "sources/stanley-nobel-lecture-page_2026-07-28.html" }] },
+    { "id": "stanley-lecture-document", "title": "The Isolation and Properties of Crystalline Tobacco Mosaic Virus", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["wendell-meredith-stanley"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/stanley-lecture.pdf", "path": "sources/stanley-lecture_2026-07-28.pdf" }] },
+    { "id": "sumner-biographical", "title": "James B. Sumner – Biographical", "kind": "biographical", "priority": "P1", "laureate_ids": ["james-batcheller-sumner"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/sumner/biographical/", "path": "sources/sumner-biographical_2026-07-28.html" }] },
+    { "id": "northrop-biographical", "title": "John H. Northrop – Biographical", "kind": "biographical", "priority": "P1", "laureate_ids": ["john-howard-northrop"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/northrop/biographical/", "path": "sources/northrop-biographical_2026-07-28.html" }] },
+    { "id": "stanley-biographical", "title": "Wendell M. Stanley – Biographical", "kind": "biographical", "priority": "P1", "laureate_ids": ["wendell-meredith-stanley"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1946/stanley/biographical/", "path": "sources/stanley-biographical_2026-07-28.html" }] }
+  ],
+  "display": {
+    "label": "Preparing Pure Proteins",
+    "one_liner": "Three laureates made enzymes and a virus experimentally accessible by crystallizing them in pure form.",
+    "tags": ["protein-crystallization", "enzymes", "virology", "biochemistry"],
+    "sources": ["speedread", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Crystallization of enzymes and virus proteins",
+      "laureate_ids": ["james-batcheller-sumner", "john-howard-northrop", "wendell-meredith-stanley"],
+      "tags": ["protein-crystallization", "enzymes", "virus-proteins", "biochemistry"],
+      "story": {
+        "question": { "text": "Could enzymes and viruses be isolated in pure form so that their chemical nature could be studied?", "sources": ["speedread", "ceremony-speech"] },
+        "advance": { "text": "Sumner crystallized urease, Northrop extended crystallization to digestive enzymes, and Stanley crystallized tobacco mosaic virus.", "sources": ["speedread", "ceremony-speech"] },
+        "significance": { "text": "The work established experimentally accessible pure proteins and opened paths to studying enzymes, viruses, and vital processes chemically.", "sources": ["speedread", "ceremony-speech"] }
+      }
+    }
+  ]
+}
