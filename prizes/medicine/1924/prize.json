@@ -1,0 +1,211 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1924",
+  "category": "medicine",
+  "year": 1924,
+  "title": "The Nobel Prize in Physiology or Medicine 1924",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1924 was awarded to Willem Einthoven \"for his discovery of the mechanism of the electrocardiogram\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "willem-einthoven",
+      "name": "Willem Einthoven",
+      "share": "1/1",
+      "motivation": "for his discovery of the mechanism of the electrocardiogram",
+      "born": {
+        "date": "1860-05-21",
+        "country": "ID"
+      },
+      "died": {
+        "date": "1927-09-29",
+        "country": "NL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Leiden University",
+          "country": "NL"
+        }
+      ],
+      "work": {
+        "official_text": "In the later half of the 1800s doctors discovered that heartbeats create weak electrical currents on the body's surface. A diagram showing how these currents vary (an electrocardiogram or ECG) provides a picture of how a heart is functioning. Willem Einthoven developed doctors' ability to depict the heart and its parts, functions, and illnesses using ECGs. One key to this progress was the string galvanometer, which precisely measures tiny currents, constructed by Einthoven in 1903."
+      },
+      "facts_source_id": "einthoven-facts",
+      "role": {
+        "summary": "Developed the string galvanometer and established electrocardiographic measurement of the heart.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "einthoven-facts",
+          "presentation-speech",
+          "einthoven-biographical"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1924/summary/",
+          "path": "sources/nobel-prize-medicine-1924-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "einthoven-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "willem-einthoven"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1924/einthoven/facts/",
+          "path": "sources/einthoven-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1924/ceremony-speech/",
+          "path": "sources/medicine-1924-ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "einthoven-nobel-lecture",
+      "title": "The String Galvanometer and the Measurement of the Action Currents of the Heart",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "willem-einthoven"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1924/einthoven/lecture/",
+          "path": "sources/einthoven-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "einthoven-lecture-document",
+      "title": "The String Galvanometer and the Measurement of the Action Currents of the Heart",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "willem-einthoven"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/einthoven-lecture.pdf",
+          "path": "sources/einthoven-nobel-lecture_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "einthoven-banquet-speech",
+      "title": "Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P2",
+      "laureate_ids": [
+        "willem-einthoven"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "de",
+          "url": "https://www.nobelprize.org/prizes/medicine/1924/einthoven/speech/",
+          "path": "sources/einthoven-banquet-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "einthoven-biographical",
+      "title": "Biographical",
+      "kind": "education-and-career-enrichment",
+      "priority": "P2",
+      "laureate_ids": [
+        "willem-einthoven"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1924/einthoven/biographical/",
+          "path": "sources/einthoven-biographical_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "String galvanometer and electrocardiography",
+    "one_liner": "Einthoven made the heart's weak electrical currents measurable and used electrocardiograms to study its function and disease.",
+    "tags": [
+      "cardiac-physiology",
+      "electrocardiography",
+      "medical-instrumentation"
+    ],
+    "sources": [
+      "einthoven-facts",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "electrocardiographic-measurement-of-the-heart",
+      "title": "Electrocardiographic measurement of the heart",
+      "laureate_ids": [
+        "willem-einthoven"
+      ],
+      "tags": [
+        "cardiac-physiology",
+        "electrocardiography",
+        "medical-instrumentation"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the weak electrical currents associated with heartbeats be measured and recorded?",
+          "sources": [
+            "einthoven-facts",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Einthoven used the string galvanometer to directly record the heart's electrical potential variations and developed the electrocardiogram's measurement and interpretation.",
+          "sources": [
+            "presentation-speech",
+            "einthoven-biographical"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech says the method met a clinical need and showed that different forms of heart disease appear characteristically in the electrocardiogram.",
+          "sources": [
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1924",
+  "category": "physics",
+  "year": 1924,
+  "title": "The Nobel Prize in Physics 1924",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1924 was awarded to Karl Manne Georg Siegbahn \"for his discoveries and research in the field of X-ray spectroscopy\"",
+    "notes": [
+      {
+        "text": "Manne Siegbahn received his Nobel Prize one year later, in 1925. During the selection process in 1924, the Nobel Committee for Physics decided that none of the year's nominations met the criteria as outlined in the will of Alfred Nobel. According to the Nobel Foundation's statutes, the Nobel Prize can in such a case be reserved until the following year, and this statute was then applied. Manne Siegbahn therefore received his Nobel Prize for 1924 one year later, in 1925.",
+        "sources": [
+          "summary"
+        ]
+      }
+    ],
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "karl-manne-georg-siegbahn",
+      "name": "Karl Manne Georg Siegbahn",
+      "share": "1/1",
+      "motivation": "for his discoveries and research in the field of X-ray spectroscopy",
+      "born": {
+        "date": "1886-12-03",
+        "country": "SE"
+      },
+      "died": {
+        "date": "1978-09-26",
+        "country": "SE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Uppsala University",
+          "country": "SE"
+        }
+      ],
+      "work": {
+        "official_text": "A few years after the discovery of X-rays, Charles Barkla showed that compounds exposed to X-rays emitted secondary X-rays with wavelengths that were characteristic of different elements. After studying a number of elements, Henry Moseley was able to add to and revise the periodic table. Manne Siegbahn developed apparatus and methods for improving accuracy when mapping x-ray spectra. This advance proved important in the development of atomic and quantum physics."
+      },
+      "facts_source_id": "manne-siegbahn-facts",
+      "role": {
+        "summary": "Developed precision apparatus and methods for mapping X-ray spectra more accurately.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "manne-siegbahn-facts"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1924/summary/",
+          "path": "sources/nobel-prize-physics-1924-summary-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "manne-siegbahn-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "karl-manne-georg-siegbahn"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1924/siegbahn/facts/",
+          "path": "sources/manne-siegbahn-facts-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "manne-siegbahn-nobel-lecture",
+      "title": "The X-ray Spectra and the Structure of the Atoms",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "karl-manne-georg-siegbahn"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1924/siegbahn/lecture/",
+          "path": "sources/manne-siegbahn-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "manne-siegbahn-lecture-document",
+      "title": "The X-ray Spectra and the Structure of the Atoms",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "karl-manne-georg-siegbahn"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/siegbahn-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Precision X-ray spectroscopy",
+    "one_liner": "Siegbahn improved the apparatus and methods for mapping X-ray spectra, strengthening the empirical basis for atomic and quantum physics.",
+    "tags": [
+      "x-ray-spectroscopy",
+      "atomic-physics",
+      "quantum-physics",
+      "precision-measurement"
+    ],
+    "sources": [
+      "manne-siegbahn-facts"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Accurate mapping of X-ray spectra",
+      "laureate_ids": [
+        "karl-manne-georg-siegbahn"
+      ],
+      "tags": [
+        "x-ray-spectroscopy",
+        "atomic-physics",
+        "precision-measurement"
+      ],
+      "story": {
+        "question": {
+          "text": "How can X-ray spectra be mapped accurately enough to investigate the atoms that emit them?",
+          "sources": [
+            "manne-siegbahn-facts"
+          ]
+        },
+        "advance": {
+          "text": "Siegbahn developed apparatus and methods for improving accuracy when mapping x-ray spectra.",
+          "sources": [
+            "manne-siegbahn-facts"
+          ]
+        },
+        "significance": {
+          "text": "The improved mapping proved important in the development of atomic and quantum physics.",
+          "sources": [
+            "manne-siegbahn-facts"
+          ]
+        }
+      }
+    }
+  ]
+}
