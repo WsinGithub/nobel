@@ -1,0 +1,118 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1949",
+  "category": "chemistry",
+  "year": 1949,
+  "title": "The Nobel Prize in Chemistry 1949",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1949 was awarded to William Francis Giauque \"for his contributions in the field of chemical thermodynamics, particularly concerning the behaviour of substances at extremely low temperatures\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "william-francis-giauque",
+      "name": "William Francis Giauque",
+      "share": "1/1",
+      "motivation": "for his contributions in the field of chemical thermodynamics, particularly concerning the behaviour of substances at extremely low temperatures",
+      "born": { "date": "1895-05-12", "country": "CA" },
+      "died": { "date": "1982-03-28", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California, Berkeley", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Thermodynamics is about heat and its transformation into other forms of energy—basically involving statistical descriptions of atomic and molecular movements. An important but difficult to grasp concept in thermodynamics is entropy, which is a measure of disorder in a system. The third law of thermodynamics states that the entropy in a perfect crystal is zero when the absolute temperature is zero. In 1933 William Giauque used a magnetic field to attain an extremely low temperature and was able provide evidence for the law’s validity."
+      },
+      "facts_source_id": "giauque-facts",
+      "role": {
+        "summary": "Developed low-temperature experimental methods and precise entropy measurements that established the third law of thermodynamics.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["giauque-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1949/summary/", "path": "sources/nobel-prize-chemistry-1949-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "giauque-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["william-francis-giauque"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1949/giauque/facts/", "path": "sources/giauque-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "giauque-nobel-lecture",
+      "title": "Some Consequences of Low Temperature Research in Chemical Thermodynamics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["william-francis-giauque"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1949/giauque/lecture/", "path": "sources/giauque-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "giauque-lecture-document",
+      "title": "Some Consequences of Low Temperature Research in Chemical Thermodynamics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["william-francis-giauque"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/giauque-lecture.pdf", "path": "sources/giauque-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "giauque-biographical",
+      "title": "William F. Giauque – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": ["william-francis-giauque"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1949/giauque/biographical/", "path": "sources/giauque-biographical_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1949/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1949-presentation-speech_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Low-Temperature Thermodynamics",
+    "one_liner": "William Francis Giauque developed experimental methods for studying chemical thermodynamics near absolute zero, enabling precise entropy measurements and establishing the third law.",
+    "tags": ["chemical-thermodynamics", "entropy", "low-temperatures", "third-law"],
+    "sources": ["giauque-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Low-temperature studies of entropy and the third law",
+      "laureate_ids": ["william-francis-giauque"],
+      "tags": ["chemical-thermodynamics", "entropy", "third-law", "magnetic-cooling", "low-temperatures"],
+      "story": {
+        "question": {
+          "text": "How can chemical affinity and equilibrium be calculated accurately from entropy at the lowest temperatures?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Giauque developed magnetic cooling and other precise low-temperature methods, enabling entropy measurements and a decisive test of the third law.",
+          "sources": ["giauque-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The work established the third law of thermodynamics and made accurate calculation of chemical equilibria possible in principle.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

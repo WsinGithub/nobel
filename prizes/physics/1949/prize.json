@@ -1,0 +1,180 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1949",
+  "category": "physics",
+  "year": 1949,
+  "title": "The Nobel Prize in Physics 1949",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1949 was awarded to Hideki Yukawa \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "hideki-yukawa",
+      "name": "Hideki Yukawa",
+      "share": "1/1",
+      "motivation": "for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces",
+      "born": {
+        "date": "1907-01-23",
+        "country": "JP"
+      },
+      "died": {
+        "date": "1981-09-08",
+        "country": "JP"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Columbia University",
+          "country": "US"
+        },
+        {
+          "organization": "Kyoto University",
+          "country": "JP"
+        }
+      ],
+      "work": {
+        "official_text": "Atomic nuclei consist of protons and neutrons held together by a strong force. Hideki Yukawa assumed that this force is borne by particles and that there is a relationship between the range of the force and the mass of the force-bearing particle. In 1934, Yukawa predicted that this particle should have a mass about 200 times that of an electron. He called this particle a “meson”. Mesons’ existence was verified in later experiments."
+      },
+      "facts_source_id": "yukawa-facts",
+      "role": {
+        "summary": "Predicted a meson as the force-bearing particle responsible for nuclear forces.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "yukawa-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1949/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "yukawa-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "hideki-yukawa"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1949/yukawa/facts/",
+          "path": "sources/yukawa-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1949/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "yukawa-nobel-lecture",
+      "title": "Meson Theory in Its Developments",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "hideki-yukawa"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1949/yukawa/lecture/",
+          "path": "sources/yukawa-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "yukawa-lecture-document",
+      "title": "Meson Theory in Its Developments",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "hideki-yukawa"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/yukawa-lecture.pdf",
+          "path": "sources/yukawa-lecture-document_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Meson Theory",
+    "one_liner": "A predicted force-bearing particle offered an explanation for the strong force binding atomic nuclei.",
+    "tags": [
+      "nuclear-physics",
+      "particle-physics",
+      "mesons",
+      "theoretical-physics"
+    ],
+    "sources": [
+      "summary",
+      "ceremony-speech",
+      "yukawa-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Meson theory of nuclear forces",
+      "laureate_ids": [
+        "hideki-yukawa"
+      ],
+      "tags": [
+        "nuclear-forces",
+        "mesons",
+        "elementary-particles"
+      ],
+      "story": {
+        "question": {
+          "text": "What accounts for the short-range forces that bind protons and neutrons in atomic nuclei?",
+          "sources": [
+            "ceremony-speech",
+            "yukawa-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Yukawa predicted mesons and essential properties for these new particles from a theoretical investigation of nuclear forces.",
+          "sources": [
+            "ceremony-speech",
+            "yukawa-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The prediction guided theoretical and experimental work on atomic nuclei and cosmic rays, and later experiments supported its essential ideas.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

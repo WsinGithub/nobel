@@ -1,0 +1,265 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1949",
+  "category": "medicine",
+  "year": 1949,
+  "title": "The Nobel Prize in Physiology or Medicine 1949",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1949 was divided equally between Walter Rudolf Hess \"for his discovery of the functional organization of the interbrain as a coordinator of the activities of the internal organs\" and António Caetano de Abreu Freire Egas Moniz \"for his discovery of the therapeutic value of leucotomy in certain psychoses\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "walter-rudolf-hess",
+      "name": "Walter Rudolf Hess",
+      "share": "1/2",
+      "motivation": "for his discovery of the functional organization of the interbrain as a coordinator of the activities of the internal organs",
+      "born": {
+        "date": "1881-03-17",
+        "country": "CH"
+      },
+      "died": {
+        "date": "1973-08-12",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Zurich",
+          "country": "CH"
+        }
+      ],
+      "work": {
+        "official_text": "The diencephalon of both human and animal brains has cells that govern many behaviors. During the 1930s Walter Hess inserted a narrow metal thread into different parts of anesthetized cats’ hypothalamus, an area on the underside of the diencephalon. When the cats awoke, he could trigger different behaviors with weak electrical impulses to different parts of the hypothalamus—not just simple reactions but complex behaviors. Among other things, the cats could be made to display defensive and aggressive behaviors and to curl up and go to sleep."
+      },
+      "role": {
+        "summary": "Mapped diencephalic control of internal organs through localized stimulation and lesion experiments.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "hess-facts",
+          "ceremony-speech",
+          "hess-lecture"
+        ]
+      },
+      "facts_source_id": "hess-facts"
+    },
+    {
+      "id": "antonio-caetano-de-abreu-freire-egas-moniz",
+      "name": "António Caetano de Abreu Freire Egas Moniz",
+      "share": "1/2",
+      "motivation": "for his discovery of the therapeutic value of leucotomy in certain psychoses",
+      "born": {
+        "date": "1874-11-29",
+        "country": "PT"
+      },
+      "died": {
+        "date": "1955-12-13",
+        "country": "PT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Lisbon",
+          "country": "PT"
+        },
+        {
+          "organization": "Neurological Institute",
+          "country": "PT"
+        }
+      ],
+      "work": {
+        "official_text": "To feel good mentally, nerve impulses in the brain have to function properly. In the mid-1930s Egas Moniz introduced lobotomy, a surgical operation involving an incision into the prefrontal lobe to mitigate severe symptoms of serious mental illnesses. The operation was widespread during the 1940s and 1950s, but it became apparent that it could lead to serious personality changes. The use of lobotomies declined drastically when medications for mental illness were developed during the 1950s."
+      },
+      "role": {
+        "summary": "Developed prefrontal leucotomy as an operative approach to severe psychiatric symptoms.",
+        "tags": [
+          "engineering"
+        ],
+        "sources": [
+          "moniz-facts",
+          "ceremony-speech"
+        ]
+      },
+      "facts_source_id": "moniz-facts"
+    }
+  ],
+  "display": {
+    "label": "Brain function and clinical intervention",
+    "one_liner": "Research connected the localisation of brain function to autonomic coordination and a then-new psychiatric operation.",
+    "tags": [
+      "diencephalon",
+      "autonomic-nervous-system",
+      "brain-localisation",
+      "leucotomy"
+    ],
+    "sources": [
+      "hess-facts",
+      "moniz-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "diencephalic-autonomic-coordination",
+      "title": "Diencephalic coordination of internal organs",
+      "laureate_ids": [
+        "walter-rudolf-hess"
+      ],
+      "tags": [
+        "diencephalon",
+        "autonomic-nervous-system",
+        "brain-localisation"
+      ],
+      "story": {
+        "question": {
+          "text": "How are autonomic functions and related bodily responses organised in the brain?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Hess used localized stimulation and lesion experiments to map diencephalic functions and their coordinated responses.",
+          "sources": [
+            "hess-facts",
+            "ceremony-speech",
+            "hess-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The work supplied detailed localization of higher autonomic centres and their coordination with skeletal-muscle responses.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    },
+    {
+      "id": "prefrontal-leucotomy",
+      "title": "Prefrontal leucotomy for psychiatric symptoms",
+      "laureate_ids": [
+        "antonio-caetano-de-abreu-freire-egas-moniz"
+      ],
+      "tags": [
+        "psychiatry",
+        "prefrontal-lobe",
+        "leucotomy"
+      ],
+      "story": {
+        "question": {
+          "text": "Could interruption of frontal-lobe connections relieve severe psychiatric symptoms associated with affective tension?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Moniz developed an operative method to interrupt frontal-lobe connections through the white matter.",
+          "sources": [
+            "ceremony-speech",
+            "moniz-facts"
+          ]
+        },
+        "significance": {
+          "text": "The official account records therapeutic use alongside serious personality changes that later limited the operation.",
+          "sources": [
+            "moniz-facts"
+          ]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1949/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "hess-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "walter-rudolf-hess"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1949/hess/facts/",
+          "path": "sources/hess_facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "moniz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "antonio-caetano-de-abreu-freire-egas-moniz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1949/moniz/facts/",
+          "path": "sources/moniz_facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "kind": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1949/ceremony-speech/",
+          "path": "sources/presentation_speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "hess-lecture",
+      "kind": "nobel-lecture",
+      "title": "The Central Control of the Activity of Internal Organs",
+      "priority": "P1",
+      "laureate_ids": [
+        "walter-rudolf-hess"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1949/hess/lecture/",
+          "path": "sources/hess_lecture_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "moniz-lecture",
+      "kind": "lecture-unavailable",
+      "title": "No Lecture was delivered by Professor E. Moniz.",
+      "priority": "P1",
+      "laureate_ids": [
+        "antonio-caetano-de-abreu-freire-egas-moniz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1949/moniz/lecture/",
+          "path": "sources/moniz_lecture_2026-07-28.html"
+        }
+      ]
+    }
+  ]
+}
