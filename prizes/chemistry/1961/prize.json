@@ -1,0 +1,125 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1961",
+  "category": "chemistry",
+  "year": 1961,
+  "title": "The Nobel Prize in Chemistry 1961",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1961 was awarded to Melvin Calvin \"for his research on the carbon dioxide assimilation in plants\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "melvin-calvin",
+      "name": "Melvin Calvin",
+      "share": "1/1",
+      "motivation": "for his research on the carbon dioxide assimilation in plants",
+      "born": { "date": "1911-04-08", "country": "US" },
+      "died": { "date": "1997-01-08", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California, Berkeley", "country": "US" }
+      ],
+      "work": {
+        "official_text": "One of the most fundamental processes of life is photosynthesis. Green plants use energy from sunlight to make carbohydrates out of water and carbon dioxide in the air. Through studies during the early 1950s, particularly of single-cell green algae, Melvin Calvin and his colleagues traced the path taken by carbon through different stages of photosynthesis. For this they made use of tools such as radioactive isotopes and chromatography. Their findings included insight into the important role played by phosphorous compounds during the composition of carbohydrates."
+      },
+      "facts_source_id": "calvin-facts",
+      "role": {
+        "summary": "Traced carbon through photosynthesis with radioactive-isotope labelling and chromatographic separation, establishing carbon-dioxide fixation and its intermediates.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["ceremony-speech", "calvin-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1961/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "calvin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["melvin-calvin"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1961/calvin/facts/", "path": "sources/calvin-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1961/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "calvin-nobel-lecture",
+      "title": "The Path of Carbon in Photosynthesis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["melvin-calvin"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1961/calvin/lecture/", "path": "sources/calvin-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "calvin-lecture-document",
+      "title": "The Path of Carbon in Photosynthesis",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["melvin-calvin"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2017/03/calvin-lecture.pdf", "path": "sources/calvin-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "overview-image",
+      "title": "Melvin Calvin",
+      "kind": "image",
+      "priority": "P1",
+      "laureate_ids": ["melvin-calvin"],
+      "representations": [
+        { "format": "jpg", "language": "en", "url": "https://www.nobelprize.org/images/calvin-13145-landscape-medium.jpg" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Mapping carbon through photosynthesis",
+    "one_liner": "Calvin traced carbon from atmospheric carbon dioxide through the reactions that make plant carbohydrates, clarifying a central biochemical process.",
+    "tags": ["photosynthesis", "carbon-dioxide-assimilation", "carbon-14", "chromatography"],
+    "sources": ["ceremony-speech", "calvin-nobel-lecture"],
+    "figure": {
+      "path": "sources/calvin-13145-landscape-medium_2026-07-28.jpg",
+      "source_id": "overview-image",
+      "alt": "Melvin Calvin, recipient of the 1961 Nobel Prize in Chemistry.",
+      "caption": "Melvin Calvin.",
+      "credit": "Photo: Berkeley, CA. Nobel Foundation archive"
+    }
+  },
+  "contributions": [
+    {
+      "title": "Tracing the path of carbon in photosynthesis",
+      "laureate_ids": ["melvin-calvin"],
+      "tags": ["photosynthesis", "carbon-dioxide-assimilation", "carbon-14", "chromatography"],
+      "story": {
+        "question": {
+          "text": "What happens to carbon dioxide after a green plant takes it up, and how is it converted into carbohydrates?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Calvin combined carbon-14 isotopic labelling with chromatography to track carbon from carbon dioxide to assimilation products, identifying fixation to a ribulose derivative and the formation of phosphoglyceric acid.",
+          "sources": ["ceremony-speech", "calvin-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The work clarified the path from the primary assimilation product to carbohydrates and showed an intimate connection between photosynthesis and carbohydrate metabolism.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

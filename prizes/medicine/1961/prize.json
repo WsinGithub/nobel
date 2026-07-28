@@ -1,0 +1,97 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1961",
+  "category": "medicine",
+  "year": 1961,
+  "title": "The Nobel Prize in Physiology or Medicine 1961",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1961 was awarded to Georg von Békésy \"for his discoveries of the physical mechanism of stimulation within the cochlea\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Mechanics of hearing in the inner ear",
+    "one_liner": "Georg von Békésy established how vibrations travel along the cochlea and turn sound frequency into spatial patterns of stimulation.",
+    "tags": ["hearing", "cochlea", "auditory-physiology", "travelling-waves"],
+    "sources": ["bekesy-facts", "ceremony-speech"]
+  },
+  "laureates": [
+    {
+      "id": "georg-von-bekesy",
+      "name": "Georg von Békésy",
+      "share": "1/1",
+      "motivation": "for his discoveries of the physical mechanism of stimulation within the cochlea",
+      "born": {"date": "1899-06-03", "country": "HU"},
+      "died": {"date": "1972-06-13", "country": "US"},
+      "affiliations_at_award": [{"organization": "Harvard University", "country": "US"}],
+      "work": {
+        "official_text": "Our hearing works because sound waves from the surrounding world are converted in the ear into vibrations in membranes and bones. These are further converted into electrical impulses that are passed on to the brain, resulting in auditory impressions. In a series of studies from 1940 to the 1960s, Georg von Békésy clarified how processes in the cochlea in the inner ear proceed, in part by studying vibrations in membranes with the help of a microscope and sequences of photographs as well as by measuring variations in electrical charges in the receptors."
+      },
+      "role": {
+        "summary": "Measured and explained the travelling-wave mechanics through which the cochlea analyses sound frequency.",
+        "tags": ["empirical", "conceptual", "engineering"],
+        "sources": ["bekesy-facts", "ceremony-speech", "bekesy-lecture"]
+      },
+      "facts_source_id": "bekesy-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "physical-mechanism-of-cochlear-stimulation",
+      "title": "Physical mechanism of stimulation within the cochlea",
+      "laureate_ids": ["georg-von-bekesy"],
+      "tags": ["cochlea", "hearing", "sound-frequency", "travelling-wave"],
+      "story": {
+        "question": {
+          "text": "How do vibrations reaching the inner ear produce frequency-specific stimulation?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Von Békésy recorded the delicate mechanical events in the ear and showed how a wave travels along the basilar membrane, with its maximum position depending on sound frequency.",
+          "sources": ["ceremony-speech"]
+        },
+        "significance": {
+          "text": "His work provided a mechanical picture of the cochlea as a frequency analyzer and influenced audiology and its clinical application.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1961/summary/", "path": "sources/summary_2026-07-28.html"}]
+    },
+    {
+      "id": "bekesy-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["georg-von-bekesy"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1961/bekesy/facts/", "path": "sources/bekesy-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1961/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html"}]
+    },
+    {
+      "id": "bekesy-lecture",
+      "title": "Concerning the pleasures of observing, and the mechanics of the inner ear",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["georg-von-bekesy"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1961/bekesy/lecture/", "path": "sources/bekesy-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "bekesy-lecture-document",
+      "title": "Concerning the pleasures of observing, and the mechanics of the inner ear",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["georg-von-bekesy"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bekesy-lecture.pdf", "path": "sources/bekesy-lecture_2026-07-28.pdf"}]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1961",
+  "category": "physics",
+  "year": 1961,
+  "title": "The Nobel Prize in Physics 1961",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1961 was divided equally between Robert Hofstadter \"for his pioneering studies of electron scattering in atomic nuclei and for his thereby achieved discoveries concerning the structure of the nucleons\" and Rudolf Ludwig Mössbauer \"for his researches concerning the resonance absorption of gamma radiation and his discovery in this connection of the effect which bears his name\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-hofstadter",
+      "name": "Robert Hofstadter",
+      "share": "1/2",
+      "motivation": "for his pioneering studies of electron scattering in atomic nuclei and for his thereby achieved discoveries concerning the structure of the nucleons",
+      "born": { "date": "1915-02-05", "country": "US" },
+      "died": { "date": "1990-11-17", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Stanford University", "country": "US" }],
+      "work": { "official_text": "Matter is composed of atoms with small nuclei surrounded by electrons. Robert Hofstadter developed apparatus for studying nuclei’s internal structure. A high-energy electron beam from an accelerator was directed towards nuclei and by examining the scattering of the electrons, he could investigate how charges were distributed. He could also investigate how the magnetic moment within the nuclei’s protons and neutrons was distributed. Nuclei were thereby proven not to be homogeneous, but to have internal structures." },
+      "facts_source_id": "hofstadter-facts",
+      "role": {
+        "summary": "Developed high-energy electron-scattering apparatus and measurements that revealed nuclear and nucleon structure.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["hofstadter-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "rudolf-ludwig-mossbauer",
+      "name": "Rudolf Ludwig Mössbauer",
+      "share": "1/2",
+      "motivation": "for his researches concerning the resonance absorption of gamma radiation and his discovery in this connection of the effect which bears his name",
+      "born": { "date": "1929-01-31", "country": "DE" },
+      "died": { "date": "2011-09-14" },
+      "affiliations_at_award": [
+        { "organization": "Technical University", "country": "DE" },
+        { "organization": "California Institute of Technology (Caltech)", "country": "US" }
+      ],
+      "work": { "official_text": "According to the principles of quantum physics, the atomic nucleus and surrounding electrons can have only fixed energy levels. When there are transitions among energy levels in the atomic nucleus, high-energy photons known as gamma rays are emitted and absorbed. In a gas a recoil effect occurs when an atom emits a photon. In 1958 Rudolf Mössbauer discovered that the recoil can be eliminated if the atoms are embedded in a crystal structure. This opened up opportunities to study energy levels in atomic nuclei and how these are affected by their surroundings and various phenomena." },
+      "facts_source_id": "mossbauer-facts",
+      "role": {
+        "summary": "Experimentally discovered and theoretically explained recoilless nuclear resonance absorption in solids.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["mossbauer-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1961/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }] },
+    { "id": "hofstadter-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["robert-hofstadter"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1961/hofstadter/facts/", "path": "sources/hofstadter-facts-browser-text_2026-07-28.html" }] },
+    { "id": "mossbauer-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["rudolf-ludwig-mossbauer"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1961/mossbauer/facts/", "path": "sources/mossbauer-facts-browser-text_2026-07-28.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1961/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }] },
+    { "id": "hofstadter-nobel-lecture", "title": "The electron-scattering method and its application to the structure of nuclei and nucleons", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["robert-hofstadter"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1961/hofstadter/lecture/", "path": "sources/hofstadter-nobel-lecture-page-browser-text_2026-07-28.html" }] },
+    { "id": "hofstadter-lecture-document", "title": "The electron-scattering method and its application to the structure of nuclei and nucleons", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["robert-hofstadter"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hofstadter-lecture.pdf" }] },
+    { "id": "mossbauer-nobel-lecture", "title": "Recoilless Nuclear Resonance Absorption of Gamma Radiation", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["rudolf-ludwig-mossbauer"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1961/mossbauer/lecture/", "path": "sources/mossbauer-nobel-lecture-page-browser-text_2026-07-28.html" }] },
+    { "id": "mossbauer-lecture-document", "title": "Recoilless Nuclear Resonance Absorption of Gamma Radiation", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["rudolf-ludwig-mossbauer"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/mossbauer-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Probing Nuclear Structure",
+    "one_liner": "Hofstadter’s electron scattering and Mössbauer’s recoilless gamma-ray resonance opened precise new ways to investigate atomic nuclei.",
+    "tags": ["nuclear-physics", "electron-scattering", "gamma-ray-resonance"],
+    "sources": ["hofstadter-facts", "mossbauer-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Electron scattering reveals nuclear and nucleon structure",
+      "laureate_ids": ["robert-hofstadter"],
+      "tags": ["nuclear-physics", "electron-scattering", "nucleon-structure"],
+      "story": {
+        "question": { "text": "How could the internal structure of atomic nuclei and individual nucleons be investigated?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Hofstadter used very high-energy electrons, magnetic spectrometers, and scattering measurements to determine charge distributions in nuclei and magnetic-moment distributions in nucleons.", "sources": ["ceremony-speech", "hofstadter-facts"] },
+        "significance": { "text": "The measurements opened fundamentally new aspects on nucleon properties and were confirmed by similar experiments.", "sources": ["ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Recoilless nuclear resonance absorption",
+      "laureate_ids": ["rudolf-ludwig-mossbauer"],
+      "tags": ["nuclear-physics", "gamma-rays", "mossbauer-effect"],
+      "story": {
+        "question": { "text": "How could resonance absorption of gamma radiation by identical nuclei be studied without recoil destroying the resonance?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Mössbauer discovered experimentally and showed theoretically that atoms bound in a solid can emit part of their radiation without frequency change, allowing resonance absorption to be studied directly.", "sources": ["ceremony-speech", "mossbauer-facts"] },
+        "significance": { "text": "The very sharp resonance enabled laboratory tests of consequences of Einstein’s theory of relativity and studies of nuclear energy-level shifts in solids.", "sources": ["ceremony-speech"] }
+      }
+    }
+  ]
+}
