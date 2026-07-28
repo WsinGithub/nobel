@@ -1,0 +1,174 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1965",
+  "category": "medicine",
+  "year": 1965,
+  "title": "The Nobel Prize in Physiology or Medicine 1965",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1965 was awarded jointly to François Jacob, André Lwoff and Jacques Monod \"for their discoveries concerning genetic control of enzyme and virus synthesis\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Genetic regulation in cells and viruses",
+    "one_liner": "Jacob, Lwoff and Monod uncovered principles by which genes regulate enzyme and virus synthesis.",
+    "tags": ["gene-regulation", "molecular-biology", "enzymes", "viruses"],
+    "sources": ["ceremony-speech", "jacob-facts", "lwoff-facts", "monod-facts"]
+  },
+  "laureates": [
+    {
+      "id": "francois-jacob",
+      "name": "François Jacob",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning genetic control of enzyme and virus synthesis",
+      "born": {"date": "1920-06-17", "country": "FR"},
+      "died": {"date": "2013-04-19", "country": "FR"},
+      "affiliations_at_award": [{"organization": "Institut Pasteur", "country": "FR"}],
+      "work": {
+        "official_text": "The biochemical processes that take place within an organism's cells are controlled by the genes found inside DNA molecules. François Jacob and Jacques Monod proved how the genetic information is converted during the formation of proteins by means of a messenger, which proved to the substance we now know as RNA. Different cells work in different ways at different times, however. This too is regulated by genes. In the early 1960s Monod and Jacob mapped the intricate processes that determine how genes are expressed or suppressed in a self-regulating process."
+      },
+      "role": {
+        "summary": "Helped establish how genes are expressed or suppressed during protein formation.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["jacob-facts", "ceremony-speech", "jacob-lecture"]
+      },
+      "facts_source_id": "jacob-facts"
+    },
+    {
+      "id": "andre-lwoff",
+      "name": "André Lwoff",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning genetic control of enzyme and virus synthesis",
+      "born": {"date": "1902-05-08", "country": "FR"},
+      "died": {"date": "1994-09-30", "country": "FR"},
+      "affiliations_at_award": [{"organization": "Institut Pasteur", "country": "FR"}],
+      "work": {
+        "official_text": "Bacteriophages are viruses that attach themselves to bacteria, emptying their genetic material into them. At times, many new phage are created quickly, while at other times, new phage are formed only several bacterial generations later. In the early 1950s André Lwoff successfully explained how this process, known as lysogeny, works. The bacteriophage's genes are incorporated into the bacteria's genetic material, but remain latent until a trigger factor causes new phage to be formed. Lwoff also showed that ultraviolet light can be one such factor."
+      },
+      "role": {
+        "summary": "Explained lysogeny and showed that ultraviolet light can trigger latent phage production.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["lwoff-facts", "ceremony-speech", "lwoff-lecture"]
+      },
+      "facts_source_id": "lwoff-facts"
+    },
+    {
+      "id": "jacques-monod",
+      "name": "Jacques Monod",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning genetic control of enzyme and virus synthesis",
+      "born": {"date": "1910-02-09", "country": "FR"},
+      "died": {"date": "1976-05-31", "country": "FR"},
+      "affiliations_at_award": [{"organization": "Institut Pasteur", "country": "FR"}],
+      "work": {
+        "official_text": "The biochemical processes that take place within an organism's cells are controlled by the genes found inside DNA molecules. Jacques Monod and François Jacob proved how the genetic information is converted during the formation of proteins by means of a messenger, which proved to the substance we now know as RNA. Different cells work in different ways at different times, however. This too is regulated by genes. In the early 1960s Monod and Jacob mapped the intricate processes that determine how genes are expressed or suppressed in a self-regulating process."
+      },
+      "role": {
+        "summary": "Helped establish how genetic information is converted during protein formation and how genes are regulated.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["monod-facts", "ceremony-speech", "monod-lecture"]
+      },
+      "facts_source_id": "monod-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "genetic-control-of-enzyme-and-virus-synthesis",
+      "title": "Genetic control of enzyme and virus synthesis",
+      "laureate_ids": ["francois-jacob", "andre-lwoff", "jacques-monod"],
+      "tags": ["gene-regulation", "enzyme-synthesis", "virus-synthesis", "lysogeny"],
+      "story": {
+        "question": {
+          "text": "How are enzyme and virus synthesis controlled by genes?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Lwoff explained lysogeny, while Jacob and Monod showed how genetic information is converted during protein formation and mapped processes that control gene expression or suppression.",
+          "sources": ["jacob-facts", "lwoff-facts", "monod-facts"]
+        },
+        "significance": {
+          "text": "The discoveries gave a strong impetus to research across biology and made it possible to investigate how such mechanisms might be mastered for practical medicine.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1965/summary/", "path": "sources/summary_2026-07-28.html"}]
+    },
+    {
+      "id": "jacob-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["francois-jacob"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1965/jacob/facts/", "path": "sources/jacob-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "lwoff-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["andre-lwoff"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1965/lwoff/facts/", "path": "sources/lwoff-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "monod-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["jacques-monod"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1965/monod/facts/", "path": "sources/monod-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1965/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html"}]
+    },
+    {
+      "id": "jacob-lecture",
+      "title": "Genetics of the Bacterial Cell",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["francois-jacob"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1965/jacob/lecture/", "path": "sources/jacob-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "jacob-lecture-document",
+      "title": "Genetics of the Bacterial Cell",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["francois-jacob"],
+      "representations": [
+        {"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/jacob-lecture.pdf", "path": "sources/jacob-lecture_2026-07-28.pdf"},
+        {"format": "pdf", "language": "fr", "url": "https://www.nobelprize.org/uploads/2018/06/jacob_lecture_fr.pdf", "path": "sources/jacob-lecture-fr_2026-07-28.pdf"}
+      ]
+    },
+    {
+      "id": "lwoff-lecture",
+      "title": "Interaction among Virus, Cell, and Organism",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["andre-lwoff"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1965/lwoff/lecture/", "path": "sources/lwoff-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "monod-lecture",
+      "title": "From Enzymatic Adaption to Allosteric Transitions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["jacques-monod"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1965/monod/lecture/", "path": "sources/monod-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "monod-lecture-document",
+      "title": "From Enzymatic Adaption to Allosteric Transitions",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["jacques-monod"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/monod-lecture.pdf", "path": "sources/monod-lecture_2026-07-28.pdf"}]
+    }
+  ]
+}

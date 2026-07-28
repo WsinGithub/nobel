@@ -1,0 +1,78 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1965",
+  "category": "physics",
+  "year": 1965,
+  "title": "The Nobel Prize in Physics 1965",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1965 was awarded jointly to Sin-Itiro Tomonaga, Julian Schwinger and Richard P. Feynman \"for their fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sin-itiro-tomonaga",
+      "name": "Sin-Itiro Tomonaga",
+      "share": "1/3",
+      "motivation": "for their fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles",
+      "born": { "date": "1906-03-31", "country": "JP" },
+      "died": { "date": "1979-07-08", "country": "JP" },
+      "affiliations_at_award": [{ "organization": "Tokyo University of Education", "country": "JP" }],
+      "work": { "official_text": "Following the establishment of the theory of relativity and quantum mechanics, an initial relativistic theory was formulated for the interaction between charged particles and electromagnetic fields. The theory had to be reformulated, however, partly due to the observation of the Lamb shift in 1947, in which the supposed single energy level within a hydrogen atom was instead proven to be two similar levels. Sin-Itiro Tomonga solved this problem in 1948 through a “renormalization” and thereby contributed to a new quantum electrodynamics." },
+      "facts_source_id": "tomonaga-facts",
+      "role": { "summary": "Developed a renormalization treatment that helped establish the new quantum electrodynamics.", "tags": ["conceptual"], "sources": ["tomonaga-facts", "ceremony-speech"] }
+    },
+    {
+      "id": "julian-schwinger",
+      "name": "Julian Schwinger",
+      "share": "1/3",
+      "motivation": "for their fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles",
+      "born": { "date": "1918-02-12", "country": "US" },
+      "died": { "date": "1994-07-16", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Harvard University", "country": "US" }],
+      "work": { "official_text": "Following the establishment of the theory of relativity and quantum mechanics, an initial relativistic theory was formulated for the interaction between charged particles and electromagnetic fields. However, partly because the electron’s magnetic moment proved to be somewhat larger than expected, the theory had to be reformulated. Julian Schwinger solved this problem in 1948 through “renormalization” and thereby contributed to a new quantum electrodynamics." },
+      "facts_source_id": "schwinger-facts",
+      "role": { "summary": "Developed quantum-electrodynamics formalism and renormalization calculations for precise tests of the theory.", "tags": ["conceptual"], "sources": ["schwinger-facts", "ceremony-speech"] }
+    },
+    {
+      "id": "richard-p-feynman",
+      "name": "Richard P. Feynman",
+      "share": "1/3",
+      "motivation": "for their fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles",
+      "born": { "date": "1918-05-11", "country": "US" },
+      "died": { "date": "1988-02-15", "country": "US" },
+      "affiliations_at_award": [{ "organization": "California Institute of Technology (Caltech)", "country": "US" }],
+      "work": { "official_text": "Following the establishment of the theory of relativity and quantum mechanics, an initial relativistic theory was formulated for the interaction between charged particles and electromagnetic fields. This needed to be reformulated, however. In 1948 in particular, Richard Feynman contributed to creating a new quantum electrodynamics by introducing Feynman diagrams: graphic representations of various interactions between different particles. These diagrams facilitate the calculation of interaction probabilities." },
+      "facts_source_id": "feynman-facts",
+      "role": { "summary": "Created a new quantum-electrodynamics formalism and introduced Feynman diagrams for practical calculations.", "tags": ["conceptual"], "sources": ["feynman-facts", "ceremony-speech"] }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1965/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }] },
+    { "id": "tomonaga-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["sin-itiro-tomonaga"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1965/tomonaga/facts/", "path": "sources/tomonaga-facts-browser-text_2026-07-28.html" }] },
+    { "id": "schwinger-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["julian-schwinger"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1965/schwinger/facts/", "path": "sources/schwinger-facts-browser-text_2026-07-28.html" }] },
+    { "id": "feynman-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["richard-p-feynman"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/facts/", "path": "sources/feynman-facts-browser-text_2026-07-28.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1965/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }] },
+    { "id": "tomonaga-nobel-lecture", "title": "Development of Quantum Electrodynamics", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["sin-itiro-tomonaga"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1965/tomonaga/lecture/", "path": "sources/tomonaga-nobel-lecture-page-browser-text_2026-07-28.html" }] },
+    { "id": "schwinger-nobel-lecture", "title": "Relativistic Quantum Field Theory", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["julian-schwinger"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1965/schwinger/lecture/", "path": "sources/schwinger-nobel-lecture-page-browser-text_2026-07-28.html" }] },
+    { "id": "schwinger-lecture-document", "title": "Relativistic Quantum Field Theory", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["julian-schwinger"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/schwinger-lecture.pdf", "path": "sources/schwinger-lecture_2026-07-28.pdf" }] },
+    { "id": "feynman-nobel-lecture", "title": "The Development of the Space-Time View of Quantum Electrodynamics", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["richard-p-feynman"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/", "path": "sources/feynman-nobel-lecture-page-browser-text_2026-07-28.html" }] }
+  ],
+  "display": {
+    "label": "A New Quantum Electrodynamics",
+    "one_liner": "Tomonaga, Schwinger and Feynman developed complementary methods that made quantum electrodynamics both consistent and exceptionally precise.",
+    "tags": ["quantum-electrodynamics", "renormalization", "feynman-diagrams", "elementary-particle-physics"],
+    "sources": ["ceremony-speech", "tomonaga-facts", "schwinger-facts", "feynman-facts"]
+  },
+  "contributions": [
+    {
+      "title": "A new quantum electrodynamics",
+      "laureate_ids": ["sin-itiro-tomonaga", "julian-schwinger", "richard-p-feynman"],
+      "tags": ["quantum-electrodynamics", "renormalization", "feynman-diagrams", "elementary-particle-physics"],
+      "story": {
+        "question": { "text": "How could quantum theory account for the experimentally observed shifts in hydrogen energy levels and the electron's magnetic moment?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Tomonaga, Schwinger and Feynman introduced new ideas and methods that created a new quantum electrodynamics, including renormalization and a graphical formalism for calculations.", "sources": ["ceremony-speech", "tomonaga-facts", "schwinger-facts", "feynman-facts"] },
+        "significance": { "text": "The resulting theory agreed extraordinarily closely with experiment and became important in elementary-particle, solid-state, nuclear and statistical physics.", "sources": ["ceremony-speech"] }
+      }
+    }
+  ]
+}

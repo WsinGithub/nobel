@@ -1,0 +1,117 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1965",
+  "category": "chemistry",
+  "year": 1965,
+  "title": "The Nobel Prize in Chemistry 1965",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1965 was awarded to Robert Burns Woodward \"for his outstanding achievements in the art of organic synthesis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-burns-woodward",
+      "name": "Robert Burns Woodward",
+      "share": "1/1",
+      "motivation": "for his outstanding achievements in the art of organic synthesis",
+      "born": { "date": "1917-04-10", "country": "US" },
+      "died": { "date": "1979-07-08", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Harvard University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Nature is full of organic substances—a large and highly diverse array of chemical compounds that contain the basic element carbon. Building, or synthesizing, organic substances using chemical methods is important in both scientific and industrial contexts. Synthesis often entails complicated, multistep processes. Robert Woodward mastered these processes and, in the 1950s and 1960s, successfully synthesized a large number of substances: quinine, cholesterol, cortisone, several antibiotic substances, and chlorophyll, the substance that gives leaves their green color."
+      },
+      "facts_source_id": "woodward-facts",
+      "role": {
+        "summary": "Developed rational, systematic routes for assembling complex natural products through demanding multistep organic synthesis.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["speedread", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1965/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "woodward-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["robert-burns-woodward"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1965/woodward/facts/", "path": "sources/woodward-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1965/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read: Rebuilding chemical complexity",
+      "kind": "other",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1965/speedread/", "path": "sources/speedread-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "woodward-nobel-lecture",
+      "title": "Recent Advances in the Chemistry of Natural Products",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["robert-burns-woodward"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1965/woodward/lecture/", "path": "sources/woodward-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "woodward-lecture-document",
+      "title": "Recent Advances in the Chemistry of Natural Products",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["robert-burns-woodward"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/woodward-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The art of organic synthesis",
+    "one_liner": "Woodward turned the construction of complex natural products into rational, systematic multistep syntheses, expanding what chemists could build.",
+    "tags": ["organic-synthesis", "natural-products", "multistep-synthesis", "synthetic-methods"],
+    "sources": ["speedread", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Rational construction of complex natural products",
+      "laureate_ids": ["robert-burns-woodward"],
+      "tags": ["organic-synthesis", "natural-products", "multistep-synthesis"],
+      "story": {
+        "question": {
+          "text": "How can chemists construct increasingly complex natural products when synthesis has traditionally required extensive trial and error?",
+          "sources": ["speedread"]
+        },
+        "advance": {
+          "text": "Woodward formulated rational and systematic processes, selecting starting materials, reactions and analytical tools to place structural elements, atoms and chemical groups precisely in multistep syntheses.",
+          "sources": ["speedread", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "His syntheses of complex natural products raised the attainable complexity of chemical construction and expanded the possibilities for rebuilding nature's chemistry set.",
+          "sources": ["speedread", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
