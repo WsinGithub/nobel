@@ -1,0 +1,99 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1928",
+  "category": "medicine",
+  "year": 1928,
+  "title": "The Nobel Prize in Physiology or Medicine 1928",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1928 was awarded to Charles Jules Henri Nicolle \"for his work on typhus\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "charles-jules-henri-nicolle",
+      "name": "Charles Jules Henri Nicolle",
+      "share": "1/1",
+      "motivation": "for his work on typhus",
+      "born": { "date": "1866-09-21", "country": "FR" },
+      "died": { "date": "1936-02-28", "country": "TN" },
+      "affiliations_at_award": [
+        { "organization": "Institut Pasteur", "country": "TN" }
+      ],
+      "work": {
+        "official_text": "Typhus fever is a disease that previously caused widespread loss of life during epidemics, especially in connection with wars and disasters. After it was established that several diseases, including malaria, were spread by insects, suspicions arose that this might also be the case with typhus fever. Charles Nicolle noticed that sick people ceased to infect others when they had an opportunity to keep themselves clean. In 1909 he demonstrated that body lice spread typhus fever by successfully transferring the infection among apes by allowing a body louse to first bite infected and then uninfected apes."
+      },
+      "facts_source_id": "nicolle-facts-official-facts",
+      "role": {
+        "summary": "Combined hospital observation with transmission experiments to demonstrate that body lice spread typhus.",
+        "tags": ["empirical"],
+        "sources": ["nicolle-facts-official-facts", "presentation-speech", "nicolle-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1928/summary/", "path": "sources/nobel-prize-medicine-1928-summary-official_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "nicolle-facts-official-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["charles-jules-henri-nicolle"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1928/nicolle/facts/", "path": "sources/nicolle-facts-official_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Physiology or Medicine 1928 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1928/ceremony-speech/", "path": "sources/medicine-1928-ceremony-speech-official_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "nicolle-nobel-lecture",
+      "title": "Investigations on Typhus",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["charles-jules-henri-nicolle"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1928/nicolle/lecture/", "path": "sources/nicolle-nobel-lecture-page-official_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "How typhus is spread",
+    "one_liner": "Nicolle showed that body lice transmit typhus, providing a basis for measures to prevent its spread.",
+    "tags": ["typhus", "infectious-diseases", "disease-transmission", "body-lice"],
+    "sources": ["nicolle-facts-official-facts", "presentation-speech", "nicolle-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "body-lice-as-typhus-vectors",
+      "title": "Body lice as vectors of typhus",
+      "laureate_ids": ["charles-jules-henri-nicolle"],
+      "tags": ["typhus", "infectious-diseases", "disease-transmission", "body-lice"],
+      "story": {
+        "question": {
+          "text": "How was typhus transmitted between people during epidemics?",
+          "sources": ["presentation-speech", "nicolle-nobel-lecture"]
+        },
+        "advance": {
+          "text": "Nicolle connected the loss of contagion after washing and changing clothing to lice, then demonstrated transmission experimentally in 1909.",
+          "sources": ["nicolle-facts-official-facts", "presentation-speech", "nicolle-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech describes the discovery as supplying a basis for preventing typhus epidemics.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

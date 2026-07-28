@@ -1,0 +1,54 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1928",
+  "category": "chemistry",
+  "year": 1928,
+  "title": "The Nobel Prize in Chemistry 1928",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1928 was awarded to Adolf Otto Reinhold Windaus \"for the services rendered through his research into the constitution of the sterols and their connection with the vitamins\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "adolf-otto-reinhold-windaus",
+      "name": "Adolf Otto Reinhold Windaus",
+      "share": "1/1",
+      "motivation": "for the services rendered through his research into the constitution of the sterols and their connection with the vitamins",
+      "born": { "date": "1876-12-25", "country": "DE" },
+      "died": { "date": "1959-06-09", "country": "DE" },
+      "affiliations_at_award": [{ "organization": "Goettingen University", "country": "DE" }],
+      "work": { "official_text": "Cholesterol is an important component in the body’s cells and plays a major role in several biochemical processes. During the 1920s Adolf Windaus researched the composition of cholesterol and closely related substances, sterols. He established the sterols’ relationship with bile acids. Windaus also found that ergosterol, another sterol, had the ability to cure rickets, a disease characterized by skeletal weakness and caused by a deficiency of vitamin D. He was able to show that vitamin D was formed out of ergosterol under the influence of ultraviolet light." },
+      "facts_source_id": "adolf-windaus-facts",
+      "role": {
+        "summary": "Clarified the constitution and connections of sterols, including the formation of vitamin D from ergosterol under ultraviolet light.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["adolf-windaus-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1928/summary/", "path": "sources/nobel-prize-chemistry-1928-summary_2026-07-28.html" }] },
+    { "id": "adolf-windaus-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["adolf-otto-reinhold-windaus"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1928/windaus/facts/", "path": "sources/adolf-windaus-facts-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1928/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1928-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "adolf-windaus-nobel-lecture", "title": "Constitution of Sterols and Their Connection with Other Substances Occurring in Nature", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["adolf-otto-reinhold-windaus"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1928/windaus/lecture/", "path": "sources/adolf-windaus-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "adolf-windaus-lecture-document", "title": "Constitution of Sterols and Their Connection with Other Substances Occurring in Nature", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["adolf-otto-reinhold-windaus"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/windaus-lecture.pdf", "path": "sources/windaus-lecture_2026-07-28.pdf" }] }
+  ],
+  "display": {
+    "label": "Sterols and Vitamin D",
+    "one_liner": "Windaus connected sterols with bile acids and showed how ultraviolet light forms vitamin D from ergosterol.",
+    "tags": ["biochemistry", "sterols", "cholesterol", "vitamin-d"],
+    "sources": ["adolf-windaus-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Constitution and connections of sterols",
+      "laureate_ids": ["adolf-otto-reinhold-windaus"],
+      "tags": ["biochemistry", "sterols", "cholesterol", "vitamin-d"],
+      "story": {
+        "question": { "text": "How are sterols related to other natural substances, including bile acids and vitamin D?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Windaus established the relationship between sterols and bile acids and showed that vitamin D is formed from ergosterol under ultraviolet light.", "sources": ["adolf-windaus-facts", "ceremony-speech"] },
+        "significance": { "text": "The work connected previously separate research on natural compounds and informed the study of processes in healthy and diseased organisms.", "sources": ["ceremony-speech"] }
+      }
+    }
+  ]
+}

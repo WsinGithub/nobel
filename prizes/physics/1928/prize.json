@@ -1,0 +1,182 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1928",
+  "category": "physics",
+  "year": 1928,
+  "title": "The Nobel Prize in Physics 1928",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1928 was awarded to Owen Willans Richardson \"for his work on the thermionic phenomenon and especially for the discovery of the law named after him\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "owen-willans-richardson",
+      "name": "Owen Willans Richardson",
+      "share": "1/1",
+      "motivation": "for his work on the thermionic phenomenon and especially for the discovery of the law named after him",
+      "born": {
+        "date": "1879-04-26",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1959-02-15",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "London University",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "When a metal wire becomes hot and starts to glow, the air around the wire becomes electrically charged. This phenomenon was used earlier to amplify electrical signals in telephone lines and other applications. In 1901 Owen Richardson explained the phenomenon, declaring that when metal becomes hot, the electrons in the metal become so agitated that they are liberated from their atoms and cast into the air where they act as free charged particles. Richardson also formulated a law that describes the relationship between emissions of electrons and temperature."
+      },
+      "facts_source_id": "richardson-facts",
+      "role": {
+        "summary": "Explained thermionic electron emission from heated metals and formulated its temperature-dependent law.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "richardson-facts"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1928/summary/",
+          "path": "sources/nobel-prize-physics-1928-summary-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "richardson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "owen-willans-richardson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1928/richardson/facts/",
+          "path": "sources/owen-willans-richardson-facts-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "richardson-nobel-lecture",
+      "title": "Thermionic Phenomena and the Laws which Govern Them",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "owen-willans-richardson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1928/richardson/lecture/",
+          "path": "sources/owen-willans-richardson-nobel-lecture-page-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "richardson-lecture-document",
+      "title": "Thermionic Phenomena and the Laws which Govern Them",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "owen-willans-richardson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/richardson-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "award-ceremony-video",
+      "title": "The Nobel Prize Award Ceremony 1929",
+      "kind": "award-video",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1928/award-video/"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1928/ceremony-speech/"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Thermionic emission",
+    "one_liner": "Richardson explained the emission of electrons from heated metals and formulated its temperature-dependent law.",
+    "tags": [
+      "thermionic-emission",
+      "electron-emission",
+      "electron-physics"
+    ],
+    "sources": [
+      "richardson-facts"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Thermionic emission and the Richardson law",
+      "laureate_ids": [
+        "owen-willans-richardson"
+      ],
+      "tags": [
+        "thermionic-emission",
+        "electron-emission",
+        "temperature-dependence"
+      ],
+      "story": {
+        "question": {
+          "text": "Why did the air around a glowing metal wire become electrically charged?",
+          "sources": [
+            "richardson-facts"
+          ]
+        },
+        "advance": {
+          "text": "In 1901 Richardson explained that heated metal liberates electrons from atoms, where they act in the air as free charged particles, and formulated a law relating electron emission to temperature.",
+          "sources": [
+            "richardson-facts"
+          ]
+        },
+        "significance": {
+          "text": "The official Facts page identifies the work as the thermionic phenomenon and the discovery of the law named after Richardson.",
+          "sources": [
+            "richardson-facts"
+          ]
+        }
+      }
+    }
+  ]
+}
