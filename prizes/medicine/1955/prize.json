@@ -1,0 +1,183 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1955",
+  "category": "medicine",
+  "year": 1955,
+  "title": "The Nobel Prize in Physiology or Medicine 1955",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1955 was awarded to Axel Hugo Theodor Theorell \"for his discoveries concerning the nature and mode of action of oxidation enzymes\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "How oxidation enzymes work",
+    "one_liner": "Theorell showed how oxidation enzymes are built from essential parts and how metal-containing enzymes transfer electrons.",
+    "tags": [
+      "enzymes",
+      "oxidation",
+      "electron-transfer",
+      "biochemistry"
+    ],
+    "sources": [
+      "axel-theorell-facts",
+      "ceremony-speech",
+      "theorell-lecture"
+    ]
+  },
+  "laureates": [
+    {
+      "id": "axel-hugo-theodor-theorell",
+      "name": "Axel Hugo Theodor Theorell",
+      "share": "1/1",
+      "motivation": "for his discoveries concerning the nature and mode of action of oxidation enzymes",
+      "born": {
+        "date": "1903-07-06",
+        "country": "SE"
+      },
+      "died": {
+        "date": "1982-08-15",
+        "country": "SE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Karolinska Institutet, Nobel Medical Institute",
+          "country": "SE"
+        }
+      ],
+      "work": {
+        "official_text": "Catalysts are substances that speed up chemical reactions without influencing the end products. Enzymes are catalysts active in biological processes. Hugo Theorell and colleagues investigated how enzymes that promote oxidation reactions are constructed and function. A breakthrough came in 1935 when he demonstrated how a yellow-colored enzyme in yeast had two parts, both of which were crucial to its function. He also explained how iron atoms in many enzymes have an important function in transporting electrons."
+      },
+      "role": {
+        "summary": "Established the structural components and electron-transfer action of oxidation enzymes.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "axel-theorell-facts",
+          "ceremony-speech",
+          "theorell-lecture"
+        ]
+      },
+      "facts_source_id": "axel-theorell-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "nature-and-action-of-oxidation-enzymes",
+      "title": "Nature and action of oxidation enzymes",
+      "laureate_ids": [
+        "axel-hugo-theodor-theorell"
+      ],
+      "tags": [
+        "enzymes",
+        "oxidation",
+        "electron-transfer",
+        "biochemistry"
+      ],
+      "story": {
+        "question": {
+          "text": "How are enzymes that promote oxidation reactions constructed, and how do they function?",
+          "sources": [
+            "axel-theorell-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Theorell demonstrated that a yellow yeast enzyme has two parts essential to its function and explained the electron-transport role of iron atoms in many enzymes.",
+          "sources": [
+            "axel-theorell-facts",
+            "ceremony-speech",
+            "theorell-lecture"
+          ]
+        },
+        "significance": {
+          "text": "These findings explained the nature and mode of action of oxidation enzymes, which catalyse biological oxidation reactions.",
+          "sources": [
+            "axel-theorell-facts",
+            "ceremony-speech",
+            "theorell-lecture"
+          ]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1955/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "axel-theorell-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "axel-hugo-theodor-theorell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1955/theorell/facts/",
+          "path": "sources/axel-theorell-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1955/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "theorell-lecture",
+      "title": "The Nature and Mode of Action of Oxidation Enzymes",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "axel-hugo-theodor-theorell"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1955/theorell/lecture/",
+          "path": "sources/theorell-lecture_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "theorell-lecture-document",
+      "title": "The Nature and Mode of Action of Oxidation Enzymes",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "axel-hugo-theodor-theorell"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/theorell-lecture.pdf",
+          "path": "sources/theorell-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ]
+}

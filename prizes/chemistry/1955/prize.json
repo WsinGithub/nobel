@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1955",
+  "category": "chemistry",
+  "year": 1955,
+  "title": "The Nobel Prize in Chemistry 1955",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1955 was awarded to Vincent du Vigneaud \"for his work on biochemically important sulphur compounds, especially for the first synthesis of a polypeptide hormone\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "vincent-du-vigneaud",
+      "name": "Vincent du Vigneaud",
+      "share": "1/1",
+      "motivation": "for his work on biochemically important sulphur compounds, especially for the first synthesis of a polypeptide hormone",
+      "born": { "date": "1901-05-18", "country": "US" },
+      "died": { "date": "1978-12-11", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Cornell University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The element sulfur plays an important role in some of the chemical compounds and processes that are the basis of all life. Vincent du Vigneaud studied sulfurous compounds, including oxytocin, a hormone that among other things plays a role in sexual intimacy and reproduction among people and mammals. In 1953 du Vigneaud succeeded in isolating the substance and determining its chemical composition. It became the first peptide hormone to have its sequence of amino acids determined. He also succeeded in producing oxytocin by artificial means."
+      },
+      "facts_source_id": "vigneaud-facts",
+      "role": {
+        "summary": "Determined oxytocin's amino-acid sequence and achieved its artificial synthesis as the first polypeptide hormone.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["vigneaud-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1955/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "vigneaud-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["vincent-du-vigneaud"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1955/vigneaud/facts/", "path": "sources/vigneaud-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1955/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "vigneaud-nobel-lecture",
+      "title": "A Trail of Sulfa Research: From Insulin to Oxytocin",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["vincent-du-vigneaud"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1955/vigneaud/lecture/", "path": "sources/vigneaud-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "vigneaud-lecture-document",
+      "title": "A Trail of Sulfa Research: From Insulin to Oxytocin",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["vincent-du-vigneaud"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/vigneaud-lecture.pdf", "path": "sources/vigneaud-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Synthesis of Oxytocin",
+    "one_liner": "Vincent du Vigneaud determined oxytocin's amino-acid sequence and synthesized it, the first polypeptide hormone made by artificial means.",
+    "tags": ["oxytocin", "peptide-hormones", "sulphur-chemistry", "chemical-synthesis"],
+    "sources": ["vigneaud-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "The first synthesis of a polypeptide hormone",
+      "laureate_ids": ["vincent-du-vigneaud"],
+      "tags": ["oxytocin", "peptide-hormones", "amino-acid-sequence", "chemical-synthesis"],
+      "story": {
+        "question": {
+          "text": "How could the structure of a biologically active polypeptide hormone be determined and then tested by chemical synthesis?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Du Vigneaud isolated oxytocin, determined its chemical composition and amino-acid sequence, and produced it by artificial means.",
+          "sources": ["vigneaud-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The work produced the first synthesis of a polypeptide hormone and showed that a biologically important substance could be built from known amino acids in a specific sequence.",
+          "sources": ["vigneaud-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

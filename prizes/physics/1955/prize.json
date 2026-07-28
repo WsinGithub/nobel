@@ -1,0 +1,157 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1955",
+  "category": "physics",
+  "year": 1955,
+  "title": "The Nobel Prize in Physics 1955",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1955 was divided equally between Willis Eugene Lamb \"for his discoveries concerning the fine structure of the hydrogen spectrum\" and Polykarp Kusch \"for his precision determination of the magnetic moment of the electron\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "willis-eugene-lamb",
+      "name": "Willis Eugene Lamb",
+      "share": "1/2",
+      "motivation": "for his discoveries concerning the fine structure of the hydrogen spectrum",
+      "born": { "date": "1913-07-12", "country": "US" },
+      "died": { "date": "2008-05-15", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Stanford University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "According to Niels Bohr’s atomic model, a photon is emitted when an electron descends to a lower energy level. This results in a spectrum with lines corresponding to the different energy levels of different atoms. It appeared that the lines were divided into several lines close to one another, which Paul Dirac tried to explain in a theory. However, in 1947 Willis Lamb used precise measurements to establish what became known as the Lamb shift: what ought to have been a single energy level in the hydrogen atom according to Dirac’s theory actually was two nearby levels with a small difference in energy."
+      },
+      "facts_source_id": "lamb-facts",
+      "role": {
+        "summary": "Used a substantially modified resonance method and precise measurements to establish the Lamb shift in hydrogen.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["lamb-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "polykarp-kusch",
+      "name": "Polykarp Kusch",
+      "share": "1/2",
+      "motivation": "for his precision determination of the magnetic moment of the electron",
+      "born": { "date": "1911-01-26", "country": "DE" },
+      "died": { "date": "1993-03-20", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Columbia University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "In certain respects, electrons and atoms behave as if they were rotating charged particles that generate a magnetic field. Their magnetic moment provides a way of measuring how strongly they are affected by a magnetic field. Drawing upon quantum mechanics and relativity theory, Paul Dirac developed a theory for the interaction of charged particles with electromagnetic fields. Through precise measurements, Polykarp Kusch showed in 1947 that the electron’s magnetic moment was somewhat greater than the theory predicted. This became important for the further development of quantum electrodynamics."
+      },
+      "facts_source_id": "kusch-facts",
+      "role": {
+        "summary": "Made the precise measurements that established the electron’s magnetic moment as larger than the value predicted by Dirac’s theory.",
+        "tags": ["empirical"],
+        "sources": ["kusch-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1955/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "lamb-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["willis-eugene-lamb"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1955/lamb/facts/", "path": "sources/lamb-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "kusch-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["polykarp-kusch"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1955/kusch/facts/", "path": "sources/kusch-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1955/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "lamb-nobel-lecture",
+      "title": "Fine Structure of the Hydrogen Atom",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["willis-eugene-lamb"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1955/lamb/lecture/", "path": "sources/lamb-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "lamb-lecture-document",
+      "title": "Fine Structure of the Hydrogen Atom",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["willis-eugene-lamb"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/lamb-lecture.pdf", "path": "sources/lamb-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "kusch-nobel-lecture",
+      "title": "The Magnetic Moment of the Electron",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["polykarp-kusch"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1955/kusch/lecture/", "path": "sources/kusch-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "kusch-lecture-document",
+      "title": "The Magnetic Moment of the Electron",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["polykarp-kusch"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/kusch-lecture.pdf", "path": "sources/kusch-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Precision Tests of the Electron",
+    "one_liner": "Lamb and Kusch independently used high-precision spectroscopy to expose small departures from Dirac’s theory and reshape quantum electrodynamics.",
+    "tags": ["quantum-electrodynamics", "electron", "precision-spectroscopy", "lamb-shift", "magnetic-moment"],
+    "sources": ["ceremony-speech", "lamb-facts", "kusch-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Precision spectroscopic tests of the electron",
+      "laureate_ids": ["willis-eugene-lamb", "polykarp-kusch"],
+      "tags": ["quantum-electrodynamics", "electron", "precision-spectroscopy", "lamb-shift", "magnetic-moment"],
+      "story": {
+        "question": {
+          "text": "Could Dirac’s account of the electron and electromagnetic radiation withstand precision measurements of hydrogen’s fine structure and the electron’s magnetic moment?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "In separate research groups in 1947, Lamb established the shift between hydrogen energy levels that Dirac’s theory made coincide, while Kusch measured the electron’s magnetic moment as larger than the predicted value.",
+          "sources": ["ceremony-speech", "lamb-facts", "kusch-facts"]
+        },
+        "significance": {
+          "text": "The two small deviations were understood to have the same explanation—the interaction of electrons and electromagnetic radiation—and led to a re-evaluation and reshaping of quantum electrodynamics.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
