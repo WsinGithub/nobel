@@ -1,0 +1,166 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1962",
+  "category": "chemistry",
+  "year": 1962,
+  "title": "The Nobel Prize in Chemistry 1962",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1962 was awarded jointly to Max Ferdinand Perutz and John Cowdery Kendrew \"for their studies of the structures of globular proteins\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "max-ferdinand-perutz",
+      "name": "Max Ferdinand Perutz",
+      "share": "1/2",
+      "motivation": "for their studies of the structures of globular proteins",
+      "born": { "date": "1914-05-19", "country": "AT" },
+      "died": { "date": "2002-02-06", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "MRC Laboratory of Molecular Biology", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "When X-rays pass through a crystalline structure, the patterns formed can be captured as photographic images, which are then used to determine the crystal's structure. During the 1930s, this method was used to map increasingly large and complex molecules. Max Perutz began to map the structure of hemoglobin, for example–the protein that allows blood to transport energy-giving oxygen to the body's muscles. His study, completed in 1959, was later followed by further studies of the hemoglobin molecule and its function."
+      },
+      "facts_source_id": "perutz-facts",
+      "role": {
+        "summary": "Adapted heavy-atom X-ray analysis to solve the phase problem and determine haemoglobin's molecular structure.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["speedread", "perspectives"]
+      }
+    },
+    {
+      "id": "john-cowdery-kendrew",
+      "name": "John Cowdery Kendrew",
+      "share": "1/2",
+      "motivation": "for their studies of the structures of globular proteins",
+      "born": { "date": "1917-03-24", "country": "GB" },
+      "died": { "date": "1997-08-23", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "MRC Laboratory of Molecular Biology", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "When X-rays pass through a crystalline structure, the patterns formed can be captured as photographic images, which are then used to determine the crystal's structure. During the 1930s, this method was used to map increasingly large and complex molecules. In 1957, John Kendrew became the first person to successfully determine the atomic structure of a protein. He had unlocked the structure of myoglobin, an oxygen-storing protein found in muscle cells."
+      },
+      "facts_source_id": "kendrew-facts",
+      "role": {
+        "summary": "Applied the adapted method through extensive diffraction measurements to determine myoglobin's molecular structure.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["speedread", "perspectives"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1962/summary/", "path": "sources/summary-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "perutz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["max-ferdinand-perutz"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1962/perutz/facts/", "path": "sources/perutz-facts-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "kendrew-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["john-cowdery-kendrew"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1962/kendrew/facts/", "path": "sources/kendrew-facts-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read: X-rays get through their problem phase",
+      "kind": "other",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1962/speedread/", "path": "sources/speedread-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "perspectives",
+      "title": "Perspectives: Cracking the phase problem",
+      "kind": "other",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1962/perspectives/", "path": "sources/perspectives-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "perutz-nobel-lecture",
+      "title": "X-ray Analysis of Haemoglobin",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["max-ferdinand-perutz"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1962/perutz/lecture/", "path": "sources/perutz-nobel-lecture-page-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "perutz-lecture-document",
+      "title": "X-ray Analysis of Haemoglobin",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["max-ferdinand-perutz"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/perutz-lecture.pdf", "path": "sources/perutz-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "kendrew-nobel-lecture",
+      "title": "Myoglobin and the Structure of Proteins",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["john-cowdery-kendrew"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1962/kendrew/lecture/", "path": "sources/kendrew-nobel-lecture-page-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "kendrew-lecture-document",
+      "title": "Myoglobin and the Structure of Proteins",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["john-cowdery-kendrew"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2025/08/kendrew-lecture-2.pdf", "path": "sources/kendrew-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cracking the protein phase problem",
+    "one_liner": "Perutz and Kendrew made X-ray diffraction reveal the first atomic structures of complex proteins, opening structural biology to haemoglobin and myoglobin.",
+    "tags": ["x-ray-crystallography", "protein-structure", "phase-problem", "structural-biology"],
+    "sources": ["speedread", "perspectives"]
+  },
+  "contributions": [
+    {
+      "title": "Solving the phase problem for protein structures",
+      "laureate_ids": ["max-ferdinand-perutz", "john-cowdery-kendrew"],
+      "tags": ["x-ray-crystallography", "phase-problem", "protein-structure"],
+      "story": {
+        "question": {
+          "text": "How can diffraction patterns from proteins with thousands of atoms be converted into molecular structures when their phase information is missing?",
+          "sources": ["speedread", "perspectives"]
+        },
+        "advance": {
+          "text": "Perutz used heavy atoms to provide reference points for calculating missing phases; Kendrew applied adaptations of the method to determine myoglobin's structure.",
+          "sources": ["speedread", "perspectives"]
+        },
+        "significance": {
+          "text": "The work made it possible to determine the structures of complex proteins, including haemoglobin and myoglobin.",
+          "sources": ["speedread", "perspectives"]
+        }
+      }
+    }
+  ]
+}

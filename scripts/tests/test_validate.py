@@ -21,6 +21,8 @@ class CountryMappingTests(unittest.TestCase):
 
     def test_known_nobel_country_names_are_mapped(self) -> None:
         self.assertEqual(validate.COUNTRY_CODES["Austria"], "AT")
+        self.assertEqual(validate.COUNTRY_CODES["Azerbaijan"], "AZ")
+        self.assertEqual(validate.COUNTRY_CODES["Brazil"], "BR")
         self.assertEqual(validate.COUNTRY_CODES["Denmark"], "DK")
         self.assertEqual(validate.COUNTRY_CODES["Italy"], "IT")
         self.assertEqual(validate.COUNTRY_CODES["Lebanon"], "LB")

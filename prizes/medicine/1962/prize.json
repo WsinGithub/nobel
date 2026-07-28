@@ -1,0 +1,175 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1962",
+  "category": "medicine",
+  "year": 1962,
+  "title": "The Nobel Prize in Physiology or Medicine 1962",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1962 was awarded jointly to Francis Harry Compton Crick, James Dewey Watson and Maurice Hugh Frederick Wilkins \u0022for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material\u0022",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "DNA structure and genetic information",
+    "one_liner": "Crick and Watson developed the double-helix model, while Wilkins supplied decisive X-ray evidence about DNA structure.",
+    "tags": ["dna", "double-helix", "molecular-biology", "genetic-information"],
+    "sources": ["crick-facts", "watson-facts", "wilkins-facts", "ceremony-speech"]
+  },
+  "laureates": [
+    {
+      "id": "francis-harry-compton-crick",
+      "name": "Francis Harry Compton Crick",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material",
+      "born": {"date": "1916-06-08", "country": "GB"},
+      "died": {"date": "2004-07-28", "country": "US"},
+      "affiliations_at_award": [{"organization": "MRC Laboratory of Molecular Biology", "country": "GB"}],
+      "work": {
+        "official_text": "In 1944, Oswald Avery proved that DNA is the bearer of organisms' genetic code. Further explanation was provided when Francis Crick and James Watson determined the structure of the DNA molecule in 1953. This structure\u2013a long double helix\u2013contains a long row of pairs of four different nitrogen bases, which allow the molecule to function like a code. The molecule's structure also explains how it is able to copy itself. The nitrogen bases always pair in the same constellations, so that if a molecule is split, its halves can be supplemented so that they form copies of the original molecule."
+      },
+      "role": {
+        "summary": "Co-developed the double-helical structural model and connected its organization to genetic information.",
+        "tags": ["conceptual"],
+        "sources": ["crick-facts", "crick-lecture", "ceremony-speech"]
+      },
+      "facts_source_id": "crick-facts"
+    },
+    {
+      "id": "james-dewey-watson",
+      "name": "James Dewey Watson",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material",
+      "born": {"date": "1928-04-06", "country": "US"},
+      "died": {"date": "2025-11-06", "country": "US"},
+      "affiliations_at_award": [{"organization": "Harvard University", "country": "US"}],
+      "work": {
+        "official_text": "In 1944, Oswald Avery proved that DNA is the bearer of organisms' genetic code. Further explanation was provided when James Watson and Francis Crick determined the structure of the DNA molecule in 1953. This structure\u2013a long double helix\u2013contains a long row of pairs of four different nitrogen bases, which allow the molecule to function like a code. The molecule's structure also explains how it is able to copy itself. The nitrogen bases always pair in the same constellations, so that if a molecule is split, its halves can be supplemented so that they form copies of the original molecule."
+      },
+      "role": {
+        "summary": "Co-developed the double-helical model and used complementary base pairing to explain DNA replication.",
+        "tags": ["conceptual"],
+        "sources": ["watson-facts", "watson-lecture", "ceremony-speech"]
+      },
+      "facts_source_id": "watson-facts"
+    },
+    {
+      "id": "maurice-hugh-frederick-wilkins",
+      "name": "Maurice Hugh Frederick Wilkins",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material",
+      "born": {"date": "1916-12-15", "country": "NZ"},
+      "died": {"date": "2004-10-05", "country": "GB"},
+      "affiliations_at_award": [{"organization": "London University", "country": "GB"}],
+      "work": {
+        "official_text": "During the 1930s, a number of laboratories began to use a method called x-ray crystallography to map large, biologically important molecules. Maurice Wilkins and Rosalind Franklin worked to determine the structure of the DNA molecule in the early 1950s at King's College in London. While they did not succeed in mapping the structure, their results\u2013not least of all Franklin's x-ray diffraction images\u2013were important in Francis Crick's and James Watson's eventual unlocking of the mystery\u2013a long spiral with twin threads."
+      },
+      "role": {
+        "summary": "Advanced X-ray diffraction studies of DNA and supplied structural evidence essential to resolving its helical form.",
+        "tags": ["empirical"],
+        "sources": ["wilkins-facts", "wilkins-lecture", "ceremony-speech"]
+      },
+      "facts_source_id": "wilkins-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "molecular-structure-of-dna",
+      "title": "Molecular structure of DNA",
+      "laureate_ids": [
+        "francis-harry-compton-crick",
+        "james-dewey-watson",
+        "maurice-hugh-frederick-wilkins"
+      ],
+      "tags": ["dna", "double-helix", "x-ray-diffraction", "genetic-information"],
+      "story": {
+        "question": {
+          "text": "What molecular structure allows DNA to carry and reproduce genetic information?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "X-ray diffraction evidence and molecular modelling established DNA as a paired double helix whose complementary bases explain copying.",
+          "sources": ["crick-facts", "watson-facts", "wilkins-facts"]
+        },
+        "significance": {
+          "text": "The structure connected molecular form to information transfer and became a foundation of molecular biology.",
+          "sources": ["ceremony-speech", "crick-facts", "watson-facts", "wilkins-facts"]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1962/summary/", "path": "sources/summary_2026-07-28.html"}]
+    },
+    {
+      "id": "crick-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["francis-harry-compton-crick"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1962/crick/facts/", "path": "sources/crick-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "watson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["james-dewey-watson"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1962/watson/facts/", "path": "sources/watson-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "wilkins-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["maurice-hugh-frederick-wilkins"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1962/wilkins/facts/", "path": "sources/wilkins-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1962/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html"}]
+    },
+    {
+      "id": "crick-lecture",
+      "title": "On the Genetic Code",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["francis-harry-compton-crick"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1962/crick/lecture/", "path": "sources/crick-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "watson-lecture",
+      "title": "The Involvement of RNA in the Synthesis of Proteins",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["james-dewey-watson"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1962/watson/lecture/", "path": "sources/watson-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "watson-lecture-document",
+      "title": "The Involvement of RNA in the Synthesis of Proteins",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["james-dewey-watson"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/watson-lecture.pdf", "path": "sources/watson-lecture_2026-07-28.pdf"}]
+    },
+    {
+      "id": "wilkins-lecture",
+      "title": "The Molecular Configuration of Nucleic Acids",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["maurice-hugh-frederick-wilkins"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1962/wilkins/lecture/", "path": "sources/wilkins-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "wilkins-lecture-document",
+      "title": "The Molecular Configuration of Nucleic Acids",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["maurice-hugh-frederick-wilkins"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/wilkins-lecture.pdf", "path": "sources/wilkins-lecture_2026-07-28.pdf"}]
+    }
+  ]
+}

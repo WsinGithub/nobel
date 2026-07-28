@@ -1,0 +1,159 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1962",
+  "category": "physics",
+  "year": 1962,
+  "title": "The Nobel Prize in Physics 1962",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1962 was awarded to Lev Davidovich Landau \"for his pioneering theories for condensed matter, especially liquid helium\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "lev-davidovich-landau",
+      "name": "Lev Davidovich Landau",
+      "share": "1/1",
+      "motivation": "for his pioneering theories for condensed matter, especially liquid helium",
+      "born": {
+        "date": "1908-01-22",
+        "country": "AZ"
+      },
+      "died": {
+        "date": "1968-04-01",
+        "country": "RU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Academy of Sciences",
+          "country": "RU"
+        }
+      ],
+      "work": {
+        "official_text": "When certain substances are cooled to very low temperatures, their properties undergo radical changes. At temperatures a couple of degrees above absolute zero, helium becomes superfluid and the liquid flows without friction. One of Lev Landau’s many contributions within theoretical physics came in 1941, when he applied quantum theory to the movement of superfluid liquid helium. Among other things, he introduced the concept of quasiparticles as the equivalent of sound vibrations and vortexes. This allowed him to develop his theoretical explanation for superfluidity."
+      },
+      "facts_source_id": "landau-facts",
+      "role": {
+        "summary": "Developed a quantum theory of liquid helium that treated collective motion through quasiparticles.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "landau-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1962/summary/",
+          "path": "sources/summary-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "landau-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "lev-davidovich-landau"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1962/landau/facts/",
+          "path": "sources/landau-facts-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1962/ceremony-speech/",
+          "path": "sources/ceremony-speech-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "landau-nobel-lecture",
+      "title": "Nobel Prize lecture",
+      "kind": "lecture-availability",
+      "priority": "P1",
+      "laureate_ids": [
+        "lev-davidovich-landau"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1962/landau/lecture/",
+          "path": "sources/landau-nobel-lecture-page-browser-text_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Theory of Quantum Liquids",
+    "one_liner": "Landau’s quantum theory explained superfluid liquid helium through the collective motion of quasiparticles.",
+    "tags": [
+      "quantum-liquids",
+      "superfluidity",
+      "liquid-helium",
+      "quasiparticles"
+    ],
+    "sources": [
+      "landau-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Quantum theory of superfluid liquid helium",
+      "laureate_ids": [
+        "lev-davidovich-landau"
+      ],
+      "tags": [
+        "superfluidity",
+        "liquid-helium",
+        "quantum-liquids",
+        "quasiparticles"
+      ],
+      "story": {
+        "question": {
+          "text": "How could the unusual frictionless flow of liquid helium at very low temperatures be explained?",
+          "sources": [
+            "landau-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Landau treated quantized states of motion of the whole liquid and described its excited states using quasiparticles, rather than considering the states of individual atoms alone.",
+          "sources": [
+            "ceremony-speech",
+            "landau-facts"
+          ]
+        },
+        "significance": {
+          "text": "The theory made the liquid’s properties calculable; subsequent neutron-scattering investigations confirmed its quasiparticle description.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
