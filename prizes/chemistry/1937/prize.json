@@ -1,0 +1,50 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1937",
+  "category": "chemistry",
+  "year": 1937,
+  "title": "The Nobel Prize in Chemistry 1937",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1937 was divided equally between Walter Norman Haworth \"for his investigations on carbohydrates and vitamin C\" and Paul Karrer \"for his investigations on carotenoids, flavins and vitamins A and B2\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "walter-norman-haworth",
+      "name": "Walter Norman Haworth",
+      "share": "1/2",
+      "motivation": "for his investigations on carbohydrates and vitamin C",
+      "born": { "date": "1883-03-19", "country": "GB" },
+      "died": { "date": "1950-03-19", "country": "GB" },
+      "affiliations_at_award": [{ "organization": "Birmingham University", "country": "GB" }],
+      "work": { "official_text": "In addition to carbohydrates, proteins, and fats, our bodies need water, salts, and substances known as vitamins to grow and function properly. Norman Haworth studied the composition of carbohydrates, and around 1928 he mapped the composition and structure of various forms of sugar, starch, and cellulose. In 1933 Haworth also determined the molecular structure of vitamin C—a substance that is necessary to avoid being stricken with scurvy. Among other things, the results paved the way for the artificial production of vitamin C." },
+      "facts_source_id": "haworth-facts",
+      "role": { "summary": "Mapped carbohydrate structures and determined vitamin C's molecular structure, paving the way for artificial production.", "tags": ["conceptual", "empirical"], "sources": ["haworth-facts"] }
+    },
+    {
+      "id": "paul-karrer",
+      "name": "Paul Karrer",
+      "share": "1/2",
+      "motivation": "for his investigations on carotenoids, flavins and vitamins A and B2",
+      "born": { "date": "1889-04-21", "country": "RU" },
+      "died": { "date": "1971-06-18", "country": "CH" },
+      "affiliations_at_award": [{ "organization": "University of Zurich", "country": "CH" }],
+      "work": { "official_text": "In addition to carbohydrates, proteins, and fats, our bodies need water, salts, and substances known as vitamins to grow and function properly. In 1931 Paul Karrer succeeded in extracting vitamin A from cod-liver oil and in determining its composition. Vitamin A is necessary for the body to grow, and one of its components is carotene, which is found in carrots and elsewhere. This was the first vitamin to undergo a mapping of its structure. In 1933 Karrer also determined the structure of vitamin B2, which made it possible to produce the vitamin by artificial means." },
+      "facts_source_id": "karrer-facts",
+      "role": { "summary": "Determined the compositions of vitamins A and B2, enabling the first structural mapping of a vitamin and artificial vitamin B2 production.", "tags": ["empirical"], "sources": ["karrer-facts"] }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1937/summary/", "path": "sources/nobel-prize-chemistry-1937-summary-browser-text_2026-07-28.html" }] },
+    { "id": "haworth-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["walter-norman-haworth"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1937/haworth/facts/", "path": "sources/walter-norman-haworth-facts-browser-text_2026-07-28.html" }] },
+    { "id": "karrer-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["paul-karrer"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1937/karrer/facts/", "path": "sources/paul-karrer-facts-browser-text_2026-07-28.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1937/ceremony-speech/" }] },
+    { "id": "haworth-lecture-document", "title": "The Structure of Carbohydrates and of Vitamin C", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["walter-norman-haworth"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/haworth-lecture.pdf" }] },
+    { "id": "karrer-lecture-document", "title": "Carotenoids, Flavins and Vitamin A and B2", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["paul-karrer"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/karrer-lecture.pdf" }] }
+  ],
+  "display": { "label": "Carbohydrates, Carotenoids and Vitamins", "one_liner": "Haworth and Karrer established structures that connected carbohydrate and plant-pigment chemistry to essential vitamins.", "tags": ["carbohydrates", "carotenoids", "vitamin-c", "vitamin-a", "vitamin-b2"], "sources": ["haworth-facts", "karrer-facts"] },
+  "contributions": [
+    { "title": "Structures of carbohydrates and vitamin C", "laureate_ids": ["walter-norman-haworth"], "tags": ["carbohydrates", "vitamin-c", "organic-chemistry"], "story": { "question": { "text": "What are the compositions and structures of carbohydrates and vitamin C?", "sources": ["haworth-facts"] }, "advance": { "text": "Haworth mapped the composition and structure of forms of sugar, starch and cellulose, and determined the molecular structure of vitamin C.", "sources": ["haworth-facts"] }, "significance": { "text": "The results paved the way for the artificial production of vitamin C.", "sources": ["haworth-facts"] } } },
+    { "title": "Vitamin A and vitamin B2", "laureate_ids": ["paul-karrer"], "tags": ["carotenoids", "flavins", "vitamin-a", "vitamin-b2"], "story": { "question": { "text": "What are the compositions and structures of vitamins A and B2, and how is carotene related to vitamin A?", "sources": ["karrer-facts"] }, "advance": { "text": "Karrer extracted vitamin A from cod-liver oil and determined its composition; he later determined the structure of vitamin B2.", "sources": ["karrer-facts"] }, "significance": { "text": "Vitamin A was the first vitamin to undergo a mapping of its structure, and the structure of vitamin B2 made artificial production possible.", "sources": ["karrer-facts"] } } }
+  ]
+}

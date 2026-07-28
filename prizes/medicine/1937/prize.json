@@ -1,0 +1,100 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1937",
+  "category": "medicine",
+  "year": 1937,
+  "title": "The Nobel Prize in Physiology or Medicine 1937",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1937 was awarded to Albert von Szent-Györgyi \"for his discoveries in connection with the biological combustion processes, with special reference to vitamin C and the catalysis of fumaric acid\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "albert-von-szent-gyorgyi",
+      "name": "Albert von Szent-Györgyi",
+      "share": "1/1",
+      "motivation": "for his discoveries in connection with the biological combustion processes, with special reference to vitamin C and the catalysis of fumaric acid",
+      "born": { "date": "1893-09-16", "country": "HU" },
+      "died": { "date": "1986-10-22", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Szeged University", "country": "HU" }
+      ],
+      "work": {
+        "official_text": "Albert Szent-Györgyi studied the processes of cellular combustion. He discovered vitamin C and the components and reactions of the citric acid cycle. His discoveries were of great importance in the development of biochemistry. His research also led to the discovery of flavonoids, a group of compounds that have antioxidant properties."
+      },
+      "facts_source_id": "szent-gyorgyi-facts",
+      "role": {
+        "summary": "Experimentally identified vitamin C and clarified reactions central to cellular oxidation.",
+        "tags": ["empirical"],
+        "sources": ["szent-gyorgyi-facts", "szent-gyorgyi-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1937/summary/", "path": "sources/nobel-prize-medicine-1937-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "szent-gyorgyi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["albert-von-szent-gyorgyi"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1937/szent-gyorgyi/facts/", "path": "sources/szent-gyorgyi-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "szent-gyorgyi-nobel-lecture",
+      "title": "The Biological Significance of Vitamin C",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["albert-von-szent-gyorgyi"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1937/szent-gyorgyi/lecture/" }
+      ]
+    },
+    {
+      "id": "szent-gyorgyi-lecture-document",
+      "title": "The Biological Significance of Vitamin C",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["albert-von-szent-gyorgyi"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/szent-gyorgyi-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Vitamin C and cellular oxidation",
+    "one_liner": "Szent-Györgyi connected vitamin C and fumaric-acid catalysis to the chemistry of cellular combustion.",
+    "tags": ["vitamin-c", "cellular-respiration", "biochemistry", "fumaric-acid"],
+    "sources": ["summary", "szent-gyorgyi-facts", "szent-gyorgyi-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "cellular-combustion-vitamin-c-and-fumaric-acid",
+      "title": "Vitamin C and cellular combustion",
+      "laureate_ids": ["albert-von-szent-gyorgyi"],
+      "tags": ["vitamin-c", "cellular-respiration", "biochemistry", "fumaric-acid"],
+      "story": {
+        "question": {
+          "text": "Which substances and reactions participate in biological combustion?",
+          "sources": ["summary", "szent-gyorgyi-facts"]
+        },
+        "advance": {
+          "text": "Szent-Györgyi discovered vitamin C and described components and reactions of the citric acid cycle, including the catalytic role of fumaric acid specified by the prize motivation.",
+          "sources": ["summary", "szent-gyorgyi-facts", "szent-gyorgyi-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The official Facts account describes these discoveries as important to the development of biochemistry.",
+          "sources": ["szent-gyorgyi-facts"]
+        }
+      }
+    }
+  ]
+}

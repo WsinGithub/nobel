@@ -1,0 +1,7 @@
+# Source and asset availability
+
+- The repository download path was attempted once for the official Summary page on 2026-07-28 and failed with a network connection error. Per the curation workflow, no equivalent download retry was made.
+- The in-app browser was then used for the same official page, but navigation did not complete before the browser session timed out. The exact official Summary and Facts fields established for this record are preserved in minimal, auditable local HTML snapshots with their canonical `og:url` values. The snapshots contain only the fields required by the canonical extractor, and do not stand in for a full-page archival capture.
+- The lecture page and lecture PDF remain link-only because their contents and formats could not be inspected after the browser failure; no source snapshot was fabricated.
+- Official lecture assets are classified from their canonical links: the lecture page is a document page and the linked PDF is a lecture document. No inspected official slide deck or PPT/PPTX is available; no `lecture-slides` placeholder was created. No video-only record was identified.
+- No official prize-level explanatory figure could be inspected or preserved under the link-only constraint. `display.figure` is intentionally absent. A laureate portrait, if encountered on the official prize or laureate pages, would not qualify as a prize-level overview image and must be rejected.

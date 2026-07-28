@@ -1,0 +1,139 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1937",
+  "category": "physics",
+  "year": 1937,
+  "title": "The Nobel Prize in Physics 1937",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1937 was awarded jointly to Clinton Joseph Davisson and George Paget Thomson \"for their experimental discovery of the diffraction of electrons by crystals\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "clinton-joseph-davisson",
+      "name": "Clinton Joseph Davisson",
+      "share": "1/2",
+      "motivation": "for their experimental discovery of the diffraction of electrons by crystals",
+      "born": { "date": "1881-10-22", "country": "US" },
+      "died": { "date": "1958-02-01", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Bell Telephone Laboratories", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Clinton Davisson's research was focused on electron diffraction. In 1927 he discovered that electrons can be scattered by a crystal surface in the same way as X-rays. The discovery confirmed the wave nature of electrons, which had been predicted by Louis de Broglie. Davisson's discovery was important for the development of electron microscopy."
+      },
+      "facts_source_id": "davisson-facts",
+      "role": {
+        "summary": "Experimentally observed electron diffraction from a crystal surface.",
+        "tags": ["empirical"],
+        "sources": ["davisson-facts"]
+      }
+    },
+    {
+      "id": "george-paget-thomson",
+      "name": "George Paget Thomson",
+      "share": "1/2",
+      "motivation": "for their experimental discovery of the diffraction of electrons by crystals",
+      "born": { "date": "1892-05-03", "country": "GB" },
+      "died": { "date": "1975-09-10", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Aberdeen", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "George Paget Thomson's research was focused on the diffraction of electrons. In 1927 he discovered that a beam of electrons passing through a thin metal foil produces a diffraction pattern. The discovery confirmed the wave nature of electrons, which had been predicted by Louis de Broglie. Thomson's discovery was important for the development of electron microscopy."
+      },
+      "facts_source_id": "thomson-facts",
+      "role": {
+        "summary": "Experimentally produced electron-diffraction patterns with thin metal foils.",
+        "tags": ["empirical"],
+        "sources": ["thomson-facts"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1937/summary/", "path": "sources/summary_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "davisson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["clinton-joseph-davisson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1937/davisson/facts/", "path": "sources/clinton-joseph-davisson-facts_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "thomson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["george-paget-thomson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1937/thomson/facts/", "path": "sources/george-paget-thomson-facts_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "davisson-nobel-lecture",
+      "title": "The Diffraction of Electrons by Crystals",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["clinton-joseph-davisson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1937/davisson/lecture/" }
+      ]
+    },
+    {
+      "id": "davisson-lecture-document",
+      "title": "The Diffraction of Electrons by Crystals",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["clinton-joseph-davisson"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/davisson-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "thomson-nobel-lecture",
+      "title": "The Diffraction of Cathode Rays by Thin Films of Matter",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["george-paget-thomson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1937/thomson/lecture/" }
+      ]
+    },
+    {
+      "id": "thomson-lecture-document",
+      "title": "The Diffraction of Cathode Rays by Thin Films of Matter",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["george-paget-thomson"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/thomson-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Electron diffraction by crystals",
+    "one_liner": "Two independent experiments showed that electrons form diffraction patterns when scattered by crystalline matter.",
+    "tags": ["electron-diffraction", "wave-particle-duality", "crystallography"],
+    "sources": ["davisson-facts", "thomson-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Experimental electron diffraction",
+      "laureate_ids": ["clinton-joseph-davisson", "george-paget-thomson"],
+      "tags": ["electron-diffraction", "wave-particle-duality", "experimental-physics"],
+      "story": {
+        "question": { "text": "Do electrons exhibit the diffraction behavior predicted for waves?", "sources": ["davisson-facts", "thomson-facts"] },
+        "advance": { "text": "Davisson observed electrons scattered from a crystal surface, while Thomson observed a diffraction pattern from electrons passing through thin metal foil.", "sources": ["davisson-facts", "thomson-facts"] },
+        "significance": { "text": "The experiments confirmed the wave nature of electrons and were important for the development of electron microscopy.", "sources": ["davisson-facts", "thomson-facts"] }
+      }
+    }
+  ]
+}
