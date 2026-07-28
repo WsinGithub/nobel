@@ -1,0 +1,138 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1932",
+  "category": "medicine",
+  "year": 1932,
+  "title": "The Nobel Prize in Physiology or Medicine 1932",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1932 was awarded jointly to Sir Charles Scott Sherrington and Edgar Douglas Adrian \"for their discoveries regarding the functions of neurons\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-charles-sherrington",
+      "name": "Sir Charles Sherrington",
+      "share": "1/2",
+      "motivation": "for their discoveries regarding the functions of neurons",
+      "born": { "date": "1857-11-27", "country": "GB" },
+      "died": { "date": "1952-03-04", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Oxford", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Our bodily functions are governed by our nervous system, which consists of many nerve cells with extensions, or nerve fibers, which form a system of connections between the brain and spinal cord and the rest of the body. Certain stimuli of nerve cells give rise to unconscious muscular movements, or reflexes. In the 1890s Charles Sherrington showed how muscular contractions are followed by relaxation and how different reflexes are part of a complicated interplay in which the spinal cord and brain process nerve impulses and turn them into new impulses to muscles and organs."
+      },
+      "facts_source_id": "sherrington-facts",
+      "role": {
+        "summary": "Used quantitative experiments to establish how reflexes coordinate excitation and inhibition in the nervous system.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["sherrington-facts", "presentation-speech"]
+      }
+    },
+    {
+      "id": "edgar-adrian",
+      "name": "Edgar Adrian",
+      "share": "1/2",
+      "motivation": "for their discoveries regarding the functions of neurons",
+      "born": { "date": "1889-11-30", "country": "GB" },
+      "died": { "date": "1977-08-08", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Cambridge", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Our bodily functions are governed by our nervous system, which consists of many nerve cells with extensions, or nerve fibers, which form a system of connections between the brain and spinal cord and the rest of the body. Signals in the nervous system are transferred by small electrical currents and by chemical substances. Edgar Adrian developed methods for measuring electrical signals in the nervous system, and in 1928 he found that these always have a certain size. More intensive stimuli do not result in stronger signals, but rather signals that are sent more often and through more nerve fibers."
+      },
+      "facts_source_id": "adrian-facts",
+      "role": {
+        "summary": "Developed measurements of nerve-fibre electrical signals and showed that stronger stimulation changes their frequency and recruitment.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["adrian-facts", "presentation-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1932/summary/", "path": "sources/nobel-prize-medicine-1932-summary-official-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "sherrington-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-charles-sherrington"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1932/sherrington/facts/", "path": "sources/sherrington-facts-official-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "adrian-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["edgar-adrian"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1932/adrian/facts/", "path": "sources/adrian-facts-official-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Physiology or Medicine 1932 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1932/ceremony-speech/" }
+      ]
+    },
+    {
+      "id": "sherrington-nobel-lecture",
+      "title": "Inhibition as a Coordinative Factor",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-charles-sherrington"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1932/sherrington/lecture/" }
+      ]
+    },
+    {
+      "id": "adrian-nobel-lecture",
+      "title": "The Activity of the Nerve Fibres",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["edgar-adrian"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1932/adrian/lecture/" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "How neurons signal and coordinate movement",
+    "one_liner": "Sherrington mapped the coordination of reflexes; Adrian measured how nerve fibres encode stimulation in electrical impulses.",
+    "tags": ["neuroscience", "neurons", "reflexes", "nerve-impulses"],
+    "sources": ["sherrington-facts", "adrian-facts", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "id": "functions-of-neurons",
+      "title": "Functions of neurons",
+      "laureate_ids": ["sir-charles-sherrington", "edgar-adrian"],
+      "tags": ["neuroscience", "neurons", "reflexes", "nerve-impulses"],
+      "story": {
+        "question": {
+          "text": "How do neurons transmit signals and coordinate the responses of muscles and sense organs?",
+          "sources": ["presentation-speech"]
+        },
+        "advance": {
+          "text": "Sherrington investigated laws of reflex cooperation, while Adrian developed methods for measuring nerve signals and characterized their fixed size, frequency, and recruitment.",
+          "sources": ["sherrington-facts", "adrian-facts", "presentation-speech"]
+        },
+        "significance": {
+          "text": "The presentation speech says the two lines of work together gave a more complete picture of neuronal function and opened new directions for neurophysiology.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

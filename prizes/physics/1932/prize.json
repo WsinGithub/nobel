@@ -1,0 +1,183 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1932",
+  "category": "physics",
+  "year": 1932,
+  "title": "The Nobel Prize in Physics 1932",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1932 was awarded to Werner Karl Heisenberg \"for the creation of quantum mechanics, the application of which has, inter alia, led to the discovery of the allotropic forms of hydrogen\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "werner-karl-heisenberg",
+      "name": "Werner Karl Heisenberg",
+      "share": "1/1",
+      "motivation": "for the creation of quantum mechanics, the application of which has, inter alia, led to the discovery of the allotropic forms of hydrogen",
+      "born": {
+        "date": "1901-12-05",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1976-02-01",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Leipzig University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "In Niels Bohr’s theory of the atom, electrons absorb and emit radiation of fixed wavelengths when jumping between fixed orbits around a nucleus. The theory provided a good description of the spectrum created by the hydrogen atom, but needed to be developed to suit more complicated atoms and molecules. In 1925, Werner Heisenberg formulated a type of quantum mechanics based on matrices. In 1927 he proposed the “uncertainty relation”, setting limits for how precisely the position and velocity of a particle can be simultaneously determined."
+      },
+      "facts_source_id": "heisenberg-facts",
+      "role": {
+        "summary": "Created quantum mechanics as a general theoretical method for spectra and molecular systems.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "heisenberg-facts"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1932/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "heisenberg-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "werner-karl-heisenberg"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1932/heisenberg/facts/",
+          "path": "sources/heisenberg-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1932/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "heisenberg-nobel-lecture",
+      "title": "The Development of Quantum Mechanics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "werner-karl-heisenberg"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1932/heisenberg/lecture/",
+          "path": "sources/heisenberg-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "heisenberg-lecture-document",
+      "title": "The Development of Quantum Mechanics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "werner-karl-heisenberg"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/heisenberg-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Creation of Quantum Mechanics",
+    "one_liner": "Heisenberg’s matrix-based quantum mechanics gave physics a general method for atomic and molecular spectra and predicted two forms of hydrogen.",
+    "tags": [
+      "atomic-physics",
+      "quantum-mechanics",
+      "matrix-mechanics",
+      "molecular-spectra"
+    ],
+    "sources": [
+      "summary",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Quantum mechanics for atomic and molecular spectra",
+      "laureate_ids": [
+        "werner-karl-heisenberg"
+      ],
+      "tags": [
+        "atomic-physics",
+        "quantum-mechanics",
+        "matrix-mechanics",
+        "molecular-spectra",
+        "hydrogen"
+      ],
+      "story": {
+        "question": {
+          "text": "How can laws connecting directly observable spectral quantities describe systems of electrons, atoms, and molecules?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Heisenberg established quantum mechanics as a general method and, as the Facts page records, formulated its matrix-based form in 1925.",
+          "sources": [
+            "ceremony-speech",
+            "heisenberg-facts"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech says the method systemized atomic and molecular spectra and enabled the prediction that hydrogen molecules occur in two forms.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech reports agreement with experimental research and that the predicted two forms of hydrogen were later experimentally confirmed.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

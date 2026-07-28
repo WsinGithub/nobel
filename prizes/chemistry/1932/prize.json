@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1932",
+  "category": "chemistry",
+  "year": 1932,
+  "title": "The Nobel Prize in Chemistry 1932",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1932 was awarded to Irving Langmuir \"for his discoveries and investigations in surface chemistry\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "irving-langmuir",
+      "name": "Irving Langmuir",
+      "share": "1/1",
+      "motivation": "for his discoveries and investigations in surface chemistry",
+      "born": { "date": "1881-01-31", "country": "US" },
+      "died": { "date": "1957-08-16", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "General Electric Company", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Chemical reactions often take place more easily next to surfaces where substances in different phases, such as solids and gases, come in contact. In studies of incandescent light bulbs with rarefied hydrogen gas, Irving Langmuir discovered that a layer of hydrogen atoms only one atom thick formed on the inside of the incandescent light bulb. Further studies of oil films and other materials led him in 1917 to a theory postulating that surfaces resemble a chessboard on which every square can be occupied by only one atom or molecule. As a result, atoms or molecules that wind up next to each other can more easily react with one another."
+      },
+      "facts_source_id": "irving-langmuir-facts",
+      "role": {
+        "summary": "Established a molecular account of adsorption and thin films through experiments on gases, solid surfaces, and oil films.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["irving-langmuir-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1932/summary/", "path": "sources/nobel-prize-chemistry-1932-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "irving-langmuir-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["irving-langmuir"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1932/langmuir/facts/", "path": "sources/irving-langmuir-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1932/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1932-ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "irving-langmuir-nobel-lecture",
+      "title": "Surface Chemistry",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["irving-langmuir"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1932/langmuir/lecture/", "path": "sources/irving-langmuir-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "irving-langmuir-lecture-document",
+      "title": "Surface Chemistry",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["irving-langmuir"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/langmuir-lecture.pdf", "path": "sources/irving-langmuir-nobel-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Surface chemistry",
+    "one_liner": "Irving Langmuir showed that adsorbed atoms and molecules can form one-molecule-thick surface films, providing a molecular picture of surface reactions.",
+    "tags": ["surface-chemistry", "adsorption", "monolayers", "thin-films"],
+    "sources": ["irving-langmuir-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Molecular theory of surface films",
+      "laureate_ids": ["irving-langmuir"],
+      "tags": ["surface-chemistry", "adsorption", "monolayers", "thin-films"],
+      "story": {
+        "question": {
+          "text": "How are gas particles and molecular films arranged at the boundary between different phases?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Langmuir's investigations of adsorption and oil films supported a model in which surface sites hold a single atom or molecule, forming monomolecular films.",
+          "sources": ["irving-langmuir-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The work opened a route to understanding the elementary processes behind technically, biologically, and physiologically important surface reactions.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
