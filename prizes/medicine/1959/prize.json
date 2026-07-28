@@ -1,0 +1,148 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1959",
+  "category": "medicine",
+  "year": 1959,
+  "title": "The Nobel Prize in Physiology or Medicine 1959",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1959 was awarded jointly to Severo Ochoa and Arthur Kornberg \"for their discovery of the mechanisms in the biological synthesis of ribonucleic acid and deoxyribonucleic acid\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Enzymatic nucleic-acid synthesis",
+    "one_liner": "Ochoa and Kornberg established experimental systems in which enzymes assemble RNA and DNA, helping reveal how nucleic acids are made.",
+    "tags": ["biochemistry", "rna", "dna", "enzymes", "nucleic-acid-synthesis"],
+    "sources": ["ochoa-facts", "kornberg-facts", "ceremony-speech"]
+  },
+  "laureates": [
+    {
+      "id": "severo-ochoa",
+      "name": "Severo Ochoa",
+      "share": "1/2",
+      "motivation": "for their discovery of the mechanisms in the biological synthesis of ribonucleic acid and deoxyribonucleic acid",
+      "born": {"date": "1905-09-24", "country": "ES"},
+      "died": {"date": "1993-11-01", "country": "ES"},
+      "affiliations_at_award": [{"organization": "New York University, College of Medicine", "country": "US"}],
+      "work": {
+        "official_text": "The substances known as DNA and RNA bear organisms' genetic code and also determine their vital processes. Severo Ochoa investigated how DNA and RNA are formed and which enzymes control this process. By studying bacteria, Ochoa and Marianne Grunberg-Manago discovered an enzyme in 1955 that can join nucleotides–the building blocks of RNA and DNA–together. Initially, it was thought that this enzyme assembled RNA based on information contained in DNA. This was later proven to be incorrect, although the enzyme proved to have other important functions nonetheless."
+      },
+      "role": {
+        "summary": "Investigated enzyme-driven RNA synthesis and identified an enzyme that joins nucleotide building blocks.",
+        "tags": ["empirical"],
+        "sources": ["ochoa-facts", "ochoa-lecture", "ceremony-speech"]
+      },
+      "facts_source_id": "ochoa-facts"
+    },
+    {
+      "id": "arthur-kornberg",
+      "name": "Arthur Kornberg",
+      "share": "1/2",
+      "motivation": "for their discovery of the mechanisms in the biological synthesis of ribonucleic acid and deoxyribonucleic acid",
+      "born": {"date": "1918-03-03", "country": "US"},
+      "died": {"date": "2007-10-26", "country": "US"},
+      "affiliations_at_award": [{"organization": "Stanford University", "country": "US"}],
+      "work": {
+        "official_text": "The substances known as DNA and RNA bear organisms' genetic code and also determine their vital processes. Arthur Kornberg took an interest in the way DNA and RNA are formed, and which enzymes steer this process. Enzymes are substances that speed up chemical processes inside organisms' cells without being consumed. By studying bacteria, Kornberg succeeded in isolating DNA polymerase in 1956–an enzyme that is active in the formation of DNA. Using a DNA molecule as a blueprint, the enzyme builds a copy of the DNA molecule from nucleotides, which are the building blocks of DNA."
+      },
+      "role": {
+        "summary": "Isolated DNA polymerase and showed how a DNA template directs enzymatic DNA copying from nucleotides.",
+        "tags": ["empirical"],
+        "sources": ["kornberg-facts", "kornberg-lecture", "ceremony-speech"]
+      },
+      "facts_source_id": "kornberg-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "enzymatic-synthesis-of-nucleic-acids",
+      "title": "Enzymatic synthesis of nucleic acids",
+      "laureate_ids": ["severo-ochoa", "arthur-kornberg"],
+      "tags": ["biochemistry", "rna", "dna", "enzymes", "nucleic-acid-synthesis"],
+      "story": {
+        "question": {
+          "text": "How can cells build nucleic-acid chains in a regulated order rather than by chance?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Working independently, Ochoa investigated systems producing RNA and Kornberg investigated DNA formation; both prepared enzymes that build nucleic acids in test tubes.",
+          "sources": ["ceremony-speech"]
+        },
+        "significance": {
+          "text": "Their experiments supplied direct evidence for enzyme-mediated nucleic-acid synthesis and opened paths for biochemical, virus, genetics, and cancer research.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1959/summary/", "path": "sources/summary_2026-07-28.html"}]
+    },
+    {
+      "id": "ochoa-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["severo-ochoa"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1959/ochoa/facts/", "path": "sources/ochoa-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "kornberg-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["arthur-kornberg"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1959/kornberg/facts/", "path": "sources/kornberg-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1959/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html"}]
+    },
+    {
+      "id": "ochoa-lecture",
+      "title": "Enzymatic Synthesis of Ribonucleic Acid",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["severo-ochoa"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1959/ochoa/lecture/", "path": "sources/ochoa-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "ochoa-lecture-document",
+      "title": "Enzymatic Synthesis of Ribonucleic Acid",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["severo-ochoa"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ochoa-lecture.pdf", "path": "sources/ochoa-lecture_2026-07-28.pdf"}]
+    },
+    {
+      "id": "kornberg-lecture",
+      "title": "The Biologic Synthesis of Deoxyribonucleic Acid",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["arthur-kornberg"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1959/kornberg/lecture/", "path": "sources/kornberg-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "kornberg-lecture-document",
+      "title": "The Biologic Synthesis of Deoxyribonucleic Acid",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["arthur-kornberg"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/kornberg-lecture.pdf", "path": "sources/kornberg-lecture_2026-07-28.pdf"}]
+    },
+    {
+      "id": "award-video",
+      "title": "The Nobel Prize Award Ceremony 1959",
+      "kind": "award-video",
+      "priority": "P1",
+      "representations": [
+        {"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1959/award-video/", "path": "sources/award-video_2026-07-28.html"},
+        {"format": "video", "language": "en", "url": "https://nobel-videocdn01.azureedge.net/video/award_1959_stockholm_01_496.mp4"}
+      ]
+    }
+  ]
+}

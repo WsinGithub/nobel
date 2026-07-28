@@ -1,0 +1,177 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1959",
+  "category": "physics",
+  "year": 1959,
+  "title": "The Nobel Prize in Physics 1959",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1959 was awarded jointly to Emilio Gino Segrè and Owen Chamberlain \"for their discovery of the antiproton\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "emilio-gino-segre",
+      "name": "Emilio Gino Segrè",
+      "share": "1/2",
+      "motivation": "for their discovery of the antiproton",
+      "born": { "date": "1905-02-01", "country": "IT" },
+      "died": { "date": "1989-04-22", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California, Berkeley", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The matter around us has a kind of mirror image—antimatter. A particle and its antiparticle have an opposite electrical charge, among other things. The electron’s antiparticle positron was the first to be discovered. With high concentrations of energy, a pair of particles and antiparticles can be created, but when a particle and an antiparticle meet, both are annihilated and their mass is converted into radiation. In a 1955 experiment with a powerful particle accelerator, Emilio Segrè and Owen Chamberlain confirmed the existence of the proton’s antiparticle, the antiproton."
+      },
+      "facts_source_id": "segre-facts",
+      "role": {
+        "summary": "Co-led the Bevatron experiments that detected and investigated the antiproton.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["segre-facts", "ceremony-speech", "segre-nobel-lecture"]
+      }
+    },
+    {
+      "id": "owen-chamberlain",
+      "name": "Owen Chamberlain",
+      "share": "1/2",
+      "motivation": "for their discovery of the antiproton",
+      "born": { "date": "1920-07-10", "country": "US" },
+      "died": { "date": "2006-02-28", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California, Berkeley", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The matter around us has a kind of mirror image—antimatter. A particle and its antiparticle have an opposite electrical charge, among other things. The electron’s antiparticle positron was the first to be discovered. With high concentrations of energy, a pair of particles and antiparticles can be created, but when a particle and an antiparticle meet, both are annihilated and their mass is converted into radiation. In a 1955 experiment with a powerful particle accelerator, Owen Chamberlain and Emilio Segrè confirmed the existence of the proton’s antiparticle, the antiproton."
+      },
+      "facts_source_id": "chamberlain-facts",
+      "role": {
+        "summary": "Co-led the accelerator experiment that confirmed the proton’s antiparticle, the antiproton.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["chamberlain-facts", "ceremony-speech", "chamberlain-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1959/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "segre-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["emilio-gino-segre"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1959/segre/facts/", "path": "sources/segre-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "chamberlain-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["owen-chamberlain"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1959/chamberlain/facts/", "path": "sources/chamberlain-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1959/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "segre-nobel-lecture",
+      "title": "Properties of Antinucleons",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["emilio-gino-segre"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1959/segre/lecture/", "path": "sources/segre-nobel-lecture-page-structured_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "segre-nobel-lecture-browser-text",
+      "title": "Properties of Antinucleons lecture-page browser-text snapshot",
+      "kind": "lecture-page-snapshot",
+      "priority": "P1",
+      "laureate_ids": ["emilio-gino-segre"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1959/segre/lecture/", "path": "sources/segre-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "segre-lecture-document",
+      "title": "Properties of Antinucleons",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["emilio-gino-segre"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/segre-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "chamberlain-nobel-lecture",
+      "title": "The Early Antiproton Work",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["owen-chamberlain"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1959/chamberlain/lecture/", "path": "sources/chamberlain-nobel-lecture-page-structured_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "chamberlain-nobel-lecture-browser-text",
+      "title": "The Early Antiproton Work lecture-page browser-text snapshot",
+      "kind": "lecture-page-snapshot",
+      "priority": "P1",
+      "laureate_ids": ["owen-chamberlain"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1959/chamberlain/lecture/", "path": "sources/chamberlain-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "chamberlain-lecture-document",
+      "title": "The Early Antiproton Work",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["owen-chamberlain"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/chamberlain-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Confirming the Antiproton",
+    "one_liner": "Berkeley accelerator experiments confirmed the proton’s antimatter counterpart and made antinucleon research possible.",
+    "tags": ["antiproton", "antimatter", "particle-physics", "bevatron"],
+    "sources": ["segre-facts", "chamberlain-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Discovery and investigation of the antiproton",
+      "laureate_ids": ["emilio-gino-segre", "owen-chamberlain"],
+      "tags": ["antiproton", "antimatter", "particle-accelerators", "bevatron"],
+      "story": {
+        "question": {
+          "text": "How could Dirac’s particle–antiparticle theory be tested for the proton, when producing a proton–antiproton pair required far more energy than cosmic rays could provide systematically?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Using Berkeley’s high-capacity Bevatron and methods for detecting and analysing the new particle, Segrè and Chamberlain confirmed the proton’s antiparticle in a 1955 accelerator experiment.",
+          "sources": ["segre-facts", "chamberlain-facts", "ceremony-speech", "segre-nobel-lecture", "chamberlain-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The discovery extended experimentally grounded antiparticle research from the positron to the proton and enabled subsequent investigation of antinucleons.",
+          "sources": ["ceremony-speech", "segre-nobel-lecture", "chamberlain-nobel-lecture"]
+        }
+      }
+    }
+  ]
+}

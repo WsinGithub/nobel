@@ -1,0 +1,136 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1959",
+  "category": "chemistry",
+  "year": 1959,
+  "title": "The Nobel Prize in Chemistry 1959",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1959 was awarded to Jaroslav Heyrovsky \"for his discovery and development of the polarographic methods of analysis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "jaroslav-heyrovsky",
+      "name": "Jaroslav Heyrovsky",
+      "share": "1/1",
+      "motivation": "for his discovery and development of the polarographic methods of analysis",
+      "born": { "date": "1890-12-20", "country": "CZ" },
+      "died": { "date": "1967-03-27", "country": "CZ" },
+      "affiliations_at_award": [
+        {
+          "organization": "Polarographic Institute of the Czechoslovak Academy of Science",
+          "country": "CZ"
+        }
+      ],
+      "work": {
+        "official_text": "Chemical and electrical phenomena are often associated, as in the case of redox reactions, when electrons are emitted and absorbed. In 1922 Jaroslav Heyrovsky discovered a method for analyzing the occurrence and content of various substances in solutions using electrical measurements. The solution is analyzed with two electrodes, one of which is a dropping mercury electrode. At a voltage specific for different substances, redox reactions cause the current to rapidly increase to a level dependent on the concentration of the substance."
+      },
+      "facts_source_id": "heyrovsky-facts",
+      "role": {
+        "summary": "Developed polarographic analysis with a dropping mercury electrode and, with Shikata, built the polarograph for recording current-voltage curves.",
+        "tags": ["conceptual", "empirical", "engineering"],
+        "sources": ["ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1959/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "heyrovsky-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["jaroslav-heyrovsky"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1959/heyrovsky/facts/",
+          "path": "sources/heyrovsky-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1959/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "heyrovsky-nobel-lecture",
+      "title": "The Trends of Polarography",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["jaroslav-heyrovsky"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1959/heyrovsky/lecture/",
+          "path": "sources/heyrovsky-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "heyrovsky-lecture-document",
+      "title": "The Trends of Polarography",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["jaroslav-heyrovsky"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/heyrovsky-lecture.pdf",
+          "path": "sources/heyrovsky-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Reading solutions with a dropping mercury electrode",
+    "one_liner": "Heyrovsky turned changing current at a renewing mercury drop into a way to identify substances in solution and measure trace concentrations.",
+    "tags": ["polarography", "analytical-chemistry", "electrochemistry", "dropping-mercury-electrode"],
+    "sources": ["ceremony-speech", "heyrovsky-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Polarographic analysis of dissolved substances",
+      "laureate_ids": ["jaroslav-heyrovsky"],
+      "tags": ["polarography", "analytical-chemistry", "electrochemistry"],
+      "story": {
+        "question": {
+          "text": "How can very small quantities of diverse substances dissolved in water be identified and measured rapidly?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Heyrovsky used a dropping mercury electrode to measure current as voltage changed: characteristic voltages identify substances, while the current increase indicates their concentration. With Shikata he built the polarograph to record these current-voltage curves.",
+          "sources": ["heyrovsky-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The method made accurate analysis of metal impurities and many inorganic and organic substances practical; polarographs spread through analytical, medical and industrial laboratories.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
