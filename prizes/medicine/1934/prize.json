@@ -1,0 +1,188 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1934",
+  "category": "medicine",
+  "year": 1934,
+  "title": "The Nobel Prize in Physiology or Medicine 1934",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1934 was awarded jointly to George Hoyt Whipple, George Richards Minot and William Parry Murphy \"for their discoveries concerning liver therapy in cases of anaemia\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "george-hoyt-whipple",
+      "name": "George Hoyt Whipple",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning liver therapy in cases of anaemia",
+      "born": { "date": "1878-08-28", "country": "US" },
+      "died": { "date": "1976-02-01", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of Rochester", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Anemia, or blood deficiency, means that the amount of red blood cells in the blood is too low. George Whipple and his colleagues drew blood from dogs and then gave them different types of food, while simultaneously studying the formation of new blood cells. This endeavor at the beginning of the 1920s showed that formation of blood cells was stimulated by a diet rich in foods like liver, kidney, meat and apricots. This suggested avenues for treating people with a serious form of anemia, pernicious anemia, by having them daily eat abundant amounts of liver."
+      },
+      "facts_source_id": "whipple-facts",
+      "role": {
+        "summary": "Used controlled dog studies to show that liver-rich diets stimulate blood-cell formation.",
+        "tags": ["empirical"],
+        "sources": ["whipple-facts", "whipple-nobel-lecture", "presentation-speech"]
+      }
+    },
+    {
+      "id": "george-richards-minot",
+      "name": "George Richards Minot",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning liver therapy in cases of anaemia",
+      "born": { "date": "1885-12-02", "country": "US" },
+      "died": { "date": "1950-02-25", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Harvard University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Anemia, or blood deficiency, means that the amount of red blood cells in the blood is too low. After George Whipple showed that the formation of blood cells among dogs was stimulated by a diet rich in liver, in 1926 George Minot and William Murphy adapted this finding for people with the serious illness of pernicious anemia. If patients ate abundant amounts of liver daily, their condition improved. This also shed light on the cause of pernicious anemia, a shortage of a substance that later proved to be vitamin B12, which is found in liver."
+      },
+      "facts_source_id": "minot-facts",
+      "role": {
+        "summary": "Co-developed and evaluated intensive liver therapy for pernicious anaemia in patients.",
+        "tags": ["empirical"],
+        "sources": ["minot-facts", "minot-nobel-lecture", "presentation-speech"]
+      }
+    },
+    {
+      "id": "william-parry-murphy",
+      "name": "William Parry Murphy",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning liver therapy in cases of anaemia",
+      "born": { "date": "1892-02-06", "country": "US" },
+      "died": { "date": "1987-10-09", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Harvard University", "country": "US" },
+        { "organization": "Peter Brent Brigham Hospital", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Anemia, or blood deficiency, means that the amount of red blood cells in the blood is too low. After George Whipple showed that the formation of blood cells among dogs was stimulated by a diet rich in liver, in 1926 William Murphy and George Minot adapted this finding for people with the serious illness of pernicious anemia. If patients ate abundant amounts of liver daily, their condition improved. This also shed light on the cause of pernicious anemia, a shortage of a substance that later proved to be vitamin B12, which is found in liver."
+      },
+      "facts_source_id": "murphy-facts",
+      "role": {
+        "summary": "Co-developed liver therapy for pernicious anaemia and advanced practical liver-extract treatment.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["murphy-facts", "murphy-nobel-lecture", "presentation-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1934/summary/", "path": "sources/nobel-prize-medicine-1934-summary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "whipple-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["george-hoyt-whipple"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1934/whipple/facts/", "path": "sources/whipple-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "minot-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["george-richards-minot"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1934/minot/facts/", "path": "sources/minot-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "murphy-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["william-parry-murphy"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1934/murphy/facts/", "path": "sources/murphy-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Physiology or Medicine 1934 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1934/ceremony-speech/", "path": "sources/medicine-1934-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "whipple-nobel-lecture",
+      "title": "Hemoglobin Regeneration as Influenced by Diet and Other Factors",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["george-hoyt-whipple"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1934/whipple/lecture/", "path": "sources/whipple-nobel-lecture-page-official-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "whipple-lecture-document",
+      "title": "Hemoglobin Regeneration as Influenced by Diet and Other Factors",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["george-hoyt-whipple"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/whipple-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "minot-nobel-lecture",
+      "title": "The Development of Liver Therapy in Pernicious Anemia",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["george-richards-minot"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1934/minot/lecture/", "path": "sources/minot-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "murphy-nobel-lecture",
+      "title": "Pernicious Anemia",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["william-parry-murphy"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1934/murphy/lecture/", "path": "sources/murphy-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Liver therapy for pernicious anaemia",
+    "one_liner": "Whipple’s dietary experiments and Minot and Murphy’s clinical treatment made liver therapy effective for pernicious anaemia.",
+    "tags": ["pernicious-anaemia", "liver-therapy", "haematology", "vitamin-b12"],
+    "sources": ["whipple-facts", "minot-facts", "murphy-facts", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "id": "liver-therapy-for-pernicious-anaemia",
+      "title": "Liver therapy for pernicious anaemia",
+      "laureate_ids": ["george-hoyt-whipple", "george-richards-minot", "william-parry-murphy"],
+      "tags": ["pernicious-anaemia", "liver-therapy", "haematology", "vitamin-b12"],
+      "story": {
+        "question": {
+          "text": "Could diet support blood regeneration and treat pernicious anaemia, a disease that had usually been fatal?",
+          "sources": ["whipple-facts", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Whipple’s dog experiments identified liver-rich diets as stimulants of blood-cell formation; Minot and Murphy adapted that result in 1926 by giving patients abundant liver daily.",
+          "sources": ["whipple-facts", "minot-facts", "murphy-facts", "presentation-speech"]
+        },
+        "significance": {
+          "text": "The official presentation speech says that liver treatment rescued patients from premature death and had already saved thousands of lives.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

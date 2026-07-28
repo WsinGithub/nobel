@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1934",
+  "category": "chemistry",
+  "year": 1934,
+  "title": "The Nobel Prize in Chemistry 1934",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1934 was awarded to Harold Clayton Urey \"for his discovery of heavy hydrogen\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "harold-clayton-urey",
+      "name": "Harold Clayton Urey",
+      "share": "1/1",
+      "motivation": "for his discovery of heavy hydrogen",
+      "born": { "date": "1893-04-29", "country": "US" },
+      "died": { "date": "1981-01-05", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Columbia University", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Elements occur as various isotopes, variations of elements with different atomic weights. Harold Urey wondered if the smallest atom, hydrogen, had different isotopes, and he calculated how they ought to be constituted if that were the case. By distilling liquid hydrogen, a hydrogen isotope was extracted in 1932 that was twice as heavy as regular hydrogen. It was called deuterium. Water that contains deuterium, so-called heavy water, proved to have other chemical properties that differed from regular water, and in various ways deuterium became significant in nuclear technology."
+      },
+      "facts_source_id": "harold-c-urey-facts",
+      "role": {
+        "summary": "Combined isotope theory, liquid-hydrogen fractionation, and spectroscopy to establish deuterium as heavy hydrogen.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["harold-c-urey-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1934/summary/", "path": "sources/nobel-prize-chemistry-1934-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "harold-c-urey-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["harold-clayton-urey"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1934/urey/facts/", "path": "sources/harold-c-urey-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Presentation Speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1934/ceremony-speech/", "path": "sources/award-ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "harold-c-urey-nobel-lecture",
+      "title": "Some Thermodynamic Properties of Hydrogen and Deuterium",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["harold-clayton-urey"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1934/urey/lecture/", "path": "sources/harold-c-urey-nobel-lecture_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "harold-c-urey-lecture-document",
+      "title": "Some Thermodynamic Properties of Hydrogen and Deuterium",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["harold-clayton-urey"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/urey-lecture.pdf", "path": "sources/harold-c-urey-nobel-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Heavy Hydrogen",
+    "one_liner": "Harold C. Urey identified deuterium, revealing that hydrogen has a stable isotope twice as heavy as ordinary hydrogen.",
+    "tags": ["isotopes", "deuterium", "heavy-hydrogen", "heavy-water"],
+    "sources": ["harold-c-urey-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Discovery of heavy hydrogen",
+      "laureate_ids": ["harold-clayton-urey"],
+      "tags": ["isotopes", "deuterium", "heavy-hydrogen", "heavy-water"],
+      "story": {
+        "question": {
+          "text": "Does hydrogen, the lightest element, have a heavier isotope?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Urey calculated that a mass-2 hydrogen isotope would be less volatile, concentrated it by distilling liquid hydrogen, and established the new isotope spectroscopically.",
+          "sources": ["harold-c-urey-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "Deuterium and heavy water showed that isotopes can have distinct chemical properties and became significant in nuclear technology.",
+          "sources": ["harold-c-urey-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
