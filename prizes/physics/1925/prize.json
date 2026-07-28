@@ -1,0 +1,304 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1925",
+  "category": "physics",
+  "year": 1925,
+  "title": "The Nobel Prize in Physics 1925",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1925 was awarded jointly to James Franck and Gustav Ludwig Hertz \"for their discovery of the laws governing the impact of an electron upon an atom\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "james-franck",
+      "name": "James Franck",
+      "share": "1/2",
+      "motivation": "for their discovery of the laws governing the impact of an electron upon an atom",
+      "born": {
+        "date": "1882-08-26",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1964-05-21",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Goettingen University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "In 1914, Gustav Hertz and James Franck conducted an experiment, in which a potential difference was applied to a tube containing a low-pressure gas. When increased, the current flowing through the tube also increased until the voltage reached a certain level, when it suddenly declined. The result supported Niels Bohr’s theory on the structure of the atom, in which electrons can only have specific, discrete energies. The potential difference increased the free electrons’ mobility until, at a certain energy level, bound electrons jumped to a higher-energy orbit instead."
+      },
+      "facts_source_id": "james-franck-facts",
+      "role": {
+        "summary": "Co-developed electron-impact measurements that showed energy exchange with atoms occurs in discrete amounts.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "james-franck-facts",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "gustav-ludwig-hertz",
+      "name": "Gustav Ludwig Hertz",
+      "share": "1/2",
+      "motivation": "for their discovery of the laws governing the impact of an electron upon an atom",
+      "born": {
+        "date": "1887-07-22",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1975-10-30",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Halle University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "In 1914, Gustav Hertz and James Franck conducted an experiment, in which a potential difference was applied to a tube containing a low-pressure gas. When increased, the current flowing through the tube also increased until the voltage reached a certain level, when it suddenly declined. The result supported Niels Bohr’s theory on the structure of the atom, in which electrons can only have specific, discrete energies. The potential difference increased the free electrons’ mobility until, at a certain energy level, bound electrons jumped to a higher-energy orbit instead."
+      },
+      "facts_source_id": "gustav-hertz-facts",
+      "role": {
+        "summary": "Co-developed electron-impact measurements that showed energy exchange with atoms occurs in discrete amounts.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "gustav-hertz-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1925/summary/",
+          "path": "sources/nobel-prize-physics-1925-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "james-franck-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "james-franck"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1925/franck/facts/",
+          "path": "sources/james-franck-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "gustav-hertz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "gustav-ludwig-hertz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1925/hertz/facts/",
+          "path": "sources/gustav-hertz-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1925/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "james-franck-biographical",
+      "title": "James Franck – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-franck"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1925/franck/biographical/",
+          "path": "sources/james-franck-biographical_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "gustav-hertz-biographical",
+      "title": "Gustav Hertz – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "gustav-ludwig-hertz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1925/hertz/biographical/",
+          "path": "sources/gustav-hertz-biographical_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "james-franck-nobel-lecture",
+      "title": "Transformation of Kinetic Energy of Free Electrons into Excitation Energy of Atoms by Impacts",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-franck"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1925/franck/lecture/",
+          "path": "sources/james-franck-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "james-franck-lecture-document",
+      "title": "Transformation of Kinetic Energy of Free Electrons into Excitation Energy of Atoms by Impacts",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "james-franck"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/franck-lecture.pdf",
+          "path": "sources/james-franck-lecture_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gustav-hertz-nobel-lecture",
+      "title": "The Results of the Electron-Impact Tests in the Light of Bohr’s Theory of Atoms",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "gustav-ludwig-hertz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1925/hertz/lecture/",
+          "path": "sources/gustav-hertz-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "gustav-hertz-lecture-document",
+      "title": "The Results of the Electron-Impact Tests in the Light of Bohr’s Theory of Atoms",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "gustav-ludwig-hertz"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hertz-lecture.pdf",
+          "path": "sources/gustav-hertz-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Electron impacts and atomic energy",
+    "one_liner": "Franck and Hertz used electron impacts in gas to show that atoms absorb energy in discrete amounts.",
+    "tags": [
+      "atomic-physics",
+      "electron-impact",
+      "energy-quantization",
+      "bohr-theory"
+    ],
+    "sources": [
+      "james-franck-facts",
+      "gustav-hertz-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Electron-impact tests of atomic energy levels",
+      "laureate_ids": [
+        "james-franck",
+        "gustav-ludwig-hertz"
+      ],
+      "tags": [
+        "atomic-physics",
+        "electron-impact",
+        "energy-levels",
+        "bohr-theory"
+      ],
+      "story": {
+        "question": {
+          "text": "Can the different energy states of atoms and their relation to radiation be tested experimentally?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Franck and Hertz applied a potential difference to a tube containing a low-pressure gas and observed that the current suddenly declined at a particular voltage.",
+          "sources": [
+            "james-franck-facts",
+            "gustav-hertz-facts"
+          ]
+        },
+        "significance": {
+          "text": "The result supported Bohr’s theory that electrons can only have specific, discrete energies.",
+          "sources": [
+            "james-franck-facts",
+            "gustav-hertz-facts"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech says that the methods of verifying Bohr’s hypotheses were the work of Franck and Hertz, and that the hypotheses had been shown to agree completely with reality.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

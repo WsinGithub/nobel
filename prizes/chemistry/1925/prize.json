@@ -1,0 +1,175 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1925",
+  "category": "chemistry",
+  "year": 1925,
+  "title": "The Nobel Prize in Chemistry 1925",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1925 was awarded to Richard Adolf Zsigmondy \"for his demonstration of the heterogenous nature of colloid solutions and for the methods he used, which have since become fundamental in modern colloid chemistry\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "richard-adolf-zsigmondy",
+      "name": "Richard Adolf Zsigmondy",
+      "share": "1/1",
+      "motivation": "for his demonstration of the heterogenous nature of colloid solutions and for the methods he used, which have since become fundamental in modern colloid chemistry",
+      "born": {
+        "date": "1865-04-01",
+        "country": "AT"
+      },
+      "died": {
+        "date": "1929-09-24",
+        "country": "DE"
+      },
+      "work": {
+        "official_text": "In chemistry very small particles that are finely dispersed in another substance are called colloids. Colloid particles are so small that they cannot be observed in a regular microscope. In 1902 Richard Zsigmondy introduced an idea that led to the ultramicroscope, which makes it possible to observe very small particles by illuminating the preparation being studied in a direction that is perpendicular to the viewing angle. Zsigmondy used the ultramicroscope to show the heterogeneous structure of colloids, which contain particles that are small but vary in size."
+      },
+      "facts_source_id": "richard-adolf-zsigmondy-facts",
+      "affiliations_at_award": [
+        {
+          "organization": "Goettingen University",
+          "country": "DE"
+        }
+      ],
+      "role": {
+        "summary": "Revealed the heterogeneous particle structure of colloids and developed ultramicroscopic methods for observing and measuring them.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "richard-adolf-zsigmondy-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1925/summary/",
+          "path": "sources/nobel-prize-chemistry-1925-summary-official_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "richard-adolf-zsigmondy-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-adolf-zsigmondy"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1925/zsigmondy/facts/",
+          "path": "sources/richard-adolf-zsigmondy-facts-official_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1925/ceremony-speech/",
+          "path": "sources/nobel-prize-chemistry-1925-ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "richard-zsigmondy-nobel-lecture",
+      "title": "Properties of Colloids",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-adolf-zsigmondy"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1925/zsigmondy/lecture/",
+          "path": "sources/richard-zsigmondy-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "richard-zsigmondy-lecture-document",
+      "title": "Properties of Colloids",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-adolf-zsigmondy"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/03/zsigmondy-lecture.pdf",
+          "path": "sources/zsigmondy-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Colloid heterogeneity and ultramicroscopy",
+    "one_liner": "Zsigmondy used ultramicroscopy to reveal and measure the heterogeneous particle structure of colloidal solutions.",
+    "tags": [
+      "colloid-chemistry",
+      "ultramicroscopy",
+      "particle-characterization",
+      "disperse-systems"
+    ],
+    "sources": [
+      "richard-adolf-zsigmondy-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Making colloidal particles observable",
+      "laureate_ids": [
+        "richard-adolf-zsigmondy"
+      ],
+      "tags": [
+        "colloid-chemistry",
+        "ultramicroscopy",
+        "particle-characterization"
+      ],
+      "story": {
+        "question": {
+          "text": "Are colloidal solutions homogeneous states of matter or dispersions of distinct particles?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Zsigmondy originated and developed ultramicroscopic and nucleus methods that made otherwise invisible colloidal particles observable and measurable, establishing their heterogeneous structure.",
+          "sources": [
+            "richard-adolf-zsigmondy-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "These methods established the particle interpretation of colloids and opened quantitative investigation of systems important across chemistry, biology and industry.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
