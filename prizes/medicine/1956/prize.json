@@ -1,0 +1,169 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1956",
+  "category": "medicine",
+  "year": 1956,
+  "title": "The Nobel Prize in Physiology or Medicine 1956",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1956 was awarded jointly to André Frédéric Cournand, Werner Forssmann and Dickinson W. Richards \"for their discoveries concerning heart catheterization and pathological changes in the circulatory system\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Cardiac catheterization",
+    "one_liner": "Forssmann showed that a catheter could reach the human heart, while Cournand and Richards established it as a method for direct study of circulation and heart disease.",
+    "tags": ["cardiology", "cardiac-catheterization", "circulation", "hemodynamics"],
+    "sources": ["ceremony-speech"]
+  },
+  "laureates": [
+    {
+      "id": "andre-frederic-cournand",
+      "name": "André Frédéric Cournand",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning heart catheterization and pathological changes in the circulatory system",
+      "born": {"date": "1895-09-24", "country": "FR"},
+      "died": {"date": "1988-02-19", "country": "US"},
+      "affiliations_at_award": [{"organization": "Columbia University Division, Cardio-Pulmonary Laboratory, Bellevue Hospital", "country": "US"}],
+      "work": {
+        "official_text": "Even though Werner Forssmann succeeded in inserting a catheter into his own heart in 1929, there was great hesitance about continuing this type of research. Nonetheless, beginning in 1941 André Cournand and Dickinson Richards published a series of studies that established use of cardiac catheterization, among other things, to introduce contrast fluid for X-ray images and to measure pressure and oxygen content. Because it was possible to reach the upper chambers of the heart, blood pressure and the blood’s oxygen content could be measured on the way from the heart to the lungs, which was impossible before."
+      },
+      "role": {
+        "summary": "With Richards and co-workers, made cardiac catheterization a method for direct clinical analysis of the circulation.",
+        "tags": ["empirical"],
+        "sources": ["ceremony-speech"]
+      },
+      "facts_source_id": "cournand-facts"
+    },
+    {
+      "id": "werner-forssmann",
+      "name": "Werner Forssmann",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning heart catheterization and pathological changes in the circulatory system",
+      "born": {"date": "1904-08-29", "country": "DE"},
+      "died": {"date": "1979-06-01", "country": "DE"},
+      "affiliations_at_award": [{"organization": "Mainz University", "country": "DE"}],
+      "work": {
+        "official_text": "In 1929 the physician Werner Forssmann saw a picture in a book showing how a tube was inserted into the heart of a horse through a vein. A balloon at the other end of the tube showed changes in pressure. Forssmann was convinced that a similar experiment could be carried out on people. Despite the fact that his boss forbade him, Forssmann conducted the experiment on himself. From the crook of his arm he inserted a thin catheter through a vein into his heart and took an X-ray photo. The experiment paved the way for many types of heart studies."
+      },
+      "role": {
+        "summary": "Demonstrated in himself that a catheter could be advanced through a vein into the human right atrium.",
+        "tags": ["empirical"],
+        "sources": ["ceremony-speech"]
+      },
+      "facts_source_id": "forssmann-facts"
+    },
+    {
+      "id": "dickinson-w-richards",
+      "name": "Dickinson W. Richards",
+      "share": "1/3",
+      "motivation": "for their discoveries concerning heart catheterization and pathological changes in the circulatory system",
+      "born": {"date": "1895-10-30", "country": "US"},
+      "died": {"date": "1973-02-23", "country": "US"},
+      "affiliations_at_award": [{"organization": "Columbia University", "country": "US"}],
+      "work": {
+        "official_text": "Even though Werner Forssmann succeeded in inserting a catheter into his own heart in 1929, there was great hesitance about continuing this type of research. Nonetheless, beginning in 1941 Dickinson Richards and André Cournand published a series of studies that established use of cardiac catheterization, among other things, to introduce contrast fluid for X-ray images and to measure pressure and oxygen content. Because it was possible to reach the upper chambers of the heart, blood pressure and the blood’s oxygen content could be measured on the way from the heart to the lungs, which was impossible before."
+      },
+      "role": {
+        "summary": "With Cournand and co-workers, established catheter-based measurements for clinical studies of circulatory disease.",
+        "tags": ["empirical"],
+        "sources": ["ceremony-speech"]
+      },
+      "facts_source_id": "richards-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "cardiac-catheterization",
+      "title": "Cardiac catheterization for direct circulatory measurement",
+      "laureate_ids": ["andre-frederic-cournand", "werner-forssmann", "dickinson-w-richards"],
+      "tags": ["cardiology", "cardiac-catheterization", "hemodynamics"],
+      "story": {
+        "question": {
+          "text": "How could conditions in the human right heart and pulmonary circulation be measured directly rather than only by indirect methods?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Forssmann showed that a catheter could reach the human right atrium; Cournand and Richards, with co-workers, then used the method to study circulation in pathological conditions and make direct analyses of the right side of the heart.",
+          "sources": ["ceremony-speech"]
+        },
+        "significance": {
+          "text": "The work initiated and developed an important approach to understanding heart disease, enabling important diagnostic and therapeutic advances.",
+          "sources": ["ceremony-speech"]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech states that Cournand and Richards and their co-workers definitively proved the practical value of cardiac catheterization.",
+            "sources": ["ceremony-speech"]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1956/summary/", "path": "sources/summary_2026-07-28.html"}]
+    },
+    {
+      "id": "cournand-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["andre-frederic-cournand"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1956/cournand/facts/", "path": "sources/cournand-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "forssmann-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["werner-forssmann"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1956/forssmann/facts/", "path": "sources/forssmann-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "richards-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["dickinson-w-richards"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1956/richards/facts/", "path": "sources/richards-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Presentation Speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1956/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html"}]
+    },
+    {
+      "id": "cournand-lecture",
+      "title": "Control of the Pulmonary Circulation in Man with Some Remarks on Methodology",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["andre-frederic-cournand"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1956/cournand/lecture/", "path": "sources/cournand-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "cournand-lecture-document",
+      "title": "Control of the Pulmonary Circulation in Man with Some Remarks on Methodology",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["andre-frederic-cournand"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/cournand-lecture.pdf", "path": "sources/cournand-lecture_2026-07-28.pdf"}]
+    },
+    {
+      "id": "forssmann-lecture",
+      "title": "The Role of Heart Catheterization and Angiocardiography in the Development of Modern Medicine",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["werner-forssmann"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1956/forssmann/lecture/", "path": "sources/forssmann-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "richards-lecture",
+      "title": "The Contributions of Right Heart Catheterization to Physiology and Medicine, with Some Observations on the Physiopathology of Pulmonary Heart Disease",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["dickinson-w-richards"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1956/richards/lecture/", "path": "sources/richards-lecture_2026-07-28.html"}]
+    }
+  ]
+}

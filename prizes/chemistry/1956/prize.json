@@ -1,0 +1,159 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1956",
+  "category": "chemistry",
+  "year": 1956,
+  "title": "The Nobel Prize in Chemistry 1956",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1956 was awarded jointly to Sir Cyril Norman Hinshelwood and Nikolay Nikolaevich Semenov \"for their researches into the mechanism of chemical reactions\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-cyril-norman-hinshelwood",
+      "name": "Sir Cyril Norman Hinshelwood",
+      "share": "1/2",
+      "motivation": "for their researches into the mechanism of chemical reactions",
+      "born": { "date": "1897-05-19", "country": "GB" },
+      "died": { "date": "1967-10-09", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Oxford", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "During chemical reactions, atoms and molecules regroup and form new constellations. When molecules formed during a reaction readily react with molecules present from the beginning, a chain reaction can occur. Explosions and fire are examples of chain reactions. During the 1930s Cyril Hinshelwood analyzed conditions and sequences of events involved in chain reactions from a theoretical standpoint. Among other things, he found that the theoretical results corresponded with observations of the reaction between hydrogen and oxygen."
+      },
+      "facts_source_id": "hinshelwood-facts",
+      "role": {
+        "summary": "Analysed chain-reaction conditions and sequences theoretically, linking the results to observations of hydrogen and oxygen reacting.",
+        "tags": ["conceptual"],
+        "sources": ["hinshelwood-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "nikolay-nikolaevich-semenov",
+      "name": "Nikolay Nikolaevich Semenov",
+      "share": "1/2",
+      "motivation": "for their researches into the mechanism of chemical reactions",
+      "born": { "date": "1896-04-03", "country": "RU" },
+      "died": { "date": "1986-09-25", "country": "RU" },
+      "affiliations_at_award": [
+        { "organization": "Institute for Chemical Physics of the Academy of Sciences of the USSR", "country": "RU" },
+        { "organization": "Lomonosov Moscow State University", "country": "RU" }
+      ],
+      "work": {
+        "official_text": "During chemical reactions, atoms and molecules regroup and form new constellations. When molecules formed during a reaction readily react with molecules present from the beginning, a chain reaction can occur. Explosions and fire are examples of chain reactions. During the 1930s Nikolay Semyonov analyzed conditions and sequences of events involved in chain reactions from a theoretical and mathematical standpoint. Among other things, he found that the theoretical results corresponded with observations of the reactions between phosphorus and oxygen and between hydrogen and oxygen."
+      },
+      "facts_source_id": "semenov-facts",
+      "role": {
+        "summary": "Analysed chain reactions theoretically and mathematically, explaining pressure-dependent phosphorus-oxygen combustion with his team.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["semenov-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1956/summary/", "path": "sources/summary_2026-07-28.html" },
+        { "format": "jpg", "language": "en", "url": "https://www.nobelprize.org/images/hinshelwood-13108-landscape-medium.jpg", "path": "sources/hinshelwood-13108-landscape-medium_2026-07-28.jpg" }
+      ]
+    },
+    {
+      "id": "hinshelwood-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-cyril-norman-hinshelwood"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1956/hinshelwood/facts/", "path": "sources/hinshelwood-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "semenov-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["nikolay-nikolaevich-semenov"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1956/semenov/facts/", "path": "sources/semenov-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1956/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hinshelwood-nobel-lecture",
+      "title": "Chemical Kinetics in the Past Few Decades",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-cyril-norman-hinshelwood"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1956/hinshelwood/lecture/", "path": "sources/hinshelwood-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hinshelwood-lecture-document",
+      "title": "Chemical Kinetics in the Past Few Decades",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["sir-cyril-norman-hinshelwood"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hinshelwood-lecture.pdf", "path": "sources/hinshelwood-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "semenov-nobel-lecture",
+      "title": "Some Problems Relating to Chain Reactions and to the Theory of Combustion",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["nikolay-nikolaevich-semenov"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1956/semenov/lecture/", "path": "sources/semenov-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "semenov-lecture-document",
+      "title": "Some Problems Relating to Chain Reactions and to the Theory of Combustion",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["nikolay-nikolaevich-semenov"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/semenov-lecture.pdf", "path": "sources/semenov-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Explaining chain reactions",
+    "one_liner": "Hinshelwood and Semenov clarified how molecular reaction chains govern combustion, explosions and other chemical transformations.",
+    "tags": ["chemical-kinetics", "chain-reactions", "combustion", "reaction-mechanisms"],
+    "sources": ["ceremony-speech", "hinshelwood-facts", "semenov-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Mechanisms of chain reactions",
+      "laureate_ids": ["sir-cyril-norman-hinshelwood", "nikolay-nikolaevich-semenov"],
+      "tags": ["chemical-kinetics", "chain-reactions", "combustion", "reaction-mechanisms"],
+      "story": {
+        "question": {
+          "text": "How can a molecular reaction initiate a chain in which many more molecules react, producing combustion and explosions?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Hinshelwood analysed chain-reaction conditions and sequences, while Semenov's work explained pressure-dependent phosphorus-oxygen combustion and its agreement with the chain-reaction hypothesis.",
+          "sources": ["ceremony-speech", "hinshelwood-facts", "semenov-facts"]
+        },
+        "significance": {
+          "text": "Their principles guided the study of important combustions, including hydrogen-oxygen and hydrocarbon reactions, and laid foundations for chemical technology as well as theoretical chemistry.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

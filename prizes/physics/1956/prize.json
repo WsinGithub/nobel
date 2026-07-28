@@ -1,0 +1,225 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1956",
+  "category": "physics",
+  "year": 1956,
+  "title": "The Nobel Prize in Physics 1956",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1956 was awarded jointly to William Bradford Shockley, John Bardeen and Walter Houser Brattain \"for their researches on semiconductors and their discovery of the transistor effect\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "william-bradford-shockley",
+      "name": "William Bradford Shockley",
+      "share": "1/3",
+      "motivation": "for their researches on semiconductors and their discovery of the transistor effect",
+      "born": { "date": "1910-02-13", "country": "GB" },
+      "died": { "date": "1989-08-12", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Semiconductor Laboratory of Beckman Instruments, Inc.", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Amplifying electric signals proved decisive for telephony and radio. First, electron tubes were used for this. To develop smaller and more effective amplifiers, however, it was hoped that semiconductors could be used—materials with properties between those of electrical conductors and insulators. Quantum mechanics gave new insight into the properties of these materials. In 1947 John Bardeen and Walter Brattain produced a semiconductor amplifier, which was further developed by William Shockley. The component was named a “transistor”."
+      },
+      "facts_source_id": "shockley-facts-browser-text-facts",
+      "role": {
+        "summary": "Further developed the semiconductor amplifier and used the hole injector in experiments that disclosed properties of holes.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["shockley-facts-browser-text-facts", "ceremony-speech", "shockley-nobel-lecture"]
+      }
+    },
+    {
+      "id": "john-bardeen",
+      "name": "John Bardeen",
+      "share": "1/3",
+      "motivation": "for their researches on semiconductors and their discovery of the transistor effect",
+      "born": { "date": "1908-05-23", "country": "US" },
+      "died": { "date": "1991-01-30", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of Illinois", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Amplifying electric signals proved decisive for telephony and radio. First, electron tubes were used for this. To develop smaller and more effective amplifiers, however, it was hoped that semiconductors could be used—materials with properties between those of electrical conductors and insulators. Quantum mechanics gave new insight into the properties of these materials. In 1947 John Bardeen and Walter Brattain produced a semiconductor amplifier, which was further developed by William Shockley. The component was named a “transistor”."
+      },
+      "facts_source_id": "bardeen-facts-browser-text-facts",
+      "role": {
+        "summary": "Co-produced the semiconductor amplifier and, with Brattain, used a microscopic movable probe to establish hole injection at a semiconductor surface.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["bardeen-facts-browser-text-facts", "ceremony-speech", "bardeen-nobel-lecture"]
+      }
+    },
+    {
+      "id": "walter-houser-brattain",
+      "name": "Walter Houser Brattain",
+      "share": "1/3",
+      "motivation": "for their researches on semiconductors and their discovery of the transistor effect",
+      "born": { "date": "1902-02-10", "country": "CN" },
+      "died": { "date": "1987-10-13", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Bell Telephone Laboratories", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Amplifying electric signals proved decisive for telephony and radio. First, electron tubes were used for this. To develop smaller and more effective amplifiers, however, it was hoped that semiconductors could be used—materials with properties between those of electrical conductors and insulators. Quantum mechanics gave new insight into the properties of these materials. In 1947 John Bardeen and Walter Brattain produced a semiconductor amplifier, which was further developed by William Shockley. The component was named a “transistor”."
+      },
+      "facts_source_id": "brattain-facts-browser-text-facts",
+      "role": {
+        "summary": "Co-produced the semiconductor amplifier and, with Bardeen, moved the microscopic surface probe that demonstrated hole injection.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["brattain-facts-browser-text-facts", "ceremony-speech", "brattain-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1956/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "shockley-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["william-bradford-shockley"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1956/shockley/facts/", "path": "sources/shockley-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "bardeen-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["john-bardeen"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1956/bardeen/facts/", "path": "sources/bardeen-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "brattain-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["walter-houser-brattain"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1956/brattain/facts/", "path": "sources/brattain-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1956/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "shockley-nobel-lecture",
+      "title": "Transistor Technology Evokes New Physics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["william-bradford-shockley"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1956/shockley/lecture/", "path": "sources/shockley-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "shockley-lecture-document",
+      "title": "Transistor Technology Evokes New Physics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["william-bradford-shockley"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/shockley-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "bardeen-nobel-lecture",
+      "title": "Semiconductor Research Leading to the Point Contact Transistor",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["john-bardeen"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1956/bardeen/lecture/", "path": "sources/bardeen-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "bardeen-lecture-document",
+      "title": "Semiconductor Research Leading to the Point Contact Transistor",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["john-bardeen"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bardeen-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "brattain-nobel-lecture",
+      "title": "Surface Properties of Semiconductors",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["walter-houser-brattain"],
+      "representations": [
+        { "format": "html", "language": "en-x-browser-text", "url": "https://www.nobelprize.org/prizes/physics/1956/brattain/lecture/", "path": "sources/brattain-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "brattain-lecture-document",
+      "title": "Surface Properties of Semiconductors",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["walter-houser-brattain"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/brattain-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The Transistor Effect",
+    "one_liner": "Work on semiconductor surfaces and charge carriers produced the transistor effect, enabling smaller signal amplifiers without heated filaments.",
+    "tags": ["semiconductors", "transistor", "solid-state-physics", "signal-amplification"],
+    "sources": ["summary", "shockley-facts-browser-text-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Point-contact transistor action",
+      "laureate_ids": ["john-bardeen", "walter-houser-brattain"],
+      "tags": ["semiconductors", "transistor", "surface-physics", "charge-carriers"],
+      "story": {
+        "question": {
+          "text": "How could the carrier-poor region near a semiconductor electrode be mapped and controlled?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Bardeen and Brattain moved a tiny movable probe under a microscope and found that making it positive near the electrode lifted the blockade by injecting holes.",
+          "sources": ["ceremony-speech", "bardeen-facts-browser-text-facts", "brattain-facts-browser-text-facts"]
+        },
+        "significance": {
+          "text": "The resulting semiconductor amplifier, later called the transistor, could control current like a radio valve while being smaller and requiring no filament-heating current.",
+          "sources": ["ceremony-speech", "bardeen-facts-browser-text-facts", "brattain-facts-browser-text-facts"]
+        }
+      }
+    },
+    {
+      "title": "Developing the transistor and probing hole properties",
+      "laureate_ids": ["william-bradford-shockley"],
+      "tags": ["semiconductors", "transistor", "charge-carriers", "experimental-physics"],
+      "story": {
+        "question": {
+          "text": "What could the new hole injector reveal about charge carriers in semiconductors?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Shockley and his collaborators used the injector in experiments that disclosed how fast holes travel, how long they live and other characteristics; Shockley further developed the semiconductor amplifier.",
+          "sources": ["ceremony-speech", "shockley-facts-browser-text-facts"]
+        },
+        "significance": {
+          "text": "These new tools made semiconductor physics a rapidly developing research field and supported practical transistor technology.",
+          "sources": ["ceremony-speech", "shockley-nobel-lecture"]
+        }
+      }
+    }
+  ]
+}
