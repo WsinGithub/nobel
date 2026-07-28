@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 type LifeEvent = {
   date: string;
@@ -243,19 +243,49 @@ function laureateNames(prize: Prize, ids: string[]) {
     .join(" · ");
 }
 
+const prefetchedFigureSources = new Set<string>();
+const pendingFigurePreloads = new Map<string, HTMLImageElement>();
+
+function preloadFigure(src?: string) {
+  if (
+    !src ||
+    typeof Image === "undefined" ||
+    prefetchedFigureSources.has(src) ||
+    pendingFigurePreloads.has(src)
+  ) {
+    return;
+  }
+
+  const image = new Image();
+  pendingFigurePreloads.set(src, image);
+  image.decoding = "async";
+  image.onload = () => {
+    pendingFigurePreloads.delete(src);
+    prefetchedFigureSources.add(src);
+  };
+  image.onerror = () => {
+    pendingFigurePreloads.delete(src);
+  };
+  image.src = src;
+}
+
 function PrizeCard({
   prize,
   selected,
   onSelect,
+  onPreload,
 }: {
   prize: Prize;
   selected: boolean;
   onSelect: () => void;
+  onPreload: () => void;
 }) {
   return (
     <button
       className={`prize-card${selected ? " selected" : ""}`}
+      onFocus={onPreload}
       onClick={onSelect}
+      onPointerEnter={onPreload}
       type="button"
     >
       <div className="card-meta">
@@ -270,6 +300,78 @@ function PrizeCard({
         ))}
       </div>
     </button>
+  );
+}
+
+type FigureLoadStatus = "loading" | "ready" | "error";
+
+function OverviewFigure({ figure }: { figure: DisplayFigure }) {
+  const [status, setStatus] = useState<FigureLoadStatus>("loading");
+  const [showLoadingStatus, setShowLoadingStatus] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  const imageRef = useRef<HTMLImageElement>(null);
+
+  useEffect(() => {
+    const image = imageRef.current;
+    if (!image?.complete) return;
+    setStatus(image.naturalWidth > 0 ? "ready" : "error");
+  }, [attempt, figure.src]);
+
+  useEffect(() => {
+    if (status !== "loading") return;
+    const timer = window.setTimeout(() => setShowLoadingStatus(true), 120);
+    return () => window.clearTimeout(timer);
+  }, [attempt, status]);
+
+  const retry = () => {
+    setStatus("loading");
+    setShowLoadingStatus(false);
+    setAttempt((current) => current + 1);
+  };
+
+  return (
+    <figure className="overview-figure">
+      <div
+        aria-busy={status === "loading"}
+        className="overview-media"
+        data-state={status}
+      >
+        {status === "loading" && showLoadingStatus && (
+          <div className="overview-media-status">
+            <span aria-hidden="true" className="overview-coordinate-mark" />
+            <span>Mapping…</span>
+          </div>
+        )}
+        {status === "error" && (
+          <div className="overview-media-error" role="status">
+            <span>Image unavailable</span>
+            <button
+              aria-label="Retry overview image"
+              onClick={retry}
+              type="button"
+            >
+              Retry
+            </button>
+          </div>
+        )}
+        {/* Derived local assets keep their source aspect ratios. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          alt={figure.alt}
+          className={`overview-image${status === "ready" ? " is-ready" : ""}`}
+          decoding="async"
+          key={`${figure.src}:${attempt}`}
+          onError={() => setStatus("error")}
+          onLoad={() => setStatus("ready")}
+          ref={imageRef}
+          src={figure.src}
+        />
+      </div>
+      <figcaption>
+        {figure.caption && <span>{figure.caption}</span>}
+        <small>{figure.credit}</small>
+      </figcaption>
+    </figure>
   );
 }
 
@@ -322,22 +424,10 @@ function Dossier({ prize }: { prize: Prize }) {
           )}
         </div>
         {prize.display.figure && (
-          <figure className="overview-figure">
-            <div className="overview-media">
-              {/* Derived local assets keep their source aspect ratios. */}
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                alt={prize.display.figure.alt}
-                src={prize.display.figure.src}
-              />
-            </div>
-            <figcaption>
-              {prize.display.figure.caption && (
-                <span>{prize.display.figure.caption}</span>
-              )}
-              <small>{prize.display.figure.credit}</small>
-            </figcaption>
-          </figure>
+          <OverviewFigure
+            figure={prize.display.figure}
+            key={prize.display.figure.src}
+          />
         )}
       </section>
 
@@ -1158,6 +1248,9 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                     filteredPrizes.map((prize) => (
                       <PrizeCard
                         key={prize.id}
+                        onPreload={() =>
+                          preloadFigure(prize.display.figure?.src)
+                        }
                         onSelect={() => selectPrize(prize.id)}
                         prize={prize}
                         selected={selectedPrize?.id === prize.id}
