@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1966",
+  "category": "physics",
+  "year": 1966,
+  "title": "The Nobel Prize in Physics 1966",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1966 was awarded to Alfred Kastler \"for the discovery and development of optical methods for studying Hertzian resonances in atoms\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "alfred-kastler",
+      "name": "Alfred Kastler",
+      "share": "1/1",
+      "motivation": "for the discovery and development of optical methods for studying Hertzian resonances in atoms",
+      "born": { "date": "1902-05-03", "country": "FR" },
+      "died": { "date": "1984-01-07", "country": "FR" },
+      "affiliations_at_award": [
+        { "organization": "École Normale Supérieure", "country": "FR" }
+      ],
+      "work": {
+        "official_text": "Electrons in atoms and molecules have fixed energy levels, according to the principles of quantum physics. When there are transitions among different energy levels, light with certain frequencies is emitted or absorbed. In 1950 Alfred Kastler presented the idea that electrons, with the help of light or other electromagnetic radiation, can be pumped up to fixed higher energy levels and then fall back to fixed lower levels. This made precise determination of energy levels possible and also was of fundamental importance for development of the laser."
+      },
+      "facts_source_id": "kastler-facts",
+      "role": {
+        "summary": "Developed optical pumping and optical-resonance methods for studying atomic states and resonances.",
+        "tags": ["conceptual"],
+        "sources": ["kastler-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1966/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "kastler-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["alfred-kastler"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1966/kastler/facts/", "path": "sources/kastler-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1966/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "kastler-nobel-lecture",
+      "title": "Optical Methods for Studying Hertzian Resonances",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["alfred-kastler"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1966/kastler/lecture/", "path": "sources/kastler-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "kastler-lecture-document",
+      "title": "Optical Methods for Studying Hertzian Resonances",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["alfred-kastler"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/kastler-lecture.pdf", "path": "sources/kastler-lecture_2026-07-27.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Optical Pumping for Atomic Precision",
+    "one_liner": "Alfred Kastler developed optical methods that use light to prepare atomic states and enable highly sensitive measurements of resonances.",
+    "tags": ["atomic-physics", "optical-pumping", "magnetic-resonance", "spectroscopy"],
+    "sources": ["kastler-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Optical methods for atomic resonances",
+      "laureate_ids": ["alfred-kastler"],
+      "tags": ["atomic-physics", "optical-pumping", "magnetic-resonance", "spectroscopy"],
+      "story": {
+        "question": {
+          "text": "How could the fine structure of atomic energy levels and their magnetic sublevels be measured with greater sensitivity?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Kastler proposed optical methods for investigating Hertzian resonances and developed optical pumping, using resonance radiation to concentrate atoms in selected sublevels.",
+          "sources": ["kastler-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The methods enabled highly sensitive detection of Hertzian resonances and contributed to the development of lasers, magnetometers, and atomic clocks.",
+          "sources": ["kastler-facts", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

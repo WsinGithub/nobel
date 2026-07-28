@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1966",
+  "category": "chemistry",
+  "year": 1966,
+  "title": "The Nobel Prize in Chemistry 1966",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1966 was awarded to Robert S. Mulliken \"for his fundamental work concerning chemical bonds and the electronic structure of molecules by the molecular orbital method\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-s-mulliken",
+      "name": "Robert S. Mulliken",
+      "share": "1/1",
+      "motivation": "for his fundamental work concerning chemical bonds and the electronic structure of molecules by the molecular orbital method",
+      "born": { "date": "1896-06-07", "country": "US" },
+      "died": { "date": "1986-10-31", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of Chicago", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The world around us consists of molecules that are composed of atoms. In Niels Bohr’s atomic model, which is based on principles of quantum physics, electrons circle the atomic nucleus in different shells that contain a fixed number of electrons. The assumption was that attractive forces between the atoms in a molecule are the result of atoms sharing electrons to fill the electron shells. Beginning in the mid-1920s, Robert Mulliken applied quantum mechanics to the development of sophisticated models for the movement of electrons within a molecule, so-called molecular orbitals."
+      },
+      "facts_source_id": "mulliken-facts",
+      "role": {
+        "summary": "Developed the molecular-orbital approach for describing electron motion, chemical bonds, and molecular electronic structure.",
+        "tags": ["conceptual"],
+        "sources": ["mulliken-facts", "ceremony-speech", "mulliken-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1966/summary/", "path": "sources/summary-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "mulliken-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["robert-s-mulliken"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1966/mulliken/facts/", "path": "sources/mulliken-facts-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1966/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "mulliken-nobel-lecture",
+      "title": "Spectroscopy, Molecular Orbitals, and Chemical Bonding",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["robert-s-mulliken"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1966/mulliken/lecture/", "path": "sources/mulliken-nobel-lecture-page-browser-text_2026-07-27.html" }
+      ]
+    },
+    {
+      "id": "mulliken-lecture-document",
+      "title": "Spectroscopy, Molecular Orbitals, and Chemical Bonding",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["robert-s-mulliken"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/mulliken-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Molecular orbitals",
+    "one_liner": "Mulliken used quantum mechanics to model electrons as molecular orbitals extending across a molecule, transforming how chemists understand bonding and electronic structure.",
+    "tags": ["molecular-orbitals", "chemical-bonding", "electronic-structure", "quantum-chemistry", "spectroscopy"],
+    "sources": ["mulliken-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Molecular-orbital method for chemical bonding",
+      "laureate_ids": ["robert-s-mulliken"],
+      "tags": ["molecular-orbitals", "chemical-bonding", "electronic-structure", "quantum-chemistry"],
+      "story": {
+        "question": {
+          "text": "How can chemical bonding and the electronic structure of molecules be explained when electron-pair models leave important questions unresolved?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "Mulliken applied quantum mechanics to models in which electron motion extends across the molecule; the molecular-orbital method treats the interaction of all atomic nuclei and electrons in a molecule.",
+          "sources": ["mulliken-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The method supplied a new way to understand chemical bonds and molecular electronic structure, and enabled quantitative comparison of computed molecular properties with experiment.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

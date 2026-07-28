@@ -1,0 +1,195 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1966",
+  "category": "medicine",
+  "year": 1966,
+  "title": "The Nobel Prize in Physiology or Medicine 1966",
+  "summary": {
+    "statement": "\u0054\u0068\u0065\u0020\u004e\u006f\u0062\u0065\u006c\u0020\u0050\u0072\u0069\u007a\u0065\u0020\u0069\u006e\u0020\u0050\u0068\u0079\u0073\u0069\u006f\u006c\u006f\u0067\u0079\u0020\u006f\u0072\u0020\u004d\u0065\u0064\u0069\u0063\u0069\u006e\u0065\u0020\u0031\u0039\u0036\u0036\u0020\u0077\u0061\u0073\u0020\u0064\u0069\u0076\u0069\u0064\u0065\u0064\u0020\u0065\u0071\u0075\u0061\u006c\u006c\u0079\u0020\u0062\u0065\u0074\u0077\u0065\u0065\u006e\u0020\u0050\u0065\u0079\u0074\u006f\u006e\u0020\u0052\u006f\u0075\u0073\u0020\u0022\u0066\u006f\u0072\u0020\u0068\u0069\u0073\u0020\u0064\u0069\u0073\u0063\u006f\u0076\u0065\u0072\u0079\u0020\u006f\u0066\u0020\u0074\u0075\u006d\u006f\u0075\u0072\u002d\u0069\u006e\u0064\u0075\u0063\u0069\u006e\u0067\u0020\u0076\u0069\u0072\u0075\u0073\u0065\u0073\u0022\u0020\u0061\u006e\u0064\u0020\u0043\u0068\u0061\u0072\u006c\u0065\u0073\u0020\u0042\u0072\u0065\u006e\u0074\u006f\u006e\u0020\u0048\u0075\u0067\u0067\u0069\u006e\u0073\u0020\u0022\u0066\u006f\u0072\u0020\u0068\u0069\u0073\u0020\u0064\u0069\u0073\u0063\u006f\u0076\u0065\u0072\u0069\u0065\u0073\u0020\u0063\u006f\u006e\u0063\u0065\u0072\u006e\u0069\u006e\u0067\u0020\u0068\u006f\u0072\u006d\u006f\u006e\u0061\u006c\u0020\u0074\u0072\u0065\u0061\u0074\u006d\u0065\u006e\u0074\u0020\u006f\u0066\u0020\u0070\u0072\u006f\u0073\u0074\u0061\u0074\u0069\u0063\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u0022",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Viruses, hormones and cancer control",
+    "one_liner": "Rous established a viral route to tumour formation, while Huggins showed that hormone-dependent cancers could be therapeutically controlled.",
+    "tags": ["cancer", "tumour-viruses", "hormonal-therapy", "oncology"],
+    "sources": ["ceremony-speech", "rous-facts", "huggins-facts"]
+  },
+  "laureates": [
+    {
+      "id": "peyton-rous",
+      "name": "\u0050\u0065\u0079\u0074\u006f\u006e\u0020\u0052\u006f\u0075\u0073",
+      "share": "1/2",
+      "motivation": "\u0066\u006f\u0072\u0020\u0068\u0069\u0073\u0020\u0064\u0069\u0073\u0063\u006f\u0076\u0065\u0072\u0079\u0020\u006f\u0066\u0020\u0074\u0075\u006d\u006f\u0075\u0072\u002d\u0069\u006e\u0064\u0075\u0063\u0069\u006e\u0067\u0020\u0076\u0069\u0072\u0075\u0073\u0065\u0073",
+      "born": {"date": "1879-10-05", "country": "US"},
+      "died": {"date": "1970-02-16", "country": "US"},
+      "affiliations_at_award": [{"organization": "Rockefeller University", "country": "US"}],
+      "work": {"official_text": "\u0049\u006e\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u002c\u0020\u0063\u0065\u006c\u006c\u0073\u0020\u0067\u0072\u006f\u0077\u0020\u0061\u006e\u0064\u0020\u006d\u0075\u006c\u0074\u0069\u0070\u006c\u0079\u0020\u0062\u0065\u0079\u006f\u006e\u0064\u0020\u006e\u006f\u0072\u006d\u0061\u006c\u0020\u006c\u0069\u006d\u0069\u0074\u0073\u002e\u0020\u0049\u006e\u0020\u0031\u0039\u0031\u0030\u0020\u0050\u0065\u0079\u0074\u006f\u006e\u0020\u0052\u006f\u0075\u0073\u0020\u0065\u0078\u0074\u0072\u0061\u0063\u0074\u0065\u0064\u0020\u006d\u0061\u0074\u0065\u0072\u0069\u0061\u006c\u0020\u0066\u0072\u006f\u006d\u0020\u0061\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u0020\u0074\u0075\u006d\u006f\u0072\u0020\u0069\u006e\u0020\u0061\u0020\u0068\u0065\u006e\u0020\u0061\u006e\u0064\u0020\u0069\u006e\u006a\u0065\u0063\u0074\u0065\u0064\u0020\u0069\u0074\u0020\u0069\u006e\u0074\u006f\u0020\u0061\u0020\u0068\u0065\u0061\u006c\u0074\u0068\u0079\u0020\u0063\u0068\u0069\u0063\u006b\u0065\u006e\u002e\u0020\u0054\u0068\u0065\u0020\u0063\u0068\u0069\u0063\u006b\u0065\u006e\u0020\u0064\u0065\u0076\u0065\u006c\u006f\u0070\u0065\u0064\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u002c\u0020\u0061\u006e\u0064\u0020\u0068\u0065\u0020\u0063\u006f\u006e\u0063\u006c\u0075\u0064\u0065\u0064\u0020\u0074\u0068\u0061\u0074\u0020\u0063\u0065\u006c\u006c\u0073\u0020\u0066\u0072\u006f\u006d\u0020\u0074\u0068\u0065\u0020\u0068\u0065\u006e\u2019\u0073\u0020\u0074\u0075\u006d\u006f\u0072\u0020\u0063\u006f\u006e\u0074\u0061\u0069\u006e\u0065\u0064\u0020\u0061\u006e\u0020\u0069\u006e\u0066\u0065\u0063\u0074\u0069\u006f\u0075\u0073\u0020\u0073\u0075\u0062\u0073\u0074\u0061\u006e\u0063\u0065\u002c\u0020\u0061\u0020\u0076\u0069\u0072\u0075\u0073\u002c\u0020\u0074\u0068\u0061\u0074\u0020\u0074\u0072\u0061\u006e\u0073\u006d\u0069\u0074\u0073\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u002e\u0020\u0048\u006f\u0077\u0065\u0076\u0065\u0072\u002c\u0020\u0074\u0068\u0065\u0020\u0073\u0074\u0075\u0064\u0079\u0020\u0063\u006f\u0075\u006c\u0064\u0020\u006e\u006f\u0074\u0020\u0062\u0065\u0020\u0072\u0065\u0070\u006c\u0069\u0063\u0061\u0074\u0065\u0064\u0020\u0069\u006e\u0020\u006d\u0061\u006d\u006d\u0061\u006c\u0073\u0020\u0061\u006e\u0064\u0020\u0077\u0061\u0073\u0020\u006c\u006f\u006e\u0067\u0020\u006f\u0076\u0065\u0072\u006c\u006f\u006f\u006b\u0065\u0064\u002e\u0020\u0057\u0068\u0065\u006e\u0020\u0072\u0065\u0073\u0065\u0061\u0072\u0063\u0068\u0020\u0073\u0068\u006f\u0077\u0065\u0064\u0020\u0074\u0068\u0061\u0074\u0020\u0076\u0069\u0072\u0075\u0073\u0065\u0073\u0020\u0063\u0061\u006e\u0020\u006f\u0070\u0065\u0072\u0061\u0074\u0065\u0020\u0062\u0079\u0020\u0061\u0066\u0066\u0065\u0063\u0074\u0069\u006e\u0067\u0020\u0074\u0068\u0065\u0020\u0067\u0065\u006e\u0065\u0074\u0069\u0063\u0020\u006d\u0061\u0074\u0065\u0072\u0069\u0061\u006c\u0020\u006f\u0066\u0020\u006e\u006f\u0072\u006d\u0061\u006c\u0020\u0067\u0065\u0072\u006d\u0020\u0063\u0065\u006c\u006c\u0073\u002c\u0020\u0069\u006e\u0074\u0065\u0072\u0065\u0073\u0074\u0020\u0069\u006e\u0020\u0052\u006f\u0075\u0073\u2019\u0020\u0064\u0069\u0073\u0063\u006f\u0076\u0065\u0072\u0079\u0020\u0077\u0061\u0073\u0020\u0072\u0065\u0069\u0067\u006e\u0069\u0074\u0065\u0064\u002e"},
+      "role": {
+        "summary": "Showed that a cell-free agent could transmit a solid tumour, opening experimental study of tumour-inducing viruses.",
+        "tags": ["empirical"],
+        "sources": ["rous-facts", "ceremony-speech", "rous-lecture"]
+      },
+      "facts_source_id": "rous-facts"
+    },
+    {
+      "id": "charles-brenton-huggins",
+      "name": "\u0043\u0068\u0061\u0072\u006c\u0065\u0073\u0020\u0042\u0072\u0065\u006e\u0074\u006f\u006e\u0020\u0048\u0075\u0067\u0067\u0069\u006e\u0073",
+      "share": "1/2",
+      "motivation": "\u0066\u006f\u0072\u0020\u0068\u0069\u0073\u0020\u0064\u0069\u0073\u0063\u006f\u0076\u0065\u0072\u0069\u0065\u0073\u0020\u0063\u006f\u006e\u0063\u0065\u0072\u006e\u0069\u006e\u0067\u0020\u0068\u006f\u0072\u006d\u006f\u006e\u0061\u006c\u0020\u0074\u0072\u0065\u0061\u0074\u006d\u0065\u006e\u0074\u0020\u006f\u0066\u0020\u0070\u0072\u006f\u0073\u0074\u0061\u0074\u0069\u0063\u0020\u0063\u0061\u006e\u0063\u0065\u0072",
+      "born": {"date": "1901-09-22", "country": "CA"},
+      "died": {"date": "1997-01-12", "country": "US"},
+      "affiliations_at_award": [{"organization": "University of Chicago, Ben May Laboratory for Cancer Research", "country": "US"}],
+      "work": {"official_text": "\u0049\u006e\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u002c\u0020\u0063\u0065\u006c\u006c\u0073\u0020\u0067\u0072\u006f\u0077\u0020\u0061\u006e\u0064\u0020\u006d\u0075\u006c\u0074\u0069\u0070\u006c\u0079\u0020\u0062\u0065\u0079\u006f\u006e\u0064\u0020\u006e\u006f\u0072\u006d\u0061\u006c\u0020\u006c\u0069\u006d\u0069\u0074\u0073\u002e\u0020\u0050\u0072\u006f\u0073\u0074\u0061\u0074\u0065\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u002c\u0020\u0077\u0068\u0069\u0063\u0068\u0020\u0061\u0074\u0074\u0061\u0063\u006b\u0073\u0020\u0061\u0020\u0067\u006c\u0061\u006e\u0064\u0020\u0074\u0068\u0061\u0074\u0020\u0069\u0073\u0020\u0070\u0061\u0072\u0074\u0020\u006f\u0066\u0020\u0074\u0068\u0065\u0020\u006d\u0061\u006c\u0065\u0020\u0073\u0065\u0078\u0020\u006f\u0072\u0067\u0061\u006e\u002c\u0020\u0069\u0073\u0020\u006f\u006e\u0065\u0020\u006f\u0066\u0020\u0074\u0068\u0065\u0020\u006d\u006f\u0072\u0065\u0020\u0063\u006f\u006d\u006d\u006f\u006e\u0020\u0066\u006f\u0072\u006d\u0073\u0020\u006f\u0066\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u002e\u0020\u0041\u0072\u006f\u0075\u006e\u0064\u0020\u0031\u0039\u0034\u0030\u0020\u0043\u0068\u0061\u0072\u006c\u0065\u0073\u0020\u0048\u0075\u0067\u0067\u0069\u006e\u0073\u0020\u0073\u0068\u006f\u0077\u0065\u0064\u0020\u0074\u0068\u0061\u0074\u0020\u0074\u0068\u0065\u0020\u0063\u006f\u0075\u0072\u0073\u0065\u0020\u006f\u0066\u0020\u0074\u0068\u0065\u0020\u0064\u0069\u0073\u0065\u0061\u0073\u0065\u0020\u0063\u0061\u006e\u0020\u0062\u0065\u0020\u0061\u0066\u0066\u0065\u0063\u0074\u0065\u0064\u0020\u0062\u0079\u0020\u0068\u006f\u0072\u006d\u006f\u006e\u0065\u0073\u002e\u0020\u0049\u0066\u0020\u0074\u0068\u0065\u0020\u0070\u0072\u006f\u0064\u0075\u0063\u0074\u0069\u006f\u006e\u0020\u006f\u0066\u0020\u006d\u0061\u006c\u0065\u0020\u0073\u0065\u0078\u0020\u0068\u006f\u0072\u006d\u006f\u006e\u0065\u0020\u0069\u0073\u0020\u0070\u0072\u0065\u0076\u0065\u006e\u0074\u0065\u0064\u0020\u0074\u0068\u0072\u006f\u0075\u0067\u0068\u0020\u0063\u0061\u0073\u0074\u0072\u0061\u0074\u0069\u006f\u006e\u0020\u006f\u0072\u0020\u0069\u0066\u0020\u0066\u0065\u006d\u0061\u006c\u0065\u0020\u0073\u0065\u0078\u0020\u0068\u006f\u0072\u006d\u006f\u006e\u0065\u0020\u0069\u0073\u0020\u0061\u0064\u0064\u0065\u0064\u002c\u0020\u0074\u0068\u0065\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u0020\u0063\u006f\u0075\u006c\u0064\u0020\u0062\u0065\u0020\u0063\u006f\u0075\u006e\u0074\u0065\u0072\u0061\u0063\u0074\u0065\u0064\u002e\u0020\u0048\u006f\u0072\u006d\u006f\u006e\u0065\u0020\u0074\u0072\u0065\u0061\u0074\u006d\u0065\u006e\u0074\u0020\u0066\u006f\u0072\u0020\u0070\u0072\u006f\u0073\u0074\u0061\u0074\u0065\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u0020\u0071\u0075\u0069\u0063\u006b\u006c\u0079\u0020\u0067\u0061\u0069\u006e\u0065\u0064\u0020\u0074\u0072\u0061\u0063\u0074\u0069\u006f\u006e\u002e\u0020\u0048\u0075\u0067\u0067\u0069\u006e\u0073\u0020\u0061\u006c\u0073\u006f\u0020\u0064\u0065\u0076\u0065\u006c\u006f\u0070\u0065\u0064\u0020\u0068\u006f\u0072\u006d\u006f\u006e\u0065\u0020\u0074\u0072\u0065\u0061\u0074\u006d\u0065\u006e\u0074\u0020\u0066\u006f\u0072\u0020\u0062\u0072\u0065\u0061\u0073\u0074\u0020\u0063\u0061\u006e\u0063\u0065\u0072\u002e"},
+      "role": {
+        "summary": "Established hormone dependence in prostate cancer and converted it into a practical hormonal treatment strategy.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["huggins-facts", "ceremony-speech", "huggins-lecture"]
+      },
+      "facts_source_id": "huggins-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "tumour-inducing-viruses",
+      "title": "Tumour-inducing viruses",
+      "laureate_ids": ["peyton-rous"],
+      "tags": ["tumour-viruses", "viral-oncology", "cell-transformation"],
+      "story": {
+        "question": {
+          "text": "Can an external infectious agent initiate and transmit a solid tumour?",
+          "sources": ["ceremony-speech", "rous-lecture"]
+        },
+        "advance": {
+          "text": "Rous transmitted a chicken sarcoma with a cell-free filtrate and established a virus as the tumour-inducing agent.",
+          "sources": ["rous-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The discovery opened tumour virology and a route to studying how external agents transform normal cells.",
+          "sources": ["ceremony-speech", "rous-lecture"]
+        }
+      }
+    },
+    {
+      "id": "hormonal-treatment-of-cancer",
+      "title": "Hormonal treatment of cancer",
+      "laureate_ids": ["charles-brenton-huggins"],
+      "tags": ["hormonal-therapy", "prostate-cancer", "breast-cancer"],
+      "story": {
+        "question": {
+          "text": "Do cancer cells retain normal hormonal dependencies that can be exploited therapeutically?",
+          "sources": ["ceremony-speech", "huggins-lecture"]
+        },
+        "advance": {
+          "text": "Huggins showed that changing the hormonal environment could cause regression of prostate cancer and extended the approach to breast cancer.",
+          "sources": ["huggins-facts", "ceremony-speech", "huggins-lecture"]
+        },
+        "significance": {
+          "text": "The work established endocrine therapy as a practical treatment for hormone-dependent cancers.",
+          "sources": ["ceremony-speech", "huggins-lecture"]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1966/summary/",
+          "path": "sources/summary_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "rous-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["peyton-rous"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1966/rous/facts/",
+          "path": "sources/rous-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "huggins-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["charles-brenton-huggins"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1966/huggins/facts/",
+          "path": "sources/huggins-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1966/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "rous-lecture",
+      "title": "The Challenge to Man of the Neoplastic Cell",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["peyton-rous"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1966/rous/lecture/",
+          "path": "sources/rous-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "huggins-lecture",
+      "title": "Endocrine-Induced Regression of Cancers",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["charles-brenton-huggins"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1966/huggins/lecture/",
+          "path": "sources/huggins-lecture_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "huggins-lecture-document",
+      "title": "Endocrine-Induced Regression of Cancers",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["charles-brenton-huggins"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/huggins-lecture.pdf",
+          "path": "sources/huggins-lecture_2026-07-27.pdf"
+        }
+      ]
+    }
+  ]
+}
