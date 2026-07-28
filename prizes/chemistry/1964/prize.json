@@ -1,0 +1,126 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1964",
+  "category": "chemistry",
+  "year": 1964,
+  "title": "The Nobel Prize in Chemistry 1964",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1964 was awarded to Dorothy Crowfoot Hodgkin \"for her determinations by X-ray techniques of the structures of important biochemical substances\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "dorothy-crowfoot-hodgkin",
+      "name": "Dorothy Crowfoot Hodgkin",
+      "share": "1/1",
+      "motivation": "for her determinations by X-ray techniques of the structures of important biochemical substances",
+      "born": { "date": "1910-05-12", "country": "EG" },
+      "died": { "date": "1994-07-29", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Oxford, Royal Society", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "When X-rays pass through a crystalline structure, the patterns formed can be captured as photographic images, which are then used to determine the crystal's structure. During the 1930s, this method was used to map increasingly large and complex molecules. A mass of X-ray diffraction images, extensive calculations, and astute analysis helped Dorothy Crowfoot Hodgkin to successfully determine the structure of penicillin in 1946 and, in 1956, also the structure of vitamin B12, which has the most complex structure of all vitamins."
+      },
+      "facts_source_id": "hodgkin-facts",
+      "role": {
+        "summary": "Extended X-ray crystallography to solve increasingly complex biochemical structures through experimental analysis and expert structural interpretation.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["speedread", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1964/summary/", "path": "sources/summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hodgkin-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["dorothy-crowfoot-hodgkin"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/", "path": "sources/hodgkin-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read: An eye for structure",
+      "kind": "other",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1964/speedread/", "path": "sources/speedread-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "perspectives",
+      "title": "Perspectives: Enhancing X-ray vision",
+      "kind": "other",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1964/perspectives/", "path": "sources/perspectives-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "browser-text", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1964/ceremony-speech/", "path": "sources/ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hodgkin-nobel-lecture",
+      "title": "The X-ray Analysis of Complicated Molecules",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["dorothy-crowfoot-hodgkin"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/lecture/", "path": "sources/hodgkin-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hodgkin-lecture-document",
+      "title": "The X-ray Analysis of Complicated Molecules",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["dorothy-crowfoot-hodgkin"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/hodgkin-lecture-1.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Seeing biochemical molecules with X-rays",
+    "one_liner": "Hodgkin extended X-ray crystallography to reveal the structures of increasingly complex biochemical substances, including penicillin and vitamin B12.",
+    "tags": ["x-ray-crystallography", "biochemical-structures", "penicillin", "vitamin-b12"],
+    "sources": ["speedread", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Extending X-ray crystallography to complex biochemical molecules",
+      "laureate_ids": ["dorothy-crowfoot-hodgkin"],
+      "tags": ["x-ray-crystallography", "biochemical-structures", "structural-analysis"],
+      "story": {
+        "question": {
+          "text": "How could X-ray diffraction be used to determine the structures of biochemical substances that were increasingly large and complex?",
+          "sources": ["speedread", "hodgkin-facts"]
+        },
+        "advance": {
+          "text": "Hodgkin extended X-ray techniques from relatively simple compounds to complex biochemical substances, determining the structures of penicillin and vitamin B12 through X-ray diffraction images, extensive calculations and analysis.",
+          "sources": ["speedread", "hodgkin-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "Her determination of penicillin's structure opened avenues for developing semi-synthetic derivatives and antibiotic treatments, while vitamin B12 was regarded as a crowning triumph of X-ray crystallographic analysis.",
+          "sources": ["perspectives", "speedread", "ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

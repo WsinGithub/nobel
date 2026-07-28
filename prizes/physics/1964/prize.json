@@ -1,0 +1,92 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1964",
+  "category": "physics",
+  "year": 1964,
+  "title": "The Nobel Prize in Physics 1964",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1964 was divided, one half awarded to Charles Hard Townes, the other half jointly to Nicolay Gennadiyevich Basov and Aleksandr Mikhailovich Prokhorov \"for fundamental work in the field of quantum electronics, which has led to the construction of oscillators and amplifiers based on the maser-laser principle\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "charles-hard-townes",
+      "name": "Charles Hard Townes",
+      "share": "1/2",
+      "motivation": "for fundamental work in the field of quantum electronics, which has led to the construction of oscillators and amplifiers based on the maser-laser principle",
+      "born": { "date": "1915-07-28", "country": "US" },
+      "died": { "date": "2015-01-27", "country": "US" },
+      "affiliations_at_award": [{ "organization": "Massachusetts Institute of Technology (MIT)", "country": "US" }],
+      "work": { "official_text": "Stimulated emission means that a light packet, a photon, coming in contact with an atom can cause an electron to descend to a lower energy level so that an additional photon with the same amount of energy is emitted. If electrons are elevated to higher energy levels with the help of heat or light, an avalanche-like effect occurs when they fall to lower levels. In the 1950s Charles Townes, Nicolay Basov, and Aleksandr Prokhorov contributed to putting this phenomenon into practical use in masers and lasers, which produce concentrated and coherent beams of microwaves and light, respectively." },
+      "facts_source_id": "townes-facts",
+      "role": {
+        "summary": "Co-developed the maser in independent Columbia University research and helped analyze the optical maser principle.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["ceremony-speech"]
+      }
+    },
+    {
+      "id": "nicolay-gennadiyevich-basov",
+      "name": "Nicolay Gennadiyevich Basov",
+      "share": "1/4",
+      "motivation": "for fundamental work in the field of quantum electronics, which has led to the construction of oscillators and amplifiers based on the maser-laser principle",
+      "born": { "date": "1922-12-14", "country": "RU" },
+      "died": { "date": "2001-07-01", "country": "RU" },
+      "affiliations_at_award": [{ "organization": "P.N. Lebedev Physical Institute", "country": "RU" }],
+      "work": { "official_text": "Stimulated emission means that a light packet, a photon, coming in contact with an atom can cause an electron to descend to a lower energy level so that an additional photon with the same amount of energy is emitted. If electrons are elevated to higher energy levels with the help of heat or light, an avalanche-like effect occurs when they fall to lower levels. In the 1950s Nicolay Basov, Aleksandr Prokhorov and Charles Townes contributed to putting this phenomenon into practical use in masers and lasers, which produce concentrated and coherent beams of microwaves and light, respectively." },
+      "facts_source_id": "basov-facts",
+      "role": {
+        "summary": "Co-developed the maser with Prokhorov through independent research at the Lebedev Institute in Moscow.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["ceremony-speech"]
+      }
+    },
+    {
+      "id": "aleksandr-mikhailovich-prokhorov",
+      "name": "Aleksandr Mikhailovich Prokhorov",
+      "share": "1/4",
+      "motivation": "for fundamental work in the field of quantum electronics, which has led to the construction of oscillators and amplifiers based on the maser-laser principle",
+      "born": { "date": "1916-07-11", "country": "AU" },
+      "died": { "date": "2002-01-08", "country": "RU" },
+      "affiliations_at_award": [{ "organization": "P.N. Lebedev Physical Institute", "country": "RU" }],
+      "work": { "official_text": "Stimulated emission means that a light packet, a photon, coming in contact with an atom can cause an electron to descend to a lower energy level so that an additional photon with the same amount of energy is emitted. If electrons are elevated to higher energy levels with the help of heat or light, an avalanche-like effect occurs when they fall to lower levels. In the 1950s Aleksandr Prokhorov, Nicolay Basov, and Charles Townes contributed to putting this phenomenon into practical use in masers and lasers, which produce concentrated and coherent beams of microwaves and light, respectively." },
+      "facts_source_id": "prokhorov-facts",
+      "role": {
+        "summary": "Co-developed the maser with Basov through independent research at the Lebedev Institute in Moscow.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1964/summary/", "path": "sources/summary_2026-07-28.html" }] },
+    { "id": "townes-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["charles-hard-townes"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1964/townes/facts/", "path": "sources/townes-facts_2026-07-28.html" }] },
+    { "id": "basov-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["nicolay-gennadiyevich-basov"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1964/basov/facts/", "path": "sources/basov-facts_2026-07-28.html" }] },
+    { "id": "prokhorov-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["aleksandr-mikhailovich-prokhorov"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1964/prokhorov/facts/", "path": "sources/prokhorov-facts_2026-07-28.html" }] },
+    { "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1964/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }] },
+    { "id": "townes-nobel-lecture", "title": "Production of Coherent Radiation by Atoms and Molecules", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["charles-hard-townes"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1964/townes/lecture/", "path": "sources/townes-nobel-lecture-page_2026-07-28.html" }] },
+    { "id": "townes-lecture-document", "title": "Production of Coherent Radiation by Atoms and Molecules", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["charles-hard-townes"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/townes-lecture.pdf", "path": "sources/townes-lecture_2026-07-28.pdf" }] },
+    { "id": "basov-nobel-lecture", "title": "Semiconductor Lasers", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["nicolay-gennadiyevich-basov"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1964/basov/lecture/", "path": "sources/basov-nobel-lecture-page_2026-07-28.html" }] },
+    { "id": "basov-lecture-document", "title": "Semiconductor Lasers", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["nicolay-gennadiyevich-basov"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/basov-lecture.pdf", "path": "sources/basov-lecture_2026-07-28.pdf" }] },
+    { "id": "prokhorov-nobel-lecture", "title": "Quantum Electronics", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["aleksandr-mikhailovich-prokhorov"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1964/prokhorov/lecture/", "path": "sources/prokhorov-nobel-lecture-page_2026-07-28.html" }] },
+    { "id": "prokhorov-lecture-document", "title": "Quantum Electronics", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["aleksandr-mikhailovich-prokhorov"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/prokhorov-lecture.pdf", "path": "sources/prokhorov-lecture_2026-07-28.pdf" }] }
+  ],
+  "display": {
+    "label": "Maser and Laser Principles",
+    "one_liner": "Townes, Basov and Prokhorov turned stimulated emission into masers and lasers, producing coherent microwave and light beams.",
+    "tags": ["quantum-electronics", "stimulated-emission", "maser", "laser"],
+    "sources": ["ceremony-speech", "townes-facts", "basov-facts", "prokhorov-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Maser and laser principle",
+      "laureate_ids": ["charles-hard-townes", "nicolay-gennadiyevich-basov", "aleksandr-mikhailovich-prokhorov"],
+      "tags": ["quantum-electronics", "stimulated-emission", "maser", "laser"],
+      "story": {
+        "question": { "text": "How could stimulated emission become an amplifying process rather than be outweighed by absorption?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Townes and co-workers at Columbia University, and Basov and Prokhorov at the Lebedev Institute, independently produced the first maser papers; analysis then extended the maser principle into the optical region for the laser.", "sources": ["ceremony-speech"] },
+        "significance": { "text": "Masers became exceptionally sensitive receivers for radio astronomy and space research, while lasers provided coherent light for precise measurements and a powerful new research tool.", "sources": ["ceremony-speech"] }
+      }
+    }
+  ]
+}

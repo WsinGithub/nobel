@@ -1,0 +1,129 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1964",
+  "category": "medicine",
+  "year": 1964,
+  "title": "The Nobel Prize in Physiology or Medicine 1964",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1964 was awarded jointly to Konrad Bloch and Feodor Lynen \"for their discoveries concerning the mechanism and regulation of the cholesterol and fatty acid metabolism\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Cholesterol and fatty-acid metabolism",
+    "one_liner": "Bloch and Lynen revealed key routes by which cells make and transform cholesterol and fatty acids.",
+    "tags": ["cholesterol", "fatty-acids", "lipid-metabolism", "biochemistry"],
+    "sources": ["ceremony-speech", "bloch-facts", "lynen-facts"]
+  },
+  "laureates": [
+    {
+      "id": "konrad-bloch",
+      "name": "Konrad Bloch",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning the mechanism and regulation of the cholesterol and fatty acid metabolism",
+      "born": {"date": "1912-01-21", "country": "PL"},
+      "died": {"date": "2000-10-15", "country": "US"},
+      "affiliations_at_award": [{"organization": "Harvard University", "country": "US"}],
+      "work": {
+        "official_text": "Cholesterol is an important component in the body’s cells and plays a major role in several biochemical processes. Konrad Bloch and Feodor Lynen and their respective colleagues investigated how cholesterol and fatty acids are formed and converted in the body. Among other things, they showed that acetic acid is an important component in cholesterol and how the formation occurs in reactions with many steps. This knowledge is important for an understanding of heart disease and other illnesses in which changes in cholesterol formation can play a role."
+      },
+      "role": {
+        "summary": "Traced steps from acetic acid through squalene and lanosterol to cholesterol.",
+        "tags": ["empirical"],
+        "sources": ["ceremony-speech", "bloch-lecture"]
+      },
+      "facts_source_id": "bloch-facts"
+    },
+    {
+      "id": "feodor-lynen",
+      "name": "Feodor Lynen",
+      "share": "1/2",
+      "motivation": "for their discoveries concerning the mechanism and regulation of the cholesterol and fatty acid metabolism",
+      "born": {"date": "1911-04-06", "country": "DE"},
+      "died": {"date": "1979-08-06", "country": "DE"},
+      "affiliations_at_award": [{"organization": "Max-Planck-Institut für Zellchemie", "country": "DE"}],
+      "work": {
+        "official_text": "Cholesterol is an important component in the body’s cells and plays a major role in several biochemical processes. Feodor Lynen and Konrad Bloch and their respective colleagues investigated how cholesterol and fatty acids are formed and converted in the body. Among other things, they showed that acetic acid is an important component in cholesterol and how the formation occurs in reactions with many steps. This knowledge is important for an understanding of heart disease and other illnesses in which changes in cholesterol formation can play a role."
+      },
+      "role": {
+        "summary": "Isolated activated acetic acid and clarified key reactions in lipid metabolism.",
+        "tags": ["empirical"],
+        "sources": ["ceremony-speech", "lynen-lecture"]
+      },
+      "facts_source_id": "lynen-facts"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "mechanisms-of-cholesterol-and-fatty-acid-metabolism",
+      "title": "Mechanisms of cholesterol and fatty-acid metabolism",
+      "laureate_ids": ["konrad-bloch", "feodor-lynen"],
+      "tags": ["cholesterol", "fatty-acids", "lipid-metabolism"],
+      "story": {
+        "question": {"text": "How are cholesterol and fatty acids synthesized and metabolized in the body?", "sources": ["ceremony-speech"]},
+        "advance": {"text": "Lynen isolated activated acetic acid, while Bloch and collaborators traced its carbon atoms through squalene and lanosterol to cholesterol.", "sources": ["ceremony-speech"]},
+        "significance": {"text": "The work clarified many reaction steps in lipid metabolism and provided a basis for studying mechanisms linked to cardiovascular disease.", "sources": ["ceremony-speech", "bloch-facts", "lynen-facts"]}
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1964/summary/", "path": "sources/summary_2026-07-28.html"}]
+    },
+    {
+      "id": "bloch-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["konrad-bloch"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1964/bloch/facts/", "path": "sources/bloch-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "lynen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["feodor-lynen"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1964/lynen/facts/", "path": "sources/lynen-facts_2026-07-28.html"}]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1964/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html"}]
+    },
+    {
+      "id": "bloch-lecture",
+      "title": "The Biological Synthesis of Cholesterol",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["konrad-bloch"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1964/bloch/lecture/", "path": "sources/bloch-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "bloch-lecture-document",
+      "title": "The Biological Synthesis of Cholesterol",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["konrad-bloch"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bloch-lecture.pdf", "path": "sources/bloch-lecture_2026-07-28.pdf"}]
+    },
+    {
+      "id": "lynen-lecture",
+      "title": "The Pathway from “Activated Acetic Acid” to the Terpenes and Fatty Acids",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["feodor-lynen"],
+      "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1964/lynen/lecture/", "path": "sources/lynen-lecture_2026-07-28.html"}]
+    },
+    {
+      "id": "lynen-lecture-document",
+      "title": "The Pathway from “Activated Acetic Acid” to the Terpenes and Fatty Acids",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["feodor-lynen"],
+      "representations": [{"format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/lynen-lecture.pdf", "path": "sources/lynen-lecture_2026-07-28.pdf"}]
+    }
+  ]
+}
