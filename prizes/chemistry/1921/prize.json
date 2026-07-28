@@ -1,0 +1,109 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1921",
+  "category": "chemistry",
+  "year": 1921,
+  "title": "The Nobel Prize in Chemistry 1921",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1921 was awarded to Frederick Soddy \"for his contributions to our knowledge of the chemistry of radioactive substances, and his investigations into the origin and nature of isotopes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "frederick-soddy",
+      "name": "Frederick Soddy",
+      "share": "1/1",
+      "motivation": "for his contributions to our knowledge of the chemistry of radioactive substances, and his investigations into the origin and nature of isotopes",
+      "born": { "date": "1877-09-02", "country": "GB" },
+      "died": { "date": "1956-09-22", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University of Oxford", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Discovery of the radioactivity phenomenon in 1896 was followed by a number of studies. Frederick Soddy discovered that all radioactive preparations were not unique elements, but rather that some of them were variants of known elements. In other words, atoms could have the same chemical properties but have different properties when it came to radioactivity. In 1913 Soddy introduced a term for this. He said that a substance can have different isotopes. It also turned out that these different isotopes had different weights."
+      },
+      "facts_source_id": "frederick-soddy-facts",
+      "role": {
+        "summary": "Established the isotope concept by combining evidence from radioactive substances with a chemical account of elements that can differ in mass.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["frederick-soddy-facts", "ceremony-speech", "frederick-soddy-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1921/summary/", "path": "sources/nobel-prize-chemistry-1921-summary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "frederick-soddy-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["frederick-soddy"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1921/soddy/facts/", "path": "sources/frederick-soddy-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1921/ceremony-speech/", "path": "sources/chemistry-1921-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "frederick-soddy-nobel-lecture",
+      "title": "The Origins of the Conception of Isotopes",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["frederick-soddy"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1921/soddy/lecture/", "path": "sources/frederick-soddy-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "frederick-soddy-lecture-document",
+      "title": "The Origins of the Conception of Isotopes",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["frederick-soddy"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/soddy-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The isotope concept",
+    "one_liner": "Frederick Soddy showed that chemically identical atoms can differ in mass and radioactive properties, establishing the concept of isotopes.",
+    "tags": ["radioactivity", "isotopes", "atomic-structure", "physical-chemistry"],
+    "sources": ["frederick-soddy-facts", "ceremony-speech", "frederick-soddy-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "isotope-concept",
+      "title": "The isotope concept",
+      "laureate_ids": ["frederick-soddy"],
+      "tags": ["radioactivity", "isotopes", "atomic-structure", "physical-chemistry"],
+      "story": {
+        "question": {
+          "text": "How could radioactive bodies with different masses and physical properties be reconciled with their identical chemical position in the periodic system?",
+          "sources": ["ceremony-speech", "frederick-soddy-nobel-lecture"]
+        },
+        "advance": {
+          "text": "Soddy established that radioactive preparations could be variants of known elements and introduced the term isotope for chemically identical forms that differ in mass and radioactive properties.",
+          "sources": ["frederick-soddy-facts", "ceremony-speech", "frederick-soddy-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech describes the isotope theory as resolving a threat of disorder in the periodic system and as gaining firm support through experiments over the following decade and a half.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

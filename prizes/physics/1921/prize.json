@@ -41,13 +41,14 @@
       },
       "facts_source_id": "albert-einstein-facts",
       "role": {
-        "summary": "Explained the photoelectric effect with quantised light and formulated its frequency–energy law.",
+        "summary": "Explained the photoelectric effect with light quanta, relating their frequency to the energy available to eject electrons.",
         "tags": [
           "conceptual"
         ],
         "sources": [
           "summary",
-          "albert-einstein-facts"
+          "albert-einstein-facts",
+          "presentation-speech"
         ]
       }
     }
@@ -81,6 +82,60 @@
           "path": "sources/einstein-facts_2026-07-23.html"
         }
       ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1921/ceremony-speech/",
+          "path": "sources/nobel-prize-physics-1921-ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "albert-einstein-nobel-lecture",
+      "title": "Fundamental ideas and problems of the theory of relativity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "albert-einstein"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/lecture/",
+          "path": "sources/einstein-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "albert-einstein-lecture-document",
+      "title": "Fundamental ideas and problems of the theory of relativity",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "albert-einstein"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/einstein-lecture.pdf",
+          "path": "sources/einstein-nobel-lecture_2026-07-28.pdf"
+        },
+        {
+          "format": "pdf",
+          "language": "de",
+          "url": "https://www.nobelprize.org/uploads/2018/06/einstein-lecture_ge.pdf",
+          "path": "sources/einstein-nobel-lecture_de_2026-07-28.pdf"
+        }
+      ]
     }
   ],
   "display": {
@@ -93,7 +148,51 @@
     ],
     "sources": [
       "summary",
-      "albert-einstein-facts"
+      "albert-einstein-facts",
+      "presentation-speech"
     ]
-  }
+  },
+  "contributions": [
+    {
+      "title": "The law of the photoelectric effect",
+      "laureate_ids": [
+        "albert-einstein"
+      ],
+      "tags": [
+        "photoelectric-effect",
+        "light-quanta",
+        "quantum-theory"
+      ],
+      "story": {
+        "question": {
+          "text": "Why can light eject electrons from a metal only above a threshold frequency, rather than simply when its intensity is high enough?",
+          "sources": [
+            "albert-einstein-facts",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Einstein treated radiant energy as individual quanta and explained that a light quantum can transfer its energy to an electron; only a quantum with sufficient frequency can liberate it.",
+          "sources": [
+            "albert-einstein-facts",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The explanation advanced quantum theory and made Einstein's law a basis for quantitative photochemistry.",
+          "sources": [
+            "presentation-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech states that Millikan and his pupils tested Einstein's law extremely rigorously and that it passed brilliantly.",
+            "sources": [
+              "presentation-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
 }
