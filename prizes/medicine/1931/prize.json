@@ -1,0 +1,119 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1931",
+  "category": "medicine",
+  "year": 1931,
+  "title": "The Nobel Prize in Physiology or Medicine 1931",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1931 was awarded to Otto Heinrich Warburg \"for his discovery of the nature and mode of action of the respiratory enzyme\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "otto-heinrich-warburg",
+      "name": "Otto Heinrich Warburg",
+      "share": "1/1",
+      "motivation": "for his discovery of the nature and mode of action of the respiratory enzyme",
+      "born": { "date": "1883-10-08", "country": "DE" },
+      "died": { "date": "1970-08-01", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Biologie, Berlin-Dahlem", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "In our cells nutrients are broken down so that energy is released for the construction of cells. This respiration requires enzymes, substances that facilitate the process without being incorporated in the final products. Otto Warburg studied the respiration of sea urchins and other organisms at an early stage of development. By measuring oxygen consumption in living cells and studying which enzymes reacted, in 1928 he concluded that the respiration enzyme he was looking for was a red ferrous pigment related to the blood pigment, hemoglobin."
+      },
+      "facts_source_id": "warburg-facts",
+      "role": {
+        "summary": "Used quantitative cell-respiration experiments to identify the respiratory enzyme as an iron-containing pigment.",
+        "tags": ["empirical"],
+        "sources": ["warburg-facts", "presentation-speech", "warburg-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1931/summary/", "path": "sources/nobel-prize-medicine-1931-summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "warburg-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["otto-heinrich-warburg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1931/warburg/facts/", "path": "sources/warburg-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1931/ceremony-speech/", "path": "sources/medicine-1931-ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "warburg-nobel-lecture",
+      "title": "The Oxygen-Transferring Ferment of Respiration",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["otto-heinrich-warburg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1931/warburg/lecture/", "path": "sources/warburg-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "warburg-lecture-document",
+      "title": "The Oxygen-Transferring Ferment of Respiration",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["otto-heinrich-warburg"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/warburg-lecture.pdf", "path": "sources/warburg-nobel-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "warburg-documentary",
+      "title": "Otto Warburg documentary",
+      "kind": "video",
+      "priority": "P1",
+      "laureate_ids": ["otto-heinrich-warburg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1931/warburg/documentary/", "path": "sources/warburg-documentary-browser-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Respiratory enzyme and cellular oxidation",
+    "one_liner": "Warburg identified the respiratory enzyme as an iron-containing pigment involved in cellular respiration.",
+    "tags": ["cellular-respiration", "enzymes", "oxidation", "iron"],
+    "sources": ["warburg-facts", "presentation-speech", "warburg-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "respiratory-enzyme-as-an-iron-containing-catalyst",
+      "title": "Respiratory enzyme as an iron-containing catalyst",
+      "laureate_ids": ["otto-heinrich-warburg"],
+      "tags": ["cellular-respiration", "enzymes", "oxidation", "iron"],
+      "story": {
+        "question": {
+          "text": "What substance catalyses intracellular combustion during cellular respiration?",
+          "sources": ["presentation-speech", "warburg-nobel-lecture"]
+        },
+        "advance": {
+          "text": "By measuring oxygen consumption in living cells and studying which enzymes reacted, Warburg concluded that the respiratory enzyme was a red ferrous pigment related to hemoglobin.",
+          "sources": ["warburg-facts", "presentation-speech", "warburg-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech describes this identification as the first demonstration of an effective catalyst in a living organism and as illuminating a process of general importance to the maintenance of life.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

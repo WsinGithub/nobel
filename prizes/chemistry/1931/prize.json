@@ -1,0 +1,160 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1931",
+  "category": "chemistry",
+  "year": 1931,
+  "title": "The Nobel Prize in Chemistry 1931",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1931 was awarded jointly to Carl Bosch and Friedrich Bergius \"in recognition of their contributions to the invention and development of chemical high pressure methods\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "carl-bosch",
+      "name": "Carl Bosch",
+      "share": "1/2",
+      "motivation": "in recognition of their contributions to the invention and development of chemical high pressure methods",
+      "born": { "date": "1874-08-27", "country": "DE" },
+      "died": { "date": "1940-04-26", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "University of Heidelberg", "country": "DE" },
+        { "organization": "I.G. Farbenindustrie A.G.", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "After Fritz Haber developed a method for producing ammonia from nitrogen and hydrogen, which could then be used to manufacture artificial fertilizer, what remained was to develop it into an industrial process. Nitrogen and hydrogen gases require high pressure to react. Around 1913 Carl Bosch developed an apparatus that employed different types of steel with varying resistances to pressure and heat to create an efficient process. The result was also used in other chemical industry processes."
+      },
+      "facts_source_id": "carl-bosch-facts",
+      "role": {
+        "summary": "Developed high-pressure apparatus that made ammonia synthesis practical on an industrial scale.",
+        "tags": ["engineering"],
+        "sources": ["carl-bosch-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "friedrich-bergius",
+      "name": "Friedrich Bergius",
+      "share": "1/2",
+      "motivation": "in recognition of their contributions to the invention and development of chemical high pressure methods",
+      "born": { "date": "1884-10-11", "country": "PL" },
+      "died": { "date": "1949-03-30", "country": "AR" },
+      "affiliations_at_award": [
+        { "organization": "University of Heidelberg", "country": "DE" },
+        { "organization": "I.G. Farbenindustrie A.G.", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "Fossil fuels—coal, oil and gas—contain energy that can be converted into other forms through combustion. Coal in solid form is largely made up of the element carbon in pure form, while oil is rich in compounds of carbon and hydrogen—hydrocarbons. In 1913 Friedrich Bergius developed a method for transforming a solid form of coal—lignite—into liquefied oil. The method entails exposing the coal to hydrogen gas under high pressure to form hydrocarbons. The process has been used primarily to produce fuel for vehicles."
+      },
+      "facts_source_id": "friedrich-bergius-facts",
+      "role": {
+        "summary": "Independently developed high-pressure hydrogenation of coal to produce liquid hydrocarbons.",
+        "tags": ["conceptual", "engineering"],
+        "sources": ["friedrich-bergius-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1931/summary/", "path": "sources/nobel-prize-chemistry-1931-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "carl-bosch-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["carl-bosch"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1931/bosch/facts/", "path": "sources/carl-bosch-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "friedrich-bergius-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["friedrich-bergius"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1931/bergius/facts/", "path": "sources/friedrich-bergius-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1931/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1931-ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "carl-bosch-nobel-lecture",
+      "title": "The Development of the Chemical High Pressure Method During the Establishment of the New Ammonia Industry",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["carl-bosch"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1931/bosch/lecture/", "path": "sources/carl-bosch-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "carl-bosch-lecture-document",
+      "title": "The Development of the Chemical High Pressure Method During the Establishment of the New Ammonia Industry",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["carl-bosch"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bosch-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "friedrich-bergius-nobel-lecture",
+      "title": "Chemical Reactions under High Pressure",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["friedrich-bergius"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1931/bergius/lecture/", "path": "sources/friedrich-bergius-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "friedrich-bergius-lecture-document",
+      "title": "Chemical Reactions under High Pressure",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["friedrich-bergius"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/bergius-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Chemical high-pressure methods",
+    "one_liner": "Bosch industrialised high-pressure ammonia synthesis, while Bergius independently used hydrogen pressure to convert coal into liquid fuels.",
+    "tags": ["high-pressure-chemistry", "ammonia-synthesis", "coal-hydrogenation"],
+    "sources": ["carl-bosch-facts", "friedrich-bergius-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Industrial high-pressure ammonia synthesis",
+      "laureate_ids": ["carl-bosch"],
+      "tags": ["high-pressure-chemistry", "ammonia-synthesis", "chemical-engineering"],
+      "story": {
+        "question": { "text": "How could the known synthesis of ammonia from nitrogen and hydrogen become an efficient industrial process?", "sources": ["carl-bosch-facts", "ceremony-speech"] },
+        "advance": { "text": "Bosch developed a high-pressure apparatus using materials with different resistance to pressure and heat, allowing ammonia synthesis to operate under practical conditions.", "sources": ["carl-bosch-facts", "ceremony-speech"] },
+        "significance": { "text": "The presentation speech describes this as the first successful industrial chemical high-pressure method and links it to large-scale nitrogen fertiliser production.", "sources": ["ceremony-speech"] }
+      }
+    },
+    {
+      "title": "High-pressure hydrogenation of coal",
+      "laureate_ids": ["friedrich-bergius"],
+      "tags": ["high-pressure-chemistry", "coal-hydrogenation", "liquid-fuels"],
+      "story": {
+        "question": { "text": "How could solid coal be transformed into liquid fuels without losing much of its carbon as coke or gas?", "sources": ["friedrich-bergius-facts", "ceremony-speech"] },
+        "advance": { "text": "Bergius applied hydrogen under high pressure to coal, converting it to hydrocarbons and developing the high-pressure technique independently.", "sources": ["friedrich-bergius-facts", "ceremony-speech"] },
+        "significance": { "text": "The presentation speech identifies this as a route from coal and other carbon-bearing materials to liquid fuels for transport.", "sources": ["ceremony-speech"] }
+      }
+    }
+  ]
+}
