@@ -1,0 +1,109 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1927",
+  "category": "medicine",
+  "year": 1927,
+  "title": "The Nobel Prize in Physiology or Medicine 1927",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1927 was awarded to Julius Wagner-Jauregg \"for his discovery of the therapeutic value of malaria inoculation in the treatment of dementia paralytica\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "julius-wagner-jauregg",
+      "name": "Julius Wagner-Jauregg",
+      "share": "1/1",
+      "motivation": "for his discovery of the therapeutic value of malaria inoculation in the treatment of dementia paralytica",
+      "born": { "date": "1857-03-07", "country": "AT" },
+      "died": { "date": "1940-09-27", "country": "AT" },
+      "affiliations_at_award": [
+        { "organization": "Vienna University", "country": "AT" }
+      ],
+      "work": {
+        "official_text": "General paralysis is a stage in syphilis when the brain and psyche are attacked and the patient ends up in a lethargic and paralytic state that can end in death. As far back as antiquity, people noted that mental illnesses could be ameliorated by fevers. In 1917 Julius Wagner-Jauregg exposed patients to malaria-infected blood and could in this way cure or alleviate general paralysis. The malaria was of a type that was comparatively innocuous, and consequently the patient’s health could be improved."
+      },
+      "facts_source_id": "wagner-jauregg-facts-official-indexed-browser-text-facts",
+      "role": {
+        "summary": "Developed and tested malaria inoculation as a fever therapy for dementia paralytica.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["wagner-jauregg-facts-official-indexed-browser-text-facts", "presentation-speech", "wagner-jauregg-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1927/summary/", "path": "sources/nobel-prize-medicine-1927-summary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "wagner-jauregg-facts-official-indexed-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["julius-wagner-jauregg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1927/wagner-jauregg/facts/", "path": "sources/wagner-jauregg-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Physiology or Medicine 1927 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1927/ceremony-speech/", "path": "sources/medicine-1927-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "wagner-jauregg-nobel-lecture",
+      "title": "The Treatment of Dementia Paralytica by Malaria Inoculation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["julius-wagner-jauregg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1927/wagner-jauregg/lecture/", "path": "sources/wagner-jauregg-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "wagner-jauregg-documentary",
+      "title": "Julius Wagner-Jauregg documentary",
+      "kind": "video",
+      "priority": "P1",
+      "laureate_ids": ["julius-wagner-jauregg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1927/wagner-jauregg/documentary/", "path": "sources/wagner-jauregg-documentary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Malaria inoculation for dementia paralytica",
+    "one_liner": "Wagner-Jauregg developed a fever therapy using malaria inoculation for dementia paralytica.",
+    "tags": ["malaria", "syphilis", "psychiatry", "fever-therapy"],
+    "sources": ["wagner-jauregg-facts-official-indexed-browser-text-facts", "presentation-speech", "wagner-jauregg-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "malaria-inoculation-for-dementia-paralytica",
+      "title": "Malaria inoculation for dementia paralytica",
+      "laureate_ids": ["julius-wagner-jauregg"],
+      "tags": ["malaria", "syphilis", "psychiatry", "fever-therapy"],
+      "story": {
+        "question": {
+          "text": "Could fever be deliberately induced to treat the otherwise intractable progressive paralysis?",
+          "sources": ["presentation-speech", "wagner-jauregg-nobel-lecture"]
+        },
+        "advance": {
+          "text": "Wagner-Jauregg put his earlier proposal into practice in 1917 by inoculating nine cases with tertian malaria and reported extensive remissions.",
+          "sources": ["presentation-speech", "wagner-jauregg-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech describes the treatment as providing an effective means for a disease previously regarded as incurable.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

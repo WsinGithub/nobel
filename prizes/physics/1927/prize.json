@@ -1,0 +1,306 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1927",
+  "category": "physics",
+  "year": 1927,
+  "title": "The Nobel Prize in Physics 1927",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1927 was divided equally between Arthur Holly Compton \"for his discovery of the effect named after him\" and Charles Thomson Rees Wilson \"for his method of making the paths of electrically charged particles visible by condensation of vapour\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "arthur-holly-compton",
+      "name": "Arthur Holly Compton",
+      "share": "1/2",
+      "motivation": "for his discovery of the effect named after him",
+      "born": {
+        "date": "1892-09-10",
+        "country": "US"
+      },
+      "died": {
+        "date": "1962-03-15",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "According to Einstein’s photoelectric effect theory, light consists of quanta, “packages” with definite energies corresponding to certain frequencies. A light quantum is called a photon. When Arthur Compton directed X-ray photons onto a metal surface in 1922, electrons were emancipated and the X-rays’ wavelength increased because some of the incident photon energy was transferred to the electrons. The experiment confirmed that electromagnetic radiation could also be described as photon particles following the laws of mechanics."
+      },
+      "facts_source_id": "arthur-holly-compton-facts",
+      "role": {
+        "summary": "Measured the wavelength change in X-ray scattering and established the Compton effect as evidence for photon mechanics.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "arthur-holly-compton-facts",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "charles-thomson-rees-wilson",
+      "name": "Charles Thomson Rees Wilson",
+      "share": "1/2",
+      "motivation": "for his method of making the paths of electrically charged particles visible by condensation of vapour",
+      "born": {
+        "date": "1869-02-14",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1959-11-15",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Cambridge",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "If the volume of a mixture of air and water vapor increases, small water drops form. If the air contains electrically charged particles—ions—then droplet formation occurs around these especially. C.T.R. Wilson exploited this phenomenon when he constructed his cloud chamber in 1911—a glass container with air and water vapor and ingenious devices that allow traces left by ionizing radiation and particles that pass through the chamber to become visible and be photographed. The cloud chamber became an important tool in physics."
+      },
+      "facts_source_id": "charles-thomson-rees-wilson-facts",
+      "role": {
+        "summary": "Developed the cloud chamber that made ionizing-particle tracks visible and photographable.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "charles-thomson-rees-wilson-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1927/summary/",
+          "path": "sources/nobel-prize-physics-1927-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "arthur-holly-compton-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "arthur-holly-compton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1927/compton/facts/",
+          "path": "sources/arthur-holly-compton-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "charles-thomson-rees-wilson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "charles-thomson-rees-wilson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1927/wilson/facts/",
+          "path": "sources/charles-thomson-rees-wilson-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1927/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "arthur-holly-compton-nobel-lecture",
+      "title": "X-rays as a Branch of Optics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "arthur-holly-compton"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1927/compton/lecture/",
+          "path": "sources/arthur-holly-compton-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "arthur-holly-compton-lecture-document",
+      "title": "X-rays as a Branch of Optics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "arthur-holly-compton"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/compton-lecture.pdf",
+          "path": "sources/arthur-holly-compton-lecture_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "charles-thomson-rees-wilson-nobel-lecture",
+      "title": "On the Cloud Method of Making Visible Ions and the Tracks of Ionizing Particles",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-thomson-rees-wilson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1927/wilson/lecture/",
+          "path": "sources/charles-thomson-rees-wilson-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "charles-thomson-rees-wilson-lecture-document",
+      "title": "On the Cloud Method of Making Visible Ions and the Tracks of Ionizing Particles",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-thomson-rees-wilson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/wilson-lecture.pdf",
+          "path": "sources/charles-thomson-rees-wilson-lecture_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Scattering and tracks",
+    "one_liner": "Compton established X-ray scattering as a photon process, while Wilson’s cloud chamber made charged-particle tracks visible.",
+    "tags": [
+      "x-ray-scattering",
+      "photons",
+      "cloud-chamber",
+      "particle-tracks"
+    ],
+    "sources": [
+      "arthur-holly-compton-facts",
+      "charles-thomson-rees-wilson-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "The Compton effect",
+      "laureate_ids": [
+        "arthur-holly-compton"
+      ],
+      "tags": [
+        "x-ray-scattering",
+        "photons",
+        "wavelength-shift"
+      ],
+      "story": {
+        "question": {
+          "text": "What accounts for the change in wavelength of scattered X-rays?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Compton directed X-ray photons onto a metal surface and observed a wavelength increase as incident photon energy was transferred to electrons.",
+          "sources": [
+            "arthur-holly-compton-facts"
+          ]
+        },
+        "significance": {
+          "text": "The experiment confirmed that electromagnetic radiation could also be described as photon particles following the laws of mechanics.",
+          "sources": [
+            "arthur-holly-compton-facts"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The ceremony speech states that the effect was well established and verified after it was initially disputed.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "The cloud chamber",
+      "laureate_ids": [
+        "charles-thomson-rees-wilson"
+      ],
+      "tags": [
+        "cloud-chamber",
+        "ionizing-radiation",
+        "particle-tracks"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the paths of electrically charged particles be made visible?",
+          "sources": [
+            "charles-thomson-rees-wilson-facts"
+          ]
+        },
+        "advance": {
+          "text": "Wilson constructed a cloud chamber in which droplet formation around ions made traces from ionizing radiation and passing particles visible and photographable.",
+          "sources": [
+            "charles-thomson-rees-wilson-facts"
+          ]
+        },
+        "significance": {
+          "text": "The cloud chamber became an important tool in physics.",
+          "sources": [
+            "charles-thomson-rees-wilson-facts"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The ceremony speech says Wilson’s method allowed closer examination of recoil-electron tracks postulated for Compton’s explanation of X-ray scattering.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

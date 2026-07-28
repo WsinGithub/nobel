@@ -1,0 +1,99 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1927",
+  "category": "chemistry",
+  "year": 1927,
+  "title": "The Nobel Prize in Chemistry 1927",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1927 was awarded to Heinrich Otto Wieland \"for his investigations of the constitution of the bile acids and related substances\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "heinrich-otto-wieland",
+      "name": "Heinrich Otto Wieland",
+      "share": "1/1",
+      "motivation": "for his investigations of the constitution of the bile acids and related substances",
+      "born": { "date": "1877-06-04", "country": "DE" },
+      "died": { "date": "1957-08-05", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Munich University", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "The multitudinous processes that allow our body to function involve a number of different substances. Bile acids are formed in the liver and secreted via the gall bladder in the duodenum. At the beginning of the 1920s, Heinrich Wieland researched bile acids and charted their composition. Among other things, his results helped to clarify the function of bile acids in the assimilation of various substances from the intestine. Wieland also studied bufotoxin, a poisonous substance that is formed by many toads and that is related to bile acids."
+      },
+      "facts_source_id": "heinrich-wieland-facts",
+      "role": {
+        "summary": "Experimentally characterized bile acids and their related compounds, including the parent acid and bufotoxin.",
+        "tags": ["empirical"],
+        "sources": ["heinrich-wieland-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1927/summary/", "path": "sources/nobel-prize-chemistry-1927-summary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "heinrich-wieland-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["heinrich-otto-wieland"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1927/wieland/facts/", "path": "sources/heinrich-wieland-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1927/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1927-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "heinrich-wieland-nobel-lecture",
+      "title": "The Chemistry of the Bile Acids",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["heinrich-otto-wieland"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1927/wieland/lecture/", "path": "sources/heinrich-wieland-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "heinrich-wieland-lecture-document",
+      "title": "The Chemistry of the Bile Acids",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["heinrich-otto-wieland"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/wieland-lecture.pdf", "path": "sources/wieland-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Bile acids and related compounds",
+    "one_liner": "Wieland charted the composition of bile acids, clarifying their role in intestinal absorption and their links with related natural compounds.",
+    "tags": ["organic-chemistry", "bile-acids", "digestion", "bufotoxin"],
+    "sources": ["heinrich-wieland-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Constitution of bile acids and related compounds",
+      "laureate_ids": ["heinrich-otto-wieland"],
+      "tags": ["organic-chemistry", "bile-acids", "digestion", "bufotoxin"],
+      "story": {
+        "question": { "text": "What are the structural relationships among bile acids and the related natural compounds then under study?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Wieland charted bile-acid composition and produced and characterized a parent acid; he also studied the related animal cardiac poison bufotoxin.", "sources": ["heinrich-wieland-facts", "ceremony-speech"] },
+        "significance": { "text": "The work clarified bile action in intestinal food absorption and connected research across organic chemistry, physiology, and medicine.", "sources": ["heinrich-wieland-facts", "ceremony-speech"] }
+      }
+    }
+  ]
+}
