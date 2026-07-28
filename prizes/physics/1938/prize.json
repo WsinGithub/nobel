@@ -1,0 +1,90 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1938",
+  "category": "physics",
+  "year": 1938,
+  "title": "The Nobel Prize in Physics 1938",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1938 was awarded to Enrico Fermi \"for his demonstrations of the existence of new radioactive elements produced by neutron irradiation, and for his related discovery of nuclear reactions brought about by slow neutrons\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "enrico-fermi",
+      "name": "Enrico Fermi",
+      "share": "1/1",
+      "motivation": "for his demonstrations of the existence of new radioactive elements produced by neutron irradiation, and for his related discovery of nuclear reactions brought about by slow neutrons",
+      "born": { "date": "1901-09-29", "country": "IT" },
+      "died": { "date": "1954-11-28", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Royal University of Rome", "country": "IT" }
+      ],
+      "work": {
+        "official_text": "Enrico Fermi's research was focused on nuclear physics. He developed a method for producing radioactive elements by bombarding elements with neutrons. Fermi discovered that slow neutrons are more effective in producing radioactive elements than fast neutrons. His work made it possible to produce new radioactive elements and was important for the development of nuclear energy."
+      },
+      "facts_source_id": "fermi-facts",
+      "role": {
+        "summary": "Combined neutron-irradiation experiments with the identification of the special effectiveness of slow neutrons.",
+        "tags": ["empirical", "conceptual"],
+        "sources": ["fermi-facts"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1938/summary/", "path": "sources/summary_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "fermi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["enrico-fermi"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1938/fermi/facts/", "path": "sources/enrico-fermi-facts_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "fermi-nobel-lecture",
+      "title": "Artificial Radioactivity Produced by Neutron Bombardment",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["enrico-fermi"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1938/fermi/lecture/" }
+      ]
+    },
+    {
+      "id": "fermi-lecture-document",
+      "title": "Artificial Radioactivity Produced by Neutron Bombardment",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["enrico-fermi"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Slow-neutron nuclear reactions",
+    "one_liner": "Neutron irradiation produced new radioactive elements, while slow neutrons proved especially effective at triggering nuclear reactions.",
+    "tags": ["nuclear-physics", "neutron-irradiation", "radioactivity"],
+    "sources": ["fermi-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Neutron irradiation and slow-neutron reactions",
+      "laureate_ids": ["enrico-fermi"],
+      "tags": ["nuclear-physics", "neutron-irradiation", "radioactivity"],
+      "story": {
+        "question": { "text": "How can neutron irradiation be used to produce radioactive elements and reveal nuclear reactions?", "sources": ["fermi-facts"] },
+        "advance": { "text": "Fermi developed neutron-bombardment methods that produced new radioactive elements and identified the greater effectiveness of slow neutrons.", "sources": ["fermi-facts"] },
+        "significance": { "text": "The work established a route to producing radioactive elements and contributed to the development of nuclear energy.", "sources": ["fermi-facts"] }
+      }
+    }
+  ]
+}

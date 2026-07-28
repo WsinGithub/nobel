@@ -1,0 +1,109 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1938",
+  "category": "medicine",
+  "year": 1938,
+  "title": "The Nobel Prize in Physiology or Medicine 1938",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1938 was awarded to Corneille Jean François Heymans \"for the discovery of the role played by the sinus and aortic mechanisms in the regulation of respiration\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "corneille-jean-francois-heymans",
+      "name": "Corneille Jean François Heymans",
+      "share": "1/1",
+      "motivation": "for the discovery of the role played by the sinus and aortic mechanisms in the regulation of respiration",
+      "born": { "date": "1892-03-28", "country": "BE" },
+      "died": { "date": "1968-07-18", "country": "BE" },
+      "affiliations_at_award": [
+        { "organization": "Ghent University", "country": "BE" }
+      ],
+      "work": {
+        "official_text": "Without conscious thought on our part, our breathing is regulated by a respiratory center in the medulla oblongata. Corneille Heymans, his father and colleagues researched how breathing is regulated by muscular reflexes and the blood’s chemical composition. Through work with dogs, they showed how impulses are conveyed via the vagus nerves between the respiratory center and respiratory muscles. In 1931 Heymans demonstrated that the glomus, a small globular body made up of small blood vessels from the carotid artery, has an important role in this context through readings of the blood’s chemical composition."
+      },
+      "facts_source_id": "heymans-facts",
+      "role": {
+        "summary": "Experimentally established how vascular sensory mechanisms regulate respiration through reflex signalling.",
+        "tags": ["empirical"],
+        "sources": ["heymans-facts", "presentation-speech", "heymans-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1938/summary/", "path": "sources/nobel-prize-medicine-1938-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "heymans-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["corneille-jean-francois-heymans"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1938/heymans/facts/", "path": "sources/heymans-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1938/ceremony-speech/" }
+      ]
+    },
+    {
+      "id": "heymans-nobel-lecture",
+      "title": "The Part Played by Vascular Presso- and Chemo-Receptors in Respiratory Control",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["corneille-jean-francois-heymans"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1938/heymans/lecture/" }
+      ]
+    },
+    {
+      "id": "heymans-lecture-document",
+      "title": "The Part Played by Vascular Presso- and Chemo-Receptors in Respiratory Control",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["corneille-jean-francois-heymans"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/heymans-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Reflex control of respiration",
+    "one_liner": "Heymans established how vascular sensory mechanisms help regulate breathing through reflex signals.",
+    "tags": ["respiration", "reflexes", "chemoreceptors", "carotid-body"],
+    "sources": ["heymans-facts", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "id": "vascular-reflex-control-of-respiration",
+      "title": "Vascular reflex control of respiration",
+      "laureate_ids": ["corneille-jean-francois-heymans"],
+      "tags": ["respiration", "reflexes", "chemoreceptors", "carotid-body"],
+      "story": {
+        "question": {
+          "text": "How are breathing and the blood’s chemical composition regulated through reflex mechanisms?",
+          "sources": ["heymans-facts", "presentation-speech"]
+        },
+        "advance": {
+          "text": "Heymans and colleagues investigated muscular reflexes and blood chemistry, showing how impulses are conveyed between the respiratory center and respiratory muscles and identifying an important role for the glomus.",
+          "sources": ["heymans-facts", "presentation-speech", "heymans-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The presentation speech states that this work enlarged knowledge of respiratory regulation and could be useful for research on diseases.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

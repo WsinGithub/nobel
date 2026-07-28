@@ -1,0 +1,79 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1938",
+  "category": "chemistry",
+  "year": 1938,
+  "title": "The Nobel Prize in Chemistry 1938",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1938 was awarded to Richard Kuhn \"for his work on carotenoids and vitamins\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "richard-kuhn",
+      "name": "Richard Kuhn",
+      "share": "1/1",
+      "motivation": "for his work on carotenoids and vitamins",
+      "born": { "date": "1900-12-03", "country": "AT" },
+      "died": { "date": "1967-08-01", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Heidelberg University", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "Carotenoids are organic pigments that give color to plants, vegetables and fruits. Some carotenoids are used by the body to form vitamin A. In the 1930s Richard Kuhn studied the structure of a number of carotenoids, including beta-carotene, which is found in carrots. He also discovered two vitamins. Kuhn was the first to isolate vitamin B2 and determine its structure."
+      },
+      "facts_source_id": "kuhn-facts",
+      "role": {
+        "summary": "Established structural knowledge of carotenoids and isolated vitamin B2, linking pigment chemistry with vitamin chemistry.",
+        "tags": ["empirical"],
+        "sources": ["kuhn-facts"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1938/summary/", "path": "sources/nobel-prize-chemistry-1938-summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "kuhn-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["richard-kuhn"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1938/richard-kuhn/facts/", "path": "sources/richard-kuhn-facts-browser-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Carotenoids and Vitamins",
+    "one_liner": "Richard Kuhn clarified the structures of carotenoid pigments and isolated vitamin B2.",
+    "tags": ["carotenoids", "vitamins", "organic-chemistry", "beta-carotene", "vitamin-b2"],
+    "sources": ["kuhn-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Chemical structures of carotenoids and vitamins",
+      "laureate_ids": ["richard-kuhn"],
+      "tags": ["carotenoids", "vitamins", "organic-chemistry", "vitamin-b2"],
+      "story": {
+        "question": {
+          "text": "What are the structures of carotenoid pigments and the vitamins related to them?",
+          "sources": ["kuhn-facts"]
+        },
+        "advance": {
+          "text": "Kuhn studied the structures of carotenoids, including beta-carotene, and first isolated vitamin B2 and determined its structure.",
+          "sources": ["kuhn-facts"]
+        },
+        "significance": {
+          "text": "The work joined the chemistry of natural pigments to the structural study of vitamins.",
+          "sources": ["kuhn-facts"]
+        }
+      }
+    }
+  ]
+}
