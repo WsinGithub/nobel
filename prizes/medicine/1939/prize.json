@@ -1,0 +1,175 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1939",
+  "category": "medicine",
+  "year": 1939,
+  "title": "The Nobel Prize in Physiology or Medicine 1939",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1939 was awarded to Gerhard Domagk \"for the discovery of the antibacterial effects of prontosil\"",
+    "source_id": "summary"
+  },
+  "display": {
+    "label": "Prontosil and antibacterial chemotherapy",
+    "one_liner": "Gerhard Domagk’s experiments established Prontosil’s antibacterial effect and opened a new route to treating infectious diseases.",
+    "tags": [
+      "prontosil",
+      "sulfonamides",
+      "chemotherapy",
+      "infectious-disease"
+    ],
+    "sources": [
+      "domagk-facts",
+      "presentation-speech"
+    ]
+  },
+  "laureates": [
+    {
+      "id": "gerhard-domagk",
+      "name": "Gerhard Domagk",
+      "share": "1/1",
+      "motivation": "for the discovery of the antibacterial effects of prontosil",
+      "born": {
+        "date": "1895-10-30",
+        "country": "PL"
+      },
+      "died": {
+        "date": "1964-04-24",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Munster University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "During the 19th century doctors discovered that many diseases are caused by infections—attacks by microorganisms. This led to the search for chemical preparations to combat bacteria and other microorganisms. The challenge was long thought to be impossible, but in 1932 Gerhard Domagk and his colleagues demonstrated in mice experiments that sulfonamides could be used to counteract bacteria that cause blood poisoning. The discovery became the basis for a number of sulfa drugs—the first type of antibiotic."
+      },
+      "facts_source_id": "domagk-facts",
+      "role": {
+        "summary": "Directed animal experiments that established Prontosil’s antibacterial action.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "domagk-facts",
+          "presentation-speech",
+          "domagk-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "contributions": [
+    {
+      "id": "antibacterial-effects-of-prontosil",
+      "title": "Antibacterial effects of Prontosil",
+      "laureate_ids": [
+        "gerhard-domagk"
+      ],
+      "tags": [
+        "prontosil",
+        "sulfonamides",
+        "antibacterial-chemotherapy"
+      ],
+      "story": {
+        "question": {
+          "text": "Could a chemical preparation counteract the bacteria responsible for blood poisoning?",
+          "sources": [
+            "domagk-facts",
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Domagk and his colleagues showed in mice experiments that sulfonamides could counteract bacteria that cause blood poisoning; the preparation tested was subsequently named Prontosil.",
+          "sources": [
+            "domagk-facts",
+            "presentation-speech"
+          ]
+        },
+        "significance": {
+          "text": "The discovery became the basis for sulfa drugs and, in the presentation speech, for a new route to treatment of diseases that had often been fatal.",
+          "sources": [
+            "domagk-facts",
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1939/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "domagk-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "gerhard-domagk"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1939/domagk/facts/",
+          "path": "sources/domagk-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1939/ceremony-speech/"
+        }
+      ]
+    },
+    {
+      "id": "domagk-nobel-lecture",
+      "title": "Further Progress in Chemotherapy of Bacterial Infections",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerhard-domagk"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1939/domagk/lecture/"
+        }
+      ]
+    },
+    {
+      "id": "domagk-lecture-document",
+      "title": "Further Progress in Chemotherapy of Bacterial Infections",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "gerhard-domagk"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/domagk-lecture.pdf"
+        }
+      ]
+    }
+  ]
+}

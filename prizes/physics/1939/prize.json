@@ -1,0 +1,90 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1939",
+  "category": "physics",
+  "year": 1939,
+  "title": "The Nobel Prize in Physics 1939",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1939 was awarded to Ernest Orlando Lawrence \"for the invention and development of the cyclotron\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ernest-lawrence",
+      "name": "Ernest Orlando Lawrence",
+      "share": "1/1",
+      "motivation": "for the invention and development of the cyclotron",
+      "born": { "date": "1901-08-08", "country": "US" },
+      "died": { "date": "1958-08-27", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California", "country": "US" }
+      ],
+      "work": {
+        "official_text": "Ernest Lawrence invented the cyclotron, an apparatus which accelerates electrically charged particles to high speeds. This is achieved by accelerating the particles repeatedly in a circular path with the aid of an alternating electric field. The particles are kept on track by a magnetic field. The cyclotron made it possible to study the atomic nucleus and its components, and it has been used in the production of radioactive substances for medical purposes."
+      },
+      "facts_source_id": "lawrence-facts",
+      "role": {
+        "summary": "Invented and developed a cyclic particle accelerator that made high-energy nuclear experiments practical.",
+        "tags": ["engineering", "empirical"],
+        "sources": ["lawrence-facts"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1939/summary/", "path": "sources/summary_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "lawrence-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["ernest-lawrence"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1939/lawrence/facts/", "path": "sources/ernest-lawrence-facts_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "lawrence-nobel-lecture",
+      "title": "The Cyclotron and Its Applications",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["ernest-lawrence"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1939/lawrence/lecture/" }
+      ]
+    },
+    {
+      "id": "lawrence-lecture-document",
+      "title": "The Cyclotron and Its Applications",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["ernest-lawrence"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/lawrence-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cyclotron",
+    "one_liner": "A magnetic field and repeated electric boosts drove charged particles to energies suited to probing atomic nuclei.",
+    "tags": ["particle-accelerators", "nuclear-physics", "cyclotron"],
+    "sources": ["lawrence-facts"]
+  },
+  "contributions": [
+    {
+      "title": "The cyclotron",
+      "laureate_ids": ["ernest-lawrence"],
+      "tags": ["particle-accelerators", "nuclear-physics", "experimental-methods"],
+      "story": {
+        "question": { "text": "How can electrically charged particles be accelerated to energies high enough to investigate atomic nuclei?", "sources": ["lawrence-facts"] },
+        "advance": { "text": "Lawrence invented the cyclotron, repeatedly accelerating charged particles around a circular path with an alternating electric field while a magnetic field kept them on track.", "sources": ["lawrence-facts"] },
+        "significance": { "text": "The cyclotron enabled study of atomic nuclei and their components and was used to produce radioactive substances for medical purposes.", "sources": ["lawrence-facts"] }
+      }
+    }
+  ]
+}

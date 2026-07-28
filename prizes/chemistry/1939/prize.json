@@ -1,0 +1,139 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1939",
+  "category": "chemistry",
+  "year": 1939,
+  "title": "The Nobel Prize in Chemistry 1939",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1939 was divided equally between Adolf Friedrich Johann Butenandt \"for his work on sex hormones\" and Leopold Ruzicka \"for his work on polymethylenes and higher terpenes\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "adolf-friedrich-johann-butenandt",
+      "name": "Adolf Friedrich Johann Butenandt",
+      "share": "1/2",
+      "motivation": "for his work on sex hormones",
+      "born": { "date": "1903-03-24", "country": "DE" },
+      "died": { "date": "1995-01-18", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Biochemie", "country": "DE" },
+        { "organization": "Berlin University", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "Hormones are substances that transfer signals between the body’s cells and organs and regulate bodily functions. In the 1930s Adolf Butenandt contributed to the mapping of several hormones that specifically apply to men and women, respectively. After determining the composition of the female sex hormone estrogen, he was able to determine the structure for this hormone and a related hormone, estriol. He was also able to produce a male sex hormone in pure form for the first time and to determine its chemical composition. It was named androsterone."
+      },
+      "facts_source_id": "adolf-butenandt-facts",
+      "role": {
+        "summary": "Mapped key female sex hormones and isolated androsterone in pure form, establishing its chemical composition.",
+        "tags": ["empirical"],
+        "sources": ["adolf-butenandt-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "leopold-ruzicka",
+      "name": "Leopold Ruzicka",
+      "share": "1/2",
+      "motivation": "for his work on polymethylenes and higher terpenes",
+      "born": { "date": "1887-09-13", "country": "HR" },
+      "died": { "date": "1976-09-26", "country": "CH" },
+      "affiliations_at_award": [
+        { "organization": "Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology)", "country": "CH" }
+      ],
+      "work": {
+        "official_text": "Terpenes are a large and varied group of substances that range from rubber and the solvent turpentine to the cholesterol in our blood. Leopold Ruzicka studied fragrances in perfumes and became interested in how they were related to other substances. In the mid-1920s he came to the conclusion that the substances were composed of the same building block, terpene isoprene. By manipulating cholesterol molecules, Ruzicka succeeded in producing the male sex hormone androsterone and later demonstrated that testosterone also could be produced from cholesterol."
+      },
+      "facts_source_id": "leopold-ruzicka-facts",
+      "role": {
+        "summary": "Connected terpene chemistry to steroid transformations, including the production of androsterone and testosterone from cholesterol.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["leopold-ruzicka-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1939/summary/", "path": "sources/nobel-prize-chemistry-1939-summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "adolf-butenandt-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["adolf-friedrich-johann-butenandt"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1939/butenandt/facts/", "path": "sources/adolf-butenandt-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "leopold-ruzicka-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["leopold-ruzicka"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1939/ruzicka/facts/", "path": "sources/leopold-ruzicka-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech: The Nobel Prize in Chemistry 1939",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1939/ceremony-speech/" }
+      ]
+    },
+    {
+      "id": "adolf-butenandt-nobel-lecture",
+      "title": "Adolf Butenandt – Nobel Lecture",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["adolf-friedrich-johann-butenandt"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1939/butenandt/lecture/" }
+      ]
+    },
+    {
+      "id": "leopold-ruzicka-lecture-document",
+      "title": "Leopold Ruzicka – Nobel Lecture",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["leopold-ruzicka"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/ruzicka-lecture.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The Chemistry of Sex Hormones and Terpenes",
+    "one_liner": "Butenandt clarified sex hormones, while Ruzicka advanced terpene chemistry and steroid transformations from cholesterol.",
+    "tags": ["hormones", "organic-chemistry", "steroids", "terpenes"],
+    "sources": ["adolf-butenandt-facts", "leopold-ruzicka-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Chemical characterization of sex hormones",
+      "laureate_ids": ["adolf-friedrich-johann-butenandt", "leopold-ruzicka"],
+      "tags": ["hormones", "organic-chemistry", "steroids"],
+      "story": {
+        "question": { "text": "What are the chemical identities and structural relationships of the hormones that regulate sex-specific functions?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Butenandt characterized oestrone, oestriol, progesterone and androsterone; Butenandt and Ruzicka independently obtained testosterone from trans-dehydro-androsterone.", "sources": ["adolf-butenandt-facts", "ceremony-speech"] },
+        "significance": { "text": "Their work established chemical routes for relating and transforming steroid hormones, including transformations from cholesterol.", "sources": ["leopold-ruzicka-facts", "ceremony-speech"] }
+      }
+    },
+    {
+      "title": "Polymethylenes and higher terpenes",
+      "laureate_ids": ["leopold-ruzicka"],
+      "tags": ["organic-chemistry", "terpenes"],
+      "story": {
+        "question": { "text": "How are fragrant natural substances related to the broader chemistry of terpenes?", "sources": ["leopold-ruzicka-facts"] },
+        "advance": { "text": "Ruzicka related these substances to the terpene-isoprene building block and pursued their chemical connections to cholesterol-derived hormones.", "sources": ["leopold-ruzicka-facts"] },
+        "significance": { "text": "The work linked terpene chemistry with the chemistry of biologically important steroids.", "sources": ["leopold-ruzicka-facts"] }
+      }
+    }
+  ]
+}

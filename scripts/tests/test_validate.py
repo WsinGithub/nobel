@@ -23,6 +23,7 @@ class CountryMappingTests(unittest.TestCase):
         self.assertEqual(validate.COUNTRY_CODES["Austria"], "AT")
         self.assertEqual(validate.COUNTRY_CODES["Azerbaijan"], "AZ")
         self.assertEqual(validate.COUNTRY_CODES["Brazil"], "BR")
+        self.assertEqual(validate.COUNTRY_CODES["Croatia"], "HR")
         self.assertEqual(validate.COUNTRY_CODES["Denmark"], "DK")
         self.assertEqual(validate.COUNTRY_CODES["Italy"], "IT")
         self.assertEqual(validate.COUNTRY_CODES["Jamaica"], "JM")
