@@ -1,0 +1,157 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1951",
+  "category": "chemistry",
+  "year": 1951,
+  "title": "The Nobel Prize in Chemistry 1951",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1951 was awarded jointly to Edwin Mattison McMillan and Glenn Theodore Seaborg \"for their discoveries in the chemistry of the transuranium elements\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "edwin-mattison-mcmillan",
+      "name": "Edwin Mattison McMillan",
+      "share": "1/2",
+      "motivation": "for their discoveries in the chemistry of the transuranium elements",
+      "born": { "date": "1907-09-18", "country": "US" },
+      "died": { "date": "1991-09-07", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California, Berkeley", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The heaviest element existing in nature is uranium, which has an atomic number of 92. All of the heavier elements are radioactive and quickly decay. It has become apparent, however, that they can be created by bombarding atoms with particles and atomic nuclei. In 1940 Edwin McMillan used a particle accelerator to radiate uranium with neutrons and proved that an element with an atomic number of 93 had been created. It was named neptunium. McMillan also contributed to the mapping of additional heavy elements and isotopes."
+      },
+      "facts_source_id": "mcmillan-facts",
+      "role": {
+        "summary": "Used neutron irradiation to prove the creation of element 93, neptunium, and contributed to mapping further heavy elements and isotopes.",
+        "tags": ["empirical"],
+        "sources": ["mcmillan-facts", "ceremony-speech"]
+      }
+    },
+    {
+      "id": "glenn-theodore-seaborg",
+      "name": "Glenn Theodore Seaborg",
+      "share": "1/2",
+      "motivation": "for their discoveries in the chemistry of the transuranium elements",
+      "born": { "date": "1912-04-19", "country": "US" },
+      "died": { "date": "1999-02-25", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "University of California, Berkeley", "country": "US" }
+      ],
+      "work": {
+        "official_text": "The heaviest element existing in nature is uranium, which has an atomic number of 92. All of the heavier elements are radioactive and quickly decay. It has become apparent, however, that they can be created by bombarding atoms with particles and atomic nuclei. After initial contributions by Edwin McMillan, Glenn Seaborg succeeded in 1940 in creating an element with an atomic number of 94, which was named plutonium. This new substance became significant for both nuclear weapons and nuclear energy. Seaborg subsequently identified additional heavy elements and their isotopes."
+      },
+      "facts_source_id": "seaborg-facts",
+      "role": {
+        "summary": "Created plutonium and identified further heavy elements and isotopes, extending the Periodic System through their chemical study.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["seaborg-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1951/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "mcmillan-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["edwin-mattison-mcmillan"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1951/mcmillan/facts/", "path": "sources/mcmillan-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "seaborg-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["glenn-theodore-seaborg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1951/seaborg/facts/", "path": "sources/seaborg-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1951/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "mcmillan-nobel-lecture",
+      "title": "The Transuranium Elements: Early History",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["edwin-mattison-mcmillan"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1951/mcmillan/lecture/", "path": "sources/mcmillan-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "mcmillan-lecture-document",
+      "title": "The Transuranium Elements: Early History",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["edwin-mattison-mcmillan"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/mcmillan-lecture.pdf", "path": "sources/mcmillan-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "seaborg-nobel-lecture",
+      "title": "The Transuranium Elements: Present Status",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["glenn-theodore-seaborg"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1951/seaborg/lecture/", "path": "sources/seaborg-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "seaborg-lecture-document",
+      "title": "The Transuranium Elements: Present Status",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["glenn-theodore-seaborg"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/seaborg-lecture.pdf", "path": "sources/seaborg-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The transuranium elements",
+    "one_liner": "McMillan and Seaborg opened the chemistry of elements beyond uranium, including neptunium and plutonium, and extended the Periodic System.",
+    "tags": ["transuranium-elements", "nuclear-chemistry", "neptunium", "plutonium", "periodic-system"],
+    "sources": ["mcmillan-facts", "seaborg-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Chemistry of the transuranium elements",
+      "laureate_ids": ["edwin-mattison-mcmillan", "glenn-theodore-seaborg"],
+      "tags": ["transuranium-elements", "nuclear-chemistry", "neptunium", "plutonium", "periodic-system"],
+      "story": {
+        "question": {
+          "text": "Could elements heavier than uranium be produced and their chemical properties established?",
+          "sources": ["ceremony-speech"]
+        },
+        "advance": {
+          "text": "McMillan proved the production of element 93, neptunium; Seaborg created element 94, plutonium, and led studies that established the chemical characteristics of further transuranium elements.",
+          "sources": ["mcmillan-facts", "seaborg-facts", "ceremony-speech"]
+        },
+        "significance": {
+          "text": "The discoveries extended the Periodic System beyond uranium and established a field in which important scientific and technical gains were made.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

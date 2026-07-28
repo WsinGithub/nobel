@@ -1,0 +1,148 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1951",
+  "category": "physics",
+  "year": 1951,
+  "title": "The Nobel Prize in Physics 1951",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1951 was awarded jointly to Sir John Douglas Cockcroft and Ernest Thomas Sinton Walton \"for their pioneer work on the transmutation of atomic nuclei by artificially accelerated atomic particles\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-john-douglas-cockcroft",
+      "name": "Sir John Douglas Cockcroft",
+      "share": "1/2",
+      "motivation": "for their pioneer work on the transmutation of atomic nuclei by artificially accelerated atomic particles",
+      "born": { "date": "1897-05-27", "country": "GB" },
+      "died": { "date": "1967-09-18", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "Atomic Energy Research Establishment", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Ernest Rutherford used alpha particles from radioactive elements to study nuclear reactions and used his findings to convert nitrogen into oxygen. However, only a very few nuclear reactions could be achieved using alpha particles. John Cockcroft and Ernest Walton developed a device, an accelerator, to generate more penetrating radiation. Using a strong electric field, protons were accelerated to high velocities. In 1932, they bombarded lithium with protons, causing their nuclei to split and producing two alpha particles."
+      },
+      "facts_source_id": "cockcroft-facts",
+      "role": {
+        "summary": "Co-developed the accelerator experiment that produced controlled nuclear transmutation with Ernest Walton.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["ceremony-speech", "cockcroft-facts"]
+      }
+    },
+    {
+      "id": "ernest-thomas-sinton-walton",
+      "name": "Ernest Thomas Sinton Walton",
+      "share": "1/2",
+      "motivation": "for their pioneer work on the transmutation of atomic nuclei by artificially accelerated atomic particles",
+      "born": { "date": "1903-10-06", "country": "IE" },
+      "died": { "date": "1995-06-25", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "Trinity College", "country": "IE" }
+      ],
+      "work": {
+        "official_text": "Ernest Rutherford used alpha particles from radioactive elements to study nuclear reactions and used his findings to convert nitrogen into oxygen. However, only a very few nuclear reactions could be achieved using alpha particles. Ernest Walton and John Cockcroft developed a device, an accelerator, to generate more penetrating radiation. Using a strong electric field, protons were accelerated to high velocities. In 1932, they bombarded lithium with protons, causing their nuclei to split and producing two alpha particles."
+      },
+      "facts_source_id": "walton-facts",
+      "role": {
+        "summary": "Co-developed the accelerator experiment that produced controlled nuclear transmutation with John Cockcroft.",
+        "tags": ["empirical", "engineering"],
+        "sources": ["ceremony-speech", "walton-facts"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1951/summary/", "path": "sources/summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "cockcroft-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-john-douglas-cockcroft"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1951/cockcroft/facts/", "path": "sources/cockcroft-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "walton-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["ernest-thomas-sinton-walton"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1951/walton/facts/", "path": "sources/walton-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Nobel Prize in Physics 1951 - Presentation Speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1951/ceremony-speech/", "path": "sources/ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "cockcroft-nobel-lecture",
+      "title": "Experiments on the Interaction of High-Speed Nucleons with Atomic Nuclei",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-john-douglas-cockcroft"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1951/cockcroft/lecture/", "path": "sources/cockcroft-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "cockcroft-lecture-document",
+      "title": "Experiments on the Interaction of High-Speed Nucleons with Atomic Nuclei",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["sir-john-douglas-cockcroft"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/cockcroft-lecture.pdf", "path": "sources/cockcroft-lecture_2026-07-28.pdf" }
+      ]
+    },
+    {
+      "id": "walton-nobel-lecture",
+      "title": "The Artificial Production of Fast Particles",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["ernest-thomas-sinton-walton"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1951/walton/lecture/", "path": "sources/walton-nobel-lecture-page_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "walton-lecture-document",
+      "title": "The Artificial Production of Fast Particles",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["ernest-thomas-sinton-walton"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/walton-lecture.pdf", "path": "sources/walton-lecture_2026-07-28.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Controlled Nuclear Transmutation",
+    "one_liner": "Cockcroft and Walton used accelerated protons to split lithium nuclei, opening a new era of nuclear research.",
+    "tags": ["nuclear-physics", "particle-accelerators", "nuclear-transmutation"],
+    "sources": ["ceremony-speech", "cockcroft-facts", "walton-facts"]
+  },
+  "contributions": [
+    {
+      "title": "Controlled transmutation with accelerated particles",
+      "laureate_ids": ["sir-john-douglas-cockcroft", "ernest-thomas-sinton-walton"],
+      "tags": ["nuclear-physics", "particle-accelerators", "nuclear-transmutation"],
+      "story": {
+        "question": { "text": "How could nuclear transmutations be produced on a larger scale to investigate atomic nuclei?", "sources": ["ceremony-speech"] },
+        "advance": { "text": "Cockcroft and Walton constructed an apparatus that accelerated hydrogen nuclei and observed helium nuclei emitted when the particles struck lithium.", "sources": ["ceremony-speech", "cockcroft-facts", "walton-facts"] },
+        "significance": { "text": "Their work made a nuclear transmutation under human control and opened a new field of nuclear research.", "sources": ["ceremony-speech"] }
+      }
+    }
+  ]
+}
