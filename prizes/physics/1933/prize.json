@@ -1,0 +1,270 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1933",
+  "category": "physics",
+  "year": 1933,
+  "title": "The Nobel Prize in Physics 1933",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1933 was awarded jointly to Erwin Schrödinger and Paul Adrien Maurice Dirac \"for the discovery of new productive forms of atomic theory\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "erwin-schrodinger",
+      "name": "Erwin Schrödinger",
+      "share": "1/2",
+      "motivation": "for the discovery of new productive forms of atomic theory",
+      "born": {
+        "date": "1887-08-12",
+        "country": "AT"
+      },
+      "died": {
+        "date": "1961-01-04",
+        "country": "AT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Berlin University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "In Niels Bohr’s theory of the atom, electrons absorb and emit radiation of fixed wavelengths when jumping between fixed orbits around a nucleus. The theory provided a good description of the spectrum created by the hydrogen atom, but needed to be developed to suit more complicated atoms and molecules. Assuming that matter (e.g., electrons) could be regarded as both particles and waves, in 1926 Erwin Schrödinger formulated a wave equation that accurately calculated the energy levels of electrons in atoms."
+      },
+      "facts_source_id": "schrodinger-facts",
+      "role": {
+        "summary": "Formulated wave mechanics to calculate the discrete energy levels of electrons in atoms.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "schrodinger-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "paul-adrien-maurice-dirac",
+      "name": "Paul Adrien Maurice Dirac",
+      "share": "1/2",
+      "motivation": "for the discovery of new productive forms of atomic theory",
+      "born": {
+        "date": "1902-08-08",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1984-10-20",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Cambridge",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "During the intense period of 1925-26 quantum theories were proposed that accurately described the energy levels of electrons in atoms. These equations needed to be adapted to Einstein’s theory of relativity, however. In 1928 Paul Dirac formulated a fully relativistic quantum theory. The equation gave solutions that he interpreted as being caused by a particle equivalent to the electron, but with a positive charge. This particle, the positron, was later confirmed through experiments."
+      },
+      "facts_source_id": "dirac-facts",
+      "role": {
+        "summary": "Developed a relativistic wave theory whose solutions implied electron spin and the positron.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "ceremony-speech",
+          "dirac-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1933/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "schrodinger-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "erwin-schrodinger"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1933/schrodinger/facts/",
+          "path": "sources/schrodinger-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "dirac-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-adrien-maurice-dirac"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1933/dirac/facts/",
+          "path": "sources/dirac-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1933/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "schrodinger-nobel-lecture",
+      "title": "The Fundamental Idea of Wave Mechanics",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "erwin-schrodinger"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1933/schrodinger/lecture/",
+          "path": "sources/schrodinger-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "schrodinger-lecture-document",
+      "title": "The Fundamental Idea of Wave Mechanics",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "erwin-schrodinger"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2017/07/schrodinger-lecture.pdf",
+          "path": "sources/schrodinger-lecture-document_2026-07-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dirac-nobel-lecture",
+      "title": "Theory of Electrons and Positrons",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-adrien-maurice-dirac"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1933/dirac/lecture/",
+          "path": "sources/dirac-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "dirac-lecture-document",
+      "title": "Theory of Electrons and Positrons",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-adrien-maurice-dirac"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/dirac-lecture.pdf",
+          "path": "sources/dirac-lecture-document_2026-07-28.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "New Forms of Atomic Theory",
+    "one_liner": "Wave mechanics and relativistic quantum theory made atomic energy levels calculable and predicted the positron.",
+    "tags": [
+      "atomic-physics",
+      "quantum-mechanics",
+      "wave-mechanics",
+      "relativistic-quantum-theory"
+    ],
+    "sources": [
+      "summary",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Wave mechanics and relativistic quantum theory",
+      "laureate_ids": [
+        "erwin-schrodinger",
+        "paul-adrien-maurice-dirac"
+      ],
+      "tags": [
+        "atomic-physics",
+        "quantum-mechanics",
+        "wave-mechanics",
+        "relativity",
+        "positron"
+      ],
+      "story": {
+        "question": {
+          "text": "How can atomic spectra and electron motion be described when Bohr's model no longer suffices for more complex atoms and molecules?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Schrödinger formulated wave equations that yield discrete electron energies, while Dirac imposed relativity on wave mechanics and obtained solutions requiring positive electrons.",
+          "sources": [
+            "ceremony-speech",
+            "schrodinger-nobel-lecture",
+            "dirac-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The ceremony speech describes Schrödinger's equation as an indispensable tool for spectra and reports that the positron found experimentally confirmed Dirac's theory.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech reports closer agreement with experience for calculations using Schrödinger's theory and the experimental discovery of the positron predicted by Dirac's theory.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

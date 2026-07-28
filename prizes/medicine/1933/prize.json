@@ -1,0 +1,119 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1933",
+  "category": "medicine",
+  "year": 1933,
+  "title": "The Nobel Prize in Physiology or Medicine 1933",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1933 was awarded to Thomas Hunt Morgan \"for his discoveries concerning the role played by the chromosome in heredity\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "thomas-hunt-morgan",
+      "name": "Thomas Hunt Morgan",
+      "share": "1/1",
+      "motivation": "for his discoveries concerning the role played by the chromosome in heredity",
+      "born": { "date": "1866-09-25", "country": "US" },
+      "died": { "date": "1945-12-04", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "California Institute of Technology (Caltech)", "country": "US" }
+      ],
+      "work": {
+        "official_text": "By conducting statistical studies of the way genetic traits are passed on in fruit flies, Thomas Hunt Morgan broke new ground in genetics during the first decade of the 20th century. His work confirmed that genes are stored in chromosomes inside cell nuclei. He came to understand that genes are organized in a long row inside chromosomes and how traits related to each other correspond to genes that lie close to one another on the chromosomes. He also discovered the crossover phenomenon, in which parts of different chromosomes can trade places with one another."
+      },
+      "facts_source_id": "morgan-facts",
+      "role": {
+        "summary": "Combined statistical genetics with microscopic investigation to establish chromosomes as the carriers of heredity.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["morgan-facts", "presentation-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1933/summary/", "path": "sources/nobel-prize-medicine-1933-summary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "morgan-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["thomas-hunt-morgan"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1933/morgan/facts/", "path": "sources/morgan-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Physiology or Medicine 1933 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1933/ceremony-speech/", "path": "sources/medicine-1933-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "morgan-nobel-lecture",
+      "title": "The Relation of Genetics to Physiology and Medicine",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["thomas-hunt-morgan"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1933/morgan/lecture/", "path": "sources/morgan-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "morgan-lecture-document",
+      "title": "The Relation of Genetics to Physiology and Medicine",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["thomas-hunt-morgan"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/morgan-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "morgan-article",
+      "title": "Thomas Hunt Morgan and his legacy",
+      "kind": "article",
+      "priority": "P1",
+      "laureate_ids": ["thomas-hunt-morgan"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1933/morgan/article/", "path": "sources/morgan-article-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Chromosomes and heredity",
+    "one_liner": "Morgan's fruit-fly studies established how genes are arranged on chromosomes and revealed crossing-over.",
+    "tags": ["genetics", "chromosomes", "drosophila", "heredity", "crossing-over"],
+    "sources": ["morgan-facts", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "id": "chromosome-theory-of-heredity",
+      "title": "Chromosome theory of heredity",
+      "laureate_ids": ["thomas-hunt-morgan"],
+      "tags": ["genetics", "chromosomes", "drosophila", "heredity", "crossing-over"],
+      "story": {
+        "question": {
+          "text": "Which cellular processes in chromosomes explain the inheritance patterns observed in genetic crosses?",
+          "sources": ["presentation-speech"]
+        },
+        "advance": {
+          "text": "Morgan's fruit-fly studies combined statistical genetics with microscopic investigation, supporting the chromosome basis of heredity, linear gene arrangement, and crossing-over.",
+          "sources": ["morgan-facts", "presentation-speech"]
+        },
+        "significance": {
+          "text": "The presentation speech describes Mendel's and Morgan's rules as fundamental and decisive for investigating and understanding hereditary diseases of humans.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}
