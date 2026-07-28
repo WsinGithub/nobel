@@ -1,0 +1,158 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1936",
+  "category": "physics",
+  "year": 1936,
+  "title": "The Nobel Prize in Physics 1936",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1936 was divided equally between Victor Franz Hess \"for his discovery of cosmic radiation\" and Carl David Anderson \"for his discovery of the positron\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "victor-franz-hess",
+      "name": "Victor Franz Hess",
+      "share": "1/2",
+      "motivation": "for his discovery of cosmic radiation",
+      "born": { "date": "1883-06-24", "country": "AT" },
+      "died": { "date": "1964-12-17", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Innsbruck University", "country": "AT" }
+      ],
+      "work": {
+        "official_text": "When radiation and atoms interact, charged atoms, ions, are often produced. In 1912 Victor Hess measured atmospheric ionization as function of altitude using balloons. Surprisingly, he found that ionization first decreased, but then increased again at higher altitudes. He concluded that the upper atmosphere is ionized by radiation from space. He proved that this radiation is not solar through experiments performed at night and during eclipses: cosmic rays had been discovered."
+      },
+      "facts_source_id": "hess-facts",
+      "role": {
+        "summary": "Used balloon measurements of atmospheric ionization to establish radiation arriving from space.",
+        "tags": ["empirical"],
+        "sources": ["hess-facts", "presentation-speech"]
+      }
+    },
+    {
+      "id": "carl-david-anderson",
+      "name": "Carl David Anderson",
+      "share": "1/2",
+      "motivation": "for his discovery of the positron",
+      "born": { "date": "1905-09-03", "country": "US" },
+      "died": { "date": "1991-01-11", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "California Institute of Technology (Caltech)", "country": "US" }
+      ],
+      "work": {
+        "official_text": "In developing quantum mechanical theory, Dirac predicted that all matter has a kind of mirror image—antimatter. A particle and its antiparticle, if charged, should have opposite charges. By studying the tracks of cosmic ray particles in a cloud chamber, in 1932 Carl Anderson discovered a positively-charged particle with a mass seemingly equal to that of an electron. Anderson’s particle was the first antiparticle proven by experiment and was named a “positron”."
+      },
+      "facts_source_id": "anderson-facts",
+      "role": {
+        "summary": "Used cloud-chamber tracks in cosmic rays to establish the positron.",
+        "tags": ["empirical"],
+        "sources": ["anderson-facts", "presentation-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1936/summary/", "path": "sources/summary_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hess-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["victor-franz-hess"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1936/hess/facts/", "path": "sources/victor-franz-hess-facts_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "anderson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["carl-david-anderson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1936/anderson/facts/", "path": "sources/carl-david-anderson-facts_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1936/ceremony-speech/", "path": "sources/presentation-speech_browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hess-nobel-lecture",
+      "title": "Unsolved Problems in Physics: Tasks for the Immediate Future in Cosmic Ray Studies",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["victor-franz-hess"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1936/hess/lecture/", "path": "sources/hess-nobel-lecture-page-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "anderson-nobel-lecture",
+      "title": "The Production and Properties of Positrons",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["carl-david-anderson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1936/anderson/lecture/", "path": "sources/anderson-nobel-lecture-page-official-search-index_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "anderson-lecture-document",
+      "title": "The Production and Properties of Positrons",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["carl-david-anderson"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/anderson-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "anderson-lecture-video",
+      "title": "Carl D. Anderson – Documentary",
+      "kind": "lecture-video",
+      "priority": "P2",
+      "laureate_ids": ["carl-david-anderson"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1936/anderson/documentary/" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cosmic radiation and the positron",
+    "one_liner": "Balloon measurements revealed radiation from space, while cloud-chamber tracks established the positron.",
+    "tags": ["cosmic-rays", "positron", "particle-physics"],
+    "sources": ["hess-facts", "anderson-facts", "presentation-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Discovery of cosmic radiation",
+      "laureate_ids": ["victor-franz-hess"],
+      "tags": ["cosmic-rays", "atmospheric-ionization", "balloon-measurements"],
+      "story": {
+        "question": { "text": "What accounts for the penetrating radiation detected in the atmosphere?", "sources": ["hess-facts", "presentation-speech"] },
+        "advance": { "text": "Hess measured atmospheric ionization with balloons and found that it increased again at higher altitudes.", "sources": ["hess-facts", "presentation-speech"] },
+        "significance": { "text": "The measurements established that radiation from space ionizes the upper atmosphere: cosmic rays had been discovered.", "sources": ["hess-facts"] }
+      }
+    },
+    {
+      "title": "Experimental discovery of the positron",
+      "laureate_ids": ["carl-david-anderson"],
+      "tags": ["positron", "antimatter", "cloud-chamber"],
+      "story": {
+        "question": { "text": "Could a positively charged particle with the mass of an electron be identified experimentally?", "sources": ["anderson-facts", "presentation-speech"] },
+        "advance": { "text": "Anderson studied cosmic-ray tracks in a cloud chamber and, after verifying experiments and new measurements, established the positive electron.", "sources": ["anderson-facts", "presentation-speech"] },
+        "significance": { "text": "Anderson's particle was the first antiparticle proven by experiment and was named a positron.", "sources": ["anderson-facts"] }
+      }
+    }
+  ]
+}

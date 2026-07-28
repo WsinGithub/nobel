@@ -1,0 +1,24 @@
+{
+  "checked_on": "2026-07-28",
+  "official_lecture_page": "https://www.nobelprize.org/prizes/chemistry/1936/debye/lecture/",
+  "laureate_id": "petrus-peter-josephus-wilhelmus-debye",
+  "assets": [
+    {
+      "format": "slides",
+      "status": "unavailable",
+      "basis": "The official Nobel Prize lecture page presents only a link labelled 'Read the Nobel Lecture' to a PDF; no slide deck or PPT asset is listed."
+    },
+    {
+      "format": "manuscript-document",
+      "status": "available-link-only",
+      "title": "Methods to Determine the Electrical and Geometrical Structure of Molecules",
+      "url": "https://www.nobelprize.org/uploads/2018/06/debye-lecture.pdf",
+      "basis": "The official lecture page identifies the linked PDF as the Nobel Lecture, December 12, 1936."
+    },
+    {
+      "format": "video",
+      "status": "unavailable-for-lecture",
+      "basis": "No lecture video is listed on the official lecture page. The separate official Documentary page is an award-ceremony film, not a lecture recording."
+    }
+  ]
+}

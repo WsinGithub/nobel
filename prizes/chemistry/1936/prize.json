@@ -1,0 +1,119 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1936",
+  "category": "chemistry",
+  "year": 1936,
+  "title": "The Nobel Prize in Chemistry 1936",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1936 was awarded to Petrus (Peter) Josephus Wilhelmus Debye \"for his contributions to our knowledge of molecular structure through his investigations on dipole moments and on the diffraction of X-rays and electrons in gases\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "petrus-peter-josephus-wilhelmus-debye",
+      "name": "Petrus (Peter) Josephus Wilhelmus Debye",
+      "share": "1/1",
+      "motivation": "for his contributions to our knowledge of molecular structure through his investigations on dipole moments and on the diffraction of X-rays and electrons in gases",
+      "born": { "date": "1884-03-24", "country": "NL" },
+      "died": { "date": "1966-11-02", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Berlin University", "country": "DE" },
+        { "organization": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "One of chemistry’s most important missions is to discern what molecules look like—how molecules are arranged in a structure. A method Peter Debye developed in 1912 to determine how electrical charges are distributed in a molecule became important in the mapping of molecular structures. At the same time, X-ray radiation was becoming an important tool for mapping crystalline structures, but Debye also developed methods for using both X-rays and electron beams to map molecular structures in gases, for example."
+      },
+      "facts_source_id": "peter-debye-facts-browser-text-facts",
+      "role": {
+        "summary": "Developed charge-distribution and gas-diffraction methods for determining molecular structure.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["peter-debye-facts-browser-text-facts", "ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1936/summary/", "path": "sources/nobel-prize-chemistry-1936-summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "peter-debye-facts-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["petrus-peter-josephus-wilhelmus-debye"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1936/debye/facts/", "path": "sources/peter-debye-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1936/ceremony-speech/", "path": "sources/award-ceremony-speech-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "debye-nobel-lecture",
+      "title": "Methods to Determine the Electrical and Geometrical Structure of Molecules",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["petrus-peter-josephus-wilhelmus-debye"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1936/debye/lecture/", "path": "sources/peter-debye-lecture-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "debye-lecture-document",
+      "title": "Methods to Determine the Electrical and Geometrical Structure of Molecules",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["petrus-peter-josephus-wilhelmus-debye"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/debye-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "debye-award-documentary",
+      "title": "Peter Debye – Documentary",
+      "kind": "prize-presentation-video",
+      "priority": "P2",
+      "laureate_ids": ["petrus-peter-josephus-wilhelmus-debye"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1936/debye/documentary/" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Molecular Structure from Charges and Diffraction",
+    "one_liner": "Peter Debye developed methods that used charge distribution, X-rays and electron beams to determine molecular structure.",
+    "tags": ["molecular-structure", "dipole-moments", "x-ray-diffraction", "electron-diffraction"],
+    "sources": ["peter-debye-facts-browser-text-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "title": "Methods for determining molecular structure",
+      "laureate_ids": ["petrus-peter-josephus-wilhelmus-debye"],
+      "tags": ["molecular-structure", "dipole-moments", "x-ray-diffraction", "electron-diffraction"],
+      "story": {
+        "question": {
+          "text": "How can the structure and arrangement of atoms in molecules be determined?",
+          "sources": ["peter-debye-facts-browser-text-facts", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Debye developed a method for determining charge distribution in molecules and methods using X-rays and electron beams to map molecular structures in gases.",
+          "sources": ["peter-debye-facts-browser-text-facts"]
+        },
+        "significance": {
+          "text": "The methods supplied structural information for molecules and complemented one another in the study of molecular structure.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

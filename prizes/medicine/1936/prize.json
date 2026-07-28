@@ -1,0 +1,147 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1936",
+  "category": "medicine",
+  "year": 1936,
+  "title": "The Nobel Prize in Physiology or Medicine 1936",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1936 was awarded jointly to Sir Henry Hallett Dale and Otto Loewi \"for their discoveries relating to chemical transmission of nerve impulses\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "henry-hallett-dale",
+      "name": "Sir Henry Hallett Dale",
+      "share": "1/2",
+      "motivation": "for their discoveries relating to chemical transmission of nerve impulses",
+      "born": { "date": "1875-06-09", "country": "GB" },
+      "died": { "date": "1968-07-23", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "National Institute for Medical Research", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "At the beginning of the 20th century, it was known that the nervous system’s signals are conveyed with the help of electrical impulses. However, it was unclear whether the signals were also conveyed by chemical substances. In 1914 Henry Dale found that acetylcholine generated stimuli in part of the nervous system, the parasympathetic nervous system, which has a dampening effect on heart activity and other functions. After Otto Loewi demonstrated acetylcholine’s function as a messenger between nerves and organs, Dale and other researchers refined the understanding of acetylcholine’s role in the nervous system."
+      },
+      "facts_source_id": "dale-facts",
+      "role": {
+        "summary": "Established acetylcholine’s effects and extended chemical transmission beyond the heart.",
+        "tags": ["empirical"],
+        "sources": ["dale-facts", "ceremony-speech", "dale-nobel-lecture"]
+      }
+    },
+    {
+      "id": "otto-loewi",
+      "name": "Otto Loewi",
+      "share": "1/2",
+      "motivation": "for their discoveries relating to chemical transmission of nerve impulses",
+      "born": { "date": "1873-06-03", "country": "DE" },
+      "died": { "date": "1961-12-25", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Graz University", "country": "AT" }
+      ],
+      "work": {
+        "official_text": "At the beginning of the 20th century, it was known that the nervous system’s signals are conveyed with the help of electrical impulses. However, it was unclear whether the signals were also conveyed by chemical substances. In 1921 Otto Loewi stimulated the heart of a frog with electrical impulses and had it pump a small amount of nutrient solution. When the fluid was transferred to another heart, it operated in a similar way. This provided proof that chemical substances convey nerve signals to organs. Loewi verified the role of other substances, including acetylcholine, in this context."
+      },
+      "facts_source_id": "loewi-facts",
+      "role": {
+        "summary": "Demonstrated experimentally that a chemical messenger transmits nerve signals to organs.",
+        "tags": ["empirical"],
+        "sources": ["loewi-facts", "ceremony-speech", "loewi-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1936/summary/", "path": "sources/nobel-prize-medicine-1936-summary_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "dale-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["henry-hallett-dale"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1936/dale/facts/", "path": "sources/dale-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "loewi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["otto-loewi"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1936/loewi/facts/", "path": "sources/loewi-facts_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Physiology or Medicine 1936 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1936/ceremony-speech/", "path": "sources/medicine-1936-ceremony-speech_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Crossing the gap",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1936/speedread/", "path": "sources/medicine-1936-speed-read_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "dale-nobel-lecture",
+      "title": "Some Recent Extensions of the Chemical Transmission of the Effects of Nerve Impulses",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["henry-hallett-dale"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1936/dale/lecture/" }
+      ]
+    },
+    {
+      "id": "loewi-nobel-lecture",
+      "title": "The Chemical Transmission of Nerve Action",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["otto-loewi"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1936/loewi/lecture/" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Chemical transmission of nerve impulses",
+    "one_liner": "Dale and Loewi established that chemical messengers, including acetylcholine, carry nerve signals to organs.",
+    "tags": ["neurotransmission", "acetylcholine", "synapse", "pharmacology"],
+    "sources": ["summary", "speed-read", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "chemical-transmission-of-nerve-impulses",
+      "title": "Chemical transmission of nerve impulses",
+      "laureate_ids": ["henry-hallett-dale", "otto-loewi"],
+      "tags": ["neurotransmission", "acetylcholine", "synapse", "pharmacology"],
+      "story": {
+        "question": {
+          "text": "Do nerve impulses act directly on organs, or do chemical substances carry the signal?",
+          "sources": ["dale-facts", "loewi-facts", "speed-read"]
+        },
+        "advance": {
+          "text": "Loewi’s frog-heart transfer experiment established chemical transmission to an organ; Dale’s work on acetylcholine and later studies extended and refined the account of its role in the nervous system.",
+          "sources": ["dale-facts", "loewi-facts", "ceremony-speech", "speed-read"]
+        },
+        "significance": {
+          "text": "The official presentation speech says the discovery revolutionised the understanding of the effects of substances on the organism and opened new research directions.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
