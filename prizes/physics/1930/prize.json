@@ -1,0 +1,174 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1930",
+  "category": "physics",
+  "year": 1930,
+  "title": "The Nobel Prize in Physics 1930",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1930 was awarded to Sir Chandrasekhara Venkata Raman \"for his work on the scattering of light and for the discovery of the effect named after him\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-chandrasekhara-venkata-raman",
+      "name": "Sir Chandrasekhara Venkata Raman",
+      "share": "1/1",
+      "motivation": "for his work on the scattering of light and for the discovery of the effect named after him",
+      "born": {
+        "date": "1888-11-07",
+        "country": "IN"
+      },
+      "died": {
+        "date": "1970-11-21",
+        "country": "IN"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Calcutta University",
+          "country": "IN"
+        }
+      ],
+      "work": {
+        "official_text": "When light meets particles that are smaller than the light’s wavelength, the light spreads in different directions. This occurs, for example, when light packets—photons—encounter molecules in a gas. In 1928 Venkata Raman discovered that a small portion of the scattered light acquires other wavelengths than that of the original light. This is because some of the incoming photons’ energy can be transferred to a molecule, giving it a higher level of energy. Among other things, the phenomenon is used to analyze different types of material."
+      },
+      "facts_source_id": "raman-facts",
+      "role": {
+        "summary": "Experimentally discovered the shifted wavelengths in scattered light and explained the Raman effect using the quantum nature of light.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "raman-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1930/summary/",
+          "path": "sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "raman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "sir-chandrasekhara-venkata-raman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1930/raman/facts/",
+          "path": "sources/raman-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1930/ceremony-speech/",
+          "path": "sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "raman-nobel-lecture",
+      "title": "The Molecular Scattering of Light",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-chandrasekhara-venkata-raman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1930/raman/lecture/",
+          "path": "sources/raman-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "raman-lecture-document",
+      "title": "The Molecular Scattering of Light",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "sir-chandrasekhara-venkata-raman"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/raman-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The Raman Effect",
+    "one_liner": "Raman discovered shifted wavelengths in scattered light, turning the effect into a method for investigating molecular structure.",
+    "tags": [
+      "molecular-physics",
+      "optics",
+      "raman-effect",
+      "spectroscopy"
+    ],
+    "sources": [
+      "raman-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Molecular scattering and shifted light wavelengths",
+      "laureate_ids": [
+        "sir-chandrasekhara-venkata-raman"
+      ],
+      "tags": [
+        "molecular-physics",
+        "optics",
+        "raman-effect",
+        "spectroscopy"
+      ],
+      "story": {
+        "question": {
+          "text": "Why did light scattered by substances depart from the expectations of the Tyndall effect?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "In 1928 Raman discovered that scattered light included radiation with wavelengths foreign to the primary light, and the presentation speech says he explained the effect using the modern conception of light.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech describes the Raman lines as a simple and exact method for investigating molecular oscillations and a route to knowledge of molecular structure.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1930",
+  "category": "medicine",
+  "year": 1930,
+  "title": "The Nobel Prize in Physiology or Medicine 1930",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1930 was awarded to Karl Landsteiner \"for his discovery of human blood groups\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "karl-landsteiner",
+      "name": "Karl Landsteiner",
+      "share": "1/1",
+      "motivation": "for his discovery of human blood groups",
+      "born": { "date": "1868-06-14", "country": "AT" },
+      "died": { "date": "1943-06-26", "country": "US" },
+      "affiliations_at_award": [
+        { "organization": "Rockefeller Institute for Medical Research", "country": "US" }
+      ],
+      "work": {
+        "official_text": "When a person loses lots of blood through accident or illness, it must be replaced. When transfusions from one person to another were tried, however, the result was very often disastrous. Karl Landsteiner discovered why: when different people's blood was mixed, the red blood cells sometimes clumped. He explained in 1901 that people have different types of red blood cells, that is, there are different blood groups. The discovery led to safe blood transfusions between people with compatible blood groups."
+      },
+      "facts_source_id": "landsteiner-facts-official-indexed-browser-text-facts",
+      "role": {
+        "summary": "Used serological mixing experiments to establish that human red blood cells belong to distinct blood groups.",
+        "tags": ["empirical"],
+        "sources": ["landsteiner-facts-official-indexed-browser-text-facts", "presentation-speech", "speed-read"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1930/summary/", "path": "sources/nobel-prize-medicine-1930-summary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "landsteiner-facts-official-indexed-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["karl-landsteiner"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts/", "path": "sources/landsteiner-facts-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Physiology or Medicine 1930 - Presentation Speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1930/ceremony-speech/", "path": "sources/medicine-1930-ceremony-speech-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Blood relations",
+      "kind": "speed-read",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1930/speedread/", "path": "sources/medicine-1930-speedread-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "landsteiner-nobel-lecture",
+      "title": "On Individual Differences in Human Blood",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["karl-landsteiner"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1930/landsteiner/lecture/", "path": "sources/landsteiner-nobel-lecture-page-official-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "landsteiner-lecture-document",
+      "title": "On Individual Differences in Human Blood",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["karl-landsteiner"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/landsteiner-lecture.pdf" }
+      ]
+    },
+    {
+      "id": "landsteiner-biographical",
+      "title": "Karl Landsteiner - Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": ["karl-landsteiner"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/", "path": "sources/landsteiner-biographical-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "landsteiner-documentary",
+      "title": "Karl Landsteiner documentary",
+      "kind": "video",
+      "priority": "P1",
+      "laureate_ids": ["karl-landsteiner"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/medicine/1930/landsteiner/documentary/", "path": "sources/landsteiner-documentary-official-indexed-browser-text_2026-07-28.html" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Human blood groups and compatible transfusion",
+    "one_liner": "Landsteiner established that people have different blood groups, explaining dangerous transfusion reactions and enabling compatible transfusions.",
+    "tags": ["blood-groups", "blood-transfusion", "serology", "immunology"],
+    "sources": ["landsteiner-facts-official-indexed-browser-text-facts", "presentation-speech", "speed-read"]
+  },
+  "contributions": [
+    {
+      "id": "human-blood-groups",
+      "title": "Human blood groups",
+      "laureate_ids": ["karl-landsteiner"],
+      "tags": ["blood-groups", "blood-transfusion", "serology", "immunology"],
+      "story": {
+        "question": {
+          "text": "Why did transfusions from one person to another so often produce dangerous reactions?",
+          "sources": ["landsteiner-facts-official-indexed-browser-text-facts", "speed-read"]
+        },
+        "advance": {
+          "text": "Landsteiner observed clumping when blood serum and red cells from different people were mixed, then classified human blood types by their agglutinating properties.",
+          "sources": ["presentation-speech", "speed-read"]
+        },
+        "significance": {
+          "text": "The presentation speech explains that matching donor and patient blood groups made it possible to avoid many transfusion dangers and brought blood transfusions back into use.",
+          "sources": ["presentation-speech"]
+        }
+      }
+    }
+  ]
+}

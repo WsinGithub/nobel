@@ -1,0 +1,108 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1930",
+  "category": "chemistry",
+  "year": 1930,
+  "title": "The Nobel Prize in Chemistry 1930",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1930 was awarded to Hans Fischer \"for his researches into the constitution of haemin and chlorophyll and especially for his synthesis of haemin\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "hans-fischer",
+      "name": "Hans Fischer",
+      "share": "1/1",
+      "motivation": "for his researches into the constitution of haemin and chlorophyll and especially for his synthesis of haemin",
+      "born": { "date": "1881-07-27", "country": "DE" },
+      "died": { "date": "1945-03-31", "country": "DE" },
+      "affiliations_at_award": [
+        { "organization": "Technische Hochschule (Institute of Technology)", "country": "DE" }
+      ],
+      "work": {
+        "official_text": "A supply of oxygen is a prerequisite for metabolism in our bodies’ cells. Oxygen is transported by the blood, and in particular by hemoglobin, a substance that gives blood its red color. Hemoglobin is composed of the protein globin and what is called the hem group. Hans Fischer mapped the composition of the hem group and in 1929 succeeded in producing the substance by artificial means. He also studied other pigmented substances of biological importance, including chlorophyll, which plays a crucial role in plant photosynthesis."
+      },
+      "facts_source_id": "hans-fischer-facts",
+      "role": {
+        "summary": "Resolved haemin's composition and synthesised it, then established its chemical relationship to chlorophyll.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["hans-fischer-facts", "ceremony-speech", "speed-read"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1930/summary/", "path": "sources/nobel-prize-chemistry-1930-summary-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hans-fischer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["hans-fischer"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1930/fischer/facts/", "path": "sources/hans-fischer-facts-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1930/ceremony-speech/", "path": "sources/nobel-prize-chemistry-1930-ceremony-speech-browser-text_2026-07-28-2.html" }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Establishing plant’s blood relatives",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1930/speedread/", "path": "sources/nobel-prize-chemistry-1930-speed-read-browser-text_2026-07-28-2.html" }
+      ]
+    },
+    {
+      "id": "hans-fischer-nobel-lecture",
+      "title": "On Haemin and the Relationships between Haemin and Chlorophyll",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["hans-fischer"],
+      "representations": [
+        { "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1930/fischer/lecture/", "path": "sources/hans-fischer-nobel-lecture-page-browser-text_2026-07-28.html" }
+      ]
+    },
+    {
+      "id": "hans-fischer-lecture-document",
+      "title": "On Haemin and the Relationships between Haemin and Chlorophyll",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["hans-fischer"],
+      "representations": [
+        { "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/fischer-lecture-3.pdf" }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Haemin and chlorophyll",
+    "one_liner": "Hans Fischer established the chemical constitution of haemin, synthesised it, and showed its pyrrole relationship to chlorophyll.",
+    "tags": ["porphyrins", "haemin", "chlorophyll", "organic-chemistry"],
+    "sources": ["hans-fischer-facts", "ceremony-speech", "speed-read"]
+  },
+  "contributions": [
+    {
+      "title": "The chemical relationship of blood and plant pigments",
+      "laureate_ids": ["hans-fischer"],
+      "tags": ["porphyrins", "haemin", "chlorophyll", "organic-synthesis"],
+      "story": {
+        "question": { "text": "What is the chemical constitution of haemin, and how is it related to chlorophyll?", "sources": ["ceremony-speech", "speed-read"] },
+        "advance": { "text": "Fischer mapped haemin's composition, synthesised it from simpler constituents, and showed that chlorophyll is constructed from the same pyrrole constituents as haemin.", "sources": ["hans-fischer-facts", "ceremony-speech", "speed-read"] },
+        "significance": { "text": "The official presentation speech connects these pigment studies to oxygen transport in blood and carbon dioxide assimilation in plants.", "sources": ["ceremony-speech"] }
+      }
+    }
+  ]
+}
