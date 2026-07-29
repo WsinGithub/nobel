@@ -1,0 +1,257 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1902",
+  "category": "physics",
+  "year": 1902,
+  "title": "The Nobel Prize in Physics 1902",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1902 was awarded jointly to Hendrik Antoon Lorentz and Pieter Zeeman \"in recognition of the extraordinary service they rendered by their researches into the influence of magnetism upon radiation phenomena\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "hendrik-antoon-lorentz",
+      "name": "Hendrik Antoon Lorentz",
+      "share": "1/2",
+      "motivation": "in recognition of the extraordinary service they rendered by their researches into the influence of magnetism upon radiation phenomena",
+      "born": {
+        "date": "1853-07-18",
+        "country": "NL"
+      },
+      "died": {
+        "date": "1928-02-04",
+        "country": "NL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Leiden University",
+          "country": "NL"
+        }
+      ],
+      "work": {
+        "official_text": "During the 19th century important connections between electricity, magnetism and light were clarified by Hendrik Lorentz. In 1892 he presented his electron theory, which posited that in matter there are charged particles, electrons, that conduct electric current and whose oscillations give rise to light. Lorentz’s electron theory could explain Pieter Zeeman’s discovery in 1896 that the spectral lines corresponding to different wavelengths split up into several lines under the influence of a magnetic field."
+      },
+      "facts_source_id": "hendrik-a-lorentz-facts",
+      "role": {
+        "summary": "Developed the electron theory that explained the magnetic splitting of spectral lines.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "hendrik-a-lorentz-facts",
+          "ceremony-speech",
+          "hendrik-a-lorentz-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "pieter-zeeman",
+      "name": "Pieter Zeeman",
+      "share": "1/2",
+      "motivation": "in recognition of the extraordinary service they rendered by their researches into the influence of magnetism upon radiation phenomena",
+      "born": {
+        "date": "1865-05-25",
+        "country": "NL"
+      },
+      "died": {
+        "date": "1943-10-09",
+        "country": "NL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Amsterdam University",
+          "country": "NL"
+        }
+      ],
+      "work": {
+        "official_text": "During the 19th century important connections between electricity, magnetism and light were clarified by Hendrik Lorentz. It also became apparent that different substances emit and absorb light having certain fixed wavelengths. Every substance has a characteristic spectrum of lines. In 1896 Pieter Zeeman studied how light was affected by magnetic fields. It turned out that under the influence of a magnetic field, the lines in a spectrum split up into several lines. The phenomenon could be explained by the electron theory formulated by Zeeman’s mentor, Hendrik Lorentz."
+      },
+      "facts_source_id": "pieter-zeeman-facts",
+      "role": {
+        "summary": "Experimentally established that a magnetic field splits spectral lines and tested the electron theory.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "pieter-zeeman-facts",
+          "ceremony-speech",
+          "pieter-zeeman-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1902/summary/",
+          "path": "sources/nobel-prize-physics-1902-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "hendrik-a-lorentz-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "hendrik-antoon-lorentz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1902/lorentz/facts/",
+          "path": "sources/hendrik-a-lorentz-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "pieter-zeeman-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "pieter-zeeman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1902/zeeman/facts/",
+          "path": "sources/pieter-zeeman-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1902/ceremony-speech/",
+          "path": "sources/physics-1902-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "hendrik-a-lorentz-nobel-lecture",
+      "title": "The Theory of Electrons and the Propagation of Light",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "hendrik-antoon-lorentz"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1902/lorentz/lecture/",
+          "path": "sources/hendrik-a-lorentz-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "pieter-zeeman-nobel-lecture",
+      "title": "Light Radiation in a Magnetic Field",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "pieter-zeeman"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1902/zeeman/lecture/",
+          "path": "sources/pieter-zeeman-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Light in a magnetic field",
+    "one_liner": "Lorentz’s electron theory explained Zeeman’s observation that magnetic fields split spectral lines.",
+    "tags": [
+      "electron-theory",
+      "magnetism",
+      "spectroscopy",
+      "zeeman-effect"
+    ],
+    "sources": [
+      "hendrik-a-lorentz-facts",
+      "pieter-zeeman-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Electron theory of magneto-optical phenomena",
+      "laureate_ids": [
+        "hendrik-antoon-lorentz"
+      ],
+      "tags": [
+        "electron-theory",
+        "light",
+        "magnetism"
+      ],
+      "story": {
+        "question": {
+          "text": "How could the connection between optical and electromagnetic phenomena account for spectral changes in a magnetic field?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Lorentz’s electron theory posited charged particles whose oscillations give rise to light and could explain Zeeman’s spectral-line discovery.",
+          "sources": [
+            "hendrik-a-lorentz-facts"
+          ]
+        },
+        "significance": {
+          "text": "The Academy described Lorentz’s theoretical work as a further development of the electromagnetic theory of light.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Magnetic splitting of spectral lines",
+      "laureate_ids": [
+        "pieter-zeeman"
+      ],
+      "tags": [
+        "magnetic-fields",
+        "spectral-lines",
+        "zeeman-effect"
+      ],
+      "story": {
+        "question": {
+          "text": "How is light affected by magnetic fields?",
+          "sources": [
+            "pieter-zeeman-facts"
+          ]
+        },
+        "advance": {
+          "text": "Zeeman found that a magnetic field splits the lines in a spectrum into several lines.",
+          "sources": [
+            "pieter-zeeman-facts"
+          ]
+        },
+        "significance": {
+          "text": "The ceremony speech identifies the prize-winning work as theoretical and experimental research on the connection between light and magnetism.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

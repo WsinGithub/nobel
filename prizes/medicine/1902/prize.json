@@ -1,0 +1,194 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1902",
+  "category": "medicine",
+  "year": 1902,
+  "title": "The Nobel Prize in Physiology or Medicine 1902",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1902 was awarded to Ronald Ross \"for his work on malaria, by which he has shown how it enters the organism and thereby has laid the foundation for successful research on this disease and methods of combating it\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ronald-ross",
+      "name": "Ronald Ross",
+      "share": "1/1",
+      "motivation": "for his work on malaria, by which he has shown how it enters the organism and thereby has laid the foundation for successful research on this disease and methods of combating it",
+      "born": {
+        "date": "1857-05-13",
+        "country": "IN"
+      },
+      "died": {
+        "date": "1932-09-16",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University College, Liverpool",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "In the tropics malaria is a common disease that causes high fever and other symptoms. After Alphonse Laveran detected the parasite that causes the disease in the blood of infected people, there were attempts to chart the single-celled organism’s life cycle. Since the parasite was found only in blood, researchers suspected that it was spread by blood-sucking mosquitoes and spent part of its life cycle in them. Ronald Ross had mosquitos suck blood from malaria-infected people, and in 1897 he found the malaria parasite at a certain stage of life in the stomach of a certain species of mosquito."
+      },
+      "facts_source_id": "ronald-ross-facts",
+      "role": {
+        "summary": "Experimentally traced stages of the malaria parasite in mosquitoes, establishing a basis for investigating and combating malaria.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "ronald-ross-facts",
+          "ceremony-speech",
+          "ronald-ross-biographical"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1902/summary/",
+          "path": "sources/nobel-prize-medicine-1902-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ronald-ross-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ronald-ross"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1902/ross/facts/",
+          "path": "sources/ronald-ross-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ronald-ross-nobel-lecture",
+      "title": "Researches on Malaria",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ronald-ross"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1902/ross/lecture/",
+          "path": "sources/ronald-ross-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1902/ceremony-speech/",
+          "path": "sources/medicine-1902-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ronald-ross-biographical",
+      "title": "Ronald Ross - Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "ronald-ross"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1902/ross/biographical/",
+          "path": "sources/ronald-ross-biographical-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ronald-ross-banquet-speech",
+      "title": "Ronald Ross - Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "ronald-ross"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1902/ross/speech/",
+          "path": "sources/ronald-ross-banquet-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Malaria transmission by mosquitoes",
+    "one_liner": "Ross traced stages of the malaria parasite in mosquitoes, laying a foundation for research and methods to combat malaria.",
+    "tags": [
+      "malaria",
+      "mosquitoes",
+      "infectious-disease"
+    ],
+    "sources": [
+      "ronald-ross-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "malaria-parasite-in-mosquitoes",
+      "title": "Tracing the malaria parasite in mosquitoes",
+      "laureate_ids": [
+        "ronald-ross"
+      ],
+      "tags": [
+        "malaria",
+        "mosquitoes",
+        "infectious-disease"
+      ],
+      "story": {
+        "question": {
+          "text": "How does the malaria parasite enter the organism and continue its life cycle?",
+          "sources": [
+            "ronald-ross-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Ross had mosquitoes feed on malaria-infected people and found the parasite at a stage of life in the stomach of a mosquito; the presentation speech describes his subsequent work revealing further development of the related avian parasite in mosquitoes.",
+          "sources": [
+            "ronald-ross-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech says that Ross’s work provided a basis for later malaria investigations and made knowledge of the parasite useful in combating and preventing malarial disease.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

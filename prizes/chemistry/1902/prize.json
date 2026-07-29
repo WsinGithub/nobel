@@ -1,0 +1,142 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1902",
+  "category": "chemistry",
+  "year": 1902,
+  "title": "The Nobel Prize in Chemistry 1902",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1902 was awarded to Hermann Emil Fischer \"in recognition of the extraordinary services he has rendered by his work on sugar and purine syntheses\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "hermann-emil-fischer",
+      "name": "Hermann Emil Fischer",
+      "share": "1/1",
+      "motivation": "in recognition of the extraordinary services he has rendered by his work on sugar and purine syntheses",
+      "born": {
+        "date": "1852-10-09",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1919-07-15",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Berlin University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Carbohydrates, including sugar, are crucial to the biological processes of living organisms. In 1877 Emil Fischer produced phenylhydrazine, a base that helped reveal sugar molecules' structures. Fischer was able to produce several sugars artificially and to map the structure of their molecules. Another group of substances with important biological functions is nitrogenous compounds, or purines. Fischer showed that purines form the caffeine found in coffee and its equivalents in tea and cacao."
+      },
+      "facts_source_id": "emil-fischer-facts",
+      "role": {
+        "summary": "Mapped and synthesised sugars and established purines as a related chemical family through experimental organic chemistry.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["emil-fischer-facts", "award-ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1902/summary/",
+          "path": "sources/nobel-prize-chemistry-1902-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "emil-fischer-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["hermann-emil-fischer"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1902/fischer/facts/",
+          "path": "sources/emil-fischer-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "award-ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1902/ceremony-speech/",
+          "path": "sources/award-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "emil-fischer-nobel-lecture",
+      "title": "Syntheses in the Purine and Sugar Group",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["hermann-emil-fischer"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1902/fischer/lecture/",
+          "path": "sources/emil-fischer-nobel-lecture-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "emil-fischer-lecture-document",
+      "title": "Syntheses in the Purine and Sugar Group",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["hermann-emil-fischer"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fischer-lecture-2.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Sugars and purines",
+    "one_liner": "Emil Fischer’s syntheses and structural studies of sugars and purines connected organic chemistry to biological molecules.",
+    "tags": ["organic-chemistry", "carbohydrates", "purines"],
+    "sources": ["emil-fischer-facts", "award-ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "sugar-and-purine-syntheses",
+      "title": "Sugar and purine syntheses",
+      "laureate_ids": ["hermann-emil-fischer"],
+      "tags": ["carbohydrates", "purines", "organic-synthesis"],
+      "story": {
+        "question": {
+          "text": "How could the structures of biologically important carbohydrates and nitrogenous compounds be determined and reproduced from simpler materials?",
+          "sources": ["emil-fischer-facts", "award-ceremony-speech"]
+        },
+        "advance": {
+          "text": "Fischer made several sugars artificially and mapped their structures; the ceremony speech also records his synthesis of a series of sugars and his demonstration that purine-related substances share a parent substance.",
+          "sources": ["emil-fischer-facts", "award-ceremony-speech"]
+        },
+        "significance": {
+          "text": "The ceremony speech links the sugar work to molecular configuration and enzyme action, and describes the purine work as important for physiological chemistry.",
+          "sources": ["award-ceremony-speech"]
+        }
+      }
+    }
+  ]
+}
