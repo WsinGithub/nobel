@@ -1,0 +1,406 @@
+sources:
+  - id: nobel-chemistry-1922
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 1922"
+    publisher: "Nobel Prize Outreach"
+    year: 1922
+    url: "https://www.nobelprize.org/prizes/chemistry/1922/summary/"
+
+  - id: nobel-chemistry-2002-mass-spectrometry
+    type: nobel-official
+    title: "Award ceremony speech: The Nobel Prize in Chemistry 2002"
+    publisher: "Nobel Prize Outreach"
+    year: 2002
+    url: "https://www.nobelprize.org/prizes/chemistry/2002/ceremony-speech/"
+
+  - id: nobel-chemistry-1934
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 1934"
+    publisher: "Nobel Prize Outreach"
+    year: 1934
+    url: "https://www.nobelprize.org/prizes/chemistry/1934/summary/"
+
+  - id: nobel-chemistry-1943
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 1943"
+    publisher: "Nobel Prize Outreach"
+    year: 1943
+    url: "https://www.nobelprize.org/prizes/chemistry/1943/summary/"
+
+  - id: nobel-chemistry-2007-popular
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 2007: Popular information"
+    publisher: "Nobel Prize Outreach"
+    year: 2007
+    url: "https://www.nobelprize.org/prizes/chemistry/2007/popular-information/"
+
+  - id: nobel-physics-1944
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1944"
+    publisher: "Nobel Prize Outreach"
+    year: 1944
+    url: "https://www.nobelprize.org/prizes/physics/1944/summary/"
+
+  - id: nobel-physics-1952
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1952"
+    publisher: "Nobel Prize Outreach"
+    year: 1952
+    url: "https://www.nobelprize.org/prizes/physics/1952/summary/"
+
+  - id: nobel-chemistry-1991
+    type: nobel-official
+    title: "Press release: The Nobel Prize in Chemistry 1991"
+    publisher: "Nobel Prize Outreach"
+    year: 1991
+    url: "https://www.nobelprize.org/prizes/chemistry/1991/press-release/"
+
+  - id: nobel-chemistry-2002-nmr
+    type: nobel-official
+    title: "Press release: The Nobel Prize in Chemistry 2002"
+    publisher: "Nobel Prize Outreach"
+    year: 2002
+    url: "https://www.nobelprize.org/prizes/chemistry/2002/press-release/"
+
+  - id: nobel-medicine-2003
+    type: nobel-official
+    title: "Press release: The Nobel Prize in Physiology or Medicine 2003"
+    publisher: "Nobel Prize Outreach"
+    year: 2003
+    url: "https://www.nobelprize.org/prizes/medicine/2003/press-release/"
+
+  - id: nobel-physics-1930
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1930"
+    publisher: "Nobel Prize Outreach"
+    year: 1930
+    url: "https://www.nobelprize.org/prizes/physics/1930/summary/"
+
+  - id: nobel-physics-1964
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1964"
+    publisher: "Nobel Prize Outreach"
+    year: 1964
+    url: "https://www.nobelprize.org/prizes/physics/1964/summary/"
+
+  - id: nobel-physics-1981
+    type: nobel-official
+    title: "Press release: The Nobel Prize in Physics 1981"
+    publisher: "Nobel Prize Outreach"
+    year: 1981
+    url: "https://www.nobelprize.org/prizes/physics/1981/press-release/"
+
+  - id: nobel-physics-1901
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1901"
+    publisher: "Nobel Prize Outreach"
+    year: 1901
+    url: "https://www.nobelprize.org/prizes/physics/1901/summary/"
+
+  - id: nobel-physics-1914
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1914"
+    publisher: "Nobel Prize Outreach"
+    year: 1914
+    url: "https://www.nobelprize.org/prizes/physics/1914/summary/"
+
+  - id: nobel-physics-1915
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1915"
+    publisher: "Nobel Prize Outreach"
+    year: 1915
+    url: "https://www.nobelprize.org/prizes/physics/1915/summary/"
+
+  - id: nobel-physics-1917
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1917"
+    publisher: "Nobel Prize Outreach"
+    year: 1917
+    url: "https://www.nobelprize.org/prizes/physics/1917/summary/"
+
+  - id: nobel-physics-1924
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1924"
+    publisher: "Nobel Prize Outreach"
+    year: 1924
+    url: "https://www.nobelprize.org/prizes/physics/1924/summary/"
+
+  - id: nobel-physics-1921
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1921"
+    publisher: "Nobel Prize Outreach"
+    year: 1921
+    url: "https://www.nobelprize.org/prizes/physics/1921/summary/"
+
+  - id: nobel-chemistry-1962
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 1962"
+    publisher: "Nobel Prize Outreach"
+    year: 1962
+    url: "https://www.nobelprize.org/prizes/chemistry/1962/summary/"
+
+  - id: nobel-chemistry-1964
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 1964"
+    publisher: "Nobel Prize Outreach"
+    year: 1964
+    url: "https://www.nobelprize.org/prizes/chemistry/1964/summary/"
+
+  - id: nobel-chemistry-1985
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 1985"
+    publisher: "Nobel Prize Outreach"
+    year: 1985
+    url: "https://www.nobelprize.org/prizes/chemistry/1985/summary/"
+
+  - id: nobel-chemistry-2003
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 2003"
+    publisher: "Nobel Prize Outreach"
+    year: 2003
+    url: "https://www.nobelprize.org/prizes/chemistry/2003/summary/"
+
+  - id: nobel-chemistry-2009
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 2009"
+    publisher: "Nobel Prize Outreach"
+    year: 2009
+    url: "https://www.nobelprize.org/prizes/chemistry/2009/summary/"
+
+  - id: nobel-physics-1986
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1986"
+    publisher: "Nobel Prize Outreach"
+    year: 1986
+    url: "https://www.nobelprize.org/prizes/physics/1986/summary/"
+
+  - id: nobel-physics-1937
+    type: nobel-official
+    title: "The Nobel Prize in Physics 1937"
+    publisher: "Nobel Prize Outreach"
+    year: 1937
+    url: "https://www.nobelprize.org/prizes/physics/1937/summary/"
+
+  - id: nobel-chemistry-1982
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 1982"
+    publisher: "Nobel Prize Outreach"
+    year: 1982
+    url: "https://www.nobelprize.org/prizes/chemistry/1982/summary/"
+
+  - id: nobel-chemistry-2017
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 2017"
+    publisher: "Nobel Prize Outreach"
+    year: 2017
+    url: "https://www.nobelprize.org/prizes/chemistry/2017/summary/"
+
+  - id: nobel-chemistry-2017-popular
+    type: nobel-official
+    title: "The Nobel Prize in Chemistry 2017: Popular information"
+    publisher: "Nobel Prize Outreach"
+    year: 2017
+    url: "https://www.nobelprize.org/prizes/chemistry/2017/popular-information/"
+
+  - id: nobel-chemistry-2007
+    type: nobel-official
+    title: "Press release: The Nobel Prize in Chemistry 2007"
+    publisher: "Nobel Prize Outreach"
+    year: 2007
+    url: "https://www.nobelprize.org/prizes/chemistry/2007/press-release/"
+
+  - id: ssitka-review-1995
+    type: formal-review
+    title: "Characterization of Catalytic Surfaces by Isotopic-Transient Kinetics during Steady-State Reaction"
+    publisher: "American Chemical Society"
+    year: 1995
+    url: "https://doi.org/10.1021/cr00035a011"
+
+  - id: tap-reactor-1988
+    type: primary-paper
+    title: "Temporal Analysis of Products (TAP)—A Unique Catalyst Evaluation System with Submillisecond Time Resolution"
+    publisher: "Taylor & Francis"
+    year: 1988
+    url: "https://doi.org/10.1080/01614948808078616"
+
+  - id: spaci-ms-2012
+    type: primary-paper
+    title: "An in situ spatially resolved method to probe gas phase reactions through a fixed bed catalyst"
+    publisher: "Royal Society of Chemistry"
+    year: 2012
+    url: "https://doi.org/10.1039/C2CY20141K"
+
+  - id: single-nanoparticle-ms-2025
+    type: primary-paper
+    title: "Deep-learning-enabled online mass spectrometry of the reaction product of a single catalyst nanoparticle"
+    publisher: "Springer Nature"
+    year: 2025
+    url: "https://doi.org/10.1038/s41467-025-62602-3"
+
+  - id: in-situ-solid-state-nmr-review-2012
+    type: formal-review
+    title: "In situ Solid-State NMR for Heterogeneous Catalysis: A Joint Experimental and Theoretical Approach"
+    publisher: "Royal Society of Chemistry"
+    year: 2012
+    url: "https://doi.org/10.1039/C1CS15009J"
+
+  - id: dnp-sens-2010
+    type: primary-paper
+    title: "Surface Enhanced NMR Spectroscopy by Dynamic Nuclear Polarization"
+    publisher: "American Chemical Society"
+    year: 2010
+    url: "https://doi.org/10.1021/ja104771z"
+
+  - id: reactor-mri-2005
+    type: primary-paper
+    title: "In situ 13C DEPT-MRI as a tool to spatially resolve chemical conversion and selectivity of a heterogeneous catalytic reaction occurring in a fixed-bed reactor"
+    publisher: "Royal Society of Chemistry"
+    year: 2005
+    url: "https://doi.org/10.1039/B501698C"
+
+  - id: operando-nmr-mri-2026
+    type: primary-paper
+    title: "Empowering gas-phase operando NMR and MRI of packed-bed reactors through rational catalyst design"
+    publisher: "Elsevier"
+    year: 2026
+    url: "https://doi.org/10.1016/j.cej.2026.175379"
+
+  - id: sers-pyridine-1974
+    type: primary-paper
+    title: "Raman spectra of pyridine adsorbed at a silver electrode"
+    publisher: "Elsevier"
+    year: 1974
+    url: "https://doi.org/10.1016/0009-2614(74)85388-1"
+
+  - id: ters-2000
+    type: primary-paper
+    title: "Nanoscale chemical analysis by tip-enhanced Raman spectroscopy"
+    publisher: "Elsevier"
+    year: 2000
+    url: "https://doi.org/10.1016/S0009-2614(99)01451-7"
+
+  - id: operando-electrocatalysis-rigor-2026
+    type: formal-review
+    title: "Rigor and Reproducibility in Electrocatalysis: Best Practices for Operando Studies"
+    publisher: "American Chemical Society"
+    year: 2026
+    url: "https://doi.org/10.1021/acscatal.6c01946"
+
+  - id: operando-raman-reactor-2017
+    type: primary-paper
+    title: "Design and testing of an operando-Raman annular reactor for kinetic studies in heterogeneous catalysis"
+    publisher: "Royal Society of Chemistry"
+    year: 2017
+    url: "https://doi.org/10.1039/C7RE00092H"
+
+  - id: time-resolved-pdf-2012
+    type: primary-paper
+    title: "Chasing Changing Nanoparticles with Time-Resolved Pair Distribution Function Methods"
+    publisher: "American Chemical Society"
+    year: 2012
+    url: "https://doi.org/10.1021/ja2114163"
+
+  - id: exafs-fourier-1971
+    type: primary-paper
+    title: "New Technique for Investigating Noncrystalline Structures: Fourier Analysis of the Extended X-Ray—Absorption Fine Structure"
+    publisher: "American Physical Society"
+    year: 1971
+    url: "https://doi.org/10.1103/PhysRevLett.27.1204"
+
+  - id: ap-xps-2013
+    type: primary-paper
+    title: "Ambient-pressure photoelectron spectroscopy for heterogeneous catalysis and electrochemistry"
+    publisher: "Elsevier"
+    year: 2013
+    url: "https://doi.org/10.1016/j.cattod.2012.08.005"
+
+  - id: bcdi-platinum-2021
+    type: primary-paper
+    title: "Twin boundary migration in an individual platinum nanocrystal during catalytic CO oxidation"
+    publisher: "Springer Nature"
+    year: 2021
+    url: "https://doi.org/10.1038/s41467-021-25625-0"
+
+  - id: ptychographic-nanotomography-2026
+    type: primary-paper
+    title: "In situ ptychographic nanotomography captures activation, mobility, and deactivation of supported catalysts"
+    publisher: "Springer Nature"
+    year: 2026
+    url: "https://doi.org/10.1038/s41467-026-73365-w"
+
+  - id: xfel-nanocrystallography-2011
+    type: primary-paper
+    title: "Femtosecond X-ray protein nanocrystallography"
+    publisher: "Springer Nature"
+    year: 2011
+    url: "https://doi.org/10.1038/nature09750"
+
+  - id: ssrl-fifty-years-2023
+    type: facility-official
+    title: "Stanford Synchrotron Radiation Lightsource: 50 years"
+    publisher: "SLAC National Accelerator Laboratory"
+    year: 2023
+    url: "https://www6.slac.stanford.edu/ssrlturns50"
+
+  - id: nsls2-catalysis-2026
+    type: facility-official
+    title: "Science at NSLS-II"
+    publisher: "Brookhaven National Laboratory"
+    year: 2026
+    url: "https://www.bnl.gov/nsls2/research/"
+
+  - id: operando-em-review-2023
+    type: formal-review
+    title: "Operando Electron Microscopy of Catalysts: The Missing Cornerstone in Heterogeneous Catalysis Research?"
+    publisher: "American Chemical Society"
+    year: 2023
+    url: "https://doi.org/10.1021/acs.chemrev.3c00352"
+
+  - id: four-dimensional-em-2010
+    type: formal-review
+    title: "Four-Dimensional Electron Microscopy"
+    publisher: "American Association for the Advancement of Science"
+    year: 2010
+    url: "https://doi.org/10.1126/science.1166135"
+
+  - id: four-dimensional-stem-2019
+    type: formal-review
+    title: "Four-Dimensional Scanning Transmission Electron Microscopy (4D-STEM): From Scanning Nanodiffraction to Ptychography and Beyond"
+    publisher: "Cambridge University Press"
+    year: 2019
+    url: "https://doi.org/10.1017/S1431927619000497"
+
+  - id: operando-catalysis-introduction-2024
+    type: formal-review
+    title: "Introduction: Operando and In Situ Studies in Catalysis and Electrocatalysis"
+    publisher: "American Chemical Society"
+    year: 2024
+    url: "https://doi.org/10.1021/acs.chemrev.4c00184"
+
+  - id: correlative-operando-oer-2021
+    type: primary-paper
+    title: "Correlative operando microscopy of oxygen evolution electrocatalysts"
+    publisher: "Springer Nature"
+    year: 2021
+    url: "https://doi.org/10.1038/s41586-021-03454-x"
+
+  - id: single-particle-operando-copper-2020
+    type: primary-paper
+    title: "Copper catalysis at operando conditions—bridging the gap between single nanoparticle probing and catalyst-bed-averaging"
+    publisher: "Springer Nature"
+    year: 2020
+    url: "https://doi.org/10.1038/s41467-020-18623-1"
+
+  - id: a-lab-2023
+    type: primary-paper
+    title: "An autonomous laboratory for the accelerated synthesis of inorganic materials"
+    publisher: "Springer Nature"
+    year: 2023
+    url: "https://doi.org/10.1038/s41586-023-06734-w"
+
+  - id: bnl-multimodal-operando-2012
+    type: facility-official
+    title: "Application of operando XAS, XRD and Raman Spectroscopy for phase speciation in WGS reaction catalysts"
+    publisher: "Brookhaven National Laboratory"
+    year: 2012
+    url: "https://www.bnl.gov/chemistry/sdan/xafs-xrd-raman.php"

@@ -7,6 +7,8 @@ param(
         "local-status",
         "local-stop",
         "data",
+        "content-check",
+        "content-build",
         "audit",
         "curate-report",
         "overview-images",
@@ -220,6 +222,31 @@ function Build-WebData {
     Invoke-PythonTool `
         "Generate catalog and prize assets" `
         "scripts/build_web_data.py"
+    Build-ArticleContent
+}
+
+function Build-ArticleContent {
+    param([switch]$CheckOnly)
+
+    $node = Resolve-Node
+    $scriptPath = Join-Path $webRoot "scripts/build-article-data.mjs"
+    if (-not (Test-Path -LiteralPath $scriptPath -PathType Leaf)) {
+        throw "Missing Web article compiler: $scriptPath"
+    }
+    $arguments = @($scriptPath)
+    if ($CheckOnly) {
+        $arguments += "--check"
+    }
+    Invoke-Checked `
+        $(if ($CheckOnly) {
+            "Validate article content contract"
+        }
+        else {
+            "Generate article content and backlinks"
+        }) `
+        $node `
+        $arguments `
+        $repoRoot
 }
 
 function Validate-Data {
@@ -314,6 +341,10 @@ function Build-And-Test-Web {
         "--test",
         "tests/catalog-contract.test.mjs"
     ) $webRoot
+    Invoke-Checked "Test article content compiler" $node @(
+        "--test",
+        "tests/article-content-compiler.test.mjs"
+    ) $webRoot
 }
 
 function Start-WebDev {
@@ -361,6 +392,22 @@ function Get-LocalState {
     catch {
         return $null
     }
+}
+
+function Stop-ManagedLocalProcess {
+    param([Parameter(Mandatory = $true)][Diagnostics.Process]$Process)
+
+    if ($env:OS -eq "Windows_NT") {
+        $taskkill = Get-Command "taskkill.exe" -ErrorAction SilentlyContinue
+        if ($taskkill) {
+            & $taskkill.Source "/PID" ([string]$Process.Id) "/T" "/F" 2>$null | Out-Null
+            if ($LASTEXITCODE -eq 0 -or $Process.HasExited) {
+                return
+            }
+        }
+    }
+
+    Stop-Process -Id $Process.Id -Force -ErrorAction SilentlyContinue
 }
 
 function Show-LocalStatus {
@@ -419,7 +466,7 @@ function Start-LocalWeb {
         started_at = (Get-Date).ToString("o")
     } | ConvertTo-Json | Set-Content -LiteralPath $localStatePath -Encoding UTF8
 
-    for ($attempt = 0; $attempt -lt 20; $attempt++) {
+    for ($attempt = 0; $attempt -lt 80; $attempt++) {
         if (Test-LocalWeb) {
             Write-Host "[Nobel] STARTED url=$localUrl pid=$($process.Id)"
             return
@@ -431,7 +478,7 @@ function Start-LocalWeb {
     }
 
     if (-not $process.HasExited) {
-        Stop-Process -Id $process.Id -ErrorAction SilentlyContinue
+        Stop-ManagedLocalProcess -Process $process
     }
     Remove-Item -LiteralPath $localStatePath -Force -ErrorAction SilentlyContinue
     throw "Local Web App did not become ready. See $stdoutPath and $stderrPath."
@@ -452,7 +499,7 @@ function Stop-LocalWeb {
 
     $process = Get-Process -Id ([int]$state.pid) -ErrorAction SilentlyContinue
     if ($process) {
-        Stop-Process -Id $process.Id
+        Stop-ManagedLocalProcess -Process $process
         $process.WaitForExit(5000)
     }
     Remove-Item -LiteralPath $localStatePath -Force -ErrorAction SilentlyContinue
@@ -682,6 +729,12 @@ function Invoke-NobelCommand {
         "data" {
             Build-WebData
         }
+        "content-check" {
+            Build-ArticleContent -CheckOnly
+        }
+        "content-build" {
+            Build-ArticleContent
+        }
         "audit" {
             Validate-Data
             Show-CorpusCoverage
@@ -732,6 +785,8 @@ try {
     $serializedCommands = @(
         "local-start",
         "data",
+        "content-check",
+        "content-build",
         "overview-images",
         "overview-image-apply",
         "check",

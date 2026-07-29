@@ -1,0 +1,57 @@
+id: characterization-forecast
+schema: forecast-matrix
+items:
+  - id: quantitative-multimodal-operando
+    horizon: 5y
+    bottleneck: "不同模态缺少共同时间轴、重叠采样体积和可测量的反应器响应函数"
+    enablers:
+      - synchronized-xas-xrd-raman
+      - online-ms-gc
+      - reactor-field-calibration
+      - uncertainty-propagation
+      - held-out-condition-testing
+    indicator: "联合模型比任一单模态更准确地预测未参与拟合的进料阶跃、选择性与滞后"
+    failure: "换用反应池、采样位置或同步方案后，联合解释不再优于单模态相关"
+    confidence: high
+    sources:
+      - bnl-multimodal-operando-2012
+      - operando-catalysis-introduction-2024
+
+  - id: particle-structure-rate-distributions
+    horizon: 10y
+    bottleneck: "局部结构通常来自少数颗粒，产品通量却来自整个颗粒群，二者难以闭合"
+    enablers:
+      - ambient-pressure-surface-spectroscopy
+      - environmental-microscopy
+      - ters
+      - bcdi-ptychography
+      - spatial-mass-spectrometry
+      - reactor-mri
+    indicator: "几十到上千颗粒的结构—速率联合分布可积分回总体出口，并预测颗粒群失活"
+    failure: "局部速率无法闭合总出口，或更换探针功率、反应池、样本和实验室后分布不可复现"
+    confidence: medium
+    sources:
+      - correlative-operando-oer-2021
+      - single-particle-operando-copper-2020
+      - single-nanoparticle-ms-2025
+      - reactor-mri-2005
+      - operando-nmr-mri-2026
+      - bcdi-platinum-2021
+      - ptychographic-nanotomography-2026
+
+  - id: autonomous-mechanism-falsification
+    horizon: 20y
+    bottleneck: "自主实验擅长优化目标，却尚不擅长设计能区分竞争机制的干预"
+    enablers:
+      - physics-constrained-data-fusion
+      - autonomous-reactors
+      - isotope-and-pulse-perturbations
+      - active-model-discrimination
+      - automated-controls-and-calibration
+    indicator: "系统主动选择实验并显著降低竞争机制的不确定性，同时在设备、尺度和分布外条件中保持预测能力"
+    failure: "系统只提高活性或拟合优度，无法排除竞争机制；换设备、尺度或条件后结论失效"
+    confidence: low
+    sources:
+      - a-lab-2023
+      - ssitka-review-1995
+      - tap-reactor-1988

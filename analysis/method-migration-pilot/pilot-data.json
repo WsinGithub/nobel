@@ -1,0 +1,1511 @@
+{
+  "pilot": {
+    "id": "method-migration-local-pilot",
+    "status": "analysis-only",
+    "reviewed_on": "2026-07-29",
+    "fact_base": {
+      "topic_index": "config/topic-taxonomy.json",
+      "canonical_records": "prizes/<category>/<year>/prize.json",
+      "official_evidence": "prizes/<category>/<year>/sources/*"
+    },
+    "not_a_formal_schema": true,
+    "non_goals": [
+      "full-corpus graph",
+      "causal inference from tags or prize co-occurrence",
+      "changes to canonical prize records or Web data"
+    ]
+  },
+  "edge_types": {
+    "curated-semantic": {
+      "meaning": "The relation text is supported by reviewed official Nobel sources. support_mode states whether the source directly links awards or only supports a non-causal method-to-award synthesis.",
+      "default_ui": "visible when both endpoints are initially visible"
+    },
+    "statistical-co-occurrence": {
+      "meaning": "The records share canonical display tags. This is a non-causal association and does not establish influence, inheritance, or method transfer.",
+      "default_ui": "hidden; reveal in a separate non-causal associations section"
+    },
+    "editorial-hypothesis": {
+      "meaning": "A research question whose direct evidentiary bridge is missing from the reviewed official sources.",
+      "default_ui": "never render in the reader graph"
+    }
+  },
+  "routes": [
+    {
+      "id": "resonance-nmr-mri",
+      "title_zh": "光谱与共振 → NMR → MRI",
+      "canonical_topic": {
+        "id": "spectroscopy-resonance",
+        "label": "Spectroscopy & Resonance",
+        "label_zh": "光谱与共振",
+        "axis": "method",
+        "canonical_ref": "config/topic-taxonomy.json#concepts[id=spectroscopy-resonance]"
+      },
+      "default_visible_node_ids": [
+        "topic:spectroscopy-resonance",
+        "physics-1944",
+        "physics-1952",
+        "chemistry-1991",
+        "medicine-2003"
+      ],
+      "node_ids": [
+        "topic:spectroscopy-resonance",
+        "physics-1944",
+        "physics-1952",
+        "physics-1966",
+        "chemistry-1991",
+        "chemistry-2002",
+        "medicine-2003"
+      ],
+      "edge_ids": [
+        "r1-e1",
+        "r1-e2",
+        "r1-e3",
+        "r1-e4",
+        "r1-e5",
+        "r1-s1",
+        "r1-h1"
+      ],
+      "expand_on_select": {
+        "physics-1952": {
+          "reveal_node_ids": [
+            "physics-1966"
+          ],
+          "reveal_edge_ids": [
+            "r1-s1"
+          ]
+        },
+        "chemistry-1991": {
+          "reveal_node_ids": [
+            "chemistry-2002"
+          ],
+          "reveal_edge_ids": [
+            "r1-e4"
+          ],
+          "open_question_edge_ids": [
+            "r1-h1"
+          ]
+        }
+      },
+      "ui_verdict": {
+        "decision": "enter",
+        "priority": 1,
+        "reason_zh": "1952 和 2003 官方材料提供明确回溯，问题变化与方法增量清楚，最适合验证局部展开是否培养科研品味。"
+      },
+      "evidence_coverage": {
+        "representative_prizes_verified": 6,
+        "representative_prizes_total": 6,
+        "official_source_references": 16,
+        "curated_edges_sourced": 5,
+        "curated_edges_total": 5,
+        "direct_cross_prize_bridges": 2
+      }
+    },
+    {
+      "id": "diffraction-to-structure-function",
+      "title_zh": "衍射与结构分析 → 分子/蛋白质结构 → 生物功能",
+      "canonical_topic": {
+        "id": "diffraction-structural-analysis",
+        "label": "Diffraction & Structural Analysis",
+        "label_zh": "衍射与结构分析",
+        "axis": "method",
+        "canonical_ref": "config/topic-taxonomy.json#concepts[id=diffraction-structural-analysis]"
+      },
+      "default_visible_node_ids": [
+        "topic:diffraction-structural-analysis",
+        "physics-1914",
+        "physics-1915",
+        "chemistry-1936",
+        "chemistry-1962",
+        "chemistry-2009"
+      ],
+      "node_ids": [
+        "topic:diffraction-structural-analysis",
+        "physics-1914",
+        "physics-1915",
+        "chemistry-1936",
+        "chemistry-1962",
+        "medicine-1962",
+        "chemistry-1964",
+        "medicine-1972",
+        "chemistry-2009"
+      ],
+      "edge_ids": [
+        "r2-e1",
+        "r2-e2",
+        "r2-e3",
+        "r2-e4",
+        "r2-e5",
+        "r2-e6",
+        "r2-e7",
+        "r2-s1",
+        "r2-h1"
+      ],
+      "expand_on_select": {
+        "physics-1915": {
+          "reveal_node_ids": [
+            "chemistry-1964"
+          ],
+          "reveal_edge_ids": [
+            "r2-e6"
+          ]
+        },
+        "chemistry-1962": {
+          "reveal_node_ids": [
+            "medicine-1962",
+            "medicine-1972"
+          ],
+          "reveal_edge_ids": [
+            "r2-e5",
+            "r2-s1"
+          ],
+          "open_question_edge_ids": [
+            "r2-h1"
+          ]
+        }
+      },
+      "ui_verdict": {
+        "decision": "enter-as-fanout",
+        "priority": 2,
+        "reason_zh": "方法用途均有官方材料支持，但只有 1914 → 1915 有直接跨奖项历史连接；应展示为方法扇出而非奖项传承链。"
+      },
+      "evidence_coverage": {
+        "representative_prizes_verified": 8,
+        "representative_prizes_total": 8,
+        "official_source_references": 24,
+        "curated_edges_sourced": 7,
+        "curated_edges_total": 7,
+        "direct_cross_prize_bridges": 1
+      }
+    },
+    {
+      "id": "microscopy-three-objects",
+      "title_zh": "显微技术 → 材料表面 / 细胞结构 / 分子结构",
+      "canonical_topic": {
+        "id": "microscopy",
+        "label": "Microscopy",
+        "label_zh": "显微技术",
+        "axis": "method",
+        "canonical_ref": "config/topic-taxonomy.json#concepts[id=microscopy]"
+      },
+      "default_visible_node_ids": [
+        "topic:microscopy",
+        "medicine-1974",
+        "physics-1986",
+        "chemistry-2017"
+      ],
+      "node_ids": [
+        "topic:microscopy",
+        "chemistry-1925",
+        "medicine-1974",
+        "chemistry-1982",
+        "physics-1986",
+        "chemistry-2014",
+        "chemistry-2017"
+      ],
+      "edge_ids": [
+        "r3-e1",
+        "r3-e2",
+        "r3-e3",
+        "r3-e4",
+        "r3-e5",
+        "r3-e6",
+        "r3-e7",
+        "r3-s1",
+        "r3-h1"
+      ],
+      "expand_on_select": {
+        "medicine-1974": {
+          "reveal_node_ids": [
+            "chemistry-2014"
+          ],
+          "reveal_edge_ids": [
+            "r3-e5"
+          ]
+        },
+        "physics-1986": {
+          "reveal_node_ids": [
+            "chemistry-1925"
+          ],
+          "reveal_edge_ids": [
+            "r3-e1",
+            "r3-e7"
+          ]
+        },
+        "chemistry-2017": {
+          "reveal_node_ids": [
+            "chemistry-1982"
+          ],
+          "reveal_edge_ids": [
+            "r3-e3",
+            "r3-s1"
+          ],
+          "open_question_edge_ids": [
+            "r3-h1"
+          ]
+        }
+      },
+      "ui_verdict": {
+        "decision": "enter-conditionally",
+        "priority": 3,
+        "reason_zh": "适合展示对象和样品约束，但必须把表面、细胞、分子三支分开，并提示奖项年份不等于发明顺序。"
+      },
+      "evidence_coverage": {
+        "representative_prizes_verified": 6,
+        "representative_prizes_total": 6,
+        "official_source_references": 18,
+        "curated_edges_sourced": 7,
+        "curated_edges_total": 7,
+        "direct_cross_prize_bridges": 0
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "topic:spectroscopy-resonance",
+      "type": "method-concept",
+      "label_zh": "光谱与共振",
+      "label": "Spectroscopy & Resonance",
+      "canonical_ref": "config/topic-taxonomy.json#concepts[id=spectroscopy-resonance]"
+    },
+    {
+      "id": "physics-1944",
+      "type": "prize",
+      "category": "physics",
+      "year": 1944,
+      "laureates": [
+        "Isidor Isaac Rabi"
+      ],
+      "official_motivations": [
+        "for his resonance method for recording the magnetic properties of atomic nuclei"
+      ],
+      "contribution_zh": "以分子束和射频共振记录原子核磁性质。",
+      "branch": "nuclear-resonance-foundation",
+      "canonical_record": "prizes/physics/1944/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/physics/1944/sources/summary_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1944/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "rabi-facts",
+          "local_path": "prizes/physics/1944/sources/rabi-facts_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1944/rabi/facts/",
+          "supports": "radio-frequency resonance applied to nuclear magnetic properties"
+        },
+        {
+          "source_id": "presentation-speech",
+          "local_path": "prizes/physics/1944/sources/presentation-speech_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1944/ceremony-speech/",
+          "supports": "measurement problem and resonance method"
+        }
+      ]
+    },
+    {
+      "id": "physics-1952",
+      "type": "prize",
+      "category": "physics",
+      "year": 1952,
+      "laureates": [
+        "Felix Bloch",
+        "Edward Mills Purcell"
+      ],
+      "official_motivations": [
+        "for their development of new methods for nuclear magnetic precision measurements and discoveries in connection therewith"
+      ],
+      "contribution_zh": "把核磁共振推广为适用于固体、液体和气体的精密测量方法。",
+      "branch": "nmr",
+      "canonical_record": "prizes/physics/1952/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/physics/1952/sources/summary_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1952/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/physics/1952/sources/ceremony-speech_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1952/ceremony-speech/",
+          "supports": "explicit comparison with Rabi and generalization to solids, liquids, and gases"
+        }
+      ]
+    },
+    {
+      "id": "physics-1966",
+      "type": "prize",
+      "category": "physics",
+      "year": 1966,
+      "laureates": [
+        "Alfred Kastler"
+      ],
+      "official_motivations": [
+        "for the discovery and development of optical methods for studying Hertzian resonances in atoms"
+      ],
+      "contribution_zh": "以光学泵浦研究原子 Hertzian resonance；属于更宽的共振主题，并非本试点已证实的 NMR→MRI 下游。",
+      "branch": "boundary-case",
+      "canonical_record": "prizes/physics/1966/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/physics/1966/sources/summary-browser-text_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1966/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/physics/1966/sources/ceremony-speech-browser-text_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1966/ceremony-speech/",
+          "supports": "optical pumping and atomic resonance scope"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1991",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 1991,
+      "laureates": [
+        "Richard R. Ernst"
+      ],
+      "official_motivations": [
+        "for his contributions to the development of the methodology of high resolution nuclear magnetic resonance (NMR) spectroscopy"
+      ],
+      "contribution_zh": "发展 Fourier-transform、脉冲和多维 NMR，提高灵敏度并展开复杂分子谱。",
+      "branch": "high-resolution-nmr",
+      "canonical_record": "prizes/chemistry/1991/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/chemistry/1991/sources/summary_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1991/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/1991/sources/press-release-browser-text_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1991/press-release/",
+          "supports": "sensitivity, resolution, and two-dimensional NMR"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/chemistry/1991/sources/ceremony-speech-browser-text_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1991/ceremony-speech/",
+          "supports": "multidimensional NMR as a prerequisite for structural-biology applications"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2002",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2002,
+      "laureates": [
+        "Kurt Wüthrich"
+      ],
+      "official_motivations": [
+        "for his development of nuclear magnetic resonance spectroscopy for determining the three-dimensional structure of biological macromolecules in solution"
+      ],
+      "contribution_zh": "以 NMR 系统分配信号并用距离约束计算溶液中生物大分子的三维结构。",
+      "branch": "nmr-structural-biology",
+      "canonical_record": "prizes/chemistry/2002/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/chemistry/2002/sources/summary_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/2002/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/press-release/",
+          "supports": "protein NMR in solution and relation to biological function"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/chemistry/2002/sources/advanced-information_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2002/advanced-information/",
+          "supports": "NMR applied to biological macromolecules"
+        }
+      ]
+    },
+    {
+      "id": "medicine-2003",
+      "type": "prize",
+      "category": "medicine",
+      "year": 2003,
+      "laureates": [
+        "Paul C. Lauterbur",
+        "Sir Peter Mansfield"
+      ],
+      "official_motivations": [
+        "for their discoveries concerning magnetic resonance imaging"
+      ],
+      "contribution_zh": "用磁场梯度编码空间位置，并以快速信号分析把磁共振变为实用医学成像。",
+      "branch": "mri",
+      "canonical_record": "prizes/medicine/2003/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/medicine/2003/sources/summary_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/2003/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/",
+          "supports": "explicit 1952 retrospective and transition from chemical-structure studies to medical imaging"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/medicine/2003/sources/scientific-background_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2003/7457-the-nobel-prize-in-physiology-or-medicine-2003-2003-3/",
+          "supports": "spatial encoding, reconstruction, and MRI significance"
+        }
+      ]
+    },
+    {
+      "id": "topic:diffraction-structural-analysis",
+      "type": "method-concept",
+      "label_zh": "衍射与结构分析",
+      "label": "Diffraction & Structural Analysis",
+      "canonical_ref": "config/topic-taxonomy.json#concepts[id=diffraction-structural-analysis]"
+    },
+    {
+      "id": "physics-1914",
+      "type": "prize",
+      "category": "physics",
+      "year": 1914,
+      "laureates": [
+        "Max von Laue"
+      ],
+      "official_motivations": [
+        "for his discovery of the diffraction of X-rays by crystals"
+      ],
+      "contribution_zh": "发现晶体对 X 射线产生衍射，并使衍射图样可用于确定晶体结构。",
+      "branch": "diffraction-phenomenon",
+      "canonical_record": "prizes/physics/1914/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/physics/1914/sources/nobel-prize-physics-1914-summary-official-indexed-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1914/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "max-von-laue-facts",
+          "local_path": "prizes/physics/1914/sources/max-von-laue-facts-official-indexed-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1914/laue/facts/",
+          "supports": "diffraction experiment and structural use"
+        },
+        {
+          "source_id": "presentation",
+          "local_path": "prizes/physics/1914/sources/physics-1914-presentation-official-indexed-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1914/press-release/",
+          "supports": "atomic positions inferred from crystal diffraction"
+        }
+      ]
+    },
+    {
+      "id": "physics-1915",
+      "type": "prize",
+      "category": "physics",
+      "year": 1915,
+      "laureates": [
+        "Sir William Henry Bragg",
+        "William Lawrence Bragg"
+      ],
+      "official_motivations": [
+        "for their services in the analysis of crystal structure by means of X-rays"
+      ],
+      "contribution_zh": "把 X 射线衍射转化为计算晶体中原子位置的实用结构分析工具。",
+      "branch": "crystal-analysis",
+      "canonical_record": "prizes/physics/1915/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/physics/1915/sources/nobel-prize-physics-1915-summary-official-indexed-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1915/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "lawrence-bragg-facts",
+          "local_path": "prizes/physics/1915/sources/lawrence-bragg-facts-official-indexed-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1915/wl-bragg/facts/",
+          "supports": "explicit inspiration from Laue and practical diffraction analysis"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/physics/1915/sources/ceremony-speech-official-indexed-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1915/ceremony-speech/",
+          "supports": "reflection model, spectrometer, and structural-analysis method"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1936",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 1936,
+      "laureates": [
+        "Petrus (Peter) Josephus Wilhelmus Debye"
+      ],
+      "official_motivations": [
+        "for his contributions to our knowledge of molecular structure through his investigations on dipole moments and on the diffraction of X-rays and electrons in gases"
+      ],
+      "contribution_zh": "把偶极矩、X 射线和电子衍射用于气相分子结构研究。",
+      "branch": "molecular-structure",
+      "canonical_record": "prizes/chemistry/1936/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/chemistry/1936/sources/nobel-prize-chemistry-1936-summary-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1936/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "peter-debye-facts-browser-text-facts",
+          "local_path": "prizes/chemistry/1936/sources/peter-debye-facts-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1936/debye/facts/",
+          "supports": "extension of X-ray and electron methods to molecular structures in gases"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/chemistry/1936/sources/award-ceremony-speech-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1936/ceremony-speech/",
+          "supports": "complementary molecular-structure methods"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1962",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 1962,
+      "laureates": [
+        "Max Ferdinand Perutz",
+        "John Cowdery Kendrew"
+      ],
+      "official_motivations": [
+        "for their studies of the structures of globular proteins"
+      ],
+      "contribution_zh": "克服蛋白质 X 射线分析的相位问题，确定血红蛋白和肌红蛋白结构。",
+      "branch": "protein-structure",
+      "canonical_record": "prizes/chemistry/1962/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/chemistry/1962/sources/summary-official-search-index_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1962/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "perutz-facts",
+          "local_path": "prizes/chemistry/1962/sources/perutz-facts-official-search-index_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1962/perutz/facts/",
+          "supports": "X-ray mapping of haemoglobin and later function studies"
+        },
+        {
+          "source_id": "speedread",
+          "local_path": "prizes/chemistry/1962/sources/speedread-official-search-index_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1962/speedread/",
+          "supports": "phase problem and protein-structure determination"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1962",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1962,
+      "laureates": [
+        "Francis Harry Compton Crick",
+        "James Dewey Watson",
+        "Maurice Hugh Frederick Wilkins"
+      ],
+      "official_motivations": [
+        "for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material"
+      ],
+      "contribution_zh": "以 X 射线衍射证据和分子模型连接 DNA 双螺旋结构与遗传信息复制。",
+      "branch": "molecular-structure-to-function",
+      "canonical_record": "prizes/medicine/1962/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/medicine/1962/sources/summary_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1962/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "wilkins-facts",
+          "local_path": "prizes/medicine/1962/sources/wilkins-facts_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1962/wilkins/facts/",
+          "supports": "X-ray crystallography and diffraction evidence for DNA structure"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/1962/sources/ceremony-speech_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1962/ceremony-speech/",
+          "supports": "molecular structure and information-transfer significance"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1964",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 1964,
+      "laureates": [
+        "Dorothy Crowfoot Hodgkin"
+      ],
+      "official_motivations": [
+        "for her determinations by X-ray techniques of the structures of important biochemical substances"
+      ],
+      "contribution_zh": "以 X 射线技术确定青霉素、维生素 B12 等复杂生化物质的结构。",
+      "branch": "biochemical-structure",
+      "canonical_record": "prizes/chemistry/1964/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/chemistry/1964/sources/summary-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1964/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "hodgkin-facts",
+          "local_path": "prizes/chemistry/1964/sources/hodgkin-facts-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/",
+          "supports": "X-ray diffraction, calculations, and complex biochemical structures"
+        },
+        {
+          "source_id": "speedread",
+          "local_path": "prizes/chemistry/1964/sources/speedread-browser-text_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1964/speedread/",
+          "supports": "method scope and biochemical applications"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1972",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1972,
+      "laureates": [
+        "Gerald M. Edelman",
+        "Rodney R. Porter"
+      ],
+      "official_motivations": [
+        "for their discoveries concerning the chemical structure of antibodies"
+      ],
+      "contribution_zh": "以化学拆分和生物效应映射确定抗体链结构及其功能区；不是已证实的衍射方法下游。",
+      "branch": "structure-function-boundary-case",
+      "canonical_record": "prizes/medicine/1972/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/medicine/1972/sources/summary_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1972/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/1972/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1972/press-release/",
+          "supports": "chemical dissection, structure, and functional fragments"
+        },
+        {
+          "source_id": "speed-read",
+          "local_path": "prizes/medicine/1972/sources/speed-read_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1972/speedread/",
+          "supports": "antibody chain architecture"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2009",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2009,
+      "laureates": [
+        "Venkatraman Ramakrishnan",
+        "Thomas A. Steitz",
+        "Ada E. Yonath"
+      ],
+      "official_motivations": [
+        "for studies of the structure and function of the ribosome"
+      ],
+      "contribution_zh": "以 X 射线晶体学获得核糖体原子结构，解释蛋白质合成机制并支持抗生素研究。",
+      "branch": "structure-to-function",
+      "canonical_record": "prizes/chemistry/2009/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/chemistry/2009/sources/summary_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/2009/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/press-release/",
+          "supports": "x-ray crystallography, atomic structure, function, and antibiotics"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2009/sources/popular-information_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2009/popular-information/",
+          "supports": "structure-to-function explanation"
+        }
+      ]
+    },
+    {
+      "id": "topic:microscopy",
+      "type": "method-concept",
+      "label_zh": "显微技术",
+      "label": "Microscopy",
+      "canonical_ref": "config/topic-taxonomy.json#concepts[id=microscopy]"
+    },
+    {
+      "id": "chemistry-1925",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 1925,
+      "laureates": [
+        "Richard Adolf Zsigmondy"
+      ],
+      "official_motivations": [
+        "for his demonstration of the heterogenous nature of colloid solutions and for the methods he used, which have since become fundamental in modern colloid chemistry"
+      ],
+      "contribution_zh": "以超显微镜使普通显微镜不可见的胶体颗粒可观察、可测量。",
+      "branch": "particle-observation",
+      "canonical_record": "prizes/chemistry/1925/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/chemistry/1925/sources/nobel-prize-chemistry-1925-summary-official_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1925/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "richard-adolf-zsigmondy-facts",
+          "local_path": "prizes/chemistry/1925/sources/richard-adolf-zsigmondy-facts-official_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1925/zsigmondy/facts/",
+          "supports": "ultramicroscope and colloid-particle observation"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/chemistry/1925/sources/nobel-prize-chemistry-1925-ceremony-speech_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1925/ceremony-speech/",
+          "supports": "method and colloid significance"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1974",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1974,
+      "laureates": [
+        "Albert Claude",
+        "Christian de Duve",
+        "George E. Palade"
+      ],
+      "official_motivations": [
+        "for their discoveries concerning the structural and functional organization of the cell"
+      ],
+      "contribution_zh": "以电子显微和细胞分级把细胞器结构连接到蛋白质生成、运输和降解等功能。",
+      "branch": "cell-structure",
+      "canonical_record": "prizes/medicine/1974/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/medicine/1974/sources/summary_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1974/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "claude-facts",
+          "local_path": "prizes/medicine/1974/sources/claude-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1974/claude/facts/",
+          "supports": "newly developed electron microscope used for cell components"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/1974/sources/press-release-browser-text_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1974/press-release/",
+          "supports": "electron microscopy, cell fractionation, structure, and function"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1982",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 1982,
+      "laureates": [
+        "Aaron Klug"
+      ],
+      "official_motivations": [
+        "for his development of crystallographic electron microscopy and his structural elucidation of biologically important nucleic acid-protein complexes"
+      ],
+      "contribution_zh": "结合电子显微、衍射原理和图像重建，解析核酸-蛋白质复合体。",
+      "branch": "molecular-assemblies",
+      "canonical_record": "prizes/chemistry/1982/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/chemistry/1982/sources/summary_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1982/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "klug-facts",
+          "local_path": "prizes/chemistry/1982/sources/klug-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1982/klug/facts/",
+          "supports": "combination of x-ray crystallography and electron microscopy"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/1982/sources/press-release-browser-text_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1982/press-release/",
+          "supports": "three-dimensional reconstruction and biological assemblies"
+        }
+      ]
+    },
+    {
+      "id": "physics-1986",
+      "type": "prize",
+      "category": "physics",
+      "year": 1986,
+      "laureates": [
+        "Ernst Ruska",
+        "Gerd Binnig",
+        "Heinrich Rohrer"
+      ],
+      "official_motivations": [
+        "for his fundamental work in electron optics, and for the design of the first electron microscope",
+        "for their design of the scanning tunneling microscope"
+      ],
+      "contribution_zh": "同一奖项分别认可电子光学/电子显微镜和以隧穿电流绘制原子尺度材料表面的 STM。",
+      "branch": "instrument-platform-and-materials-surface",
+      "canonical_record": "prizes/physics/1986/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/physics/1986/sources/nobel-prize-physics-1986-summary-browser-text_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/summary/",
+          "supports": "award division and official motivations"
+        },
+        {
+          "source_id": "ruska-facts",
+          "local_path": "prizes/physics/1986/sources/ruska-facts-browser-text_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/ruska/facts/",
+          "supports": "electron optics and first electron microscope in 1933"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/physics/1986/sources/press-release-browser-text_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+          "supports": "electron microscopy and STM as distinct contributions"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2014",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2014,
+      "laureates": [
+        "Eric Betzig",
+        "Stefan W. Hell",
+        "William E. Moerner"
+      ],
+      "official_motivations": [
+        "for the development of super-resolved fluorescence microscopy"
+      ],
+      "contribution_zh": "以 STED 和单分子定位突破光学衍射限制，在活细胞中观察分子尺度结构与过程。",
+      "branch": "living-cell-molecular-processes",
+      "canonical_record": "prizes/chemistry/2014/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/chemistry/2014/sources/summary_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/2014/sources/press-release_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/press-release/",
+          "supports": "super-resolution methods and molecular-scale imaging"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2014/sources/popular-information_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2014/popular-information/",
+          "supports": "diffraction limit and living-cell applications"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2017",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2017,
+      "laureates": [
+        "Jacques Dubochet",
+        "Joachim Frank",
+        "Richard Henderson"
+      ],
+      "official_motivations": [
+        "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution"
+      ],
+      "contribution_zh": "以低剂量成像、二维图像合并和玻璃态水样品制备实现溶液中生物分子的高分辨三维结构。",
+      "branch": "molecular-structure",
+      "canonical_record": "prizes/chemistry/2017/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/chemistry/2017/sources/summary_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/2017/sources/press-release_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/press-release/",
+          "supports": "high-resolution cryo-EM and three foundational advances"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2017/sources/popular-information_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2017/popular-information/",
+          "supports": "biomolecular structures in solution and practical impact"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "r1-e1",
+      "route_id": "resonance-nmr-mri",
+      "kind": "curated-semantic",
+      "source": "topic:spectroscopy-resonance",
+      "target": "physics-1944",
+      "relation": "recognized-method-instance",
+      "claim_zh": "1944 年奖项直接认可记录原子核磁性质的共振方法。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/physics/1944/prize.json",
+          "source_id": "summary",
+          "local_path": "prizes/physics/1944/sources/summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "r1-e2",
+      "route_id": "resonance-nmr-mri",
+      "kind": "curated-semantic",
+      "source": "physics-1944",
+      "target": "physics-1952",
+      "relation": "method-generalized",
+      "claim_zh": "1952 年官方授奖词明确回溯 Rabi 的分子束共振方法，并称 Bloch、Purcell 的方法实现了简化和普适化，可用于固体、液体与气体。",
+      "support_mode": "direct-official-retrospective",
+      "asserts_direct_inheritance": true,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/physics/1952/prize.json",
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/physics/1952/sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "r1-e3",
+      "route_id": "resonance-nmr-mri",
+      "kind": "curated-semantic",
+      "source": "physics-1952",
+      "target": "chemistry-1991",
+      "relation": "same-method-methodology-advanced",
+      "claim_zh": "2003 年官方回顾把 1952 的核磁共振发现与 1991 的高分辨 NMR 方法发展列为同一技术史中的基础进展；不据此主张个人师承。",
+      "support_mode": "official-retrospective-same-method",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/medicine/2003/prize.json",
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/2003/sources/press-release_2026-07-27.html"
+        },
+        {
+          "record": "prizes/chemistry/1991/prize.json",
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/1991/sources/press-release-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "r1-e4",
+      "route_id": "resonance-nmr-mri",
+      "kind": "curated-semantic",
+      "source": "chemistry-1991",
+      "target": "chemistry-2002",
+      "relation": "method-applied-to-structural-biology",
+      "claim_zh": "1991 官方授奖词称多维 NMR 是结构生物学应用的先决条件；2002 官方材料确认 Wüthrich 将 NMR 用于溶液中蛋白质三维结构。",
+      "support_mode": "cross-source-official-synthesis",
+      "asserts_direct_inheritance": false,
+      "default_visible": false,
+      "evidence": [
+        {
+          "record": "prizes/chemistry/1991/prize.json",
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/chemistry/1991/sources/ceremony-speech-browser-text_2026-07-27.html"
+        },
+        {
+          "record": "prizes/chemistry/2002/prize.json",
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/2002/sources/press-release_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "r1-e5",
+      "route_id": "resonance-nmr-mri",
+      "kind": "curated-semantic",
+      "source": "physics-1952",
+      "target": "medicine-2003",
+      "relation": "resonance-transformed-into-spatial-imaging",
+      "claim_zh": "2003 官方新闻稿明确回溯 1952 年核磁共振发现，并说明 Lauterbur、Mansfield 的空间编码和信号分析使其转为医学成像。",
+      "support_mode": "direct-official-retrospective",
+      "asserts_direct_inheritance": true,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/medicine/2003/prize.json",
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/2003/sources/press-release_2026-07-27.html"
+        },
+        {
+          "record": "prizes/medicine/2003/prize.json",
+          "source_id": "scientific-background",
+          "local_path": "prizes/medicine/2003/sources/scientific-background_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "r1-s1",
+      "route_id": "resonance-nmr-mri",
+      "kind": "statistical-co-occurrence",
+      "source": "physics-1952",
+      "target": "physics-1966",
+      "relation": "shared-canonical-display-tag",
+      "metric": {
+        "source_field": "display.tags",
+        "shared_tags": [
+          "magnetic-resonance"
+        ],
+        "shared_count": 1
+      },
+      "causal_warning_zh": "共享 magnetic-resonance 标签不证明原子光学泵浦属于 NMR→MRI 的科学传承。",
+      "default_visible": false
+    },
+    {
+      "id": "r1-h1",
+      "route_id": "resonance-nmr-mri",
+      "kind": "editorial-hypothesis",
+      "source": "chemistry-1991",
+      "target": "medicine-2003",
+      "question_zh": "Ernst 的 Fourier/多维 NMR 方法是否直接构成临床 MRI 重建的必要技术前提？",
+      "status": "not-supported-by-reviewed-sources",
+      "evidence_needed_zh": "需要 2003 官方科学背景或诺奖演讲对 Ernst 方法的明确技术引用。",
+      "default_visible": false
+    },
+    {
+      "id": "r2-e1",
+      "route_id": "diffraction-to-structure-function",
+      "kind": "curated-semantic",
+      "source": "topic:diffraction-structural-analysis",
+      "target": "physics-1914",
+      "relation": "recognized-method-instance",
+      "claim_zh": "1914 年奖项直接认可晶体对 X 射线的衍射发现及其结构分析潜力。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/physics/1914/prize.json",
+          "source_id": "summary",
+          "local_path": "prizes/physics/1914/sources/nobel-prize-physics-1914-summary-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "r2-e2",
+      "route_id": "diffraction-to-structure-function",
+      "kind": "curated-semantic",
+      "source": "physics-1914",
+      "target": "physics-1915",
+      "relation": "discovery-converted-to-structure-analysis",
+      "claim_zh": "1915 Facts 明确说明 Laue 的发现启发 Braggs，并说明他们把衍射关系转化为计算晶体原子位置的工具。",
+      "support_mode": "direct-official-retrospective",
+      "asserts_direct_inheritance": true,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/physics/1915/prize.json",
+          "source_id": "lawrence-bragg-facts",
+          "local_path": "prizes/physics/1915/sources/lawrence-bragg-facts-official-indexed-browser-text_2026-07-28.html"
+        },
+        {
+          "record": "prizes/physics/1915/prize.json",
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/physics/1915/sources/ceremony-speech-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "r2-e3",
+      "route_id": "diffraction-to-structure-function",
+      "kind": "curated-semantic",
+      "source": "topic:diffraction-structural-analysis",
+      "target": "chemistry-1936",
+      "relation": "method-applied-to-molecular-structure",
+      "claim_zh": "1936 官方材料确认 X 射线和电子衍射被用于气相分子结构；不主张与 1915 获奖者的直接师承。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/chemistry/1936/prize.json",
+          "source_id": "peter-debye-facts-browser-text-facts",
+          "local_path": "prizes/chemistry/1936/sources/peter-debye-facts-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "r2-e4",
+      "route_id": "diffraction-to-structure-function",
+      "kind": "curated-semantic",
+      "source": "topic:diffraction-structural-analysis",
+      "target": "chemistry-1962",
+      "relation": "method-applied-to-protein-structure",
+      "claim_zh": "1962 官方材料确认 X 射线衍射和相位求解被用于血红蛋白、肌红蛋白等复杂蛋白结构。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/chemistry/1962/prize.json",
+          "source_id": "speedread",
+          "local_path": "prizes/chemistry/1962/sources/speedread-official-search-index_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "r2-e5",
+      "route_id": "diffraction-to-structure-function",
+      "kind": "curated-semantic",
+      "source": "topic:diffraction-structural-analysis",
+      "target": "medicine-1962",
+      "relation": "diffraction-evidence-linked-structure-to-information",
+      "claim_zh": "1962 医学奖官方材料确认 X 射线衍射证据参与 DNA 结构发现，并把结构与信息转移相联系。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": false,
+      "evidence": [
+        {
+          "record": "prizes/medicine/1962/prize.json",
+          "source_id": "wilkins-facts",
+          "local_path": "prizes/medicine/1962/sources/wilkins-facts_2026-07-28.html"
+        },
+        {
+          "record": "prizes/medicine/1962/prize.json",
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/1962/sources/ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "r2-e6",
+      "route_id": "diffraction-to-structure-function",
+      "kind": "curated-semantic",
+      "source": "topic:diffraction-structural-analysis",
+      "target": "chemistry-1964",
+      "relation": "method-applied-to-biochemical-structure",
+      "claim_zh": "1964 官方材料确认 X 射线技术被扩展到青霉素、维生素 B12 等复杂生化物质结构。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": false,
+      "evidence": [
+        {
+          "record": "prizes/chemistry/1964/prize.json",
+          "source_id": "hodgkin-facts",
+          "local_path": "prizes/chemistry/1964/sources/hodgkin-facts-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "r2-e7",
+      "route_id": "diffraction-to-structure-function",
+      "kind": "curated-semantic",
+      "source": "topic:diffraction-structural-analysis",
+      "target": "chemistry-2009",
+      "relation": "atomic-structure-used-to-explain-function",
+      "claim_zh": "2009 官方材料确认 X 射线晶体学用于解析核糖体原子结构和蛋白质合成功能，并支持抗生素研究。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/chemistry/2009/prize.json",
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/2009/sources/press-release_2026-07-27.html"
+        },
+        {
+          "record": "prizes/chemistry/2009/prize.json",
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2009/sources/popular-information_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "r2-s1",
+      "route_id": "diffraction-to-structure-function",
+      "kind": "statistical-co-occurrence",
+      "source": "chemistry-1962",
+      "target": "chemistry-2009",
+      "relation": "shared-canonical-display-tags",
+      "metric": {
+        "source_field": "display.tags",
+        "shared_tags": [
+          "structural-biology",
+          "x-ray-crystallography"
+        ],
+        "shared_count": 2
+      },
+      "causal_warning_zh": "共享标签证明记录主题重叠，不证明 1962 工作直接导致 2009 工作。",
+      "default_visible": false
+    },
+    {
+      "id": "r2-h1",
+      "route_id": "diffraction-to-structure-function",
+      "kind": "editorial-hypothesis",
+      "source": "chemistry-1962",
+      "target": "medicine-1972",
+      "question_zh": "蛋白质 X 射线结构分析是否直接迁移到 1972 年抗体结构-功能研究？",
+      "status": "contradicted-as-a-simple-method-chain",
+      "evidence_needed_zh": "canonical 1972 记录强调化学拆分和生物效应映射；除非官方历史材料建立直接连接，否则不得画为衍射下游。",
+      "default_visible": false
+    },
+    {
+      "id": "r3-e1",
+      "route_id": "microscopy-three-objects",
+      "kind": "curated-semantic",
+      "source": "topic:microscopy",
+      "target": "chemistry-1925",
+      "relation": "method-applied-to-colloid-particles",
+      "claim_zh": "1925 官方材料确认超显微镜使普通显微镜无法分辨的胶体颗粒可观察。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": false,
+      "evidence": [
+        {
+          "record": "prizes/chemistry/1925/prize.json",
+          "source_id": "richard-adolf-zsigmondy-facts",
+          "local_path": "prizes/chemistry/1925/sources/richard-adolf-zsigmondy-facts-official_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "r3-e2",
+      "route_id": "microscopy-three-objects",
+      "kind": "curated-semantic",
+      "source": "topic:microscopy",
+      "target": "medicine-1974",
+      "relation": "electron-microscopy-applied-to-cell-organization",
+      "claim_zh": "1974 官方材料确认电子显微与细胞分级被用于连接细胞器结构和功能。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/medicine/1974/prize.json",
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/1974/sources/press-release-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "r3-e3",
+      "route_id": "microscopy-three-objects",
+      "kind": "curated-semantic",
+      "source": "topic:microscopy",
+      "target": "chemistry-1982",
+      "relation": "electron-microscopy-combined-with-diffraction",
+      "claim_zh": "1982 官方材料确认电子显微与衍射/重建方法结合，用于核酸-蛋白质复合体。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": false,
+      "evidence": [
+        {
+          "record": "prizes/chemistry/1982/prize.json",
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/1982/sources/press-release-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "r3-e4",
+      "route_id": "microscopy-three-objects",
+      "kind": "curated-semantic",
+      "source": "topic:microscopy",
+      "target": "physics-1986",
+      "relation": "instrument-platforms",
+      "claim_zh": "1986 奖项分别认可电子显微镜和扫描隧道显微镜；两者是不同原理的显微平台。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/physics/1986/prize.json",
+          "source_id": "summary",
+          "local_path": "prizes/physics/1986/sources/nobel-prize-physics-1986-summary-browser-text_2026-07-27.html"
+        },
+        {
+          "record": "prizes/physics/1986/prize.json",
+          "source_id": "press-release",
+          "local_path": "prizes/physics/1986/sources/press-release-browser-text_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "r3-e5",
+      "route_id": "microscopy-three-objects",
+      "kind": "curated-semantic",
+      "source": "topic:microscopy",
+      "target": "chemistry-2014",
+      "relation": "fluorescence-microscopy-applied-inside-living-cells",
+      "claim_zh": "2014 官方材料确认超分辨荧光显微突破光学衍射限制，可观察活细胞内分子尺度结构与过程。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": false,
+      "evidence": [
+        {
+          "record": "prizes/chemistry/2014/prize.json",
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2014/sources/popular-information_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "r3-e6",
+      "route_id": "microscopy-three-objects",
+      "kind": "curated-semantic",
+      "source": "topic:microscopy",
+      "target": "chemistry-2017",
+      "relation": "cryo-em-applied-to-biomolecular-structure",
+      "claim_zh": "2017 官方材料确认 cryo-EM 用于溶液中生物分子的高分辨三维结构。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {
+          "record": "prizes/chemistry/2017/prize.json",
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/2017/sources/press-release_2026-07-26.html"
+        }
+      ]
+    },
+    {
+      "id": "r3-e7",
+      "route_id": "microscopy-three-objects",
+      "kind": "curated-semantic",
+      "source": "physics-1986",
+      "target": "medicine-1974",
+      "relation": "invention-preceded-application-despite-later-prize-year",
+      "claim_zh": "Ruska 1933 年电子显微镜先于约 1945 年 Claude 的细胞应用，但发明奖的 1986 获奖年晚于应用奖的 1974 获奖年。",
+      "support_mode": "cross-source-official-chronology-synthesis",
+      "asserts_direct_inheritance": false,
+      "default_visible": false,
+      "evidence": [
+        {
+          "record": "prizes/physics/1986/prize.json",
+          "source_id": "ruska-facts",
+          "local_path": "prizes/physics/1986/sources/ruska-facts-browser-text_2026-07-27.html"
+        },
+        {
+          "record": "prizes/medicine/1974/prize.json",
+          "source_id": "claude-facts",
+          "local_path": "prizes/medicine/1974/sources/claude-facts_2026-07-27.html"
+        }
+      ]
+    },
+    {
+      "id": "r3-s1",
+      "route_id": "microscopy-three-objects",
+      "kind": "statistical-co-occurrence",
+      "source": "chemistry-1982",
+      "target": "chemistry-2017",
+      "relation": "shared-canonical-display-tag",
+      "metric": {
+        "source_field": "display.tags",
+        "shared_tags": [
+          "structural-biology"
+        ],
+        "shared_count": 1
+      },
+      "causal_warning_zh": "共享 structural-biology 标签不证明 1982 工作直接导致 2017 单颗粒 cryo-EM。",
+      "default_visible": false
+    },
+    {
+      "id": "r3-h1",
+      "route_id": "microscopy-three-objects",
+      "kind": "editorial-hypothesis",
+      "source": "chemistry-1982",
+      "target": "chemistry-2017",
+      "question_zh": "Klug 的晶体学电子显微是否是现代单颗粒 cryo-EM 的直接方法学前身？",
+      "status": "not-supported-by-reviewed-sources",
+      "evidence_needed_zh": "需要 2017 官方科学背景或诺奖演讲对 Klug/1982 方法的明确历史引用。",
+      "default_visible": false
+    }
+  ],
+  "interaction_contract": {
+    "open_route": {
+      "input": [
+        "route_id"
+      ],
+      "returns": [
+        "canonical_topic",
+        "nodes referenced by default_visible_node_ids",
+        "curated-semantic edges whose endpoints are visible and default_visible is true"
+      ]
+    },
+    "select_node": {
+      "input": [
+        "route_id",
+        "node_id"
+      ],
+      "returns": [
+        "selected node",
+        "node evidence",
+        "nodes and edges listed by expand_on_select",
+        "statistical associations in a separate non-causal section",
+        "editorial hypotheses as open questions for editors only"
+      ]
+    },
+    "reader_rules": [
+      "Prize year must be labelled as award year.",
+      "Every curated relation must open its evidence in one action.",
+      "Statistical edges have no arrowhead and must be labelled non-causal.",
+      "Editorial hypotheses never appear in the reader graph.",
+      "Do not use led to, inspired, enabled, or inherited unless a direct official historical source supports that wording."
+    ]
+  }
+}

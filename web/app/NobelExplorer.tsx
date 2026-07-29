@@ -1,6 +1,14 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  ArticleExperience,
+  type ArticleContent,
+} from "./ArticleExperience";
+import {
+  MethodMigrationExplorer,
+  type MethodMigrationPilot,
+} from "./MethodMigrationExplorer";
 
 type LifeEvent = {
   date: string;
@@ -170,20 +178,27 @@ export type Catalog = {
   cluster_axes: ClusterAxis[];
 };
 
-type View = "browse" | "insights" | "clusters";
+type View = "browse" | "articles" | "insights" | "clusters" | "methods";
 
 type AtlasRoute = {
   view: View;
   selectedId: string;
   selectedCluster: string;
+  selectedMethodRoute: string;
+  selectedMethodNode: string;
+  selectedMethodEdge: string | null;
+  selectedArticle: string | null;
+  articleAnchor: string | null;
 };
 
 const atlasHistoryKey = "nobelAtlas";
 
 const viewLabels: { id: View; label: string; index: string }[] = [
   { id: "browse", label: "浏览奖项", index: "01" },
-  { id: "insights", label: "统计洞察", index: "02" },
-  { id: "clusters", label: "主题索引", index: "03" },
+  { id: "articles", label: "专题文章", index: "02" },
+  { id: "insights", label: "统计洞察", index: "03" },
+  { id: "clusters", label: "主题索引", index: "04" },
+  { id: "methods", label: "方法迁移", index: "05" },
 ];
 
 function isView(value: string | null): value is View {
@@ -195,25 +210,46 @@ function atlasUrl(route: AtlasRoute) {
   url.searchParams.set("view", route.view);
   url.searchParams.delete("prize");
   url.searchParams.delete("concept");
+  url.searchParams.delete("route");
+  url.searchParams.delete("node");
+  url.searchParams.delete("edge");
+  url.searchParams.delete("article");
   url.hash = "";
 
   if (route.view === "browse") {
     url.searchParams.set("prize", route.selectedId);
   } else if (route.view === "clusters") {
     url.searchParams.set("concept", route.selectedCluster);
+  } else if (route.view === "methods") {
+    url.searchParams.set("route", route.selectedMethodRoute);
+    url.searchParams.set("node", route.selectedMethodNode);
+    if (route.selectedMethodEdge) {
+      url.searchParams.set("edge", route.selectedMethodEdge);
+    }
+  } else if (route.view === "articles" && route.selectedArticle) {
+    url.searchParams.set("article", route.selectedArticle);
+    if (route.articleAnchor) {
+      url.hash = route.articleAnchor;
+    }
   }
 
-  return `${url.pathname}${url.search}`;
+  return `${url.pathname}${url.search}${url.hash}`;
 }
 
 function atlasRouteFromLocation(
   catalog: Catalog,
+  methodMigration: MethodMigrationPilot,
+  articleContent: ArticleContent,
   fallback: AtlasRoute,
 ): AtlasRoute {
   const params = new URLSearchParams(window.location.search);
   const viewParam = params.get("view");
   const prizeParam = params.get("prize");
   const conceptParam = params.get("concept");
+  const methodRouteParam = params.get("route");
+  const methodNodeParam = params.get("node");
+  const methodEdgeParam = params.get("edge");
+  const articleParam = params.get("article");
   const selectedId = catalog.prizes.some(
     (prize) => prize.id === prizeParam,
   )
@@ -224,15 +260,55 @@ function atlasRouteFromLocation(
   )
     ? conceptParam!
     : fallback.selectedCluster;
+  const selectedMethodRoute =
+    methodMigration.routes.find((route) => route.id === methodRouteParam)?.id ??
+    fallback.selectedMethodRoute;
+  const activeMethodRoute =
+    methodMigration.routes.find((route) => route.id === selectedMethodRoute) ??
+    methodMigration.routes[0];
+  const selectedMethodNode = activeMethodRoute.node_ids.includes(methodNodeParam ?? "")
+    ? methodNodeParam!
+    : `topic:${activeMethodRoute.canonical_topic.id}`;
+  const requestedMethodEdge = methodMigration.edges.find(
+    (edge) => edge.id === methodEdgeParam,
+  );
+  const selectedMethodEdge =
+    activeMethodRoute.edge_ids.includes(methodEdgeParam ?? "") &&
+    requestedMethodEdge?.kind !== "editorial-hypothesis" &&
+    (requestedMethodEdge?.source === selectedMethodNode ||
+      requestedMethodEdge?.target === selectedMethodNode)
+      ? methodEdgeParam
+      : null;
+  const selectedArticle =
+    articleContent.articles.find(
+      (article) => article.locale === "zh-CN" && article.slug === articleParam,
+    )?.slug ?? null;
+  const articleAnchor =
+    selectedArticle && window.location.hash.length > 1
+      ? decodeURIComponent(window.location.hash.slice(1))
+      : null;
   const view = isView(viewParam)
     ? viewParam
-    : conceptParam
+    : methodRouteParam
+      ? "methods"
+      : articleParam
+        ? "articles"
+      : conceptParam
       ? "clusters"
       : prizeParam
         ? "browse"
         : fallback.view;
 
-  return { view, selectedId, selectedCluster };
+  return {
+    view,
+    selectedId,
+    selectedCluster,
+    selectedMethodRoute,
+    selectedMethodNode,
+    selectedMethodEdge,
+    selectedArticle,
+    articleAnchor,
+  };
 }
 
 const countryNames: Record<string, string> = {
@@ -432,9 +508,13 @@ function OverviewFigure({ figure }: { figure: DisplayFigure }) {
 function Dossier({
   prize,
   onOpenConcept,
+  onOpenArticle,
+  relatedArticles,
 }: {
   prize: Prize;
   onOpenConcept: (id: string) => void;
+  onOpenArticle: (slug: string, anchor: string) => void;
+  relatedArticles: ArticleContent["backlinks_by_prize"][string];
 }) {
   const [selectedWorkKey, setSelectedWorkKey] = useState(
     `${prize.id}:${prize.laureates[0]?.id ?? ""}`,
@@ -498,6 +578,28 @@ function Dossier({
           />
         )}
       </section>
+
+      {relatedArticles.length > 0 && (
+        <section className="dossier-article-links" aria-labelledby="related-essays-title">
+          <span className="section-kicker">Backlinks</span>
+          <h3 id="related-essays-title">相关专题文章</h3>
+          <div>
+            {relatedArticles.map((article) => (
+              <a
+                href={article.source_route}
+                key={article.article_id}
+                onClick={(event) => {
+                  event.preventDefault();
+                  onOpenArticle(article.article_slug, article.source_block_id);
+                }}
+              >
+                <span>{article.article_title}</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="dossier-section">
         <div className="section-title-row">
@@ -957,7 +1059,15 @@ function ClustersView({
   );
 }
 
-export function NobelExplorer({ catalog }: { catalog: Catalog }) {
+export function NobelExplorer({
+  catalog,
+  methodMigration,
+  articleContent,
+}: {
+  catalog: Catalog;
+  methodMigration: MethodMigrationPilot;
+  articleContent: ArticleContent;
+}) {
   const defaultPrizeId =
     catalog.prizes.find((prize) => prize.id === "chemistry/2025")?.id ??
     catalog.prizes[0].id;
@@ -965,6 +1075,9 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     catalog.clusters.find(
       (cluster) => !cluster.fallback && cluster.prize_count > 0,
     )?.id ?? catalog.clusters[0].id;
+  const defaultMethodRoute = methodMigration.routes[0];
+  const defaultMethodRouteId = defaultMethodRoute.id;
+  const defaultMethodNodeId = `topic:${defaultMethodRoute.canonical_topic.id}`;
 
   const [view, setView] = useState<View>("browse");
   const [railCollapsed, setRailCollapsed] = useState(false);
@@ -974,17 +1087,88 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
   const [selectedId, setSelectedId] = useState(defaultPrizeId);
   const [selectedCluster, setSelectedCluster] =
     useState(defaultClusterId);
+  const [selectedMethodRoute, setSelectedMethodRoute] =
+    useState(defaultMethodRouteId);
+  const [selectedMethodNode, setSelectedMethodNode] =
+    useState(defaultMethodNodeId);
+  const [selectedMethodEdge, setSelectedMethodEdge] = useState<string | null>(
+    null,
+  );
+  const [selectedArticle, setSelectedArticle] = useState<string | null>(null);
+  const [articleAnchor, setArticleAnchor] = useState<string | null>(null);
   const routeRef = useRef<AtlasRoute>({
     view: "browse",
     selectedId: defaultPrizeId,
     selectedCluster: defaultClusterId,
+    selectedMethodRoute: defaultMethodRouteId,
+    selectedMethodNode: defaultMethodNodeId,
+    selectedMethodEdge: null,
+    selectedArticle: null,
+    articleAnchor: null,
   });
   const historyReadyRef = useRef(false);
   const restoringHistoryRef = useRef(false);
 
   useEffect(() => {
-    routeRef.current = { view, selectedId, selectedCluster };
-  }, [selectedCluster, selectedId, view]);
+    routeRef.current = {
+      view,
+      selectedId,
+      selectedCluster,
+      selectedMethodRoute,
+      selectedMethodNode,
+      selectedMethodEdge,
+      selectedArticle,
+      articleAnchor,
+    };
+  }, [
+    articleAnchor,
+    selectedArticle,
+    selectedCluster,
+    selectedId,
+    selectedMethodEdge,
+    selectedMethodNode,
+    selectedMethodRoute,
+    view,
+  ]);
+
+  useEffect(() => {
+    if (view !== "articles" || restoringHistoryRef.current) return;
+    let frame: number | undefined;
+    let settleTimer: number | undefined;
+    let remainingFrames = 8;
+    let locationAnchor = "";
+    try {
+      locationAnchor = window.location.hash
+        ? decodeURIComponent(window.location.hash.slice(1))
+        : "";
+    } catch {
+      locationAnchor = "";
+    }
+    const targetId = selectedArticle
+      ? articleAnchor ?? locationAnchor ?? "article-reading-view"
+      : "article-collection";
+    const alignTarget = () => {
+      document
+        .getElementById(targetId || "article-reading-view")
+        ?.scrollIntoView({ block: "start", behavior: "auto" });
+      remainingFrames -= 1;
+      if (remainingFrames > 0) {
+        frame = window.requestAnimationFrame(alignTarget);
+      }
+    };
+    frame = window.requestAnimationFrame(alignTarget);
+    if (selectedArticle && (articleAnchor || locationAnchor)) {
+      settleTimer = window.setTimeout(() => {
+        document
+          .getElementById(targetId)
+          ?.scrollIntoView({ block: "start", behavior: "auto" });
+      }, 350);
+    }
+    return () => {
+      if (frame !== undefined) window.cancelAnimationFrame(frame);
+      if (settleTimer !== undefined) window.clearTimeout(settleTimer);
+    };
+  }, [articleAnchor, selectedArticle, view]);
 
   useEffect(() => {
     const originalScrollRestoration = window.history.scrollRestoration;
@@ -1009,11 +1193,23 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
       setView(route.view);
       setSelectedId(route.selectedId);
       setSelectedCluster(route.selectedCluster);
+      setSelectedMethodRoute(route.selectedMethodRoute);
+      setSelectedMethodNode(route.selectedMethodNode);
+      setSelectedMethodEdge(route.selectedMethodEdge);
+      setSelectedArticle(route.selectedArticle);
+      setArticleAnchor(route.articleAnchor);
     };
 
     const restoreRoute = (event: PopStateEvent) => {
       restoringHistoryRef.current = true;
-      applyRoute(atlasRouteFromLocation(catalog, routeRef.current));
+      applyRoute(
+        atlasRouteFromLocation(
+          catalog,
+          methodMigration,
+          articleContent,
+          routeRef.current,
+        ),
+      );
       const scrollY = storedScrollY(event.state);
       restoreFrame = window.requestAnimationFrame(() => {
         settleFrame = window.requestAnimationFrame(() => {
@@ -1023,7 +1219,12 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
       });
     };
 
-    const initial = atlasRouteFromLocation(catalog, routeRef.current);
+    const initial = atlasRouteFromLocation(
+      catalog,
+      methodMigration,
+      articleContent,
+      routeRef.current,
+    );
     applyRoute(initial);
     window.history.scrollRestoration = "manual";
     window.history.replaceState(
@@ -1073,7 +1274,15 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
         window.cancelAnimationFrame(settleFrame);
       }
     };
-  }, [catalog, defaultClusterId, defaultPrizeId]);
+  }, [
+    catalog,
+    articleContent,
+    defaultClusterId,
+    defaultMethodNodeId,
+    defaultMethodRouteId,
+    defaultPrizeId,
+    methodMigration,
+  ]);
 
   useEffect(() => {
     let frame: number | undefined;
@@ -1170,7 +1379,13 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     if (
       nextRoute.view === routeRef.current.view &&
       nextRoute.selectedId === routeRef.current.selectedId &&
-      nextRoute.selectedCluster === routeRef.current.selectedCluster
+      nextRoute.selectedCluster === routeRef.current.selectedCluster &&
+      nextRoute.selectedMethodRoute ===
+        routeRef.current.selectedMethodRoute &&
+      nextRoute.selectedMethodNode === routeRef.current.selectedMethodNode &&
+      nextRoute.selectedMethodEdge === routeRef.current.selectedMethodEdge &&
+      nextRoute.selectedArticle === routeRef.current.selectedArticle &&
+      nextRoute.articleAnchor === routeRef.current.articleAnchor
     ) {
       return;
     }
@@ -1201,10 +1416,19 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     setView(nextRoute.view);
     setSelectedId(nextRoute.selectedId);
     setSelectedCluster(nextRoute.selectedCluster);
+    setSelectedMethodRoute(nextRoute.selectedMethodRoute);
+    setSelectedMethodNode(nextRoute.selectedMethodNode);
+    setSelectedMethodEdge(nextRoute.selectedMethodEdge);
+    setSelectedArticle(nextRoute.selectedArticle);
+    setArticleAnchor(nextRoute.articleAnchor);
   };
 
   const navigateView = (nextView: View) => {
-    navigate({ view: nextView });
+    navigate({
+      view: nextView,
+      selectedArticle: nextView === "articles" ? null : routeRef.current.selectedArticle,
+      articleAnchor: null,
+    });
   };
 
   const changeCategory = (id: string) => {
@@ -1231,6 +1455,22 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     );
   };
 
+  const openArticle = (slug: string | null, anchor: string | null = null) => {
+    if (
+      slug &&
+      !articleContent.articles.some(
+        (article) => article.locale === "zh-CN" && article.slug === slug,
+      )
+    ) {
+      return;
+    }
+    navigate({
+      selectedArticle: slug,
+      articleAnchor: slug ? anchor : null,
+      view: "articles",
+    });
+  };
+
   const selectPrize = (id: string) => {
     if (id === selectedId) return;
     navigate({ selectedId: id });
@@ -1244,6 +1484,45 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     navigate({ selectedCluster: id, view: "clusters" });
   };
 
+  const selectMethodRoute = (id: string) => {
+    const route = methodMigration.routes.find((item) => item.id === id);
+    if (!route) return;
+    navigate({
+      selectedMethodRoute: route.id,
+      selectedMethodNode: `topic:${route.canonical_topic.id}`,
+      selectedMethodEdge: null,
+      view: "methods",
+    });
+  };
+
+  const selectMethodNode = (id: string) => {
+    const route = methodMigration.routes.find(
+      (item) => item.id === selectedMethodRoute,
+    );
+    if (!route?.node_ids.includes(id)) return;
+    navigate({ selectedMethodNode: id, selectedMethodEdge: null });
+  };
+
+  const selectMethodEdge = (id: string | null) => {
+    const route = methodMigration.routes.find(
+      (item) => item.id === selectedMethodRoute,
+    );
+    const edge = id
+      ? methodMigration.edges.find((item) => item.id === id)
+      : null;
+    if (
+      id &&
+      (!route?.edge_ids.includes(id) ||
+        !edge ||
+        edge.kind === "editorial-hypothesis" ||
+        (edge.source !== selectedMethodNode &&
+          edge.target !== selectedMethodNode))
+    ) {
+      return;
+    }
+    navigate({ selectedMethodEdge: id });
+  };
+
   const selectedClusterItem =
     catalog.clusters.find((cluster) => cluster.id === selectedCluster) ??
     catalog.clusters[0];
@@ -1251,13 +1530,26 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     catalog.cluster_axes.find(
       (axis) => axis.id === selectedClusterItem.axis,
     ) ?? catalog.cluster_axes[0];
+  const selectedMethodRouteItem =
+    methodMigration.routes.find((item) => item.id === selectedMethodRoute) ??
+    methodMigration.routes[0];
+  const selectedArticleItem = articleContent.articles.find(
+    (article) => article.locale === "zh-CN" && article.slug === selectedArticle,
+  );
   const breadcrumb =
     view === "clusters"
       ? `topics / ${selectedClusterAxis.label} / ${selectedClusterItem.label}`
+      : view === "methods"
+        ? `methods / ${selectedMethodRouteItem.canonical_topic.label_zh}`
+      : view === "articles"
+        ? `essays / ${selectedArticleItem?.title ?? "collection"}`
       : view;
 
   return (
     <div className={`app-shell${railCollapsed ? " rail-collapsed" : ""}`}>
+      <a className="skip-link" href="#main-content">
+        跳到正文
+      </a>
       <aside className="side-rail" id="side-rail-navigation">
         <button
           aria-controls="side-rail-navigation"
@@ -1325,7 +1617,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
         </p>
       </aside>
 
-      <main className="main-canvas">
+      <main className="main-canvas" id="main-content">
         <header className="topbar">
           <div className="breadcrumb">
             nobel / <strong>{breadcrumb}</strong>
@@ -1334,7 +1626,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
         </header>
 
         <div className="content">
-          <section className="hero">
+          {view !== "articles" && <section className="hero">
             <div>
               <span className="eyebrow">
                 A prize-centered research knowledge base
@@ -1368,7 +1660,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                 <span>Lecture slide decks</span>
               </div>
             </div>
-          </section>
+          </section>}
 
           <nav className="mobile-tabs" aria-label="Mobile navigation">
             {viewLabels.map((item) => (
@@ -1448,7 +1740,13 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                 {selectedPrize ? (
                   <Dossier
                     onOpenConcept={openConcept}
+                    onOpenArticle={(slug, anchor) =>
+                      openArticle(slug, anchor)
+                    }
                     prize={selectedPrize}
+                    relatedArticles={
+                      articleContent.backlinks_by_prize[selectedPrize.id] ?? []
+                    }
                   />
                 ) : (
                   <div className="empty-state">调整筛选条件以浏览奖项。</div>
@@ -1465,6 +1763,28 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
               openPrize={openPrize}
               selectedCluster={selectedCluster}
               setSelectedCluster={selectCluster}
+            />
+          )}
+
+          {view === "articles" && (
+            <ArticleExperience
+              content={articleContent}
+              onOpenArticle={openArticle}
+              onOpenPrize={openPrize}
+              selectedArticleSlug={selectedArticle}
+            />
+          )}
+
+          {view === "methods" && (
+            <MethodMigrationExplorer
+              data={methodMigration}
+              onOpenPrize={openPrize}
+              onSelectEdge={selectMethodEdge}
+              onSelectNode={selectMethodNode}
+              onSelectRoute={selectMethodRoute}
+              selectedEdgeId={selectedMethodEdge}
+              selectedNodeId={selectedMethodNode}
+              selectedRouteId={selectedMethodRoute}
             />
           )}
 

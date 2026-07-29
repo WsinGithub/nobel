@@ -12,6 +12,9 @@
     "test": "npm run build && npm run test:rendered && npm run test:catalog",
     "test:rendered": "node --test tests/rendered-html.test.mjs",
     "test:catalog": "node --test tests/catalog-contract.test.mjs",
+    "test:articles": "node --test tests/article-content-compiler.test.mjs",
+    "content:check": "node scripts/build-article-data.mjs --check",
+    "content:build": "node scripts/build-article-data.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate"
   },
@@ -32,12 +35,18 @@
     "drizzle-kit": "0.31.10",
     "eslint": "9.39.4",
     "eslint-config-next": "16.2.6",
+    "katex": "0.16.47",
     "react-server-dom-webpack": "19.2.6",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0",
+    "remark-parse": "^11.0.0",
     "tailwindcss": "4.2.1",
     "typescript": "5.9.3",
+    "unified": "^11.0.5",
     "vinext": "0.0.50",
     "vite": "8.0.13",
-    "wrangler": "4.92.0"
+    "wrangler": "4.92.0",
+    "yaml": "^2.9.0"
   },
   "type": "module"
 }

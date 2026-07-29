@@ -1,0 +1,19 @@
+characterization:
+  labels:
+    zh-CN: 表征技术
+    en: Characterization
+
+catalysis:
+  labels:
+    zh-CN: 催化
+    en: Catalysis
+
+operando:
+  labels:
+    zh-CN: 工况表征
+    en: Operando
+
+x-ray:
+  labels:
+    zh-CN: X 射线
+    en: X-ray

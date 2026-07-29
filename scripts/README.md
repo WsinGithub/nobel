@@ -43,12 +43,17 @@ staleness guards.
 .\scripts\nobel.cmd local-stop
 .\scripts\nobel.cmd dev
 .\scripts\nobel.cmd data
+.\scripts\nobel.cmd content-check
+.\scripts\nobel.cmd content-build
 ```
 
 `local-start` refreshes derived data before starting or reusing the background
 server. It is the normal one-command local deployment path; do not run `data`,
 `audit`, or `check` first. `dev` runs the same app in the foreground. `data`
-only rebuilds the catalog and reader-facing prize assets.
+rebuilds the catalog, reader-facing prize assets, article AST, source index,
+datasets, and backlinks. `content-check` validates article Markdown/YAML
+without writing generated data; `content-build` validates and writes only the
+article-derived Web data. Neither command calls an LLM.
 
 ## Production preparation
 

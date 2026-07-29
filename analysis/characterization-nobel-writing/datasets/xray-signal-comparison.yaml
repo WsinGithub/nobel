@@ -1,0 +1,82 @@
+id: xray-signal-comparison
+schema: xray-signal-comparison
+items:
+  - id: xray-scattering
+    label: "散射与衍射"
+    signal: "散射光子"
+    methods:
+      - XRD
+      - SAXS/WAXS
+      - total-scattering/PDF
+    observable: "散射光子的方向、能量与强度；由此约束晶相、晶格、尺度分布与短程原子对距离"
+    depth: "由能量、几何和样品吸收决定，常为体相加权"
+    spatial_scale: "常规粉末平均到微束局域；PDF 覆盖埃到纳米的原子对距离"
+    time_scale: "静态到亚秒级快速采集，取决于通量、探测器和所需统计量"
+    environment: "实验室、原位反应池与同步辐射 operando 条件均可"
+    common_misread: "没有新 Bragg 峰不等于没有少量表面层、无定形相或局域重构；散射强度也不直接携带相位"
+    sources:
+      - time-resolved-pdf-2012
+
+  - id: xray-absorption
+    label: "吸收"
+    signal: "透射、荧光或电子产额随入射能量的变化"
+    methods:
+      - XANES
+      - EXAFS
+    observable: "元素选择性的吸收边、近边结构与边后振荡；由此约束电子环境、局域配位、键长和无序"
+    depth: "从电子产额的表面敏感到透射或荧光的体相加权，取决于探测模式"
+    spatial_scale: "通常是光斑内系综平均；微束和成像 XAS 可加入空间坐标"
+    time_scale: "常规扫描到 quick-XAS 的亚秒或更快时间分辨"
+    environment: "真空不是必要条件，可用于气相、液相、电化学和高温反应池"
+    common_misread: "元素选择性不等于活性位选择性；边位和白线不是价态的单义刻度，EXAFS 参数也可能高度相关"
+    sources:
+      - exafs-fourier-1971
+
+  - id: xray-photoelectron
+    label: "光电子"
+    signal: "逸出光电子的动能与计数"
+    methods:
+      - XPS
+      - AP-XPS
+    observable: "表面元素、结合能、化学环境与价带；同步辐射可通过光子能量调节截面和有效探测深度"
+    depth: "通常为最外层数纳米，随电子动能、材料和几何变化"
+    spatial_scale: "从常规毫米级分析区到微聚焦或成像光电子谱"
+    time_scale: "通常慢于出口质谱；快速或扫描自由模式以信噪比和能量分辨为代价"
+    environment: "传统 UHV 到 AP-XPS 的较高气压及专用固—液界面"
+    common_misread: "结合能变化不自动等于价态变化，也可能来自终态屏蔽、充电、带弯曲、局域电势或气相峰"
+    sources:
+      - nobel-physics-1981
+      - ap-xps-2013
+
+  - id: xray-emission
+    label: "非弹性发射"
+    signal: "发射光子的能量、动量与偏振"
+    methods:
+      - XES
+      - RIXS
+    observable: "占据态、配体—金属相互作用以及电荷或自旋激发"
+    depth: "光子出射通常提供体相或近体相信息，仍受吸收与几何影响"
+    spatial_scale: "通常为束斑内系综平均；微束可缩小采样区域"
+    time_scale: "常受弱截面限制，时间分辨需要高亮度光源和专门探测"
+    environment: "可与专用原位或 operando 反应池结合，但实验复杂度高"
+    common_misread: "精细谱形并非模型无关的状态标签；多体计算和参照选择会影响解释"
+    sources:
+      - nsls2-catalysis-2026
+
+  - id: xray-imaging
+    label: "成像与相干衍射"
+    signal: "空间分辨的荧光、透射、相位衬度或相干衍射图样"
+    methods:
+      - XRF
+      - absorption-and-phase-contrast-imaging
+      - ptychography
+      - BCDI
+    observable: "元素地图、密度与形貌、三维相位、应变和缺陷"
+    depth: "由 X 射线能量与样品吸收决定，可穿透颗粒或反应池获取内部信息"
+    spatial_scale: "从微米视场到纳米分辨；BCDI 常针对单个纳米晶"
+    time_scale: "逐点扫描或断层采集常较慢；连续扫描与高相干通量可提高时间分辨"
+    environment: "可在专用原位反应池中工作，但窗口、旋转几何和剂量限制突出"
+    common_misread: "算法收敛不等于相位反演唯一；单颗粒动态不能替代颗粒群统计，束流也可能驱动结构变化"
+    sources:
+      - bcdi-platinum-2021
+      - ptychographic-nanotomography-2026
