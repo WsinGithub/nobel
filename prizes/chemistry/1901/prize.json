@@ -1,0 +1,142 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1901",
+  "category": "chemistry",
+  "year": 1901,
+  "title": "The Nobel Prize in Chemistry 1901",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1901 was awarded to Jacobus Henricus van 't Hoff \"in recognition of the extraordinary services he has rendered by the discovery of the laws of chemical dynamics and osmotic pressure in solutions\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "jacobus-henricus-van-t-hoff",
+      "name": "Jacobus Henricus van 't Hoff",
+      "share": "1/1",
+      "motivation": "in recognition of the extraordinary services he has rendered by the discovery of the laws of chemical dynamics and osmotic pressure in solutions",
+      "born": {
+        "date": "1852-08-30",
+        "country": "NL"
+      },
+      "died": {
+        "date": "1911-03-01",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Berlin University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "At a fundamental level, chemistry deals with how molecules are composed of atoms and how atoms and molecules come in contact and form new constellations. During the 1870s and 1880s, Jacobus van 't Hoff made pioneering contributions with respect to both the structure of molecules and various sequences of events. A theory about osmotic pressure explains how concentrations even out in solutions that are separated by a membrane that allows the solvent to pass through but not the dissolved substance. Other works deal with chemical reactions and how temperatures affect them."
+      },
+      "facts_source_id": "van-t-hoff-facts",
+      "role": {
+        "summary": "Developed theoretical accounts of molecular structure, chemical dynamics and osmotic pressure that helped establish physical chemistry.",
+        "tags": ["conceptual"],
+        "sources": ["van-t-hoff-facts", "award-ceremony-speech"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1901/summary/",
+          "path": "sources/nobel-prize-chemistry-1901-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "van-t-hoff-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["jacobus-henricus-van-t-hoff"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1901/hoff/facts/",
+          "path": "sources/van-t-hoff-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "award-ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1901/ceremony-speech/",
+          "path": "sources/award-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "van-t-hoff-nobel-lecture",
+      "title": "Osmotic Pressure and Chemical Equilibrium",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["jacobus-henricus-van-t-hoff"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1901/hoff/lecture/",
+          "path": "sources/van-t-hoff-nobel-lecture-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "van-t-hoff-lecture-document",
+      "title": "Osmotic Pressure and Chemical Equilibrium",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": ["jacobus-henricus-van-t-hoff"],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/hoff-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Chemical dynamics and solutions",
+    "one_liner": "Van 't Hoff connected molecular theory, chemical equilibrium and osmotic pressure, providing foundations for physical chemistry.",
+    "tags": ["physical-chemistry", "chemical-equilibrium", "osmotic-pressure"],
+    "sources": ["van-t-hoff-facts", "award-ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "chemical-dynamics-and-osmotic-pressure",
+      "title": "Chemical dynamics and osmotic pressure",
+      "laureate_ids": ["jacobus-henricus-van-t-hoff"],
+      "tags": ["chemical-dynamics", "chemical-equilibrium", "osmotic-pressure", "physical-chemistry"],
+      "story": {
+        "question": {
+          "text": "How could molecular structure, chemical reactions and the behaviour of substances in solution be related by common principles?",
+          "sources": ["van-t-hoff-facts", "award-ceremony-speech"]
+        },
+        "advance": {
+          "text": "Van 't Hoff developed the osmotic-pressure law and showed that Avogadro's law could extend to solutions when osmotic pressure was treated like gas pressure; the ceremony speech also describes his accounts of chemical equilibrium and reaction electromotive force.",
+          "sources": ["van-t-hoff-facts", "award-ceremony-speech"]
+        },
+        "significance": {
+          "text": "The ceremony speech identifies this work as foundational to chemical dynamics and as a substantial factor in the advances of physical chemistry, while connecting solution chemistry to chemical reactions and metabolic processes.",
+          "sources": ["award-ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

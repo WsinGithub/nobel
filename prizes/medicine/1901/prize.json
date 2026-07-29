@@ -1,0 +1,181 @@
+{
+    "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1901",
+  "category": "medicine",
+  "year": 1901,
+  "title": "The Nobel Prize in Physiology or Medicine 1901",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1901 was awarded to Emil Adolf von Behring \"for his work on serum therapy, especially its application against diphtheria, by\u0020which\u0020he\u0020has\u0020opened\u0020a\u0020new\u0020road\u0020in\u0020the\u0020domain\u0020of\u0020medical\u0020science\u0020and\u0020thereby\u0020placed\u0020in\u0020the\u0020hands\u0020of\u0020the\u0020physician\u0020a\u0020victorious\u0020weapon\u0020against\u0020illness\u0020and\u0020deaths\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "emil-von-behring",
+      "name": "Emil Adolf von Behring",
+      "share": "1/1",
+      "motivation": "for his work on serum therapy, especially its application against diphtheria, by\u0020which\u0020he\u0020has\u0020opened\u0020a\u0020new\u0020road\u0020in\u0020the\u0020domain\u0020of\u0020medical\u0020science\u0020and\u0020thereby\u0020placed\u0020in\u0020the\u0020hands\u0020of\u0020the\u0020physician\u0020a\u0020victorious\u0020weapon\u0020against\u0020illness\u0020and\u0020deaths",
+      "born": {
+        "date": "1854-03-15",
+        "country": "PL"
+      },
+      "died": {
+        "date": "1917-03-31",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Marburg University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Many diseases are caused by microorganisms, but the body can use its immune system to defend itself against attacks and become immune to new attacks. As part of its defenses, the immune system forms antibodies that neutralize poisons, or toxins, that are formed by bacteria. Emil von Behring and other researchers showed that by means of blood plasma, or serum, antibodies could be transferred from one person or animal to another person, who also then became immune. In 1900 Behring introduced serum from immune horses as a method to cure and prevent diphtheria."
+      },
+      "facts_source_id": "emil-von-behring-facts",
+      "role": {
+        "summary": "Developed antitoxin serum therapy into a preventive and curative approach against diphtheria.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "emil-von-behring-facts",
+          "ceremony-speech",
+          "speedread"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1901/summary/",
+          "path": "sources/nobel-prize-medicine-1901-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "emil-von-behring-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "emil-von-behring"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1901/behring/facts/",
+          "path": "sources/emil-von-behring-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "emil-von-behring-nobel-lecture",
+      "title": "Serum Therapy in Therapeutics and Medical Science",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["emil-von-behring"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1901/behring/lecture/",
+          "path": "sources/emil-von-behring-nobel-lecture-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1901/ceremony-speech/",
+          "path": "sources/medicine-1901-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read: Passive aggressive treatment",
+      "kind": "speedread",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1901/speedread/",
+          "path": "sources/emil-von-behring-speedread-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "emil-von-behring-biographical",
+      "title": "Emil von Behring - Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": ["emil-von-behring"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1901/behring/biographical/",
+          "path": "sources/emil-von-behring-biographical-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "emil-von-behring-serum-therapy-article",
+      "title": "Emil von Behring: The founder of serum therapy",
+      "kind": "feature-article",
+      "priority": "P1",
+      "laureate_ids": ["emil-von-behring"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1901/behring/article/",
+          "path": "sources/emil-von-behring-serum-therapy-article-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Serum therapy against diphtheria",
+    "one_liner": "Behring introduced serum from immune horses to cure and prevent diphtheria.",
+    "tags": ["serum-therapy", "diphtheria", "antitoxins"],
+    "sources": ["emil-von-behring-facts", "ceremony-speech"]
+  },
+  "contributions": [
+    {
+      "id": "antitoxin-serum-therapy",
+      "title": "Antitoxin serum therapy",
+      "laureate_ids": ["emil-von-behring"],
+      "tags": ["serum-therapy", "diphtheria", "antitoxins"],
+      "story": {
+        "question": {
+          "text": "How could resistance to a bacterial toxin be transferred from an immunized individual to another individual?",
+          "sources": ["ceremony-speech", "emil-von-behring-biographical"]
+        },
+        "advance": {
+          "text": "Behring's work used serum containing antitoxins from immunized animals; the Facts page records his 1900 introduction of serum from immune horses to cure and prevent diphtheria.",
+          "sources": ["emil-von-behring-facts", "emil-von-behring-serum-therapy-article"]
+        },
+        "significance": {
+          "text": "The award ceremony speech states that serum therapy had major success against diphtheria and opened a field of research with no discernible limits.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

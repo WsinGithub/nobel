@@ -1,0 +1,173 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1901",
+  "category": "physics",
+  "year": 1901,
+  "title": "The Nobel Prize in Physics 1901",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1901 was awarded to Wilhelm Conrad Röntgen \"in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "wilhelm-conrad-rontgen",
+      "name": "Wilhelm Conrad Röntgen",
+      "share": "1/1",
+      "motivation": "in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him",
+      "born": {
+        "date": "1845-03-27",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1923-02-10",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Munich University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "In 1895, Wilhelm Röntgen studied cathode radiation, which occurs when an electrical charge is applied to two metal plates inside a glass tube filled with rarefied gas. Although the apparatus was screened off, he noticed a faint light on light-sensitive screens that happened to be close by. Further investigations revealed that this was caused by a penetrating, previously unknown type of radiation. X-ray radiation became a powerful tool for physical experiments and examining the body's interior."
+      },
+      "facts_source_id": "wilhelm-conrad-rontgen-facts",
+      "role": {
+        "summary": "Experimentally discovered a penetrating, previously unknown radiation while studying cathode radiation.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "wilhelm-conrad-rontgen-facts",
+          "ceremony-speech",
+          "perspectives"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/summary/",
+          "path": "sources/nobel-prize-physics-1901-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "wilhelm-conrad-rontgen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "wilhelm-conrad-rontgen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/",
+          "path": "sources/wilhelm-conrad-rontgen-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/ceremony-speech/",
+          "path": "sources/physics-1901-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "perspectives",
+      "title": "Perspectives: A helping hand from the media",
+      "kind": "perspectives",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/perspectives/",
+          "path": "sources/physics-1901-perspectives-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "wilhelm-conrad-rontgen-nobel-lecture-availability",
+      "title": "Nobel Lecture availability",
+      "kind": "lecture-unavailable",
+      "priority": "P1",
+      "laureate_ids": [
+        "wilhelm-conrad-rontgen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/lecture/",
+          "path": "sources/wilhelm-conrad-rontgen-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The discovery of X-rays",
+    "one_liner": "Röntgen discovered a penetrating, previously unknown radiation while studying cathode radiation.",
+    "tags": [
+      "cathode-rays",
+      "radiation",
+      "x-rays"
+    ],
+    "sources": [
+      "wilhelm-conrad-rontgen-facts",
+      "ceremony-speech",
+      "perspectives"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "The discovery of X-rays",
+      "laureate_ids": [
+        "wilhelm-conrad-rontgen"
+      ],
+      "tags": [
+        "cathode-rays",
+        "radiation",
+        "x-rays"
+      ],
+      "story": {
+        "question": {
+          "text": "What caused a screened cathode-ray experiment to make a nearby light-sensitive screen glow?",
+          "sources": [
+            "wilhelm-conrad-rontgen-facts",
+            "perspectives"
+          ]
+        },
+        "advance": {
+          "text": "Röntgen established that the effect was caused by a penetrating, previously unknown type of radiation, which he called X-rays.",
+          "sources": [
+            "wilhelm-conrad-rontgen-facts",
+            "perspectives"
+          ]
+        },
+        "significance": {
+          "text": "The Academy highlighted X-rays’ ability to reveal otherwise hidden foreign bodies in the body on a photographic plate.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
