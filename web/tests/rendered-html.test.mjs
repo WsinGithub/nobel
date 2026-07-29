@@ -37,8 +37,8 @@ test("server-renders the Nobel research atlas", async () => {
   assert.match(html, /molecular-scale rooms/);
   assert.match(html, /class="card-tags"/);
   assert.match(html, /材料科学/);
-  assert.match(html, /多孔材料/);
   assert.match(html, /催化/);
+  assert.match(html, /主题索引/);
   assert.match(html, /概念 · 理论/);
   assert.match(html, /实验 · 实证/);
   assert.match(html, /工程 · 成熟/);

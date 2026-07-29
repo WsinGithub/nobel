@@ -41,7 +41,8 @@ docs/                         data-model documentation
 ```
 
 Web app 当前提供奖项浏览、横向比较、机构/国家排行、近似获奖年龄排行，以及
-基于 `config/topic-clusters.json` 受控词表的主题和实验方法聚类。未来的
+基于 `config/topic-taxonomy.json` 规范概念的研究领域、方法技术和问题应用索引。原始
+`display.tags` 保留为可审计的编辑关键词，前端只展示由规范映射生成的概念标签。未来的
 SQLite/PostgreSQL 查询层仍从 canonical JSON 重建，不取代原始数据。
 
 ## 验证

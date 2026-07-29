@@ -1,0 +1,857 @@
+{
+  "version": 1,
+  "axes": [
+    {
+      "id": "domain",
+      "label": "研究领域",
+      "description": "奖项主要研究的现象、对象或学科范围。"
+    },
+    {
+      "id": "method",
+      "label": "方法技术",
+      "description": "使发现、测量、操控或验证成为可能的方法与平台。"
+    },
+    {
+      "id": "application",
+      "label": "问题应用",
+      "description": "研究最终面向的现实问题、能力或应用场景。"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "physics",
+      "label": "Physics",
+      "label_zh": "物理学",
+      "axis": "domain",
+      "description": "尚未映射到更具体研究领域的物理学奖项。",
+      "priority": 0,
+      "categories": ["physics"],
+      "fallback": true
+    },
+    {
+      "id": "chemistry",
+      "label": "Chemistry",
+      "label_zh": "化学",
+      "axis": "domain",
+      "description": "尚未映射到更具体研究领域的化学奖项。",
+      "priority": 0,
+      "categories": ["chemistry"],
+      "fallback": true
+    },
+    {
+      "id": "biomedicine",
+      "label": "Physiology & Medicine",
+      "label_zh": "生理学与医学",
+      "axis": "domain",
+      "description": "尚未映射到更具体研究领域的生理学或医学奖项。",
+      "priority": 0,
+      "categories": ["medicine"],
+      "fallback": true
+    },
+    {
+      "id": "economic-sciences",
+      "label": "Economic Sciences",
+      "label_zh": "经济学",
+      "axis": "domain",
+      "description": "尚未映射到更具体研究领域的经济学奖项。",
+      "priority": 0,
+      "categories": ["economic-sciences"],
+      "fallback": true
+    },
+    {
+      "id": "quantum-physics",
+      "label": "Quantum Physics",
+      "label_zh": "量子物理",
+      "axis": "domain",
+      "description": "量子化、叠加、隧穿、纠缠以及量子系统的宏观表现。",
+      "priority": 98,
+      "match": {
+        "terms": ["quantum", "photoelectric"]
+      }
+    },
+    {
+      "id": "particle-physics",
+      "label": "Particle Physics",
+      "label_zh": "粒子物理",
+      "axis": "domain",
+      "description": "基本粒子、相互作用、宇宙射线以及粒子模型。",
+      "priority": 96,
+      "match": {
+        "tags": [
+          "particle-physics",
+          "elementary-particle-physics",
+          "elementary-particles",
+          "particle-resonances",
+          "quarks",
+          "charm-quark",
+          "lepton-physics",
+          "lepton-families",
+          "tau-lepton",
+          "neutrino",
+          "neutrinos",
+          "neutrino-oscillations",
+          "w-boson",
+          "z-boson",
+          "cosmic-rays"
+        ]
+      }
+    },
+    {
+      "id": "nuclear-physics",
+      "label": "Nuclear Physics",
+      "label_zh": "核物理",
+      "axis": "domain",
+      "description": "原子核、核反应、放射性、同位素以及核结构。",
+      "priority": 94,
+      "match": {
+        "tags": [
+          "nuclear-physics",
+          "nuclear-chemistry",
+          "nuclear-structure",
+          "nuclear-shell-model",
+          "nuclear-reactions",
+          "nuclear-fusion",
+          "nuclear-fission",
+          "nuclear-deformation",
+          "nuclear-transmutation",
+          "radioactivity",
+          "artificial-radioactivity",
+          "isotopes",
+          "radioisotopes",
+          "alpha-particles"
+        ]
+      }
+    },
+    {
+      "id": "atomic-optical-physics",
+      "label": "Atomic & Optical Physics",
+      "label_zh": "原子与光学物理",
+      "axis": "domain",
+      "description": "原子结构、光与物质相互作用、激光和精密原子操控。",
+      "priority": 88,
+      "match": {
+        "tags": [
+          "atomic-physics",
+          "atomic-structure",
+          "atomic-resolution",
+          "atomic-clocks",
+          "ultracold-atoms",
+          "optics",
+          "quantum-optics",
+          "nonlinear-optics",
+          "ultrafast-optics",
+          "laser-physics",
+          "laser-cooling",
+          "laser"
+        ]
+      }
+    },
+    {
+      "id": "condensed-matter-physics",
+      "label": "Condensed Matter Physics",
+      "label_zh": "凝聚态物理",
+      "axis": "domain",
+      "description": "固体、量子材料、超导、超流、半导体和集体现象。",
+      "priority": 86,
+      "match": {
+        "tags": [
+          "condensed-matter",
+          "solid-state-physics",
+          "materials-physics",
+          "superconductivity",
+          "superconducting-circuits",
+          "superfluidity",
+          "semiconductor-physics",
+          "semiconductor-heterostructures",
+          "semiconductors",
+          "quantum-hall-effect",
+          "fractional-quantum-hall-effect",
+          "graphene",
+          "magnetism",
+          "ferrimagnetism",
+          "antiferromagnetism",
+          "metal-insulator-transition"
+        ]
+      }
+    },
+    {
+      "id": "astrophysics-cosmology",
+      "label": "Astrophysics & Cosmology",
+      "label_zh": "天体物理与宇宙学",
+      "axis": "domain",
+      "description": "恒星、行星、黑洞、宇宙结构和引力现象。",
+      "priority": 95,
+      "match": {
+        "terms": ["astrophysics", "astronomy", "cosmology"],
+        "tags": [
+          "black-holes",
+          "exoplanets",
+          "neutron-stars",
+          "gravitational-waves",
+          "cosmic-microwave-background"
+        ]
+      }
+    },
+    {
+      "id": "physical-chemistry",
+      "label": "Physical Chemistry",
+      "label_zh": "物理化学",
+      "axis": "domain",
+      "description": "以热力学、动力学、量子与分子理论理解化学过程。",
+      "priority": 82,
+      "match": {
+        "tags": [
+          "physical-chemistry",
+          "chemical-kinetics",
+          "chemical-equilibrium",
+          "chemical-thermodynamics",
+          "thermodynamics",
+          "reaction-dynamics",
+          "reaction-rates",
+          "reaction-mechanisms",
+          "quantum-chemistry",
+          "molecular-orbitals",
+          "electron-transfer"
+        ]
+      }
+    },
+    {
+      "id": "organic-chemistry",
+      "label": "Organic Chemistry",
+      "label_zh": "有机化学",
+      "axis": "domain",
+      "description": "碳化合物的结构、反应、立体化学与高分子。",
+      "priority": 90,
+      "match": {
+        "tags": [
+          "organic-chemistry",
+          "stereochemistry",
+          "polymers",
+          "polymerization",
+          "polymer-solutions",
+          "natural-products",
+          "supramolecular-chemistry",
+          "macromolecular-chemistry",
+          "chemical-bond",
+          "chemical-bonding"
+        ]
+      }
+    },
+    {
+      "id": "materials-science",
+      "label": "Materials Science",
+      "label_zh": "材料科学",
+      "axis": "domain",
+      "description": "材料的结构、性质、设计与功能，包括纳米和多孔材料。",
+      "priority": 92,
+      "match": {
+        "tags": [
+          "materials-science",
+          "two-dimensional-materials",
+          "porous-materials",
+          "nanoscience",
+          "ceramic-materials",
+          "liquid-crystals",
+          "metal-complexes",
+          "organometallic-chemistry",
+          "conductive-polymers",
+          "quantum-dots"
+        ]
+      }
+    },
+    {
+      "id": "biochemistry-molecular-biology",
+      "label": "Biochemistry & Molecular Biology",
+      "label_zh": "生物化学与分子生物学",
+      "axis": "domain",
+      "description": "蛋白质、核酸、酶以及生命过程的分子基础。",
+      "priority": 94,
+      "match": {
+        "tags": [
+          "biochemistry",
+          "molecular-biology",
+          "protein-science",
+          "protein-structure",
+          "protein-chemistry",
+          "protein-synthesis",
+          "protein-folding",
+          "protein-misfolding",
+          "protein-degradation",
+          "enzymes",
+          "coenzymes",
+          "coenzyme-a",
+          "nucleic-acids",
+          "amino-acid-sequencing",
+          "molecular-recognition",
+          "biochemical-structures"
+        ]
+      }
+    },
+    {
+      "id": "cell-biology",
+      "label": "Cell Biology",
+      "label_zh": "细胞生物学",
+      "axis": "domain",
+      "description": "细胞结构、运输、信号、分裂、死亡与稳态。",
+      "priority": 92,
+      "match": {
+        "terms": ["cell", "cellular"],
+        "tags": [
+          "cell-biology",
+          "cell-signalling",
+          "cell-cycle",
+          "cell-division",
+          "programmed-cell-death",
+          "cellular-recycling",
+          "cell-membranes"
+        ]
+      }
+    },
+    {
+      "id": "genetics-genomics",
+      "label": "Genetics & Genomics",
+      "label_zh": "遗传学与基因组学",
+      "axis": "domain",
+      "description": "遗传信息、基因表达、基因组稳定性和遗传调控。",
+      "priority": 93,
+      "match": {
+        "terms": ["gene", "genetic", "genetics", "genome"],
+        "tags": [
+          "dna",
+          "rna",
+          "mrna",
+          "microrna",
+          "chromosomes",
+          "nucleic-acids",
+          "gene-regulation",
+          "gene-expression",
+          "molecular-genetics",
+          "genome-stability"
+        ]
+      }
+    },
+    {
+      "id": "immunology",
+      "label": "Immunology",
+      "label_zh": "免疫学",
+      "axis": "domain",
+      "description": "免疫识别、抗体、免疫细胞、耐受和免疫调节。",
+      "priority": 95,
+      "match": {
+        "terms": ["immune", "immunity", "immunology"],
+        "tags": [
+          "antibodies",
+          "adaptive-immunity",
+          "innate-immunity",
+          "t-cells",
+          "b-cells",
+          "lymphocytes",
+          "transplantation",
+          "immunological-tolerance",
+          "immune-tolerance"
+        ]
+      }
+    },
+    {
+      "id": "neuroscience",
+      "label": "Neuroscience",
+      "label_zh": "神经科学",
+      "axis": "domain",
+      "description": "神经元、突触、感知、脑功能和神经系统疾病。",
+      "priority": 94,
+      "match": {
+        "terms": ["neuro", "neuron", "neurons", "synapse", "synapses"],
+        "tags": [
+          "neuroscience",
+          "neurotransmission",
+          "neurotransmitters",
+          "nerve-impulses",
+          "nerve-conduction",
+          "vision",
+          "brain-localisation"
+        ]
+      }
+    },
+    {
+      "id": "physiology-metabolism",
+      "label": "Physiology & Metabolism",
+      "label_zh": "生理与代谢",
+      "axis": "domain",
+      "description": "器官功能、激素、营养、代谢、循环和呼吸。",
+      "priority": 78,
+      "match": {
+        "terms": ["physiology", "metabolism"],
+        "tags": [
+          "hormones",
+          "peptide-hormones",
+          "steroid-hormones",
+          "vitamins",
+          "digestion",
+          "circulation",
+          "respiration",
+          "cellular-respiration",
+          "oxygen-metabolism",
+          "muscle-physiology"
+        ]
+      }
+    },
+    {
+      "id": "infectious-disease",
+      "label": "Infectious Disease",
+      "label_zh": "传染病与微生物",
+      "axis": "domain",
+      "description": "细菌、病毒、寄生虫、感染机制和疾病传播。",
+      "priority": 96,
+      "match": {
+        "terms": ["virus", "viral", "bacteria", "bacterial"],
+        "tags": [
+          "infectious-disease",
+          "infectious-diseases",
+          "bacteriology",
+          "parasites",
+          "retroviruses",
+          "bacteriophages",
+          "helicobacter-pylori",
+          "human-papilloma-virus"
+        ]
+      }
+    },
+    {
+      "id": "development-reproduction",
+      "label": "Development & Reproduction",
+      "label_zh": "发育与生殖",
+      "axis": "domain",
+      "description": "胚胎发育、细胞命运、生殖机制与再生。",
+      "priority": 84,
+      "match": {
+        "tags": [
+          "developmental-biology",
+          "embryonic-development",
+          "experimental-embryology",
+          "embryonic-stem-cells",
+          "stem-cells",
+          "cell-reprogramming",
+          "regenerative-medicine",
+          "reproductive-medicine"
+        ]
+      }
+    },
+    {
+      "id": "macroeconomics-growth",
+      "label": "Macroeconomics & Growth",
+      "label_zh": "宏观经济与增长",
+      "axis": "domain",
+      "description": "经济增长、周期、通胀、就业和货币运行。",
+      "priority": 95,
+      "categories": ["economic-sciences"],
+      "match": {
+        "terms": ["macroeconomics", "growth", "inflation", "unemployment"],
+        "tags": [
+          "business-cycles",
+          "monetary-economics",
+          "monetary-theory",
+          "monetary-policy",
+          "growth-accounting"
+        ]
+      }
+    },
+    {
+      "id": "microeconomics-decision",
+      "label": "Microeconomics & Decision",
+      "label_zh": "微观经济与决策",
+      "axis": "domain",
+      "description": "选择、激励、博弈、契约、福利与市场行为。",
+      "priority": 86,
+      "categories": ["economic-sciences"],
+      "match": {
+        "terms": ["microeconomics", "decision", "choice"],
+        "tags": [
+          "game-theory",
+          "auction-theory",
+          "auctions",
+          "contract-theory",
+          "incomplete-contracts",
+          "behavioral-economics",
+          "welfare-economics",
+          "social-choice",
+          "incentives",
+          "public-choice"
+        ]
+      }
+    },
+    {
+      "id": "institutions-political-economy",
+      "label": "Institutions & Political Economy",
+      "label_zh": "制度与政治经济",
+      "axis": "domain",
+      "description": "制度、治理、产权、监管与政治经济关系。",
+      "priority": 94,
+      "categories": ["economic-sciences"],
+      "match": {
+        "terms": ["institutions", "governance"],
+        "tags": [
+          "political-economy",
+          "institutional-economics",
+          "property-rights",
+          "economics-of-regulation",
+          "corporate-governance",
+          "constitutional-economics"
+        ]
+      }
+    },
+    {
+      "id": "finance-markets",
+      "label": "Finance & Markets",
+      "label_zh": "金融与市场",
+      "axis": "domain",
+      "description": "资产定价、投资组合、银行、资本和市场运行。",
+      "priority": 90,
+      "categories": ["economic-sciences"],
+      "match": {
+        "terms": ["finance", "banking"],
+        "tags": [
+          "portfolio-theory",
+          "asset-pricing",
+          "financial-markets",
+          "corporate-finance",
+          "market-efficiency",
+          "capital-theory",
+          "capital-formation"
+        ]
+      }
+    },
+    {
+      "id": "econometrics-causal-inference",
+      "label": "Econometrics & Causal Inference",
+      "label_zh": "计量经济与因果识别",
+      "axis": "domain",
+      "description": "统计识别、因果推断、时间序列和经济测量。",
+      "priority": 93,
+      "categories": ["economic-sciences"],
+      "match": {
+        "terms": ["econometrics"],
+        "tags": [
+          "causal-inference",
+          "microeconometrics",
+          "time-series",
+          "economic-statistics",
+          "natural-experiments"
+        ]
+      }
+    },
+    {
+      "id": "trade-development-economics",
+      "label": "Trade & Development",
+      "label_zh": "贸易与发展经济",
+      "axis": "domain",
+      "description": "国际贸易、贫困、人力资本与经济发展。",
+      "priority": 88,
+      "categories": ["economic-sciences"],
+      "match": {
+        "tags": [
+          "international-trade",
+          "development-economics",
+          "economic-development",
+          "human-capital",
+          "poverty",
+          "international-capital-movements"
+        ]
+      }
+    },
+    {
+      "id": "spectroscopy-resonance",
+      "label": "Spectroscopy & Resonance",
+      "label_zh": "光谱与共振",
+      "axis": "method",
+      "description": "利用光谱、共振和频率响应识别物质与能级。",
+      "priority": 96,
+      "match": {
+        "terms": ["spectroscopy", "resonance"],
+        "tags": ["mass-spectrometry", "mass-spectrography"]
+      }
+    },
+    {
+      "id": "microscopy",
+      "label": "Microscopy",
+      "label_zh": "显微技术",
+      "axis": "method",
+      "description": "利用光、电子或扫描探针观察微观结构。",
+      "priority": 96,
+      "match": {
+        "terms": ["microscopy", "microscope", "ultramicroscopy"]
+      }
+    },
+    {
+      "id": "diffraction-structural-analysis",
+      "label": "Diffraction & Structural Analysis",
+      "label_zh": "衍射与结构分析",
+      "axis": "method",
+      "description": "通过衍射、晶体学和结构重建确定原子与分子结构。",
+      "priority": 95,
+      "match": {
+        "terms": ["diffraction", "crystallography"],
+        "tags": ["structure-determination"]
+      }
+    },
+    {
+      "id": "precision-measurement",
+      "label": "Precision Measurement",
+      "label_zh": "精密测量",
+      "axis": "method",
+      "description": "提高时间、频率、场、质量和微弱信号的测量精度。",
+      "priority": 90,
+      "match": {
+        "terms": ["measurement", "metrology"],
+        "tags": ["atomic-clocks", "optical-measurement"]
+      }
+    },
+    {
+      "id": "synthesis",
+      "label": "Synthesis",
+      "label_zh": "合成方法",
+      "axis": "method",
+      "description": "以可控路线构建分子、聚合物、材料或生物分子。",
+      "priority": 88,
+      "match": {
+        "terms": ["synthesis", "polymerization"],
+        "tags": ["chemical-reactions", "chain-reactions"]
+      }
+    },
+    {
+      "id": "catalysis",
+      "label": "Catalysis",
+      "label_zh": "催化",
+      "axis": "method",
+      "description": "通过催化剂和催化机制改变反应路径与效率。",
+      "priority": 94,
+      "match": {
+        "terms": ["catalysis", "catalytic", "catalyst"]
+      }
+    },
+    {
+      "id": "molecular-genetic-tools",
+      "label": "Molecular & Genetic Tools",
+      "label_zh": "分子与遗传工具",
+      "axis": "method",
+      "description": "测序、编辑、扩增和操控遗传或分子信息的工具。",
+      "priority": 92,
+      "match": {
+        "terms": ["sequencing"],
+        "tags": [
+          "genome-editing",
+          "genetic-scissors",
+          "genetic-engineering",
+          "site-directed-mutagenesis",
+          "recombinant-dna",
+          "restriction-enzymes",
+          "polymerase-chain-reaction",
+          "gene-targeting",
+          "dna-mapping"
+        ]
+      }
+    },
+    {
+      "id": "computation-ai",
+      "label": "Computation & AI",
+      "label_zh": "计算与人工智能",
+      "axis": "method",
+      "description": "以计算模型、机器学习和人工智能完成预测与设计。",
+      "priority": 94,
+      "match": {
+        "tags": [
+          "artificial-intelligence",
+          "machine-learning",
+          "neural-networks",
+          "computational-chemistry",
+          "molecular-modelling",
+          "computational-design"
+        ]
+      }
+    },
+    {
+      "id": "experiments-causal-methods",
+      "label": "Experiments & Causal Methods",
+      "label_zh": "实验与因果方法",
+      "axis": "method",
+      "description": "通过实验、自然实验与识别设计检验因果关系。",
+      "priority": 90,
+      "match": {
+        "tags": [
+          "experimental-economics",
+          "field-experiments",
+          "natural-experiments",
+          "causal-inference",
+          "randomized-controlled-trials"
+        ]
+      }
+    },
+    {
+      "id": "imaging",
+      "label": "Imaging",
+      "label_zh": "成像技术",
+      "axis": "method",
+      "description": "将空间、结构或功能信息转化为可解释图像。",
+      "priority": 91,
+      "match": {
+        "terms": ["imaging"],
+        "tags": ["mri", "computed-tomography", "digital-imaging"]
+      }
+    },
+    {
+      "id": "separation-analysis",
+      "label": "Separation & Analysis",
+      "label_zh": "分离与分析",
+      "axis": "method",
+      "description": "通过色谱、电泳、离心和微量分析分离与识别组分。",
+      "priority": 84,
+      "match": {
+        "tags": [
+          "chromatography",
+          "electrophoresis",
+          "ultracentrifugation",
+          "cell-fractionation",
+          "microanalysis"
+        ]
+      }
+    },
+    {
+      "id": "instrumentation-detection",
+      "label": "Instrumentation & Detection",
+      "label_zh": "仪器与探测",
+      "axis": "method",
+      "description": "为微弱信号、粒子或新现象构建探测器和实验装置。",
+      "priority": 86,
+      "match": {
+        "terms": ["detector", "instrumentation"],
+        "tags": [
+          "experimental-apparatus",
+          "cloud-chamber",
+          "cloud-chambers",
+          "particle-tracks",
+          "electronic-readout"
+        ]
+      }
+    },
+    {
+      "id": "medicine-therapeutics",
+      "label": "Medicine & Therapeutics",
+      "label_zh": "医学与治疗",
+      "axis": "application",
+      "description": "诊断、药物、手术、免疫治疗与临床能力。",
+      "priority": 94,
+      "match": {
+        "terms": ["therapy", "therapeutics"],
+        "tags": [
+          "drug-development",
+          "pharmacology",
+          "medical-imaging",
+          "regenerative-medicine",
+          "reproductive-medicine",
+          "cancer-immunotherapy",
+          "antibody-medicines",
+          "antibiotics",
+          "vaccines"
+        ]
+      }
+    },
+    {
+      "id": "materials-devices",
+      "label": "Materials & Devices",
+      "label_zh": "材料与器件",
+      "axis": "application",
+      "description": "把材料性质转化为器件、电子、传感或制造能力。",
+      "priority": 90,
+      "match": {
+        "tags": [
+          "solid-state-lighting",
+          "fiber-optics",
+          "integrated-circuits",
+          "semiconductor-heterostructures",
+          "magnetic-storage",
+          "molecular-electronics",
+          "two-dimensional-materials",
+          "ceramic-materials",
+          "conductive-polymers"
+        ]
+      }
+    },
+    {
+      "id": "energy-climate",
+      "label": "Energy & Climate",
+      "label_zh": "能源与气候",
+      "axis": "application",
+      "description": "能源转换、储存、气候系统与减排问题。",
+      "priority": 92,
+      "match": {
+        "terms": ["climate"],
+        "tags": [
+          "batteries",
+          "solar-cells",
+          "energy-storage",
+          "hydrogen-storage",
+          "carbon-capture",
+          "photosynthesis",
+          "atp-synthesis"
+        ]
+      }
+    },
+    {
+      "id": "information-communication",
+      "label": "Information & Communication",
+      "label_zh": "信息与通信",
+      "axis": "application",
+      "description": "通信、计算、信息处理和量子信息能力。",
+      "priority": 88,
+      "match": {
+        "tags": [
+          "telecommunications",
+          "fiber-optics",
+          "digital-imaging",
+          "information-theory",
+          "quantum-information",
+          "quantum-computing",
+          "integrated-circuits"
+        ]
+      }
+    },
+    {
+      "id": "food-agriculture",
+      "label": "Food & Agriculture",
+      "label_zh": "食物与农业",
+      "axis": "application",
+      "description": "农业生产、营养、粮食与相关生物过程。",
+      "priority": 82,
+      "match": {
+        "tags": [
+          "agriculture",
+          "food-production",
+          "plant-breeding",
+          "nitrogen-fixation",
+          "vitamins",
+          "soil-microorganisms"
+        ]
+      }
+    },
+    {
+      "id": "economic-policy-market-design",
+      "label": "Policy & Market Design",
+      "label_zh": "政策与市场设计",
+      "axis": "application",
+      "description": "将经济研究用于政策、监管、拍卖与市场机制设计。",
+      "priority": 91,
+      "categories": ["economic-sciences"],
+      "match": {
+        "terms": ["policy"],
+        "tags": [
+          "market-design",
+          "auction-theory",
+          "auctions",
+          "matching-markets",
+          "economics-of-regulation",
+          "mechanism-design",
+          "social-policy"
+        ]
+      }
+    }
+  ]
+}

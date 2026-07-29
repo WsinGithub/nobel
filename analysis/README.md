@@ -1,5 +1,9 @@
 # analysis
 
+- [Corpus mining memo — 2026-07-29](corpus-mining-2026-07-29.md): cohort
+  structure, role composition, geography, institutional concentration,
+  cross-category method migration, and a prioritized research backlog.
+
 这里保存可重新生成的统计表、关系网络、时间线和专题报告。分析结果应记录生成时间、输入版本和方法，不能反向充当规范数据的无来源证据。
 
 ## 当前研究清单

@@ -58,3 +58,39 @@ test("derived overview asset directory contains only referenced files", async ()
     .sort();
   assert.deepEqual(actual, expected);
 });
+
+test("reader catalog exposes normalized card concepts and three research lenses", async () => {
+  const catalog = await loadCatalog();
+  assert.deepEqual(
+    catalog.cluster_axes.map((axis) => axis.id),
+    ["domain", "method", "application"],
+  );
+
+  for (const prize of catalog.prizes) {
+    assert.ok(prize.display.tags.length >= 1);
+    assert.ok(prize.display.tags.length <= 3);
+    assert.equal(
+      prize.display.tags.filter((tag) => tag.role === "primary").length,
+      1,
+    );
+    assert.equal(prize.display.tags[0].axis, "domain");
+    for (const tag of prize.display.tags) {
+      assert.equal(typeof tag.id, "string");
+      assert.equal(typeof tag.label, "string");
+      assert.ok(["domain", "method", "application"].includes(tag.axis));
+      assert.ok(["primary", "supporting"].includes(tag.role));
+      assert.ok(catalog.clusters.some((cluster) => cluster.id === tag.id));
+    }
+  }
+});
+
+test("statistical concept relations are identified as co-occurrence", async () => {
+  const catalog = await loadCatalog();
+  for (const cluster of catalog.clusters) {
+    for (const relation of cluster.related) {
+      assert.equal(relation.relation, "co-occurrence");
+      assert.ok(relation.shared_prize_count >= 2);
+      assert.notEqual(relation.id, cluster.id);
+    }
+  }
+});

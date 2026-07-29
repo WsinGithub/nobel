@@ -36,10 +36,18 @@ type DisplayFigure = {
   credit: string;
 };
 
+type ConceptTag = {
+  id: string;
+  label: string;
+  label_en: string;
+  axis: "domain" | "method" | "application";
+  role: "primary" | "supporting";
+};
+
 type PrizeDisplay = {
   label: string;
   one_liner: string;
-  tags: string[];
+  tags: ConceptTag[];
   figure?: DisplayFigure;
 };
 
@@ -82,6 +90,7 @@ type Prize = {
   year: number;
   title: string;
   display: PrizeDisplay;
+  search_keywords: string[];
   statement: string;
   motivations: string[];
   laureates: Laureate[];
@@ -106,23 +115,31 @@ type AgeRank = {
   age: number;
 };
 
-type ClusterChild = {
+type ClusterAxis = {
   id: string;
   label: string;
-  aliases: string[];
-  prize_ids: string[];
-  prize_count: number;
+  description: string;
+};
+
+type ClusterRelated = {
+  id: string;
+  label: string;
+  axis: string;
+  shared_prize_count: number;
+  relation: "co-occurrence";
 };
 
 type Cluster = {
   id: string;
   label: string;
-  kind: string;
+  label_en: string;
+  axis: "domain" | "method" | "application";
   description: string;
+  fallback: boolean;
   prize_ids: string[];
   prize_count: number;
   prize_titles: string[];
-  children: ClusterChild[];
+  related: ClusterRelated[];
 };
 
 export type Catalog = {
@@ -150,6 +167,7 @@ export type Catalog = {
     age_method: string;
   };
   clusters: Cluster[];
+  cluster_axes: ClusterAxis[];
 };
 
 type View = "browse" | "compare" | "insights" | "clusters";
@@ -158,7 +176,7 @@ const viewLabels: { id: View; label: string; index: string }[] = [
   { id: "browse", label: "浏览奖项", index: "01" },
   { id: "compare", label: "横向比较", index: "02" },
   { id: "insights", label: "统计洞察", index: "03" },
-  { id: "clusters", label: "主题聚类", index: "04" },
+  { id: "clusters", label: "主题索引", index: "04" },
 ];
 
 const countryNames: Record<string, string> = {
@@ -184,39 +202,6 @@ const roleTagLabels: Record<string, string> = {
 
 function roleTagLabel(tag: string) {
   return roleTagLabels[tag] ?? tag.replaceAll("-", " ");
-}
-
-const topicTagLabels: Record<string, string> = {
-  "organic-chemistry": "有机化学",
-  synthesis: "合成方法",
-  catalysis: "催化",
-  "surface-science": "表面科学",
-  "protein-science": "蛋白质科学",
-  "artificial-intelligence": "人工智能",
-  "materials-science": "材料科学",
-  "porous-materials": "多孔材料",
-  immunology: "免疫学",
-  antibodies: "抗体",
-  biotechnology: "生物技术",
-  "regulatory-t-cells": "调节性 T 细胞",
-  "immune-tolerance": "免疫耐受",
-  "quantum-physics": "量子物理",
-  light: "光",
-  electrons: "电子",
-  "superconducting-circuits": "超导电路",
-  innovation: "创新",
-  "technological-progress": "技术进步",
-  "economic-growth": "经济增长",
-};
-
-function topicTagLabel(tag: string) {
-  return (
-    topicTagLabels[tag] ??
-    tag
-      .split("-")
-      .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
-      .join(" ")
-  );
 }
 
 function sourceLabel(kind: string) {
@@ -274,33 +259,45 @@ function PrizeCard({
   selected,
   onSelect,
   onPreload,
+  onOpenConcept,
 }: {
   prize: Prize;
   selected: boolean;
   onSelect: () => void;
   onPreload: () => void;
+  onOpenConcept: (id: string) => void;
 }) {
   return (
-    <button
-      aria-pressed={selected}
-      className={`prize-card${selected ? " selected" : ""}`}
-      onFocus={onPreload}
-      onClick={onSelect}
-      onPointerEnter={onPreload}
-      type="button"
-    >
-      <div className="card-meta">
-        <span className="year">{prize.year}</span>
-        <span>{prize.category_label}</span>
-      </div>
-      <h3>{prize.display.label}</h3>
-      <p>{prize.display.one_liner}</p>
+    <article className={`prize-card${selected ? " selected" : ""}`}>
+      <button
+        aria-pressed={selected}
+        className="prize-card-select"
+        onFocus={onPreload}
+        onClick={onSelect}
+        onPointerEnter={onPreload}
+        type="button"
+      >
+        <div className="card-meta">
+          <span className="year">{prize.year}</span>
+          <span>{prize.category_label}</span>
+        </div>
+        <h3>{prize.display.label}</h3>
+        <p>{prize.display.one_liner}</p>
+      </button>
       <div className="card-tags" aria-label="奖项主题">
-        {prize.display.tags.slice(0, 3).map((tag) => (
-          <span key={tag}>{topicTagLabel(tag)}</span>
+        {prize.display.tags.map((tag) => (
+          <button
+            className={tag.role === "primary" ? "primary" : ""}
+            key={tag.id}
+            onClick={() => onOpenConcept(tag.id)}
+            title={`${tag.label_en} · 打开主题索引`}
+            type="button"
+          >
+            {tag.label}
+          </button>
         ))}
       </div>
-    </button>
+    </article>
   );
 }
 
@@ -376,7 +373,13 @@ function OverviewFigure({ figure }: { figure: DisplayFigure }) {
   );
 }
 
-function Dossier({ prize }: { prize: Prize }) {
+function Dossier({
+  prize,
+  onOpenConcept,
+}: {
+  prize: Prize;
+  onOpenConcept: (id: string) => void;
+}) {
   const [selectedWorkKey, setSelectedWorkKey] = useState(
     `${prize.id}:${prize.laureates[0]?.id ?? ""}`,
   );
@@ -419,7 +422,15 @@ function Dossier({ prize }: { prize: Prize }) {
           {prize.display.tags.length > 0 && (
             <div className="overview-tags">
               {prize.display.tags.map((tag) => (
-                <span key={tag}>{topicTagLabel(tag)}</span>
+                <button
+                  className={tag.role === "primary" ? "primary" : ""}
+                  key={tag.id}
+                  onClick={() => onOpenConcept(tag.id)}
+                  title={`${tag.label_en} · 打开主题索引`}
+                  type="button"
+                >
+                  {tag.label}
+                </button>
               ))}
             </div>
           )}
@@ -872,53 +883,132 @@ function ClustersView({
   const cluster =
     catalog.clusters.find((item) => item.id === selectedCluster) ??
     catalog.clusters[0];
+  const activeAxis =
+    catalog.cluster_axes.find((item) => item.id === cluster.axis) ??
+    catalog.cluster_axes[0];
+  const axisClusters = catalog.clusters.filter(
+    (item) =>
+      item.axis === activeAxis.id &&
+      !item.fallback &&
+      item.prize_count > 0,
+  );
   const prizes = cluster.prize_ids
     .map((id) => catalog.prizes.find((prize) => prize.id === id))
     .filter((prize): prize is Prize => Boolean(prize));
+
+  const selectAxis = (axisId: string) => {
+    const next =
+      catalog.clusters.find(
+        (item) =>
+          item.axis === axisId &&
+          !item.fallback &&
+          item.prize_count > 0,
+      ) ?? catalog.clusters.find((item) => item.axis === axisId);
+    if (next) setSelectedCluster(next.id);
+  };
+
+  const selectRelated = (id: string) => {
+    setSelectedCluster(id);
+    requestAnimationFrame(() =>
+      document
+        .getElementById("concept-detail")
+        ?.scrollIntoView({ block: "start" }),
+    );
+  };
 
   return (
     <>
       <div className="view-heading">
         <div>
-          <span className="section-kicker">Controlled vocabulary</span>
-          <h2>主题与技术聚类</h2>
+          <span className="section-kicker">Research lenses</span>
+          <h2>按研究视角探索奖项</h2>
         </div>
         <p>
-          当前采用可审查的词表匹配；未来可替换为人工标注、embedding
-          或聚类模型。
+          原始编辑标签保留用于搜索与审计；这里展示经过规范化的粗粒度概念。
+          同一奖项可以同时出现在多个研究视角中。
         </p>
       </div>
+
+      <nav className="cluster-lenses" aria-label="主题研究视角">
+        {catalog.cluster_axes.map((axis) => {
+          const conceptCount = catalog.clusters.filter(
+            (item) =>
+              item.axis === axis.id &&
+              !item.fallback &&
+              item.prize_count > 0,
+          ).length;
+          return (
+            <button
+              aria-pressed={axis.id === activeAxis.id}
+              className={axis.id === activeAxis.id ? "active" : ""}
+              key={axis.id}
+              onClick={() => selectAxis(axis.id)}
+              type="button"
+            >
+              <span>{axis.label}</span>
+              <small>{conceptCount} 个概念</small>
+            </button>
+          );
+        })}
+      </nav>
+
+      <div className="cluster-axis-intro">
+        <span>{activeAxis.label}</span>
+        <p>{activeAxis.description}</p>
+      </div>
+
       <div className="cluster-grid">
-        {catalog.clusters.map((item) => (
+        {axisClusters.map((item) => (
           <button
             className={`cluster-card${
               item.id === cluster.id ? " active" : ""
-            }${item.prize_count === 0 ? " empty" : ""}`}
+            }`}
             key={item.id}
             onClick={() => setSelectedCluster(item.id)}
             type="button"
           >
-            <span className="cluster-kind">{item.kind}</span>
+            <span className="cluster-kind">{item.label_en}</span>
             <h3>{item.label}</h3>
             <p>{item.description}</p>
-            {item.children.length > 0 && (
-              <div className="child-tags">
-                {item.children.map((child) => (
-                  <span key={child.id}>
-                    {child.label} · {child.prize_count}
-                  </span>
-                ))}
-              </div>
-            )}
             <div className="cluster-footer">
-              <span>{item.prize_count} matched prizes</span>
-              <span>{item.prize_count ? "Explore →" : "Vocabulary ready"}</span>
+              <span>{item.prize_count} 个奖项</span>
+              <span>查看 →</span>
             </div>
           </button>
         ))}
       </div>
-      <section className="cluster-results">
-        <h3>{cluster.label}</h3>
+
+      <section className="cluster-results" id="concept-detail">
+        <header className="cluster-results-header">
+          <div>
+            <span className="section-kicker">{cluster.label_en}</span>
+            <h3>{cluster.label}</h3>
+            <p>{cluster.description}</p>
+          </div>
+          <strong>{cluster.prize_count}</strong>
+        </header>
+
+        {cluster.related.length > 0 && (
+          <div className="related-track">
+            <div className="related-track-label">
+              <span>统计关联</span>
+              <small>共同出现不代表语义或因果关系</small>
+            </div>
+            <div className="related-track-items">
+              {cluster.related.map((related) => (
+                <button
+                  key={related.id}
+                  onClick={() => selectRelated(related.id)}
+                  type="button"
+                >
+                  <span>{related.label}</span>
+                  <small>{related.shared_prize_count} 项共同出现</small>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
         {prizes.length > 0 ? (
           <div className="cluster-prizes">
             {prizes.map((prize) => (
@@ -936,9 +1026,7 @@ function ClustersView({
             ))}
           </div>
         ) : (
-          <div className="empty-state">
-            词表已准备，但当前 {catalog.stats.prizes} 个试点奖项中尚无文本匹配。录入相关奖项后会自动出现。
-          </div>
+          <div className="empty-state">当前没有映射到这个概念的奖项。</div>
         )}
       </section>
     </>
@@ -961,8 +1049,9 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     ),
   );
   const [selectedCluster, setSelectedCluster] = useState(
-    catalog.clusters.find((cluster) => cluster.prize_count > 0)?.id ??
-      catalog.clusters[0].id,
+    catalog.clusters.find(
+      (cluster) => !cluster.fallback && cluster.prize_count > 0,
+    )?.id ?? catalog.clusters[0].id,
   );
 
   useEffect(() => {
@@ -1011,7 +1100,12 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
           prize.title,
           prize.display.label,
           prize.display.one_liner,
-          ...prize.display.tags,
+          ...prize.display.tags.flatMap((tag) => [
+            tag.id,
+            tag.label,
+            tag.label_en,
+          ]),
+          ...prize.search_keywords,
           prize.statement,
           ...prize.motivations,
           ...prize.laureates.flatMap((laureate) => [
@@ -1062,6 +1156,17 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     setView("browse");
     requestAnimationFrame(() =>
       document.getElementById("dossier")?.scrollIntoView({ block: "start" }),
+    );
+  };
+
+  const openConcept = (id: string) => {
+    if (!catalog.clusters.some((cluster) => cluster.id === id)) return;
+    setSelectedCluster(id);
+    setView("clusters");
+    requestAnimationFrame(() =>
+      document
+        .getElementById("concept-detail")
+        ?.scrollIntoView({ block: "start" }),
     );
   };
 
@@ -1249,6 +1354,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                     filteredPrizes.map((prize) => (
                       <PrizeCard
                         key={prize.id}
+                        onOpenConcept={openConcept}
                         onPreload={() =>
                           preloadFigure(prize.display.figure?.src)
                         }
@@ -1262,7 +1368,10 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                   )}
                 </div>
                 {selectedPrize ? (
-                  <Dossier prize={selectedPrize} />
+                  <Dossier
+                    onOpenConcept={openConcept}
+                    prize={selectedPrize}
+                  />
                 ) : (
                   <div className="empty-state">调整筛选条件以浏览奖项。</div>
                 )}

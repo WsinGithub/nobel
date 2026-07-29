@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PRIZE_ROOT = ROOT / "prizes"
-CLUSTER_PATH = ROOT / "config" / "topic-clusters.json"
+TAXONOMY_PATH = ROOT / "config" / "topic-taxonomy.json"
 OUTPUT_PATH = ROOT / "web" / "app" / "data" / "catalog.json"
 PUBLIC_ASSET_ROOT = ROOT / "web" / "public" / "prize-assets"
 
@@ -30,41 +30,6 @@ def unique(values):
     return list(dict.fromkeys(values))
 
 
-def searchable_text(record: dict) -> str:
-    values: list[str] = [
-        record["title"],
-        record["summary"]["statement"],
-    ]
-    display = record.get("display", {})
-    values.extend(
-        [
-            display.get("label", ""),
-            display.get("one_liner", ""),
-            *display.get("tags", []),
-        ]
-    )
-    for laureate in record["laureates"]:
-        role = laureate.get("role", {})
-        values.extend(
-            [
-                laureate["name"],
-                laureate["motivation"],
-                laureate["work"]["official_text"],
-                role.get("summary", ""),
-                *role.get("tags", []),
-            ]
-        )
-    for contribution in record.get("contributions", []):
-        values.append(contribution["title"])
-        story = contribution.get("story", {})
-        for key in ("question", "advance", "significance"):
-            if key in story:
-                values.append(story[key]["text"])
-        for item in story.get("validation", []):
-            values.append(item["text"])
-    return "\n".join(values).casefold()
-
-
 def source_view(source: dict) -> dict:
     return {
         "id": source["id"],
@@ -82,7 +47,7 @@ def source_view(source: dict) -> dict:
     }
 
 
-def display_view(record: dict) -> dict:
+def display_view(record: dict, concept_tags: list[dict]) -> dict:
     display = record.get(
         "display",
         {
@@ -93,7 +58,7 @@ def display_view(record: dict) -> dict:
     result = {
         "label": display["label"],
         "one_liner": display["one_liner"],
-        "tags": display.get("tags", []),
+        "tags": concept_tags,
     }
     figure = display.get("figure")
     if figure:
@@ -123,19 +88,73 @@ def display_view(record: dict) -> dict:
     return result
 
 
-def prize_view(record: dict) -> dict:
+def prize_view(
+    record: dict,
+    concept_assignments: list[dict],
+    concepts_by_id: dict[str, dict],
+) -> dict:
     motivations = unique(
         laureate["motivation"] for laureate in record["laureates"]
     )
     sources = [source_view(source) for source in record["sources"]]
     slides = [source for source in sources if source["kind"] == "lecture-slides"]
+    matched_concepts = [
+        concepts_by_id[assignment["concept_id"]]
+        for assignment in concept_assignments
+    ]
+    domain_concepts = sorted(
+        (
+            concept
+            for concept in matched_concepts
+            if concept["axis"] == "domain"
+        ),
+        key=lambda concept: (
+            concept.get("fallback", False),
+            -concept.get("priority", 0),
+            concept["id"],
+        ),
+    )
+    method_concepts = sorted(
+        (
+            concept
+            for concept in matched_concepts
+            if concept["axis"] == "method"
+        ),
+        key=lambda concept: (-concept.get("priority", 0), concept["id"]),
+    )
+    application_concepts = sorted(
+        (
+            concept
+            for concept in matched_concepts
+            if concept["axis"] == "application"
+        ),
+        key=lambda concept: (-concept.get("priority", 0), concept["id"]),
+    )
+    card_concepts = []
+    if domain_concepts:
+        card_concepts.append(("primary", domain_concepts[0]))
+    if method_concepts:
+        card_concepts.append(("supporting", method_concepts[0]))
+    if application_concepts:
+        card_concepts.append(("supporting", application_concepts[0]))
+    concept_tags = [
+        {
+            "id": concept["id"],
+            "label": concept["label_zh"],
+            "label_en": concept["label"],
+            "axis": concept["axis"],
+            "role": role,
+        }
+        for role, concept in card_concepts
+    ]
     return {
         "id": record["id"],
         "category": record["category"],
         "category_label": CATEGORY_LABELS[record["category"]],
         "year": record["year"],
         "title": record["title"],
-        "display": display_view(record),
+        "display": display_view(record, concept_tags),
+        "search_keywords": record.get("display", {}).get("tags", []),
         "statement": record["summary"]["statement"],
         "motivations": motivations,
         "laureates": [
@@ -188,47 +207,139 @@ def prune_unused_public_assets(prizes: list[dict]) -> None:
             path.unlink()
 
 
-def build_clusters(records: list[dict], prize_views: list[dict]) -> list[dict]:
-    taxonomy = load_json(CLUSTER_PATH)["clusters"]
-    text_by_id = {record["id"]: searchable_text(record) for record in records}
+def tag_contains_term(tag: str, term: str) -> bool:
+    """Match a complete hyphen-delimited term inside a raw display tag."""
+    tag_value = f"-{tag.casefold()}-"
+    term_value = f"-{term.casefold().strip('-')}-"
+    return term_value in tag_value
+
+
+def concept_evidence(record: dict, concept: dict) -> list[dict]:
+    categories = concept.get("categories")
+    if categories and record["category"] not in categories:
+        return []
+    if concept.get("fallback"):
+        return [{"kind": "category", "value": record["category"]}]
+
+    raw_tags = record.get("display", {}).get("tags", [])
+    rules = concept.get("match", {})
+    exact_tags = {tag.casefold() for tag in rules.get("tags", [])}
+    terms = [term.casefold() for term in rules.get("terms", [])]
+    evidence = []
+    for raw_tag in raw_tags:
+        normalized = raw_tag.casefold()
+        if normalized in exact_tags:
+            evidence.append({"kind": "tag", "value": raw_tag})
+            continue
+        for term in terms:
+            if tag_contains_term(normalized, term):
+                evidence.append(
+                    {
+                        "kind": "term",
+                        "value": raw_tag,
+                        "term": term,
+                    }
+                )
+                break
+    return evidence
+
+
+def assign_concepts(records: list[dict], taxonomy: dict) -> dict[str, list[dict]]:
+    assignments: dict[str, list[dict]] = {}
+    for record in records:
+        prize_assignments = []
+        for concept in taxonomy["concepts"]:
+            evidence = concept_evidence(record, concept)
+            if evidence:
+                prize_assignments.append(
+                    {
+                        "concept_id": concept["id"],
+                        "evidence": evidence,
+                    }
+                )
+        assignments[record["id"]] = prize_assignments
+    return assignments
+
+
+def build_clusters(
+    prize_views: list[dict],
+    taxonomy: dict,
+    assignments: dict[str, list[dict]],
+) -> list[dict]:
     title_by_id = {
         prize["id"]: prize["display"]["label"] for prize in prize_views
     }
+    prize_ids_by_concept: dict[str, list[str]] = {
+        concept["id"]: [] for concept in taxonomy["concepts"]
+    }
+    for prize_id, prize_assignments in assignments.items():
+        for assignment in prize_assignments:
+            prize_ids_by_concept[assignment["concept_id"]].append(prize_id)
+
+    non_fallback_ids = {
+        concept["id"]
+        for concept in taxonomy["concepts"]
+        if not concept.get("fallback")
+    }
+    co_occurrence: dict[tuple[str, str], int] = {}
+    for prize_assignments in assignments.values():
+        concept_ids = sorted(
+            {
+                assignment["concept_id"]
+                for assignment in prize_assignments
+                if assignment["concept_id"] in non_fallback_ids
+            }
+        )
+        for index, source_id in enumerate(concept_ids):
+            for target_id in concept_ids[index + 1 :]:
+                pair = (source_id, target_id)
+                co_occurrence[pair] = co_occurrence.get(pair, 0) + 1
+
+    concepts_by_id = {
+        concept["id"]: concept for concept in taxonomy["concepts"]
+    }
     clusters = []
-    for cluster in taxonomy:
-        terms = [term.casefold() for term in cluster["terms"]]
-        prize_ids = [
-            prize_id
-            for prize_id, text in text_by_id.items()
-            if any(term in text for term in terms)
-        ]
-        children = []
-        for child in cluster.get("children", []):
-            aliases = [alias.casefold() for alias in child["aliases"]]
-            child_prize_ids = [
-                prize_id
-                for prize_id, text in text_by_id.items()
-                if any(alias in text for alias in aliases)
-            ]
-            children.append(
-                {
-                    **child,
-                    "prize_ids": child_prize_ids,
-                    "prize_count": len(child_prize_ids),
-                }
+    for concept in taxonomy["concepts"]:
+        prize_ids = prize_ids_by_concept[concept["id"]]
+        related = []
+        if not concept.get("fallback"):
+            for (source_id, target_id), shared_count in co_occurrence.items():
+                if shared_count < 2 or concept["id"] not in (
+                    source_id,
+                    target_id,
+                ):
+                    continue
+                related_id = (
+                    target_id if source_id == concept["id"] else source_id
+                )
+                related_concept = concepts_by_id[related_id]
+                related.append(
+                    {
+                        "id": related_id,
+                        "label": related_concept["label_zh"],
+                        "axis": related_concept["axis"],
+                        "shared_prize_count": shared_count,
+                        "relation": "co-occurrence",
+                    }
+                )
+        related.sort(
+            key=lambda item: (
+                -item["shared_prize_count"],
+                item["label"],
             )
-            prize_ids.extend(child_prize_ids)
-        prize_ids = unique(prize_ids)
+        )
         clusters.append(
             {
-                "id": cluster["id"],
-                "label": cluster["label"],
-                "kind": cluster["kind"],
-                "description": cluster["description"],
+                "id": concept["id"],
+                "label": concept["label_zh"],
+                "label_en": concept["label"],
+                "axis": concept["axis"],
+                "description": concept["description"],
+                "fallback": concept.get("fallback", False),
                 "prize_ids": prize_ids,
                 "prize_count": len(prize_ids),
                 "prize_titles": [title_by_id[prize_id] for prize_id in prize_ids],
-                "children": children,
+                "related": related[:8],
             }
         )
     return clusters
@@ -298,8 +409,20 @@ def build_rankings(prizes: list[dict]) -> dict:
 def main() -> None:
     record_paths = sorted(PRIZE_ROOT.glob("*/*/prize.json"))
     records = [load_json(path) for path in record_paths]
+    taxonomy = load_json(TAXONOMY_PATH)
+    concepts_by_id = {
+        concept["id"]: concept for concept in taxonomy["concepts"]
+    }
+    concept_assignments = assign_concepts(records, taxonomy)
     prizes = sorted(
-        [prize_view(record) for record in records],
+        [
+            prize_view(
+                record,
+                concept_assignments[record["id"]],
+                concepts_by_id,
+            )
+            for record in records
+        ],
         key=lambda prize: (-prize["year"], prize["category"]),
     )
     prune_unused_public_assets(prizes)
@@ -317,8 +440,9 @@ def main() -> None:
             ),
             "age": "Approximate age uses prize year minus birth year.",
             "clusters": (
-                "Controlled vocabulary terms are matched against canonical "
-                "Summary, Facts Work, motivations, and contribution text."
+                "Raw editorial tags are mapped to a reviewed, coarse-grained "
+                "topic taxonomy. Co-occurrence links are derived separately "
+                "and do not imply a semantic or causal relationship."
             ),
         },
         "stats": {
@@ -335,7 +459,12 @@ def main() -> None:
         ],
         "prizes": prizes,
         "rankings": build_rankings(prizes),
-        "clusters": build_clusters(records, prizes),
+        "cluster_axes": taxonomy["axes"],
+        "clusters": build_clusters(
+            prizes,
+            taxonomy,
+            concept_assignments,
+        ),
     }
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     output = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
@@ -343,10 +472,12 @@ def main() -> None:
         not OUTPUT_PATH.exists()
         or OUTPUT_PATH.read_text(encoding="utf-8") != output
     ):
-        OUTPUT_PATH.write_text(output, encoding="utf-8")
+        temporary_output = OUTPUT_PATH.with_suffix(".json.tmp")
+        temporary_output.write_text(output, encoding="utf-8")
+        temporary_output.replace(OUTPUT_PATH)
     print(
         f"Wrote {OUTPUT_PATH.relative_to(ROOT)} with "
-        f"{len(prizes)} prizes and {len(catalog['clusters'])} clusters."
+        f"{len(prizes)} prizes and {len(catalog['clusters'])} concepts."
     )
 
 
