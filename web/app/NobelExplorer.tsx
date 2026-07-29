@@ -172,12 +172,69 @@ export type Catalog = {
 
 type View = "browse" | "compare" | "insights" | "clusters";
 
+type AtlasRoute = {
+  view: View;
+  selectedId: string;
+  selectedCluster: string;
+};
+
+const atlasHistoryKey = "nobelAtlas";
+
 const viewLabels: { id: View; label: string; index: string }[] = [
   { id: "browse", label: "浏览奖项", index: "01" },
   { id: "compare", label: "横向比较", index: "02" },
   { id: "insights", label: "统计洞察", index: "03" },
   { id: "clusters", label: "主题索引", index: "04" },
 ];
+
+function isView(value: string | null): value is View {
+  return viewLabels.some((item) => item.id === value);
+}
+
+function atlasUrl(route: AtlasRoute) {
+  const url = new URL(window.location.href);
+  url.searchParams.set("view", route.view);
+  url.searchParams.delete("prize");
+  url.searchParams.delete("concept");
+  url.hash = "";
+
+  if (route.view === "browse") {
+    url.searchParams.set("prize", route.selectedId);
+  } else if (route.view === "clusters") {
+    url.searchParams.set("concept", route.selectedCluster);
+  }
+
+  return `${url.pathname}${url.search}`;
+}
+
+function atlasRouteFromLocation(
+  catalog: Catalog,
+  fallback: AtlasRoute,
+): AtlasRoute {
+  const params = new URLSearchParams(window.location.search);
+  const viewParam = params.get("view");
+  const prizeParam = params.get("prize");
+  const conceptParam = params.get("concept");
+  const selectedId = catalog.prizes.some(
+    (prize) => prize.id === prizeParam,
+  )
+    ? prizeParam!
+    : fallback.selectedId;
+  const selectedCluster = catalog.clusters.some(
+    (cluster) => cluster.id === conceptParam,
+  )
+    ? conceptParam!
+    : fallback.selectedCluster;
+  const view = isView(viewParam)
+    ? viewParam
+    : conceptParam
+      ? "clusters"
+      : prizeParam
+        ? "browse"
+        : fallback.view;
+
+  return { view, selectedId, selectedCluster };
+}
 
 const countryNames: Record<string, string> = {
   AR: "Argentina",
@@ -960,6 +1017,7 @@ function ClustersView({
       <div className="cluster-grid">
         {axisClusters.map((item) => (
           <button
+            aria-pressed={item.id === cluster.id}
             className={`cluster-card${
               item.id === cluster.id ? " active" : ""
             }`}
@@ -1034,25 +1092,127 @@ function ClustersView({
 }
 
 export function NobelExplorer({ catalog }: { catalog: Catalog }) {
+  const defaultPrizeId =
+    catalog.prizes.find((prize) => prize.id === "chemistry/2025")?.id ??
+    catalog.prizes[0].id;
+  const defaultClusterId =
+    catalog.clusters.find(
+      (cluster) => !cluster.fallback && cluster.prize_count > 0,
+    )?.id ?? catalog.clusters[0].id;
+
   const [view, setView] = useState<View>("browse");
   const [railCollapsed, setRailCollapsed] = useState(false);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
   const [sort, setSort] = useState("newest");
-  const [selectedId, setSelectedId] = useState(
-    catalog.prizes.find((prize) => prize.id === "chemistry/2025")?.id ??
-      catalog.prizes[0].id,
-  );
+  const [selectedId, setSelectedId] = useState(defaultPrizeId);
   const [compareIds, setCompareIds] = useState(
     ["chemistry/2025", "medicine/2025", "physics/2025"].filter((id) =>
       catalog.prizes.some((prize) => prize.id === id),
     ),
   );
-  const [selectedCluster, setSelectedCluster] = useState(
-    catalog.clusters.find(
-      (cluster) => !cluster.fallback && cluster.prize_count > 0,
-    )?.id ?? catalog.clusters[0].id,
-  );
+  const [selectedCluster, setSelectedCluster] =
+    useState(defaultClusterId);
+  const routeRef = useRef<AtlasRoute>({
+    view: "browse",
+    selectedId: defaultPrizeId,
+    selectedCluster: defaultClusterId,
+  });
+  const historyReadyRef = useRef(false);
+  const restoringHistoryRef = useRef(false);
+
+  useEffect(() => {
+    routeRef.current = { view, selectedId, selectedCluster };
+  }, [selectedCluster, selectedId, view]);
+
+  useEffect(() => {
+    const originalScrollRestoration = window.history.scrollRestoration;
+    let scrollFrame: number | undefined;
+    let restoreFrame: number | undefined;
+    let settleFrame: number | undefined;
+
+    const historyRecord = (state: unknown) =>
+      state && typeof state === "object"
+        ? (state as Record<string, unknown>)
+        : {};
+
+    const storedScrollY = (state: unknown) => {
+      const atlasState = historyRecord(state)[atlasHistoryKey];
+      if (!atlasState || typeof atlasState !== "object") return 0;
+      const scrollY = (atlasState as Record<string, unknown>).scrollY;
+      return typeof scrollY === "number" ? scrollY : 0;
+    };
+
+    const applyRoute = (route: AtlasRoute) => {
+      routeRef.current = route;
+      setView(route.view);
+      setSelectedId(route.selectedId);
+      setSelectedCluster(route.selectedCluster);
+    };
+
+    const restoreRoute = (event: PopStateEvent) => {
+      restoringHistoryRef.current = true;
+      applyRoute(atlasRouteFromLocation(catalog, routeRef.current));
+      const scrollY = storedScrollY(event.state);
+      restoreFrame = window.requestAnimationFrame(() => {
+        settleFrame = window.requestAnimationFrame(() => {
+          window.scrollTo({ top: scrollY, behavior: "auto" });
+          restoringHistoryRef.current = false;
+        });
+      });
+    };
+
+    const initial = atlasRouteFromLocation(catalog, routeRef.current);
+    applyRoute(initial);
+    window.history.scrollRestoration = "manual";
+    window.history.replaceState(
+      {
+        ...historyRecord(window.history.state),
+        [atlasHistoryKey]: { scrollY: window.scrollY },
+      },
+      "",
+      atlasUrl(initial),
+    );
+    historyReadyRef.current = true;
+
+    const handleScroll = () => {
+      if (
+        restoringHistoryRef.current ||
+        scrollFrame !== undefined
+      ) {
+        return;
+      }
+      scrollFrame = window.requestAnimationFrame(() => {
+        scrollFrame = undefined;
+        window.history.replaceState(
+          {
+            ...historyRecord(window.history.state),
+            [atlasHistoryKey]: { scrollY: window.scrollY },
+          },
+          "",
+        );
+      });
+    };
+
+    window.addEventListener("popstate", restoreRoute);
+    window.addEventListener("scroll", handleScroll, { passive: true });
+
+    return () => {
+      historyReadyRef.current = false;
+      window.history.scrollRestoration = originalScrollRestoration;
+      window.removeEventListener("popstate", restoreRoute);
+      window.removeEventListener("scroll", handleScroll);
+      if (scrollFrame !== undefined) {
+        window.cancelAnimationFrame(scrollFrame);
+      }
+      if (restoreFrame !== undefined) {
+        window.cancelAnimationFrame(restoreFrame);
+      }
+      if (settleFrame !== undefined) {
+        window.cancelAnimationFrame(settleFrame);
+      }
+    };
+  }, [catalog, defaultClusterId, defaultPrizeId]);
 
   useEffect(() => {
     let frame: number | undefined;
@@ -1144,16 +1304,57 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
     filteredPrizes[0] ??
     null;
 
+  const navigate = (updates: Partial<AtlasRoute>) => {
+    const nextRoute = { ...routeRef.current, ...updates };
+    if (
+      nextRoute.view === routeRef.current.view &&
+      nextRoute.selectedId === routeRef.current.selectedId &&
+      nextRoute.selectedCluster === routeRef.current.selectedCluster
+    ) {
+      return;
+    }
+
+    if (historyReadyRef.current) {
+      const currentState =
+        window.history.state && typeof window.history.state === "object"
+          ? (window.history.state as Record<string, unknown>)
+          : {};
+      window.history.replaceState(
+        {
+          ...currentState,
+          [atlasHistoryKey]: { scrollY: window.scrollY },
+        },
+        "",
+      );
+      window.history.pushState(
+        {
+          ...currentState,
+          [atlasHistoryKey]: { scrollY: window.scrollY },
+        },
+        "",
+        atlasUrl(nextRoute),
+      );
+    }
+
+    routeRef.current = nextRoute;
+    setView(nextRoute.view);
+    setSelectedId(nextRoute.selectedId);
+    setSelectedCluster(nextRoute.selectedCluster);
+  };
+
+  const navigateView = (nextView: View) => {
+    navigate({ view: nextView });
+  };
+
   const changeCategory = (id: string) => {
     setCategory(id);
-    setView("browse");
+    navigateView("browse");
   };
 
   const openPrize = (id: string) => {
-    setSelectedId(id);
     setCategory("all");
     setQuery("");
-    setView("browse");
+    navigate({ selectedId: id, view: "browse" });
     requestAnimationFrame(() =>
       document.getElementById("dossier")?.scrollIntoView({ block: "start" }),
     );
@@ -1161,8 +1362,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
 
   const openConcept = (id: string) => {
     if (!catalog.clusters.some((cluster) => cluster.id === id)) return;
-    setSelectedCluster(id);
-    setView("clusters");
+    navigate({ selectedCluster: id, view: "clusters" });
     requestAnimationFrame(() =>
       document
         .getElementById("concept-detail")
@@ -1172,11 +1372,28 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
 
   const selectPrize = (id: string) => {
     if (id === selectedId) return;
-    setSelectedId(id);
+    navigate({ selectedId: id });
     requestAnimationFrame(() =>
       document.getElementById("dossier")?.scrollIntoView({ block: "start" }),
     );
   };
+
+  const selectCluster = (id: string) => {
+    if (!catalog.clusters.some((cluster) => cluster.id === id)) return;
+    navigate({ selectedCluster: id, view: "clusters" });
+  };
+
+  const selectedClusterItem =
+    catalog.clusters.find((cluster) => cluster.id === selectedCluster) ??
+    catalog.clusters[0];
+  const selectedClusterAxis =
+    catalog.cluster_axes.find(
+      (axis) => axis.id === selectedClusterItem.axis,
+    ) ?? catalog.cluster_axes[0];
+  const breadcrumb =
+    view === "clusters"
+      ? `topics / ${selectedClusterAxis.label} / ${selectedClusterItem.label}`
+      : view;
 
   return (
     <div className={`app-shell${railCollapsed ? " rail-collapsed" : ""}`}>
@@ -1208,7 +1425,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
               aria-label={item.label}
               className={`rail-button${view === item.id ? " active" : ""}`}
               key={item.id}
-              onClick={() => setView(item.id)}
+              onClick={() => navigateView(item.id)}
               type="button"
             >
               <span>{item.label}</span>
@@ -1250,7 +1467,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
       <main className="main-canvas">
         <header className="topbar">
           <div className="breadcrumb">
-            nobel / <strong>{view}</strong>
+            nobel / <strong>{breadcrumb}</strong>
           </div>
           <div className="snapshot-badge">Official sources indexed</div>
         </header>
@@ -1297,7 +1514,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
               <button
                 className={view === item.id ? "active" : ""}
                 key={item.id}
-                onClick={() => setView(item.id)}
+                onClick={() => navigateView(item.id)}
                 type="button"
               >
                 {item.label}
@@ -1394,7 +1611,7 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
               catalog={catalog}
               openPrize={openPrize}
               selectedCluster={selectedCluster}
-              setSelectedCluster={setSelectedCluster}
+              setSelectedCluster={selectCluster}
             />
           )}
 
