@@ -1,0 +1,174 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1910",
+  "category": "physics",
+  "year": 1910,
+  "title": "The Nobel Prize in Physics 1910",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1910 was awarded to Johannes Diderik van der Waals \"for his work on the equation of state for gases and liquids\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "johannes-diderik-van-der-waals",
+      "name": "Johannes Diderik van der Waals",
+      "share": "1/1",
+      "motivation": "for his work on the equation of state for gases and liquids",
+      "born": {
+        "date": "1837-11-23",
+        "country": "NL"
+      },
+      "died": {
+        "date": "1923-03-08",
+        "country": "NL"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Amsterdam University",
+          "country": "NL"
+        }
+      ],
+      "work": {
+        "official_text": "The matter around us assumes different forms: solid, fluid or gaseous. The relationship between the volume, pressure and temperature of gases has been formulated since the 17th century. In 1873 Johannes van der Waals formulated an equation of state that applies to both gases and liquids. In it he introduced the idea that molecules attract one another to explain why the laws governing gases do not apply under high pressure. In 1880 he formulated the principle that a gas can be fully described if the critical temperature at which the gas liquefies is known."
+      },
+      "facts_source_id": "johannes-diderik-van-der-waals-facts",
+      "role": {
+        "summary": "Formulated an equation of state for gases and liquids and used molecular attraction and critical temperature to account for their behaviour.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "johannes-diderik-van-der-waals-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1910/summary/",
+          "path": "sources/nobel-prize-physics-1910-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "johannes-diderik-van-der-waals-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "johannes-diderik-van-der-waals"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1910/waals/facts/",
+          "path": "sources/johannes-diderik-van-der-waals-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1910/ceremony-speech/",
+          "path": "sources/physics-1910-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "johannes-diderik-van-der-waals-nobel-lecture",
+      "title": "The Equation of State for Gases and Liquids",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "johannes-diderik-van-der-waals"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1910/waals/lecture/",
+          "path": "sources/johannes-diderik-van-der-waals-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "johannes-diderik-van-der-waals-lecture-document",
+      "title": "The Equation of State for Gases and Liquids",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "johannes-diderik-van-der-waals"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Equation of state for gases and liquids",
+    "one_liner": "Johannes Diderik van der Waals connected pressure, volume and temperature for gases and liquids by accounting for molecular attraction and critical temperature.",
+    "tags": [
+      "equation-of-state",
+      "gases-and-liquids",
+      "molecular-attraction",
+      "critical-temperature"
+    ],
+    "sources": [
+      "johannes-diderik-van-der-waals-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Equation of state for gases and liquids",
+      "laureate_ids": [
+        "johannes-diderik-van-der-waals"
+      ],
+      "tags": [
+        "equation-of-state",
+        "gases-and-liquids",
+        "molecular-attraction",
+        "critical-temperature"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the departures of real gases from simple gas laws at high pressure, and the continuity between gas and liquid states, be accounted for?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Van der Waals formulated an equation of state for gases and liquids, introducing molecular attraction and using critical temperature to describe when a gas liquefies.",
+          "sources": [
+            "johannes-diderik-van-der-waals-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech says the theory enabled calculation of gas-to-liquid conversion conditions and that modern refrigeration engineering based vital methods mainly on these theoretical studies.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

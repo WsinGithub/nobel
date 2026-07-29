@@ -1,0 +1,194 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1910",
+  "category": "chemistry",
+  "year": 1910,
+  "title": "The Nobel Prize in Chemistry 1910",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1910 was awarded to Otto Wallach \"in recognition of his services to organic chemistry and the chemical industry by his pioneer work in the field of alicyclic compounds\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "otto-wallach",
+      "name": "Otto Wallach",
+      "share": "1/1",
+      "motivation": "in recognition of his services to organic chemistry and the chemical industry by his pioneer work in the field of alicyclic compounds",
+      "born": {
+        "date": "1847-03-27",
+        "country": "RU"
+      },
+      "died": {
+        "date": "1931-02-26",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Goettingen University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Terpenes are a large and varied group of hydrocarbon compounds that exist in many fragrant substances in nature, including turpentine and other essential oils. In the 1880s Otto Wallach surveyed such substances and developed methods for extracting different terpenes from mixtures. He showed that many substances were mixtures of a small number of terpenes and that terpenes can easily be altered and change into each other. Wallach’s work became significant within the chemical industry, where essential oils are used in perfume and food."
+      },
+      "facts_source_id": "otto-wallach-facts",
+      "role": {
+        "summary": "Developed practical methods to identify, isolate, and characterize terpenes from essential-oil mixtures, establishing alicyclic chemistry as a field of study.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "otto-wallach-facts",
+          "ceremony-speech",
+          "speedread"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1910/summary/",
+          "path": "sources/nobel-prize-chemistry-1910-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "otto-wallach-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "otto-wallach"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1910/wallach/facts/",
+          "path": "sources/otto-wallach-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1910/ceremony-speech/",
+          "path": "sources/chemistry-1910-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read: Essential chemical plants",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1910/speedread/",
+          "path": "sources/otto-wallach-speedread-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "otto-wallach-nobel-lecture",
+      "title": "Alicyclic Compounds",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "otto-wallach"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1910/wallach/lecture/",
+          "path": "sources/otto-wallach-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "otto-wallach-lecture-document",
+      "title": "Alicyclic Compounds",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "otto-wallach"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/wallach-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Terpenes and alicyclic compounds",
+    "one_liner": "Otto Wallach made the volatile mixtures in essential oils tractable, establishing a new branch of organic chemistry and advancing its industrial use.",
+    "tags": [
+      "organic-chemistry",
+      "terpenes",
+      "alicyclic-compounds",
+      "essential-oils"
+    ],
+    "sources": [
+      "otto-wallach-facts",
+      "ceremony-speech",
+      "speedread"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "terpene-analysis-and-alicyclic-chemistry",
+      "title": "Terpene analysis and alicyclic chemistry",
+      "laureate_ids": [
+        "otto-wallach"
+      ],
+      "tags": [
+        "organic-chemistry",
+        "terpenes",
+        "alicyclic-compounds",
+        "essential-oils"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the complex, unstable mixtures in natural essential oils be separated and their components characterized?",
+          "sources": [
+            "speedread",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Wallach developed methods to characterize and separate terpenes in mixtures, showed that many apparent substances were mixtures of a small number of terpenes, and established conditions that avoided their isomerization during study.",
+          "sources": [
+            "otto-wallach-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The official accounts say this work opened a new field of organic research and gave the essential-oil industry analytical methods and foundations for manufacturing.",
+          "sources": [
+            "ceremony-speech",
+            "speedread"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1910",
+  "category": "medicine",
+  "year": 1910,
+  "title": "The Nobel Prize in Physiology or Medicine 1910",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1910 was awarded to Albrecht Kossel \"in recognition of the contributions to our knowledge of cell chemistry made through his work on proteins, including the nucleic substances\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "albrecht-kossel",
+      "name": "Albrecht Kossel",
+      "share": "1/1",
+      "motivation": "in recognition of the contributions to our knowledge of cell chemistry made through his work on proteins, including the nucleic substances",
+      "born": {
+        "date": "1853-09-16",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1927-07-05",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Heidelberg",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "The fundamental processes of life take place in the cells of organisms. A variety of chemical substances are involved in an equally rich set of processes. From the 1880s, Albrecht Kossel studied the biologically important substances proteins, DNA and RNA and their components. Among other things, he investigated protamines and histones, proteins that together with DNA form complexes that build up the chromosomes in the cell nucleus. This knowledge later became important for the development of genetics."
+      },
+      "facts_source_id": "kossel-facts",
+      "role": {
+        "summary": "Established key chemical knowledge of proteins and nucleic substances in cells, including protamines and histones.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "kossel-facts",
+          "ceremony-speech",
+          "kossel-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1910/summary/",
+          "path": "sources/nobel-prize-medicine-1910-summary_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "kossel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "albrecht-kossel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1910/kossel/facts/",
+          "path": "sources/kossel-facts_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1910/ceremony-speech/",
+          "path": "sources/medicine-1910-ceremony-speech_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "kossel-nobel-lecture",
+      "title": "The Chemical Composition of the Cell Nucleus",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "albrecht-kossel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1910/kossel/lecture/",
+          "path": "sources/kossel-nobel-lecture-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The chemistry of the cell nucleus",
+    "one_liner": "Kossel clarified the chemical components of cells, including proteins and nucleic substances that became central to genetics.",
+    "tags": [
+      "cell-chemistry",
+      "nucleic-acids",
+      "protein-chemistry"
+    ],
+    "sources": [
+      "kossel-facts",
+      "ceremony-speech",
+      "kossel-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "cell-chemistry-of-proteins-and-nucleic-substances",
+      "title": "Cell chemistry of proteins and nucleic substances",
+      "laureate_ids": [
+        "albrecht-kossel"
+      ],
+      "tags": [
+        "cell-chemistry",
+        "nucleic-acids",
+        "protein-chemistry"
+      ],
+      "story": {
+        "question": {
+          "text": "What are the chemical constituents of cells, especially the proteins and nucleic substances associated with the cell nucleus?",
+          "sources": [
+            "ceremony-speech",
+            "kossel-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Kossel studied proteins, nucleic substances, protamines, and histones, and the ceremony speech credits him and his pupils with advanced knowledge of these cell-chemistry problems.",
+          "sources": [
+            "kossel-facts",
+            "ceremony-speech",
+            "kossel-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The official Facts page says this knowledge later became important for the development of genetics.",
+          "sources": [
+            "kossel-facts"
+          ]
+        }
+      }
+    }
+  ]
+}
