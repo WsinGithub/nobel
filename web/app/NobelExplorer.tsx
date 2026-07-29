@@ -170,7 +170,7 @@ export type Catalog = {
   cluster_axes: ClusterAxis[];
 };
 
-type View = "browse" | "compare" | "insights" | "clusters";
+type View = "browse" | "insights" | "clusters";
 
 type AtlasRoute = {
   view: View;
@@ -182,9 +182,8 @@ const atlasHistoryKey = "nobelAtlas";
 
 const viewLabels: { id: View; label: string; index: string }[] = [
   { id: "browse", label: "浏览奖项", index: "01" },
-  { id: "compare", label: "横向比较", index: "02" },
-  { id: "insights", label: "统计洞察", index: "03" },
-  { id: "clusters", label: "主题索引", index: "04" },
+  { id: "insights", label: "统计洞察", index: "02" },
+  { id: "clusters", label: "主题索引", index: "03" },
 ];
 
 function isView(value: string | null): value is View {
@@ -687,139 +686,6 @@ function Dossier({
   );
 }
 
-function CompareView({
-  catalog,
-  compareIds,
-  setCompareIds,
-}: {
-  catalog: Catalog;
-  compareIds: string[];
-  setCompareIds: (ids: string[]) => void;
-}) {
-  const selected = compareIds
-    .map((id) => catalog.prizes.find((prize) => prize.id === id))
-    .filter((prize): prize is Prize => Boolean(prize));
-
-  const toggle = (id: string) => {
-    if (compareIds.includes(id)) {
-      if (compareIds.length > 1) {
-        setCompareIds(compareIds.filter((item) => item !== id));
-      }
-      return;
-    }
-    if (compareIds.length < 4) {
-      setCompareIds([...compareIds, id]);
-    }
-  };
-
-  const clustersFor = (id: string) =>
-    catalog.clusters
-      .filter((cluster) => cluster.prize_ids.includes(id))
-      .map((cluster) => cluster.label)
-      .join(" · ");
-
-  return (
-    <>
-      <div className="view-heading">
-        <div>
-          <span className="section-kicker">Comparison workspace</span>
-          <h2>跨年份、跨学科比较</h2>
-        </div>
-        <p>选择 1–4 个奖项，对照研究主题、获奖者、资料和相关领域。</p>
-      </div>
-      <div className="compare-picker">
-        {catalog.prizes.map((prize) => (
-          <label className="compare-option" key={prize.id}>
-            <input
-              checked={compareIds.includes(prize.id)}
-              disabled={
-                !compareIds.includes(prize.id) && compareIds.length >= 4
-              }
-              onChange={() => toggle(prize.id)}
-              type="checkbox"
-            />
-            <span>
-              <strong>{prize.display.label}</strong>
-              <span>
-                {prize.laureates.length} laureates · {prize.slide_count} slides
-              </span>
-            </span>
-          </label>
-        ))}
-      </div>
-      <div className="comparison-wrap">
-        <table className="comparison-table">
-          <thead>
-            <tr>
-              <th>Dimension</th>
-              {selected.map((prize) => (
-                <th key={prize.id}>{prize.display.label}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th>Official focus</th>
-              {selected.map((prize) => (
-                <td key={prize.id}>{prize.motivations.join(" / ")}</td>
-              ))}
-            </tr>
-            <tr>
-              <th>Laureates</th>
-              {selected.map((prize) => (
-                <td key={prize.id}>
-                  {prize.laureates
-                    .map((laureate) => laureate.name)
-                    .join(" · ")}
-                </td>
-              ))}
-            </tr>
-            <tr>
-              <th>Contributions</th>
-              {selected.map((prize) => (
-                <td key={prize.id}>
-                  {prize.contributions.length
-                    ? prize.contributions
-                        .map((contribution) => contribution.title)
-                        .join(" · ")
-                    : "Analysis in progress"}
-                </td>
-              ))}
-            </tr>
-            <tr>
-              <th>Topic clusters</th>
-              {selected.map((prize) => (
-                <td key={prize.id}>
-                  {clustersFor(prize.id) || "No current match"}
-                </td>
-              ))}
-            </tr>
-            <tr>
-              <th>Lecture slides</th>
-              {selected.map((prize) => (
-                <td key={prize.id}>
-                  {prize.slide_count
-                    ? prize.slides.map((slide) => slide.title).join(" · ")
-                    : "No separate deck confirmed"}
-                </td>
-              ))}
-            </tr>
-            <tr>
-              <th>Research materials</th>
-              {selected.map((prize) => (
-                <td key={prize.id}>
-                  {prize.sources.length} references · {prize.slide_count} slide
-                  {prize.slide_count === 1 ? "" : "s"}
-                </td>
-              ))}
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </>
-  );
-}
-
 function RankingList({
   items,
   name,
@@ -1106,11 +972,6 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
   const [category, setCategory] = useState("all");
   const [sort, setSort] = useState("newest");
   const [selectedId, setSelectedId] = useState(defaultPrizeId);
-  const [compareIds, setCompareIds] = useState(
-    ["chemistry/2025", "medicine/2025", "physics/2025"].filter((id) =>
-      catalog.prizes.some((prize) => prize.id === id),
-    ),
-  );
   const [selectedCluster, setSelectedCluster] =
     useState(defaultClusterId);
   const routeRef = useRef<AtlasRoute>({
@@ -1594,14 +1455,6 @@ export function NobelExplorer({ catalog }: { catalog: Catalog }) {
                 )}
               </div>
             </>
-          )}
-
-          {view === "compare" && (
-            <CompareView
-              catalog={catalog}
-              compareIds={compareIds}
-              setCompareIds={setCompareIds}
-            />
           )}
 
           {view === "insights" && <InsightsView catalog={catalog} />}

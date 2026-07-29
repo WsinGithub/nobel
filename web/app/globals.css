@@ -1099,108 +1099,6 @@ summary:focus-visible {
   font-size: 10px;
 }
 
-.compare-picker {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-  margin-bottom: 18px;
-}
-
-.compare-option {
-  display: flex;
-  min-height: 72px;
-  align-items: start;
-  gap: 10px;
-  border: 1px solid var(--line);
-  background: var(--paper-strong);
-  cursor: pointer;
-  padding: 13px;
-}
-
-.compare-option:has(input:checked) {
-  border-color: var(--ink);
-  box-shadow: inset 3px 0 0 var(--oxide);
-}
-
-.compare-option input {
-  margin-top: 3px;
-  accent-color: var(--oxide);
-}
-
-.compare-option strong,
-.compare-option span {
-  display: block;
-}
-
-.compare-option strong {
-  font-family: var(--serif);
-  font-size: 14px;
-}
-
-.compare-option span {
-  margin-top: 3px;
-  color: var(--ink-soft);
-  font-size: 10px;
-}
-
-.comparison-wrap {
-  overflow-x: auto;
-  border: 1px solid var(--line-strong);
-  background: var(--paper-strong);
-}
-
-.comparison-table {
-  width: 100%;
-  min-width: 760px;
-  border-collapse: collapse;
-}
-
-.comparison-table th,
-.comparison-table td {
-  border-right: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: 17px;
-  text-align: left;
-  vertical-align: top;
-}
-
-.comparison-table tr:last-child th,
-.comparison-table tr:last-child td {
-  border-bottom: 0;
-}
-
-.comparison-table th:last-child,
-.comparison-table td:last-child {
-  border-right: 0;
-}
-
-.comparison-table thead th {
-  background: var(--ink);
-  color: var(--paper-strong);
-  font-family: var(--serif);
-  font-size: 16px;
-  font-weight: 500;
-}
-
-.comparison-table thead th:first-child {
-  width: 150px;
-  background: #2a332f;
-}
-
-.comparison-table tbody th {
-  color: var(--ink-soft);
-  font-size: 10px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.comparison-table td {
-  color: #3f4944;
-  font-family: var(--serif);
-  font-size: 13px;
-  line-height: 1.55;
-}
-
 .insight-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1668,7 +1566,7 @@ summary:focus-visible {
 
   .mobile-tabs {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 4px;
     margin-top: 20px;
   }
@@ -1697,7 +1595,6 @@ summary:focus-visible {
   }
 
   .filter-bar,
-  .compare-picker,
   .cluster-grid {
     grid-template-columns: 1fr 1fr;
   }
@@ -1787,7 +1684,6 @@ summary:focus-visible {
 
   .filter-bar,
   .prize-list,
-  .compare-picker,
   .insight-grid,
   .age-columns,
   .cluster-lenses,
