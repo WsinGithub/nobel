@@ -1,0 +1,53 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1913",
+  "category": "physics",
+  "year": 1913,
+  "title": "The Nobel Prize in Physics 1913",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1913 was awarded to Heike Kamerlingh Onnes \"for his investigations on the properties of matter at low temperatures which led, inter alia, to the production of liquid helium\"",
+    "source_id": "summary"
+  },
+  "laureates": [{
+    "id": "heike-kamerlingh-onnes",
+    "name": "Heike Kamerlingh Onnes",
+    "share": "1/1",
+    "motivation": "for his investigations on the properties of matter at low temperatures which led, inter alia, to the production of liquid helium",
+    "born": { "date": "1853-09-21", "country": "NL" },
+    "died": { "date": "1926-02-21", "country": "NL" },
+    "affiliations_at_award": [{ "organization": "Leiden University", "country": "NL" }],
+    "work": {
+      "official_text": "When different substances are cooled to very low temperatures, their properties change. In 1908 Heike Kamerlingh Onnes used an ingenious apparatus to cool helium to liquid form. Fluid helium was carefully studied and also became an important aid for the cooling of different substances and charting their properties at low temperatures. In 1911 Kamerlingh Onnes discovered that the electrical resistance of mercury completely disappeared at temperatures a few degrees above absolute zero. The phenomenon became known as superconductivity."
+    },
+    "facts_source_id": "heike-kamerlingh-onnes-facts",
+    "role": {
+      "summary": "Built the experimental capability for low-temperature investigations, liquefied helium, and revealed superconductivity in mercury.",
+      "tags": ["empirical", "engineering"],
+      "sources": ["presentation", "heike-kamerlingh-onnes-facts"]
+    }
+  }],
+  "sources": [
+    { "id": "summary", "kind": "summary", "priority": "P0", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1913/summary/", "path": "sources/nobel-prize-physics-1913-summary-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "heike-kamerlingh-onnes-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["heike-kamerlingh-onnes"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1913/onnes/facts/", "path": "sources/heike-kamerlingh-onnes-facts-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "presentation", "title": "Award ceremony speech", "kind": "press-release", "priority": "P1", "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1913/ceremony-speech/", "path": "sources/physics-1913-presentation-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "heike-kamerlingh-onnes-nobel-lecture-discovery-snapshot", "title": "Heike Kamerlingh Onnes – Nobel Lecture", "kind": "source-snapshot", "priority": "P1", "laureate_ids": ["heike-kamerlingh-onnes"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1913/onnes/lecture/", "path": "sources/heike-kamerlingh-onnes-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html" }] },
+    { "id": "heike-kamerlingh-onnes-nobel-lecture", "title": "Investigations into the properties of substances at low temperatures, which have led, amongst other things, to the preparation of liquid helium", "kind": "nobel-lecture", "priority": "P1", "laureate_ids": ["heike-kamerlingh-onnes"], "representations": [{ "format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/physics/1913/onnes/lecture/", "path": "sources/heike-kamerlingh-onnes-nobel-lecture-page-official-indexed-browser-text_2026-07-28-2.html" }] },
+    { "id": "heike-kamerlingh-onnes-lecture-document", "title": "Investigations into the properties of substances at low temperatures, which have led, amongst other things, to the preparation of liquid helium", "kind": "lecture-document", "priority": "P1", "laureate_ids": ["heike-kamerlingh-onnes"], "representations": [{ "format": "pdf", "language": "en", "url": "https://www.nobelprize.org/uploads/2018/06/onnes-lecture.pdf" }] }
+  ],
+  "display": {
+    "label": "Liquid helium opens low-temperature physics",
+    "one_liner": "Heike Kamerlingh Onnes developed low-temperature experiments that produced liquid helium and revealed superconductivity in mercury.",
+    "tags": ["low-temperature-physics", "liquid-helium", "superconductivity"],
+    "sources": ["presentation", "heike-kamerlingh-onnes-facts"]
+  },
+  "contributions": [{
+    "title": "Low-temperature investigations and liquid helium",
+    "laureate_ids": ["heike-kamerlingh-onnes"],
+    "tags": ["low-temperature-physics", "liquid-helium", "superconductivity"],
+    "story": {
+      "question": { "text": "How do the properties of substances and gases change at temperatures close to absolute zero?", "sources": ["presentation"] },
+      "advance": { "text": "Kamerlingh Onnes built and improved experimental apparatus for low-temperature research, determined helium isotherms, and prepared liquid helium in 1908.", "sources": ["presentation", "heike-kamerlingh-onnes-facts"] },
+      "significance": { "text": "Liquid-helium cold baths enabled investigations of substances at helium temperatures, where properties and physical phenomena differ markedly from those at ordinary temperatures; the Facts page also records the discovery of superconductivity in mercury.", "sources": ["presentation", "heike-kamerlingh-onnes-facts"] }
+    }
+  }]
+}

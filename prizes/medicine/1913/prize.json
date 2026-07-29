@@ -1,0 +1,181 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1913",
+  "category": "medicine",
+  "year": 1913,
+  "title": "The Nobel Prize in Physiology or Medicine 1913",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1913 was awarded to Charles Robert Richet \"in recognition of his work on anaphylaxis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "charles-robert-richet",
+      "name": "Charles Robert Richet",
+      "share": "1/1",
+      "motivation": "in recognition of his work on anaphylaxis",
+      "born": {
+        "date": "1850-08-26",
+        "country": "FR"
+      },
+      "died": {
+        "date": "1935-12-04",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Sorbonne University",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "Our immune system protects us from attacks by microorganisms and poisonous substances. After experiencing an attack, the immune system learns to defend itself against new attacks—we become immune. One of the ways this is used is with vaccinations, when a low dosage of an infectious substance provides immunity. Through studies involving dogs, Charles Richet demonstrated an opposite effect in 1902. After an initial low dose of a substance, a new dose some weeks later could produce a severe reaction. He called the phenomenon anaphylaxis. The result had important implications for our understanding of allergies."
+      },
+      "facts_source_id": "richet-facts",
+      "role": {
+        "summary": "Established experimentally that prior exposure can produce a delayed, specific hypersensitivity reaction rather than immunity.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "richet-facts",
+          "richet-nobel-lecture",
+          "ceremony-speech",
+          "speedread"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1913/summary/",
+          "path": "sources/nobel-prize-medicine-1913-summary-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "richet-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "charles-robert-richet"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1913/richet/facts/",
+          "path": "sources/richet-facts-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1913/ceremony-speech/",
+          "path": "sources/medicine-1913-ceremony-speech-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "richet-nobel-lecture",
+      "title": "Anaphylaxis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-robert-richet"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1913/richet/lecture/",
+          "path": "sources/richet-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read: A shock response",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1913/speedread/",
+          "path": "sources/medicine-1913-speedread-official-indexed-browser-text_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Anaphylaxis: sensitization rather than immunity",
+    "one_liner": "Richet showed that a small initial exposure can make a later exposure trigger a severe, delayed hypersensitivity reaction.",
+    "tags": [
+      "anaphylaxis",
+      "hypersensitivity",
+      "immunity",
+      "allergy"
+    ],
+    "sources": [
+      "richet-facts",
+      "ceremony-speech",
+      "richet-nobel-lecture",
+      "speedread"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Experimental definition of anaphylaxis",
+      "laureate_ids": [
+        "charles-robert-richet"
+      ],
+      "tags": [
+        "anaphylaxis",
+        "hypersensitivity",
+        "immunity",
+        "allergy"
+      ],
+      "story": {
+        "question": {
+          "text": "Why could a later exposure to a toxin cause a stronger reaction instead of the protection expected from immunization?",
+          "sources": [
+            "ceremony-speech",
+            "speedread"
+          ]
+        },
+        "advance": {
+          "text": "Richet’s animal experiments showed that a small initial exposure could, after an incubation period, make a subsequent exposure produce a severe and specific hypersensitivity reaction; he named the phenomenon anaphylaxis.",
+          "sources": [
+            "richet-facts",
+            "ceremony-speech",
+            "richet-nobel-lecture",
+            "speedread"
+          ]
+        },
+        "significance": {
+          "text": "The official Facts page says that the result had important implications for understanding allergies, while the Speed read describes its use in recognizing sensitivity to toxin-containing treatments.",
+          "sources": [
+            "richet-facts",
+            "speedread"
+          ]
+        }
+      }
+    }
+  ]
+}

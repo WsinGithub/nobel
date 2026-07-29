@@ -1,0 +1,174 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1913",
+  "category": "chemistry",
+  "year": 1913,
+  "title": "The Nobel Prize in Chemistry 1913",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1913 was awarded to Alfred Werner \"in recognition of his work on the linkage of atoms in molecules by which he has thrown new light on earlier investigations and opened up new fields of research especially in inorganic chemistry\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "alfred-werner",
+      "name": "Alfred Werner",
+      "share": "1/1",
+      "motivation": "in recognition of his work on the linkage of atoms in molecules by which he has thrown new light on earlier investigations and opened up new fields of research especially in inorganic chemistry",
+      "born": {
+        "date": "1866-12-12",
+        "country": "FR"
+      },
+      "died": {
+        "date": "1919-11-15",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Zurich",
+          "country": "CH"
+        }
+      ],
+      "work": {
+        "official_text": "The world around us consists of molecules that are composed of atoms. Charting the bonds and positions of atoms in space is one of chemistry’s fundamental missions. In 1893 Alfred Werner contributed to the understanding of molecular structures of inorganic substances—chemical compounds that do not contain carbon. According to Werner, the attractive forces are not connected to certain directions in the atom but emanate uniformly from the middle of the atom. With a new coordination number for an atom’s bonds, he shed light on the structures of substances."
+      },
+      "facts_source_id": "werner-facts",
+      "role": {
+        "summary": "Developed a coordination theory that expanded valence concepts to explain the structures of complex inorganic compounds.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "werner-facts",
+          "presentation"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1913/summary/",
+          "path": "sources/summary-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "werner-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "alfred-werner"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1913/werner/facts/",
+          "path": "sources/werner-facts-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1913/ceremony-speech/",
+          "path": "sources/presentation-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "werner-nobel-lecture",
+      "title": "On the Constitution and Configuration of Higher-Order Compounds",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "alfred-werner"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1913/werner/lecture/",
+          "path": "sources/werner-nobel-lecture-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "werner-nobel-lecture-document",
+      "title": "On the Constitution and Configuration of Higher-Order Compounds",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "alfred-werner"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/werner-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Coordination theory",
+    "one_liner": "Alfred Werner explained the structures of complex inorganic compounds through coordination numbers and spatial arrangements.",
+    "tags": [
+      "inorganic-chemistry",
+      "coordination-compounds",
+      "molecular-structure"
+    ],
+    "sources": [
+      "werner-facts",
+      "presentation"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "coordination-theory",
+      "title": "Coordination theory for inorganic compounds",
+      "laureate_ids": [
+        "alfred-werner"
+      ],
+      "tags": [
+        "inorganic-chemistry",
+        "coordination-compounds",
+        "stereochemistry"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the structures of complex inorganic compounds be explained when prevailing valence concepts do not account for their internal structure?",
+          "sources": [
+            "presentation"
+          ]
+        },
+        "advance": {
+          "text": "Werner expanded and modified the concept of valence, introduced coordination numbers, and used this framework to explain the structures of complex inorganic compounds.",
+          "sources": [
+            "werner-facts",
+            "presentation"
+          ]
+        },
+        "significance": {
+          "text": "The Presentation states that Werner’s approach opened new paths for research, established a uniform system for large groups of inorganic compounds, and introduced stereochemical reasoning to inorganic chemistry.",
+          "sources": [
+            "presentation"
+          ]
+        }
+      }
+    }
+  ]
+}
