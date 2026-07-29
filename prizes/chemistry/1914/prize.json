@@ -1,0 +1,160 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1914",
+  "category": "chemistry",
+  "year": 1914,
+  "title": "The Nobel Prize in Chemistry 1914",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1914 was awarded to Theodore William Richards \"in recognition of his accurate determinations of the atomic weight of a large number of chemical elements\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "theodore-william-richards",
+      "name": "Theodore William Richards",
+      "share": "1/1",
+      "motivation": "in recognition of his accurate determinations of the atomic weight of a large number of chemical elements",
+      "born": {
+        "date": "1868-01-31",
+        "country": "US"
+      },
+      "died": {
+        "date": "1928-04-02",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Harvard University",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The world around us consists of molecules that are composed of atoms. There are a number of different types of atoms, which are called elements. The atoms for different elements have different masses. Determining atomic masses is important in calculating the relative quantification among substances in chemical reactions. Theodore Richards developed methods for very precise determination of atomic masses. As a result of these methods, sources of errors, including moisture in tests, were reduced. Around 1904 Richards was able to correct previous values for a number of different atomic masses."
+      },
+      "facts_source_id": "richards-facts",
+      "role": {
+        "summary": "Developed precise methods for determining atomic masses and used them to correct earlier values for several elements.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "richards-facts",
+          "presentation"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1914/summary/",
+          "path": "sources/summary-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "richards-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "theodore-william-richards"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1914/richards/facts/",
+          "path": "sources/richards-facts-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation",
+      "title": "Presentation",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1914/press-release/",
+          "path": "sources/presentation_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "richards-nobel-lecture",
+      "title": "Atomic Weights",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "theodore-william-richards"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1914/richards/lecture/",
+          "path": "sources/richards-nobel-lecture_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Precision in atomic weights",
+    "one_liner": "Theodore William Richards developed precise methods that corrected atomic-weight values for a number of elements.",
+    "tags": [
+      "atomic-weights",
+      "chemical-elements",
+      "precision-measurement",
+      "stoichiometry"
+    ],
+    "sources": [
+      "summary",
+      "richards-facts",
+      "presentation"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "precise-atomic-weight-determination",
+      "title": "Precise determination of atomic weights",
+      "laureate_ids": [
+        "theodore-william-richards"
+      ],
+      "tags": [
+        "atomic-weights",
+        "precision-measurement",
+        "stoichiometry"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the atomic weights of chemical elements be measured accurately enough to support quantitative chemical work?",
+          "sources": [
+            "richards-facts",
+            "richards-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Richards developed methods for very precise determinations of atomic masses, reducing sources of error including moisture, and corrected previous values for a number of elements.",
+          "sources": [
+            "richards-facts"
+          ]
+        },
+        "significance": {
+          "text": "The Presentation states that Richards and his school redetermined numerous atomic weights with unprecedented accuracy and introduced methods that transformed atomic-weight determination for future stoichiometric investigation.",
+          "sources": [
+            "presentation"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1914",
+  "category": "medicine",
+  "year": 1914,
+  "title": "The Nobel Prize in Physiology or Medicine 1914",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1914 was awarded to Robert Bárány \"for his work on the physiology and pathology of the vestibular apparatus\"",
+    "notes": [
+      {
+        "text": "Robert Bárány received his Nobel Prize one year later, in 1915.",
+        "sources": [
+          "summary"
+        ]
+      }
+    ],
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-barany",
+      "name": "Robert Bárány",
+      "share": "1/1",
+      "motivation": "for his work on the physiology and pathology of the vestibular apparatus",
+      "born": {
+        "date": "1876-04-22",
+        "country": "AT"
+      },
+      "died": {
+        "date": "1936-04-08",
+        "country": "SE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Vienna University",
+          "country": "AT"
+        }
+      ],
+      "work": {
+        "official_text": "The inner parts of the ear play an important role in helping us maintain balance. Irritation of the inner ear causes vertigo and spasmodic eye movements (nystagmus). Bárány discovered that nystagmus occurred in one direction when he syringed a patient's ear with cold water, and in the opposite direction when he injected warm water. The explanation was that changes in temperature made the fluid in the inner ear's canals rise and fall, respectively. This discovery had a major impact on the treatment of diseases of the inner ear."
+      },
+      "facts_source_id": "barany-facts",
+      "role": {
+        "summary": "Established temperature-based vestibular testing by linking inner-ear stimulation to directional nystagmus.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "barany-facts",
+          "barany-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1914/summary/",
+          "path": "sources/nobel-prize-medicine-1914-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "barany-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-barany"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1914/barany/facts/",
+          "path": "sources/barany-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Presentation",
+      "kind": "press-release",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1914/press-release/"
+        }
+      ]
+    },
+    {
+      "id": "barany-nobel-lecture",
+      "title": "Some New Methods for Functional Testing of the Vestibular Apparatus and the Cerebellum",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-barany"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1914/barany/lecture/"
+        }
+      ]
+    },
+    {
+      "id": "barany-lecture-document",
+      "title": "Some New Methods for Functional Testing of the Vestibular Apparatus and the Cerebellum",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-barany"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "de",
+          "url": "https://www.nobelprize.org/uploads/2017/06/barany-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Thermal testing of the vestibular apparatus",
+    "one_liner": "Bárány connected warm and cold irrigation of the ear with opposite eye movements, establishing a functional test of the balance system.",
+    "tags": [
+      "balance",
+      "inner-ear",
+      "vestibular-physiology"
+    ],
+    "sources": [
+      "barany-facts",
+      "barany-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "thermal-testing-of-the-vestibular-apparatus",
+      "title": "Thermal testing of the vestibular apparatus",
+      "laureate_ids": [
+        "robert-barany"
+      ],
+      "tags": [
+        "balance",
+        "inner-ear",
+        "vestibular-physiology"
+      ],
+      "story": {
+        "question": {
+          "text": "How can stimulation of the inner ear be used to test the apparatus involved in balance?",
+          "sources": [
+            "barany-facts",
+            "barany-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Bárány observed opposite directions of nystagmus after cold and warm ear irrigation and related the response to temperature-driven motion of fluid in the inner-ear canals.",
+          "sources": [
+            "barany-facts",
+            "barany-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The Facts page states that the discovery had a major impact on treatment of diseases of the inner ear.",
+          "sources": [
+            "barany-facts"
+          ]
+        }
+      }
+    }
+  ]
+}
