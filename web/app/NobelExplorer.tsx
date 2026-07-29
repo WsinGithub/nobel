@@ -282,6 +282,7 @@ function PrizeCard({
 }) {
   return (
     <button
+      aria-pressed={selected}
       className={`prize-card${selected ? " selected" : ""}`}
       onFocus={onPreload}
       onClick={onSelect}
@@ -337,7 +338,7 @@ function OverviewFigure({ figure }: { figure: DisplayFigure }) {
         data-state={status}
       >
         {status === "loading" && showLoadingStatus && (
-          <div className="overview-media-status">
+          <div className="overview-media-status" role="status">
             <span aria-hidden="true" className="overview-coordinate-mark" />
             <span>Mapping…</span>
           </div>

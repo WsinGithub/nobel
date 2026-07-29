@@ -686,7 +686,8 @@ summary:focus-visible {
 
 .overview-figure {
   display: grid;
-  align-self: start;
+  align-self: stretch;
+  grid-template-rows: minmax(0, 1fr) auto;
   margin: 0;
   background: #fff;
 }
@@ -780,7 +781,7 @@ summary:focus-visible {
   padding: 10px 13px;
   background: transparent;
   color: var(--ink-soft);
-  font-size: 9px;
+  font-size: 11px;
   line-height: 1.45;
 }
 
@@ -791,7 +792,7 @@ summary:focus-visible {
 
 .overview-figure figcaption small {
   margin-top: 3px;
-  font-size: 8px;
+  font-size: 10px;
 }
 
 .dossier-section {
