@@ -301,6 +301,10 @@ def parse_official_date(value: str, label: str, path: Path) -> str:
 def normalize_official_country_name(value: str) -> str:
     if "(now " in value and value.endswith(")"):
         return value.rsplit("(now ", 1)[1][:-1]
+    if value.endswith(")") and "(" in value:
+        parenthetical_country = value.rsplit("(", 1)[1][:-1]
+        if parenthetical_country in COUNTRY_CODES:
+            return parenthetical_country
     return value.rstrip(")")
 
 

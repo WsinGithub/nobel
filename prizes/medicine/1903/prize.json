@@ -1,0 +1,158 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1903",
+  "category": "medicine",
+  "year": 1903,
+  "title": "The Nobel Prize in Physiology or Medicine 1903",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1903 was awarded to Niels Ryberg Finsen \"in recognition of his contribution to the treatment of diseases, especially lupus vulgaris, with concentrated light radiation, whereby he has opened a new avenue for medical science\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "niels-ryberg-finsen",
+      "name": "Niels Ryberg Finsen",
+      "share": "1/1",
+      "motivation": "in recognition of his contribution to the treatment of diseases, especially lupus vulgaris, with concentrated light radiation, whereby he has opened a new avenue for medical science",
+      "born": {
+        "date": "1860-12-15",
+        "country": "DK"
+      },
+      "died": {
+        "date": "1904-09-24",
+        "country": "DK"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Finsen Medical Light Institute",
+          "country": "DK"
+        }
+      ],
+      "work": {
+        "official_text": "Lupus vulgaris is a form of tuberculosis (TB) that attacks the skin, especially on the face and neck. Since the 1870s it was known that ultraviolet light had an inhibiting effect on bacteria, and Niels Ryberg Finsen thought tissues that had been attacked by bacteria might respond to treatment with light. In 1895 he used concentrated beams of ultraviolet light to treat patients with lupus vulgaris with some success. For a time, light therapy was widespread, but eventually it was supplanted by antibiotics."
+      },
+      "facts_source_id": "niels-finsen-facts",
+      "role": {
+        "summary": "Developed concentrated-light treatment for lupus vulgaris and established a dedicated institute to research and apply phototherapy.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "niels-finsen-facts",
+          "ceremony-speech",
+          "niels-finsen-biographical"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1903/summary/",
+          "path": "sources/nobel-prize-medicine-1903-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "niels-finsen-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "niels-ryberg-finsen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1903/finsen/facts/",
+          "path": "sources/niels-finsen-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1903/ceremony-speech/",
+          "path": "sources/medicine-1903-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "niels-finsen-biographical",
+      "title": "Niels Ryberg Finsen – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "niels-ryberg-finsen"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1903/finsen/biographical/",
+          "path": "sources/niels-finsen-biographical-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Phototherapy for lupus vulgaris",
+    "one_liner": "Finsen developed concentrated-light treatment for lupus vulgaris, helping establish scientific phototherapy.",
+    "tags": [
+      "phototherapy",
+      "lupus-vulgaris",
+      "tuberculosis"
+    ],
+    "sources": [
+      "niels-finsen-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "scientific-phototherapy",
+      "title": "Scientific phototherapy for lupus vulgaris",
+      "laureate_ids": [
+        "niels-ryberg-finsen"
+      ],
+      "tags": [
+        "phototherapy",
+        "lupus-vulgaris",
+        "tuberculosis"
+      ],
+      "story": {
+        "question": {
+          "text": "How could the biological effects of light be applied to living tissue affected by bacteria?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Finsen concentrated sunlight or electric-arc light into a beam with heat rays largely eliminated and used it to treat blood-drained areas of skin affected by lupus vulgaris.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech says that this work blazed the trail for scientific phototherapy and reports results that established the method as a major advance against lupus vulgaris.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

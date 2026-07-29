@@ -1,0 +1,351 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1903",
+  "category": "physics",
+  "year": 1903,
+  "title": "The Nobel Prize in Physics 1903",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1903 was divided, one half awarded to Antoine Henri Becquerel \"in recognition of the extraordinary services he has rendered by his discovery of spontaneous radioactivity\", the other half jointly to Pierre Curie and Marie Curie, née Skłodowska \"in recognition of the extraordinary services they have rendered by their joint researches on the radiation phenomena discovered by Professor Henri Becquerel\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "antoine-henri-becquerel",
+      "name": "Antoine Henri Becquerel",
+      "share": "1/2",
+      "motivation": "in recognition of the extraordinary services he has rendered by his discovery of spontaneous radioactivity",
+      "born": {
+        "date": "1852-12-15",
+        "country": "FR"
+      },
+      "died": {
+        "date": "1908-08-25",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "École Polytechnique",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "When Henri Becquerel investigated the newly discovered X-rays in 1896, it led to studies of how uranium salts are affected by light. By accident, he discovered that uranium salts spontaneously emit a penetrating radiation that can be registered on a photographic plate. Further studies made it clear that this radiation was something new and not X-ray radiation: he had discovered a new phenomenon, radioactivity."
+      },
+      "facts_source_id": "henri-becquerel-facts",
+      "role": {
+        "summary": "Established spontaneous radiation from uranium salts as a phenomenon distinct from X-rays.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "henri-becquerel-facts",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "pierre-curie",
+      "name": "Pierre Curie",
+      "share": "1/4",
+      "motivation": "in recognition of the extraordinary services they have rendered by their joint researches on the radiation phenomena discovered by Professor Henri Becquerel",
+      "born": {
+        "date": "1859-05-15",
+        "country": "FR"
+      },
+      "died": {
+        "date": "1906-04-19",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "École municipale de physique et de chimie industrielles (Municipal School of Industrial Physics and Chemistry)",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "The 1896 discovery of radioactivity by Henri Becquerel inspired Marie and Pierre Curie to further investigate this phenomenon. They examined many substances and minerals for signs of radioactivity. They found that the mineral pitchblende was more radioactive than uranium and concluded that it must contain other radioactive substances. From it they managed to extract two previously unknown elements, polonium and radium, both more radioactive than uranium."
+      },
+      "facts_source_id": "pierre-curie-facts",
+      "role": {
+        "summary": "With Marie Curie, investigated radioactive minerals and extracted polonium and radium from pitchblende.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "pierre-curie-facts",
+          "pierre-curie-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "marie-curie-nee-skodowska",
+      "name": "Marie Curie, née Skłodowska",
+      "share": "1/4",
+      "motivation": "in recognition of the extraordinary services they have rendered by their joint researches on the radiation phenomena discovered by Professor Henri Becquerel",
+      "born": {
+        "date": "1867-11-07",
+        "country": "PL"
+      },
+      "died": {
+        "date": "1934-07-04",
+        "country": "FR"
+      },
+      "work": {
+        "official_text": "The 1896 discovery of radioactivity by Henri Becquerel inspired Marie and Pierre Curie to further investigate this phenomenon. They examined many substances and minerals for signs of radioactivity. They found that the mineral pitchblende was more radioactive than uranium and concluded that it must contain other radioactive substances. From it they managed to extract two previously unknown elements, polonium and radium, both more radioactive than uranium."
+      },
+      "facts_source_id": "marie-curie-facts",
+      "role": {
+        "summary": "With Pierre Curie, investigated radioactive minerals and extracted polonium and radium from pitchblende.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "marie-curie-facts",
+          "pierre-curie-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1903/summary/",
+          "path": "sources/nobel-prize-physics-1903-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "henri-becquerel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "antoine-henri-becquerel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1903/becquerel/facts/",
+          "path": "sources/henri-becquerel-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "pierre-curie-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "pierre-curie"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1903/pierre-curie/facts/",
+          "path": "sources/pierre-curie-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "marie-curie-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "marie-curie-nee-skodowska"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/",
+          "path": "sources/marie-curie-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1903/ceremony-speech/",
+          "path": "sources/physics-1903-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "henri-becquerel-nobel-lecture",
+      "title": "On Radioactivity, a New Property of Matter",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "antoine-henri-becquerel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1903/becquerel/lecture/",
+          "path": "sources/henri-becquerel-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "henri-becquerel-lecture-document",
+      "title": "On Radioactivity, a New Property of Matter",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "antoine-henri-becquerel"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/becquerel-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pierre-curie-nobel-lecture",
+      "title": "Radioactive Substances, Especially Radium",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "pierre-curie"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1903/pierre-curie/lecture/",
+          "path": "sources/pierre-curie-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "pierre-curie-lecture-document",
+      "title": "Radioactive Substances, Especially Radium",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "pierre-curie"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/pierre-curie-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "marie-curie-nobel-lecture-availability",
+      "title": "Nobel Lecture availability",
+      "kind": "lecture-unavailable",
+      "priority": "P1",
+      "laureate_ids": [
+        "marie-curie-nee-skodowska"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/lecture/",
+          "path": "sources/marie-curie-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The discovery of radioactivity",
+    "one_liner": "Becquerel discovered spontaneous radioactivity, and the Curies’ joint investigations isolated the highly radioactive elements polonium and radium.",
+    "tags": [
+      "radioactivity",
+      "radium",
+      "polonium"
+    ],
+    "sources": [
+      "henri-becquerel-facts",
+      "pierre-curie-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Spontaneous radioactivity",
+      "laureate_ids": [
+        "antoine-henri-becquerel"
+      ],
+      "tags": [
+        "radioactivity",
+        "uranium",
+        "radiation"
+      ],
+      "story": {
+        "question": {
+          "text": "Could the newly discovered X-rays be produced under conditions other than those in which they had first been observed?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Becquerel found that uranium salts spontaneously emit a penetrating radiation that can be registered on a photographic plate.",
+          "sources": [
+            "henri-becquerel-facts"
+          ]
+        },
+        "significance": {
+          "text": "Further studies showed that the radiation was not X-ray radiation but a new phenomenon, radioactivity.",
+          "sources": [
+            "henri-becquerel-facts"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Radioactive elements in pitchblende",
+      "laureate_ids": [
+        "pierre-curie",
+        "marie-curie-nee-skodowska"
+      ],
+      "tags": [
+        "radioactivity",
+        "pitchblende",
+        "polonium",
+        "radium"
+      ],
+      "story": {
+        "question": {
+          "text": "Why was the mineral pitchblende more radioactive than uranium?",
+          "sources": [
+            "pierre-curie-facts",
+            "marie-curie-facts"
+          ]
+        },
+        "advance": {
+          "text": "Marie and Pierre Curie concluded that pitchblende contained other radioactive substances and extracted polonium and radium from it.",
+          "sources": [
+            "pierre-curie-facts",
+            "marie-curie-facts"
+          ]
+        },
+        "significance": {
+          "text": "The Academy awarded the Curies half of the 1903 Physics Prize for their work on rays first discovered by Becquerel.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

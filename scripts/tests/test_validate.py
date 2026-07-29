@@ -30,6 +30,14 @@ class CountryMappingTests(unittest.TestCase):
         self.assertEqual(validate.COUNTRY_CODES["Lebanon"], "LB")
         self.assertEqual(validate.COUNTRY_CODES["Portugal"], "PT")
 
+    def test_parenthetical_sovereign_country_is_normalized(self) -> None:
+        self.assertEqual(
+            validate.normalize_official_country_name(
+                "Faroe Islands (Denmark)"
+            ),
+            "Denmark",
+        )
+
     def test_every_saved_facts_snapshot_has_mapped_countries(self) -> None:
         facts_paths = sorted(
             validate.PRIZE_ROOT.glob("*/*/sources/*facts*.html")

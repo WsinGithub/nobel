@@ -1,0 +1,6 @@
+# Official asset availability — Chemistry 1903
+
+- NobelPrize.org’s official indexed lecture page identifies Svante Arrhenius’s *Development of the Theory of Electrolytic Dissociation*, delivered 11 December 1903. The page is preserved as a P1 browser-text snapshot and identifies two PDFs: an English 133 kB document and a Swedish 3.34 MB document. These are lecture documents, not slide decks.
+- The English lecture document is independently indexed at `https://www.nobelprize.org/uploads/2018/06/arrhenius-lecture.pdf`. Direct retrieval failed in the repository download path and NobelPrize.org returned 403 in the browser, so it is retained as a link-only `lecture-document`; no local PDF is claimed. The indexed page exposes the Swedish document but not its direct URL, so no URL is inferred.
+- No official slides, PPT, PPTX, or lecture video were exposed in the inspected official indexed material. No `lecture-slides` or video placeholder is created.
+- The Summary’s only image is identified as a Nobel Foundation archive photo, and the Facts-page result identifies an image of Arrhenius. Both are person portraits, so they are rejected as a prize-wide overview figure. No `display.figure` is set.
