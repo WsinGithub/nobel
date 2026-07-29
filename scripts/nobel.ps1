@@ -609,7 +609,7 @@ function New-SitesSourceCommit {
             throw "Git Bash was not found at $gitBash."
         }
 
-        $bashCommand = 'export PATH="/mingw64/libexec/git-core:$PATH"; exec git subtree split --quiet --prefix=web HEAD'
+        $bashCommand = 'export GIT_EXEC_PATH="/mingw64/libexec/git-core"; export PATH="/usr/bin:$GIT_EXEC_PATH:$PATH"; exec git subtree split --quiet --prefix=web HEAD'
         $subtreeOutput = @(
             & $gitBash "--noprofile" "--norc" "-c" $bashCommand 2>&1
         )
