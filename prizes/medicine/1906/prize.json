@@ -1,0 +1,277 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1906",
+  "category": "medicine",
+  "year": 1906,
+  "title": "The Nobel Prize in Physiology or Medicine 1906",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1906 was awarded jointly to Camillo Golgi and Santiago Ramón y Cajal \"in recognition of their work on the structure of the nervous system\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "camillo-golgi",
+      "name": "Camillo Golgi",
+      "share": "1/2",
+      "motivation": "in recognition of their work on the structure of the nervous system",
+      "born": {
+        "date": "1843-07-07",
+        "country": "IT"
+      },
+      "died": {
+        "date": "1926-01-21",
+        "country": "IT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Pavia University",
+          "country": "IT"
+        }
+      ],
+      "work": {
+        "official_text": "During the 19th century researchers learned to stain tissues to allow study under a microscope. In the 1870s Camillo Golgi discovered that nerve cells could be stained with silver nitrate. This led to groundbreaking studies of how the nervous system is structured and functions. Golgi maintained that all nerve cells in the nervous system constituted a continuous, interconnected network. This led to a protracted disagreement with Santiago Ramón y Cajal, the leading proponent of another opinion. Eventually, Cajal’s ideas prevailed."
+      },
+      "facts_source_id": "camillo-golgi-facts",
+      "role": {
+        "summary": "Developed silver staining that made the fine architecture of the nervous system observable and documented its structural details.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "camillo-golgi-facts",
+          "ceremony-speech",
+          "speed-read"
+        ]
+      }
+    },
+    {
+      "id": "santiago-ramon-y-cajal",
+      "name": "Santiago Ramón y Cajal",
+      "share": "1/2",
+      "motivation": "in recognition of their work on the structure of the nervous system",
+      "born": {
+        "date": "1852-05-01",
+        "country": "ES"
+      },
+      "died": {
+        "date": "1934-10-17",
+        "country": "ES"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Madrid University",
+          "country": "ES"
+        }
+      ],
+      "work": {
+        "official_text": "Our bodies are controlled by the interaction between the brain and the nervous system, which extends throughout the body. Camillo Golgi's discovery in the 1870s that nerve cells could be colored using silver nitrate opened up new opportunities for their study. Ramón y Cajal began using this method in 1887 and achieved many groundbreaking results in the years that followed. This included proving that each nerve cell is an independent entity and nerve synapses transfer nerve impulses from one cell to another."
+      },
+      "facts_source_id": "santiago-ramon-y-cajal-facts",
+      "role": {
+        "summary": "Used and refined nerve staining to establish neurons as independent cells that transfer impulses across synapses.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "santiago-ramon-y-cajal-facts",
+          "speed-read",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/summary/",
+          "path": "sources/nobel-prize-medicine-1906-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "camillo-golgi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "camillo-golgi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/golgi/facts/",
+          "path": "sources/camillo-golgi-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "santiago-ramon-y-cajal-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "santiago-ramon-y-cajal"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/cajal/facts/",
+          "path": "sources/santiago-ramon-y-cajal-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "camillo-golgi-nobel-lecture",
+      "title": "The Neuron Doctrine – Theory and Facts",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "camillo-golgi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/golgi/lecture/",
+          "path": "sources/camillo-golgi-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "camillo-golgi-lecture-document",
+      "title": "The Neuron Doctrine – Theory and Facts",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "camillo-golgi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/golgi-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "santiago-ramon-y-cajal-nobel-lecture",
+      "title": "The Structure and Connexions of Neurons",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "santiago-ramon-y-cajal"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/cajal/lecture/",
+          "path": "sources/santiago-ramon-y-cajal-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "santiago-ramon-y-cajal-lecture-document",
+      "title": "The Structure and Connexions of Neurons",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "santiago-ramon-y-cajal"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/cajal-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "speed-read",
+      "title": "Speed read: Exposing the forest",
+      "kind": "speed-read",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/speedread/",
+          "path": "sources/medicine-1906-speed-read-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/ceremony-speech/",
+          "path": "sources/medicine-1906-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Making neurons visible",
+    "one_liner": "Golgi’s silver stain made individual nerve cells visible, and Ramón y Cajal used it to show that neurons are separate cells linked by synapses.",
+    "tags": [
+      "neuroscience",
+      "neuron-doctrine",
+      "silver-staining"
+    ],
+    "sources": [
+      "camillo-golgi-facts",
+      "santiago-ramon-y-cajal-facts",
+      "speed-read"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "making-neurons-visible",
+      "title": "Making the structure of neurons visible",
+      "laureate_ids": [
+        "camillo-golgi",
+        "santiago-ramon-y-cajal"
+      ],
+      "tags": [
+        "neuroscience",
+        "neuron-doctrine",
+        "silver-staining"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the complex anatomy of the nervous system be observed in sufficient detail to understand its organization?",
+          "sources": [
+            "camillo-golgi-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Golgi’s silver-nitrate method made nerve cells visible; Ramón y Cajal used that method to show that each nerve cell is independent and that synapses transfer nerve impulses between cells.",
+          "sources": [
+            "camillo-golgi-facts",
+            "santiago-ramon-y-cajal-facts"
+          ]
+        },
+        "significance": {
+          "text": "The official Speed read describes their methods as making the anatomy of the nervous system observable and documentable in precise detail.",
+          "sources": [
+            "speed-read"
+          ]
+        }
+      }
+    }
+  ]
+}

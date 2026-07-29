@@ -1,0 +1,173 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1906",
+  "category": "physics",
+  "year": 1906,
+  "title": "The Nobel Prize in Physics 1906",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1906 was awarded to Joseph John Thomson \"in recognition of the great merits of his theoretical and experimental investigations on the conduction of electricity by gases\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "joseph-john-thomson",
+      "name": "Joseph John Thomson",
+      "share": "1/1",
+      "motivation": "in recognition of the great merits of his theoretical and experimental investigations on the conduction of electricity by gases",
+      "born": {
+        "date": "1856-12-18",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1940-08-30",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Cambridge",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "The idea that electricity is transmitted by a tiny particle related to the atom was first forwarded in the 1830s. In the 1890s, J.J. Thomson managed to estimate its magnitude by performing experiments with charged particles in gases. In 1897 he showed that cathode rays (radiation emitted when a voltage is applied between two metal plates inside a glass tube filled with low-pressure gas) consist of particles— electrons—that conduct electricity. Thomson also concluded that electrons are part of atoms."
+      },
+      "facts_source_id": "j-j-thomson-facts",
+      "role": {
+        "summary": "Used gas-discharge experiments to establish cathode rays as negatively charged particles and constituents of atoms.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "j-j-thomson-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1906/summary/",
+          "path": "sources/nobel-prize-physics-1906-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "j-j-thomson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "joseph-john-thomson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1906/thomson/facts/",
+          "path": "sources/j-j-thomson-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1906/ceremony-speech/",
+          "path": "sources/physics-1906-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "j-j-thomson-nobel-lecture",
+      "title": "Carriers of Negative Electricity",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "joseph-john-thomson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1906/thomson/lecture/",
+          "path": "sources/j-j-thomson-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "j-j-thomson-lecture-document",
+      "title": "Carriers of Negative Electricity",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "joseph-john-thomson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/thomson-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Electrons in gas-discharge experiments",
+    "one_liner": "J.J. Thomson’s experiments with cathode rays established electrons as charged particles that are part of atoms.",
+    "tags": [
+      "electrons",
+      "cathode-rays",
+      "gas-discharge"
+    ],
+    "sources": [
+      "j-j-thomson-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Establishing cathode rays as electron particles",
+      "laureate_ids": [
+        "joseph-john-thomson"
+      ],
+      "tags": [
+        "electrons",
+        "cathode-rays",
+        "gas-discharge"
+      ],
+      "story": {
+        "question": {
+          "text": "What carries electricity in gases, and what is the relation of that carrier to the atom?",
+          "sources": [
+            "j-j-thomson-facts"
+          ]
+        },
+        "advance": {
+          "text": "Through experiments with charged particles in gases, Thomson showed in 1897 that cathode rays consist of particles—electrons—that conduct electricity.",
+          "sources": [
+            "j-j-thomson-facts"
+          ]
+        },
+        "significance": {
+          "text": "Thomson concluded that electrons are part of atoms; the presentation speech describes his work as enabling new enquiries in natural philosophy.",
+          "sources": [
+            "j-j-thomson-facts",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

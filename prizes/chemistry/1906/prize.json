@@ -1,0 +1,27 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1906",
+  "category": "chemistry",
+  "year": 1906,
+  "title": "The Nobel Prize in Chemistry 1906",
+  "summary": {"statement": "The Nobel Prize in Chemistry 1906 was awarded to Henri Moissan \"in recognition of the great services rendered by him in his investigation and isolation of the element fluorine, and for the adoption in the service of science of the electric furnace called after him\"", "source_id": "summary"},
+  "laureates": [{"id": "henri-moissan", "name": "Henri Moissan", "share": "1/1",
+    "motivation": "in recognition of the great services rendered by him in his investigation and isolation of the element fluorine, and for the adoption in the service of science of the electric furnace called after him",
+    "born": {"date": "1852-09-28", "country": "FR"}, "died": {"date": "1907-02-20", "country": "FR"},
+    "affiliations_at_award": [{"organization": "Sorbonne University", "country": "FR"}],
+    "work": {"official_text": "Investigations of various salts and minerals during the 19th century led chemists to suspect that there was a previously unknown element with properties that resembled chlorine and iodine. However, it was very difficult to isolate the substance. By developing an ingenious apparatus, Henri Moissan succeeded in producing a stream of gas consisting of the sought-after element—fluoride—in 1886. Moissan also developed a new type of furnace in which an electric arc is used as a source of heat. In the furnace Moissan managed to synthesize microscopic diamonds and other materials."},
+    "facts_source_id": "henri-moissan-facts",
+    "role": {"summary": "Combined experimental isolation of fluorine with the development of an electric-arc furnace for high-temperature chemical research.", "tags": ["empirical", "engineering"], "sources": ["henri-moissan-facts", "ceremony-speech"]}
+  }],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1906/summary/", "path": "sources/summary.html"}]},
+    {"id": "henri-moissan-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["henri-moissan"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1906/moissan/facts/", "path": "sources/facts.html"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1906/ceremony-speech/", "path": "sources/ceremony.html"}]},
+    {"id": "henri-moissan-lecture-availability", "title": "Henri Moissan – Nobel Lecture availability", "kind": "lecture-availability", "priority": "P1", "laureate_ids": ["henri-moissan"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1906/moissan/lecture/", "path": "sources/lecture.html"}]}
+  ],
+  "display": {"label": "Fluorine and the electric furnace", "one_liner": "Henri Moissan isolated fluorine and introduced an electric-arc furnace that enabled high-temperature chemical research.", "tags": ["inorganic-chemistry", "fluorine", "electric-arc-furnace"], "sources": ["henri-moissan-facts", "ceremony-speech"]},
+  "contributions": [{"id": "fluorine-and-electric-furnace", "title": "Fluorine isolation and the electric furnace", "laureate_ids": ["henri-moissan"], "tags": ["fluorine", "electric-arc-furnace", "high-temperature-chemistry"],
+    "story": {"question": {"text": "How could the suspected halogen fluorine be isolated, and how could very high temperatures be made useful for chemical experiments?", "sources": ["henri-moissan-facts", "ceremony-speech"]},
+      "advance": {"text": "Moissan produced a stream of fluorine gas and developed an electric-arc furnace that he used to synthesize microscopic diamonds and other materials.", "sources": ["henri-moissan-facts", "ceremony-speech"]},
+      "significance": {"text": "The ceremony speech says the work opened new fields for scientific research and industrial activity.", "sources": ["ceremony-speech"]}}}]
+}
