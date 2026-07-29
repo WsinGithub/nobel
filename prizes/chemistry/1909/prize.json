@@ -1,0 +1,182 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1909",
+  "category": "chemistry",
+  "year": 1909,
+  "title": "The Nobel Prize in Chemistry 1909",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1909 was awarded to Wilhelm Ostwald \"in recognition of his work on catalysis and for his investigations into the fundamental principles governing chemical equilibria and rates of reaction\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "wilhelm-ostwald",
+      "name": "Wilhelm Ostwald",
+      "share": "1/1",
+      "motivation": "in recognition of his work on catalysis and for his investigations into the fundamental principles governing chemical equilibria and rates of reaction",
+      "born": {
+        "date": "1853-09-02",
+        "country": "LV"
+      },
+      "died": {
+        "date": "1932-04-04",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Leipzig University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "In the 19th century chemists noticed that certain chemical reactions seemed to be caused by substances that remained unchanged in the process. In the 1880s Wilhelm Ostwald studied the speeds of numerous chemical reactions, including reactions occurring in the presence of acids and bases. In 1894 he revealed what happens: a substance—a catalyst—can affect a chemical reaction's speed, but is not included in its end-products. This understanding shed great light on chemical reactions occurring in both industrial processes and living organisms."
+      },
+      "facts_source_id": "wilhelm-ostwald-facts",
+      "role": {
+        "summary": "Established measurable approaches to reaction rates and catalysis, connecting acid and base behavior to chemical kinetics.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "wilhelm-ostwald-facts",
+          "ceremony-speech",
+          "wilhelm-ostwald-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1909/summary/",
+          "path": "sources/nobel-prize-chemistry-1909-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "wilhelm-ostwald-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "wilhelm-ostwald"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1909/ostwald/facts/",
+          "path": "sources/wilhelm-ostwald-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1909/ceremony-speech/",
+          "path": "sources/chemistry-1909-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "wilhelm-ostwald-nobel-lecture",
+      "title": "On Catalysis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "wilhelm-ostwald"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1909/ostwald/lecture/",
+          "path": "sources/wilhelm-ostwald-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "wilhelm-ostwald-photo-gallery",
+      "title": "Wilhelm Ostwald – Photo gallery",
+      "kind": "photo-gallery",
+      "priority": "P1",
+      "laureate_ids": [
+        "wilhelm-ostwald"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1909/ostwald/photo-gallery/",
+          "path": "sources/wilhelm-ostwald-photo-gallery-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Catalysis and reaction rates",
+    "one_liner": "Wilhelm Ostwald made catalysis and reaction speed measurable problems, linking chemical kinetics to processes in industry and living organisms.",
+    "tags": [
+      "physical-chemistry",
+      "catalysis",
+      "chemical-kinetics",
+      "chemical-equilibrium"
+    ],
+    "sources": [
+      "wilhelm-ostwald-facts",
+      "ceremony-speech",
+      "wilhelm-ostwald-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "catalysis-and-reaction-kinetics",
+      "title": "Catalysis and reaction kinetics",
+      "laureate_ids": [
+        "wilhelm-ostwald"
+      ],
+      "tags": [
+        "physical-chemistry",
+        "catalysis",
+        "reaction-rates",
+        "acid-base-chemistry"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the speed of chemical reactions and the action of substances that affect them be studied quantitatively?",
+          "sources": [
+            "ceremony-speech",
+            "wilhelm-ostwald-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Ostwald used reaction-rate measurements involving acids and bases and developed the account of catalysis as acceleration by substances absent from the end-products.",
+          "sources": [
+            "wilhelm-ostwald-facts",
+            "ceremony-speech",
+            "wilhelm-ostwald-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The official accounts connect this understanding to chemical processes in industry and living organisms, and to catalytic processes across chemistry.",
+          "sources": [
+            "wilhelm-ostwald-facts",
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

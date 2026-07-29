@@ -1,0 +1,6 @@
+# Official asset availability — Chemistry 1909
+
+- The official Nobel Lecture page identifies Wilhelm Ostwald’s *On Catalysis*, delivered 12 December 1909. It is captured as a Nobel Lecture page. The indexed official page exposes neither a slide deck/PPT/PPTX nor an official video, so no `lecture-slides`, presentation, video, or placeholder is created.
+- The lecture is explicitly described as having been extemporized from brief notes and later reconstituted; no separately linked official lecture manuscript/document was exposed in the indexed page text. It is therefore represented as the lecture-page HTML only, not misclassified as slides or a document.
+- The Summary offers a Nobel Foundation archive photograph of Ostwald, which is a portrait. The official photo gallery exposes a photograph of van ’t Hoff and Ostwald in a laboratory. Neither image explains catalysis, equilibria, and reaction rates across the whole prize; both are rejected as the reader-facing overview figure. No qualifying official explanatory figure was found.
+- Direct NobelPrize.org retrieval returned 403 on 29 July 2026. Per the curation workflow, retrieval was not retried; the saved sources preserve official indexed/browser text.

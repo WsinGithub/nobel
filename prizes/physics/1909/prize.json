@@ -1,0 +1,259 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1909",
+  "category": "physics",
+  "year": 1909,
+  "title": "The Nobel Prize in Physics 1909",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1909 was awarded jointly to Guglielmo Marconi and Karl Ferdinand Braun \"in recognition of their contributions to the development of wireless telegraphy\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "guglielmo-marconi",
+      "name": "Guglielmo Marconi",
+      "share": "1/2",
+      "motivation": "in recognition of their contributions to the development of wireless telegraphy",
+      "born": {
+        "date": "1874-04-25",
+        "country": "IT"
+      },
+      "died": {
+        "date": "1937-07-20",
+        "country": "IT"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Marconi Wireless Telegraph Co. Ltd.",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "In the late 1880s a previously unknown type of radiation was discovered—radio waves. It was found to have the same nature as light, but with a greater wavelength. Various physicists and technicians investigated whether radio waves could be used to transmit signals. In 1895, Guglielmo Marconi used radio waves to transmit signals over a distance of several kilometers. He developed the technology in subsequent years to achieve greater range. The foundation for both wireless telegraphy and radio had been laid."
+      },
+      "facts_source_id": "guglielmo-marconi-facts",
+      "role": {
+        "summary": "Turned radio-wave signal transmission into a practical wireless telegraphy system over progressively greater distances.",
+        "tags": [
+          "engineering"
+        ],
+        "sources": [
+          "guglielmo-marconi-facts",
+          "ceremony-speech"
+        ]
+      }
+    },
+    {
+      "id": "karl-ferdinand-braun",
+      "name": "Karl Ferdinand Braun",
+      "share": "1/2",
+      "motivation": "in recognition of their contributions to the development of wireless telegraphy",
+      "born": {
+        "date": "1850-06-06",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1918-04-20",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Strasbourg University",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "In the late 1880s a previously unknown type of radiation was discovered—radio waves. It was found to have the same nature as light, but with a greater wavelength. Various physicists and technicians investigated whether radio waves could be used to transmit signals. Ferdinand Braun contributed to wireless signal transfer technology in several ways. In the late 1890s, he developed the electronics in transmitters to reduce signal weakening and disruptions between different transmitters."
+      },
+      "facts_source_id": "ferdinand-braun-facts",
+      "role": {
+        "summary": "Improved transmitting circuits to make wireless signals stronger, less damped, and less vulnerable to interference.",
+        "tags": [
+          "engineering"
+        ],
+        "sources": [
+          "ferdinand-braun-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1909/summary/",
+          "path": "sources/nobel-prize-physics-1909-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "guglielmo-marconi-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "guglielmo-marconi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/",
+          "path": "sources/guglielmo-marconi-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ferdinand-braun-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "karl-ferdinand-braun"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1909/braun/facts/",
+          "path": "sources/ferdinand-braun-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1909/ceremony-speech/",
+          "path": "sources/physics-1909-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "guglielmo-marconi-nobel-lecture",
+      "title": "Wireless Telegraphic Communication",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "guglielmo-marconi"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1909/marconi/lecture/",
+          "path": "sources/guglielmo-marconi-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "guglielmo-marconi-lecture-document",
+      "title": "Wireless Telegraphic Communication",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "guglielmo-marconi"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/marconi-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ferdinand-braun-nobel-lecture",
+      "title": "Electrical Oscillations and Wireless Telegraphy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "karl-ferdinand-braun"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1909/braun/lecture/",
+          "path": "sources/ferdinand-braun-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ferdinand-braun-lecture-document",
+      "title": "Electrical Oscillations and Wireless Telegraphy",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "karl-ferdinand-braun"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/braun-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Wireless telegraphy",
+    "one_liner": "Guglielmo Marconi and Karl Ferdinand Braun advanced the practical transmission of radio signals over long distances.",
+    "tags": [
+      "wireless-telegraphy",
+      "radio-waves",
+      "signal-transmission"
+    ],
+    "sources": [
+      "guglielmo-marconi-facts",
+      "ferdinand-braun-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Development of wireless telegraphy",
+      "laureate_ids": [
+        "guglielmo-marconi",
+        "karl-ferdinand-braun"
+      ],
+      "tags": [
+        "wireless-telegraphy",
+        "radio-waves",
+        "long-distance-communication"
+      ],
+      "story": {
+        "question": {
+          "text": "How could radio waves be used to transmit signals reliably over long distances?",
+          "sources": [
+            "guglielmo-marconi-facts",
+            "ferdinand-braun-facts"
+          ]
+        },
+        "advance": {
+          "text": "Marconi developed radio-wave signalling to reach progressively greater distances, while Braun improved transmitting circuits to reduce damping and interference.",
+          "sources": [
+            "guglielmo-marconi-facts",
+            "ferdinand-braun-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech says that the improvements made long-distance telegraphy possible and extended communication beyond fixed conductor routes.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

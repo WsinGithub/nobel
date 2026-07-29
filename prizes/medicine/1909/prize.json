@@ -1,0 +1,230 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1909",
+  "category": "medicine",
+  "year": 1909,
+  "title": "The Nobel Prize in Physiology or Medicine 1909",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1909 was awarded to Emil Theodor Kocher \"for his work on the physiology, pathology and surgery of the thyroid gland\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "emil-theodor-kocher",
+      "name": "Emil Theodor Kocher",
+      "share": "1/1",
+      "motivation": "for his work on the physiology, pathology and surgery of the thyroid gland",
+      "born": {
+        "date": "1841-08-25",
+        "country": "CH"
+      },
+      "died": {
+        "date": "1917-07-27",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Berne University",
+          "country": "CH"
+        }
+      ],
+      "work": {
+        "official_text": "The thyroid gland is a gland in the neck that is destroyed by goiters, which can lead to difficulty in breathing in serious cases. This led to attempts to remove the gland by surgery. However, this was risky and could result in serious health problems. In 1883 Theodor Kocher shed light on the thyroid gland’s function in metabolism, among other things, and showed how surgery could be carried out more safely through good hygiene and minimal blood loss. He also showed that a viable part of the gland needs to be left intact during the operation."
+      },
+      "facts_source_id": "kocher-facts",
+      "role": {
+        "summary": "Clarified the consequences of thyroid loss and established safer thyroid surgery that preserves functioning tissue.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "kocher-facts",
+          "ceremony-speech",
+          "kocher-article"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1909/summary/",
+          "path": "sources/nobel-prize-medicine-1909-summary_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "kocher-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "emil-theodor-kocher"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1909/kocher/facts/",
+          "path": "sources/kocher-facts_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1909/ceremony-speech/",
+          "path": "sources/medicine-1909-ceremony-speech_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "kocher-nobel-lecture",
+      "title": "Concerning Pathological Manifestations in Low-Grade Thyroid Diseases",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "emil-theodor-kocher"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1909/kocher/lecture/",
+          "path": "sources/kocher-nobel-lecture_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "kocher-lecture-document",
+      "title": "Concerning Pathological Manifestations in Low-Grade Thyroid Diseases",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "emil-theodor-kocher"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/kocher-lecture.pdf",
+          "path": "sources/kocher-nobel-lecture_2026-07-29.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kocher-article",
+      "title": "Emil Theodor Kocher",
+      "kind": "article",
+      "priority": "P1",
+      "laureate_ids": [
+        "emil-theodor-kocher"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1909/kocher/article/",
+          "path": "sources/kocher-article_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "kocher-biographical",
+      "title": "Theodor Kocher – Biographical",
+      "kind": "biographical",
+      "priority": "P2",
+      "laureate_ids": [
+        "emil-theodor-kocher"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1909/kocher/biographical/",
+          "path": "sources/kocher-biographical_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "kocher-banquet-speech",
+      "title": "Theodor Kocher – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P2",
+      "laureate_ids": [
+        "emil-theodor-kocher"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "de",
+          "url": "https://www.nobelprize.org/prizes/medicine/1909/kocher/speech/",
+          "path": "sources/kocher-banquet-speech_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Thyroid function and safer surgery",
+    "one_liner": "Kocher showed why functioning thyroid tissue must be preserved and made operations for goitre safer.",
+    "tags": [
+      "thyroid-gland",
+      "endocrinology",
+      "thyroid-surgery"
+    ],
+    "sources": [
+      "kocher-facts",
+      "ceremony-speech",
+      "kocher-article"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "thyroid-function-and-safer-surgery",
+      "title": "Thyroid function and safer surgery",
+      "laureate_ids": [
+        "emil-theodor-kocher"
+      ],
+      "tags": [
+        "thyroid-gland",
+        "endocrinology",
+        "thyroid-surgery"
+      ],
+      "story": {
+        "question": {
+          "text": "What physiological role does the thyroid have, and how can surgery for goitre avoid the grave effects of its total removal?",
+          "sources": [
+            "ceremony-speech",
+            "kocher-facts"
+          ]
+        },
+        "advance": {
+          "text": "Kocher's 1883 account connected thyroid removal with serious illness, established that functioning tissue must remain, and advanced safer operations through hygiene and reduced blood loss.",
+          "sources": [
+            "kocher-facts",
+            "ceremony-speech",
+            "kocher-article"
+          ]
+        },
+        "significance": {
+          "text": "The ceremony speech credits this work with a lasting advance in thyroid surgery and a broader understanding of thyroid physiology and pathology.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
