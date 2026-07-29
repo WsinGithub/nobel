@@ -1,0 +1,169 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1912",
+  "category": "medicine",
+  "year": 1912,
+  "title": "The Nobel Prize in Physiology or Medicine 1912",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1912 was awarded to Alexis Carrel \"in recognition of his work on vascular suture and the transplantation of blood vessels and organs\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "alexis-carrel",
+      "name": "Alexis Carrel",
+      "share": "1/1",
+      "motivation": "in recognition of his work on vascular suture and the transplantation of blood vessels and organs",
+      "born": {
+        "date": "1873-06-28",
+        "country": "FR"
+      },
+      "died": {
+        "date": "1944-11-05",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Rockefeller Institute for Medical Research",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "The circulatory system, which plays a key role in transporting substances throughout the body, consists of the heart and blood vessels. During the first decade of the 20th century, Alexis Carrel developed methods for sewing blood vessels together. These were very significant for surgery and allowed new ways of studying health problems. It also laid the groundwork for transplant surgery. For a long time transplants were impossible because the immune system would reject transplanted organs, but medications later made them possible."
+      },
+      "facts_source_id": "carrel-facts",
+      "role": {
+        "summary": "Developed and experimentally refined a vascular-suturing technique that restored circulation and enabled transplantation experiments.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "carrel-facts",
+          "ceremony-speech",
+          "carrel-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1912/summary/",
+          "path": "sources/nobel-prize-medicine-1912-summary_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "carrel-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "alexis-carrel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1912/carrel/facts/",
+          "path": "sources/carrel-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1912/ceremony-speech/",
+          "path": "sources/medicine-1912-ceremony-speech_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "carrel-nobel-lecture",
+      "title": "Suture of Blood-Vessels and Transplantation of Organs",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "alexis-carrel"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1912/carrel/lecture/",
+          "path": "sources/carrel-nobel-lecture-page_2026-07-28.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Vascular suturing for transplantation",
+    "one_liner": "Carrel developed reliable vascular sutures that restored circulation and enabled experimental organ transplantation.",
+    "tags": [
+      "vascular-surgery",
+      "vascular-suture",
+      "transplantation"
+    ],
+    "sources": [
+      "carrel-facts",
+      "ceremony-speech",
+      "carrel-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "vascular-suture-and-organ-transplantation",
+      "title": "Vascular suture and organ transplantation",
+      "laureate_ids": [
+        "alexis-carrel"
+      ],
+      "tags": [
+        "vascular-surgery",
+        "vascular-suture",
+        "transplantation"
+      ],
+      "story": {
+        "question": {
+          "text": "How could damaged blood vessels be reunited and circulation restored so that transplantation became surgically possible?",
+          "sources": [
+            "ceremony-speech",
+            "carrel-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Carrel developed a vascular-suturing technique that joined vessel walls while preserving circulation, then used it in experiments on vascular reconstruction and transplantation.",
+          "sources": [
+            "ceremony-speech",
+            "carrel-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The official Facts page says that the methods were very significant for surgery and laid the groundwork for transplant surgery.",
+          "sources": [
+            "carrel-facts"
+          ]
+        },
+        "validation": [
+          {
+            "text": "The presentation speech reports repeated trials by Carrel and his disciples in various countries.",
+            "sources": [
+              "ceremony-speech"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

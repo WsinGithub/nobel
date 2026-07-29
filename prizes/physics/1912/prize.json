@@ -1,0 +1,81 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1912",
+  "category": "physics",
+  "year": 1912,
+  "title": "The Nobel Prize in Physics 1912",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1912 was awarded to Nils Gustaf Dalén \"for his invention of automatic regulators for use in conjunction with gas accumulators for illuminating lighthouses and buoys\"",
+    "source_id": "summary"
+  },
+  "laureates": [{
+    "id": "nils-gustaf-dalen",
+    "name": "Nils Gustaf Dalén",
+    "share": "1/1",
+    "motivation": "for his invention of automatic regulators for use in conjunction with gas accumulators for illuminating lighthouses and buoys",
+    "born": { "date": "1869-11-30", "country": "SE" },
+    "died": { "date": "1937-12-09", "country": "SE" },
+    "affiliations_at_award": [{ "organization": "Swedish Gas-Accumulator Co.", "country": "SE" }],
+    "work": {
+      "official_text": "For centuries, lighthouses have made navigation safer. In the 19th century, acetylene gas began to be used to light their beacons. Gustaf Dalén developed a method for emitting short flashes of light, thereby reducing gas consumption. In 1907 he invented a regulating valve based on the difference in expansion between black and white metal rods. This “solar valve” could extinguish beacons during daytime, saving more money."
+    },
+    "facts_source_id": "nils-gustaf-dalen-facts",
+    "role": {
+      "summary": "Developed acetylene storage and automatic flashing and daylight-regulating valves for unattended lighthouse and buoy lighting.",
+      "tags": ["engineering"],
+      "sources": ["ceremony-speech", "nils-gustaf-dalen-facts"]
+    }
+  }],
+  "sources": [
+    {
+      "id": "summary", "kind": "summary", "priority": "P0",
+      "representations": [{
+        "format": "html", "language": "en",
+        "url": "https://www.nobelprize.org/prizes/physics/1912/summary/",
+        "path": "sources/nobel-prize-physics-1912-summary-official-browser-text_2026-07-28.html"
+      }]
+    },
+    {
+      "id": "nils-gustaf-dalen-facts", "kind": "laureate-facts", "priority": "P0",
+      "laureate_ids": ["nils-gustaf-dalen"],
+      "representations": [{
+        "format": "html", "language": "en",
+        "url": "https://www.nobelprize.org/prizes/physics/1912/dalen/facts/",
+        "path": "sources/nils-gustaf-dalen-facts-official-indexed-browser-text_2026-07-28.html"
+      }]
+    },
+    {
+      "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1",
+      "representations": [{
+        "format": "html", "language": "en",
+        "url": "https://www.nobelprize.org/prizes/physics/1912/ceremony-speech/",
+        "path": "sources/physics-1912-ceremony-speech-official-indexed-browser-text_2026-07-28.html"
+      }]
+    },
+    {
+      "id": "nils-gustaf-dalen-nobel-lecture", "title": "Nobel Prize lecture", "kind": "nobel-lecture", "priority": "P1",
+      "laureate_ids": ["nils-gustaf-dalen"],
+      "representations": [{
+        "format": "html", "language": "en",
+        "url": "https://www.nobelprize.org/prizes/physics/1912/dalen/lecture/",
+        "path": "sources/nils-gustaf-dalen-nobel-lecture-page-official-browser-text_2026-07-28.html"
+      }]
+    }
+  ],
+  "display": {
+    "label": "Automatic lighthouse lighting",
+    "one_liner": "Gustaf Dalén made acetylene lighthouse and buoy lights safer and far more economical with automatic flashing and daylight-regulating valves.",
+    "tags": ["lighthouse-technology", "acetylene-lighting", "automatic-regulation", "navigation-safety"],
+    "sources": ["ceremony-speech", "nils-gustaf-dalen-facts"]
+  },
+  "contributions": [{
+    "title": "Automatic acetylene lighting for lighthouses and buoys",
+    "laureate_ids": ["nils-gustaf-dalen"],
+    "tags": ["lighthouse-technology", "acetylene-lighting", "automatic-regulation", "navigation-safety"],
+    "story": {
+      "question": { "text": "How could lighthouse and buoy lights run reliably and economically without continuous inspection?", "sources": ["ceremony-speech"] },
+      "advance": { "text": "Dalén developed a porous substance for practical acetylene accumulators, an automatic flashing apparatus, and a solar valve that extinguished the light in daylight and relit it at night.", "sources": ["ceremony-speech", "nils-gustaf-dalen-facts"] },
+      "significance": { "text": "The official presentation says the combined solar valve and intermittent light saved 93 per cent of gas and enabled warning or guiding signals to operate for a year or more in inaccessible places without inspection.", "sources": ["ceremony-speech"] }
+    }
+  }]
+}

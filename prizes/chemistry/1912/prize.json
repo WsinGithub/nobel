@@ -123,6 +123,84 @@
           "path": "sources/grignard-facts_2026-07-22.html"
         }
       ]
+    },
+    {
+      "id": "presentation",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1912/ceremony-speech/",
+          "path": "sources/presentation-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "speedread",
+      "title": "Speed read: Creating carbon connections",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1912/speedread/",
+          "path": "sources/speedread-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "victor-grignard-nobel-lecture",
+      "title": "The Use of Organomagnesium Compunds in Preparative Organic Chemistry",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "victor-grignard"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1912/grignard/lecture/",
+          "path": "sources/grignard-nobel-lecture-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "victor-grignard-nobel-lecture-document",
+      "title": "The Use of Organomagnesium Compunds in Preparative Organic Chemistry",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "victor-grignard"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/grignard-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paul-sabatier-nobel-lecture",
+      "title": "The Method of Direct Hydrogenation by Catalysis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-sabatier"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1912/sabatier/lecture/",
+          "path": "sources/sabatier-nobel-lecture-browser-text_2026-07-29.html"
+        }
+      ]
     }
   ],
   "display": {
@@ -136,7 +214,77 @@
     "sources": [
       "summary",
       "paul-sabatier-facts",
-      "victor-grignard-facts"
+      "victor-grignard-facts",
+      "speedread"
     ]
-  }
+  },
+  "contributions": [
+    {
+      "id": "grignard-carbon-carbon-coupling",
+      "title": "Grignard reagent for carbon-carbon coupling",
+      "laureate_ids": [
+        "victor-grignard"
+      ],
+      "tags": [
+        "organic-chemistry",
+        "carbon-carbon-bonds",
+        "organomagnesium"
+      ],
+      "story": {
+        "question": {
+          "text": "How can chemists join carbon-containing molecules that cannot be brought together under regular conditions?",
+          "sources": [
+            "speedread"
+          ]
+        },
+        "advance": {
+          "text": "Grignard developed the two-step organomagnesium method in which an organohalide reacts with magnesium before another carbon-containing compound is added, enabling a new carbon-carbon connection.",
+          "sources": [
+            "speedread",
+            "presentation"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech describes the method as simple, economical, high-yielding, and of exceptionally wide application in organic chemistry.",
+          "sources": [
+            "presentation"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sabatier-catalytic-hydrogenation",
+      "title": "Catalytic hydrogenation with finely divided metals",
+      "laureate_ids": [
+        "paul-sabatier"
+      ],
+      "tags": [
+        "organic-chemistry",
+        "catalysis",
+        "hydrogenation"
+      ],
+      "story": {
+        "question": {
+          "text": "How can hydrogen be added safely and effectively to a range of organic compounds?",
+          "sources": [
+            "speedread",
+            "presentation"
+          ]
+        },
+        "advance": {
+          "text": "Sabatier showed that finely powdered nickel can carry hydrogen momentarily and transfer it to carbon compounds; the presentation also names cobalt, copper, iron, and platinum among the finely divided metals used in the method.",
+          "sources": [
+            "speedread",
+            "presentation"
+          ]
+        },
+        "significance": {
+          "text": "The official speed read identifies the method as the basis for many laboratory reactions and industrial processes, including conversion of liquid oils into solid fats.",
+          "sources": [
+            "speedread"
+          ]
+        }
+      }
+    }
+  ]
 }
