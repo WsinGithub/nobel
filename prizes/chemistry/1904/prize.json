@@ -1,0 +1,128 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1904",
+  "category": "chemistry",
+  "year": 1904,
+  "title": "The Nobel Prize in Chemistry 1904",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1904 was awarded to Sir William Ramsay \"in recognition of his services in the discovery of the inert gaseous elements in air, and his determination of their place in the periodic system\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-william-ramsay",
+      "name": "Sir William Ramsay",
+      "share": "1/1",
+      "motivation": "in recognition of his services in the discovery of the inert gaseous elements in air, and his determination of their place in the periodic system",
+      "born": {
+        "date": "1852-10-02",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1916-07-23",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University College, London",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "The air around us consists of several different gases, mostly nitrogen gas and oxygen. Through weight comparisons between air and nitrogen gas formed in chemical processes, William Ramsay, along with Lord Rayleigh, showed in 1894 that air also contained an element unknown up to then, which was given the name argon. It does not react with other elements but is a noble gas. After discovering another noble gas, helium, Ramsay predicted other noble gases based on the periodic table of elements and could establish the existence of neon, krypton and xenon."
+      },
+      "facts_source_id": "william-ramsay-facts",
+      "role": {
+        "summary": "Established a new family of inert gaseous elements through experimental isolation and placed it in the periodic system.",
+        "tags": ["conceptual", "empirical"],
+        "sources": ["william-ramsay-facts", "ceremony-speech", "william-ramsay-nobel-lecture"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1904/summary/",
+          "path": "sources/summary-2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "william-ramsay-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": ["sir-william-ramsay"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1904/ramsay/facts/",
+          "path": "sources/facts-2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1904/ceremony-speech/",
+          "path": "sources/ceremony-speech-2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "william-ramsay-nobel-lecture",
+      "title": "The Rare Gases of the Atmosphere",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": ["sir-william-ramsay"],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1904/ramsay/lecture/",
+          "path": "sources/ramsay-nobel-lecture-2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "A new family of elements",
+    "one_liner": "William Ramsay revealed the noble gases in air and established their place as a distinct family in the periodic system.",
+    "tags": ["noble-gases", "periodic-system", "atmospheric-chemistry"],
+    "sources": ["william-ramsay-facts", "ceremony-speech", "william-ramsay-nobel-lecture"]
+  },
+  "contributions": [
+    {
+      "id": "discovery-and-periodic-placement-of-noble-gases",
+      "title": "Discovery and periodic placement of the noble gases",
+      "laureate_ids": ["sir-william-ramsay"],
+      "tags": ["noble-gases", "argon", "periodic-system"],
+      "story": {
+        "question": {
+          "text": "What accounted for the difference between atmospheric nitrogen and nitrogen prepared chemically?",
+          "sources": ["william-ramsay-facts", "ceremony-speech"]
+        },
+        "advance": {
+          "text": "Ramsay helped establish argon as a new element, isolated helium, and used the periodic table to predict and establish neon, krypton and xenon.",
+          "sources": ["william-ramsay-facts", "ceremony-speech", "william-ramsay-nobel-lecture"]
+        },
+        "significance": {
+          "text": "The ceremony speech describes the gases as a natural family that filled a void in the periodic system and widened the understanding of the elements.",
+          "sources": ["ceremony-speech"]
+        }
+      }
+    }
+  ]
+}

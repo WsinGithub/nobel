@@ -1,0 +1,172 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1904",
+  "category": "physics",
+  "year": 1904,
+  "title": "The Nobel Prize in Physics 1904",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1904 was awarded to Lord Rayleigh (John William Strutt) \"for his investigations of the densities of the most important gases and for his discovery of argon in connection with these studies\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "lord-rayleigh-john-william-strutt",
+      "name": "Lord Rayleigh (John William Strutt)",
+      "share": "1/1",
+      "motivation": "for his investigations of the densities of the most important gases and for his discovery of argon in connection with these studies",
+      "born": {
+        "date": "1842-11-12",
+        "country": "GB"
+      },
+      "died": {
+        "date": "1919-06-30",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Royal Institution of Great Britain",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "The air around us consists of several different gases, mostly nitrogen gas and oxygen. Lord Rayleigh developed methods for studying the physical properties of gases in the atmosphere. When he compared nitrogen extracted from air with nitrogen extracted from chemical compounds, he found that the nitrogen from air was heavier. He concluded that the air must contain another, previously unknown substance. In 1894 he, along with William Ramsay, succeeded in extracting the previously unknown element, argon, in pure form and in analyzing its properties."
+      },
+      "facts_source_id": "lord-rayleigh-facts",
+      "role": {
+        "summary": "Used precise gas-density measurements to identify the atmospheric discrepancy that led to the discovery of argon.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "lord-rayleigh-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1904/summary/",
+          "path": "sources/nobel-prize-physics-1904-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "lord-rayleigh-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "lord-rayleigh-john-william-strutt"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1904/strutt/facts/",
+          "path": "sources/lord-rayleigh-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1904/ceremony-speech/",
+          "path": "sources/physics-1904-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "lord-rayleigh-nobel-lecture",
+      "title": "The Density of Gases in the Air and the Discovery of Argon",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "lord-rayleigh-john-william-strutt"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1904/strutt/lecture/",
+          "path": "sources/lord-rayleigh-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "lord-rayleigh-lecture-document",
+      "title": "The Density of Gases in the Air and the Discovery of Argon",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "lord-rayleigh-john-william-strutt"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/strutt-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The hidden gas in air",
+    "one_liner": "Precise density measurements revealed that atmospheric nitrogen contained an unknown component: argon.",
+    "tags": [
+      "argon",
+      "atmospheric-gases",
+      "gas-density"
+    ],
+    "sources": [
+      "lord-rayleigh-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Density measurements and the discovery of argon",
+      "laureate_ids": [
+        "lord-rayleigh-john-william-strutt"
+      ],
+      "tags": [
+        "argon",
+        "atmospheric-gases",
+        "gas-density"
+      ],
+      "story": {
+        "question": {
+          "text": "Why was nitrogen extracted from air heavier than nitrogen extracted from chemical compounds?",
+          "sources": [
+            "lord-rayleigh-facts"
+          ]
+        },
+        "advance": {
+          "text": "Rayleigh developed methods to study atmospheric gases and, with William Ramsay, extracted argon in pure form and analysed its properties.",
+          "sources": [
+            "lord-rayleigh-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech describes the work as proving that argon occurs freely in air and establishing its chief physical and chemical characteristics.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

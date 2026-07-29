@@ -1,0 +1,178 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1904",
+  "category": "medicine",
+  "year": 1904,
+  "title": "The Nobel Prize in Physiology or Medicine 1904",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1904 was awarded to Ivan Petrovich Pavlov \"in recognition of his work on the physiology of digestion, through which knowledge on vital aspects of the subject has been transformed and enlarged\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ivan-petrovich-pavlov",
+      "name": "Ivan Petrovich Pavlov",
+      "share": "1/1",
+      "motivation": "in recognition of his work on the physiology of digestion, through which knowledge on vital aspects of the subject has been transformed and enlarged",
+      "born": {
+        "date": "1849-09-14",
+        "country": "RU"
+      },
+      "died": {
+        "date": "1936-02-27",
+        "country": "RU"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Military Medical Academy",
+          "country": "RU"
+        }
+      ],
+      "work": {
+        "official_text": "Through the digestive process, the body extracts nourishment and energy from food. Ivan Pavlov studied the various processes of digestion, in part by exposing sections of a dog’s intestinal canal through surgery. During the 1890s he identified ways in which different parts of the body, through the nervous system, affect movements in the intestinal canal as well as secretion of gastric juice and other secretions. He also pointed out the significance of psychic factors, such as hunger’s ability to activate secretion of gastric juice. Furthermore, he demonstrated the sensitivity of gastric mucosae to various chemical substances."
+      },
+      "facts_source_id": "ivan-pavlov-facts",
+      "role": {
+        "summary": "Developed chronic experimental methods that made normal digestive processes observable and used them to show how nervous activity regulates digestion.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "ivan-pavlov-facts",
+          "ceremony-speech",
+          "ivan-pavlov-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1904/summary/",
+          "path": "sources/nobel-prize-medicine-1904-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ivan-pavlov-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ivan-petrovich-pavlov"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1904/pavlov/facts/",
+          "path": "sources/ivan-pavlov-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ivan-pavlov-nobel-lecture",
+      "title": "Physiology of Digestion",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ivan-petrovich-pavlov"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1904/pavlov/lecture/",
+          "path": "sources/ivan-pavlov-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1904/ceremony-speech/",
+          "path": "sources/medicine-1904-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ivan-pavlov-biographical",
+      "title": "Ivan Pavlov – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "ivan-petrovich-pavlov"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1904/pavlov/biographical/",
+          "path": "sources/ivan-pavlov-biographical-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "How the nervous system regulates digestion",
+    "one_liner": "Pavlov’s chronic experiments made digestion observable in normal conditions and showed how nervous activity influences digestive secretion and movement.",
+    "tags": [
+      "physiology",
+      "digestion",
+      "nervous-system"
+    ],
+    "sources": [
+      "ivan-pavlov-facts",
+      "ceremony-speech",
+      "ivan-pavlov-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "physiology-of-digestion",
+      "title": "Physiology of digestion",
+      "laureate_ids": [
+        "ivan-petrovich-pavlov"
+      ],
+      "tags": [
+        "physiology",
+        "digestion",
+        "nervous-system"
+      ],
+      "story": {
+        "question": {
+          "text": "How can the processes of digestion be observed under conditions that reveal their normal regulation?",
+          "sources": [
+            "ceremony-speech",
+            "ivan-pavlov-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Pavlov’s methods enabled systematic observation of digestive processes in healthy animals and his research showed how the nervous system affects digestive movement and secretion.",
+          "sources": [
+            "ivan-pavlov-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The award ceremony speech says that these methods transformed knowledge of digestion and enabled conclusive analysis of its functional relation to the nervous system.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
