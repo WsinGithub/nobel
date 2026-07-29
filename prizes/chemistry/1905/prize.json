@@ -1,0 +1,28 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1905",
+  "category": "chemistry",
+  "year": 1905,
+  "title": "The Nobel Prize in Chemistry 1905",
+  "summary": {"statement": "The Nobel Prize in Chemistry 1905 was awarded to Johann Friedrich Wilhelm Adolf von Baeyer \"in recognition of his services in the advancement of organic chemistry and the chemical industry, through his work on organic dyes and hydroaromatic compounds\"", "source_id": "summary"},
+  "laureates": [{
+    "id": "johann-friedrich-wilhelm-adolf-von-baeyer",
+    "name": "Johann Friedrich Wilhelm Adolf von Baeyer",
+    "share": "1/1",
+    "motivation": "in recognition of his services in the advancement of organic chemistry and the chemical industry, through his work on organic dyes and hydroaromatic compounds",
+    "born": {"date": "1835-10-31", "country": "DE"},
+    "died": {"date": "1917-08-20", "country": "DE"},
+    "affiliations_at_award": [{"organization": "Munich University", "country": "DE"}],
+    "work": {"official_text": "A new industrial branch developed in the late 1800s, dye manufacturing. Beginning in the 1860s, Adolf von Baeyer performed a series of studies on the chemistry of dyes. These led to the production of several dyes from coal tar. The most important of these was the blue dye indigo, which, thanks to von Baeyer, could now be produced industrially instead of being extracted from plants. This made it much less expensive to produce. Another group of dyes von Baeyer studied were phthaleins."},
+    "facts_source_id": "adolf-von-baeyer-facts",
+    "role": {"summary": "Established dye chemistry through experimental studies of dyes, including indigo and phthaleins, and connected this work to organic chemical theory.", "tags": ["conceptual", "empirical"], "sources": ["adolf-von-baeyer-facts", "ceremony-speech"]}
+  }],
+  "sources": [
+    {"id": "summary", "kind": "summary", "priority": "P0", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1905/summary/", "path": "sources/summary-2026-07-29.html"}]},
+    {"id": "adolf-von-baeyer-facts", "kind": "laureate-facts", "priority": "P0", "laureate_ids": ["johann-friedrich-wilhelm-adolf-von-baeyer"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1905/baeyer/facts/", "path": "sources/facts-2026-07-29.html"}]},
+    {"id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1", "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1905/ceremony-speech/", "path": "sources/ceremony-speech-2026-07-29.html"}]},
+    {"id": "adolf-von-baeyer-lecture-availability", "title": "Adolf von Baeyer – Nobel Lecture availability", "kind": "lecture-availability", "priority": "P1", "laureate_ids": ["johann-friedrich-wilhelm-adolf-von-baeyer"], "representations": [{"format": "html", "language": "en", "url": "https://www.nobelprize.org/prizes/chemistry/1905/baeyer/lecture/", "path": "sources/lecture-availability-2026-07-29.html"}]}
+  ],
+  "display": {"label": "The birth of dyeing", "one_liner": "Adolf von Baeyer’s studies of organic dyes made synthetic indigo practical and advanced the chemical understanding of pigments.", "tags": ["organic-chemistry", "synthetic-dyes", "indigo"], "sources": ["adolf-von-baeyer-facts", "ceremony-speech"]},
+  "contributions": [{"id": "synthetic-indigo-and-dye-chemistry", "title": "Synthetic indigo and dye chemistry", "laureate_ids": ["johann-friedrich-wilhelm-adolf-von-baeyer"], "tags": ["indigo", "synthetic-dyes", "organic-chemistry"], "story": {"question": {"text": "How could the composition of indigo be understood well enough to reproduce it from simpler materials?", "sources": ["ceremony-speech"]}, "advance": {"text": "The ceremony speech records three synthetic routes to indigo and describes von Baeyer’s studies of phthaleins and triphenylmethane dyes.", "sources": ["ceremony-speech"]}, "significance": {"text": "His basic work paved the way for industrial indigo production from coal-tar-derived raw materials.", "sources": ["ceremony-speech"]}}}]
+}

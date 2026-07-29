@@ -1,0 +1,173 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1905",
+  "category": "physics",
+  "year": 1905,
+  "title": "The Nobel Prize in Physics 1905",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1905 was awarded to Philipp Eduard Anton von Lenard \"for his work on cathode rays\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "philipp-eduard-anton-von-lenard",
+      "name": "Philipp Eduard Anton von Lenard",
+      "share": "1/1",
+      "motivation": "for his work on cathode rays",
+      "born": {
+        "date": "1862-06-07",
+        "country": "SK"
+      },
+      "died": {
+        "date": "1947-05-20",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Kiel University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Experiments conducted in the late 19th century on cathode rays (radiation emitted when a voltage is applied between two metal plates in a glass tube filled with low-pressure gas) led to the discovery of electrons and X-rays. In crucial experiments performed by Philipp Lenard beginning in 1893, the glass tube was fitted with a thin aluminum window, making it possible to study the radiation outside the tube and thereby prove that it was not electromagnetic in nature."
+      },
+      "facts_source_id": "philipp-lenard-facts",
+      "role": {
+        "summary": "Developed the aluminium-window discharge tube and used it to investigate cathode rays outside the tube.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "philipp-lenard-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1905/summary/",
+          "path": "sources/nobel-prize-physics-1905-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "philipp-lenard-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "philipp-eduard-anton-von-lenard"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1905/lenard/facts/",
+          "path": "sources/philipp-lenard-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1905/ceremony-speech/",
+          "path": "sources/physics-1905-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "philipp-lenard-nobel-lecture",
+      "title": "On Cathode Rays",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "philipp-eduard-anton-von-lenard"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1905/lenard/lecture/",
+          "path": "sources/philipp-lenard-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "philipp-lenard-lecture-document",
+      "title": "On Cathode Rays",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "philipp-eduard-anton-von-lenard"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/lenard-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cathode rays beyond the discharge tube",
+    "one_liner": "Philipp Lenard’s aluminium-window tube made cathode rays accessible outside the tube for experimental study.",
+    "tags": [
+      "cathode-rays",
+      "electron-theory",
+      "gas-discharge"
+    ],
+    "sources": [
+      "philipp-lenard-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Cathode-ray experiments outside the discharge tube",
+      "laureate_ids": [
+        "philipp-eduard-anton-von-lenard"
+      ],
+      "tags": [
+        "cathode-rays",
+        "electron-theory",
+        "gas-discharge"
+      ],
+      "story": {
+        "question": {
+          "text": "Could cathode rays be studied beyond the glass wall of the discharge tube, and what was their nature?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Lenard used a discharge tube with a thin aluminium window, allowing cathode rays to pass into air outside the tube for experimental study.",
+          "sources": [
+            "philipp-lenard-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech says the method opened new fields of research and helped provide a basis for the development of electron theory.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

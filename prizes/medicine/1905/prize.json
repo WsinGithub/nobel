@@ -1,0 +1,177 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1905",
+  "category": "medicine",
+  "year": 1905,
+  "title": "The Nobel Prize in Physiology or Medicine 1905",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1905 was awarded to Robert Koch \"for his investigations and discoveries in relation to tuberculosis\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "robert-koch",
+      "name": "Robert Koch",
+      "share": "1/1",
+      "motivation": "for his investigations and discoveries in relation to tuberculosis",
+      "born": {
+        "date": "1843-12-11",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1910-05-27",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Institute for Infectious Diseases",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Tuberculosis (TB) is a serious illness affecting tissue, especially in the lungs. Robert Koch, who had conducted a range of important studies on illnesses caused by microorganisms, discovered and described the TB bacterium in 1882. He later studied tuberculin, a substance formed by tubercle bacteria. It was hoped it could be used as a cure for TB, but proved ineffective. Koch didn't believe there was a connection between TB in humans and animals, but he was not entirely correct."
+      },
+      "facts_source_id": "robert-koch-facts-official-indexed-browser-text-facts",
+      "role": {
+        "summary": "Established the bacteriological basis of tuberculosis by discovering and describing the TB bacterium, then addressed its prevention and control.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "robert-koch-facts-official-indexed-browser-text-facts",
+          "ceremony-speech",
+          "robert-koch-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1905/summary/",
+          "path": "sources/nobel-prize-medicine-1905-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "robert-koch-facts-official-indexed-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "robert-koch"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1905/koch/facts/",
+          "path": "sources/robert-koch-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "robert-koch-nobel-lecture",
+      "title": "The Current State of the Struggle against Tuberculosis",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-koch"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1905/koch/lecture/",
+          "path": "sources/robert-koch-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1905/ceremony-speech/",
+          "path": "sources/medicine-1905-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "robert-koch-biographical",
+      "title": "Robert Koch – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "robert-koch"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1905/koch/biographical/",
+          "path": "sources/robert-koch-biographical-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Tuberculosis as an infectious disease",
+    "one_liner": "Koch’s discovery and description of the TB bacterium put tuberculosis on a bacteriological footing and informed efforts to prevent its spread.",
+    "tags": [
+      "tuberculosis",
+      "bacteriology",
+      "infectious-disease"
+    ],
+    "sources": [
+      "robert-koch-facts-official-indexed-browser-text-facts",
+      "ceremony-speech",
+      "robert-koch-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "struggle-against-tuberculosis",
+      "title": "The Current State of the Struggle against Tuberculosis",
+      "laureate_ids": [
+        "robert-koch"
+      ],
+      "tags": [
+        "tuberculosis",
+        "bacteriology",
+        "infectious-disease"
+      ],
+      "story": {
+        "question": {
+          "text": "How could tuberculosis be understood and prevented as an infectious disease?",
+          "sources": [
+            "robert-koch-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Koch discovered and described the TB bacterium, establishing the bacteriological basis for tuberculosis; the ceremony speech identifies his pioneering research as having found out its bacteriology.",
+          "sources": [
+            "robert-koch-facts-official-indexed-browser-text-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "His Nobel Lecture treats tuberculosis as an avoidable infectious disease and examines notification, hospitals, sanatoria, and social welfare centres as measures in the struggle against it.",
+          "sources": [
+            "robert-koch-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}
