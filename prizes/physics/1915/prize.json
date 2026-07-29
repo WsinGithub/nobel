@@ -1,0 +1,140 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1915",
+  "category": "physics",
+  "year": 1915,
+  "title": "The Nobel Prize in Physics 1915",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1915 was awarded jointly to Sir William Henry Bragg and William Lawrence Bragg \"for their services in the analysis of crystal structure by means of X-rays\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "sir-william-henry-bragg",
+      "name": "Sir William Henry Bragg",
+      "share": "1/2",
+      "motivation": "for their services in the analysis of crystal structure by means of X-rays",
+      "born": { "date": "1862-07-02", "country": "GB" },
+      "died": { "date": "1942-03-12", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "University College", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Max von Laue's discovery that diffraction patterns occur when X-rays pass through crystals inspired William and Lawrence Bragg to conduct their own studies in the area. Their contributions included establishing the relationship between the wavelength of the X-ray, its angle of incidence, and the distance between the atomic layers inside the crystal. This provided a powerful tool for studying crystals' structures. Using diffraction pattern methods, it now also became possible to calculate the positions of atoms in crystalline structures."
+      },
+      "facts_source_id": "william-bragg-facts",
+      "role": {
+        "summary": "Constructed the X-ray spectrometer that made reflection-based investigations of crystal structure possible.",
+        "tags": ["engineering", "empirical"],
+        "sources": ["ceremony-speech", "william-bragg-facts"]
+      }
+    },
+    {
+      "id": "william-lawrence-bragg",
+      "name": "William Lawrence Bragg",
+      "share": "1/2",
+      "motivation": "for their services in the analysis of crystal structure by means of X-rays",
+      "born": { "date": "1890-03-31", "country": "AU" },
+      "died": { "date": "1971-07-01", "country": "GB" },
+      "affiliations_at_award": [
+        { "organization": "Victoria University", "country": "GB" }
+      ],
+      "work": {
+        "official_text": "Max von Laue's discovery that diffraction patterns occur when X-rays pass through crystals inspired William and Lawrence Bragg to conduct their own studies in the area. Their contributions included establishing the relationship between the wavelength of the X-ray, its angle of incidence, and the distance between the atomic layers inside the crystal. This provided a powerful tool for studying crystals' structures. Using diffraction pattern methods, it now also became possible to calculate the positions of atoms in crystalline structures."
+      },
+      "facts_source_id": "lawrence-bragg-facts",
+      "role": {
+        "summary": "Recast X-ray diffraction as reflection by crystal planes, giving a simple relation for studying crystal structure.",
+        "tags": ["conceptual"],
+        "sources": ["ceremony-speech", "lawrence-bragg-facts"]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary", "kind": "summary", "priority": "P0",
+      "representations": [{
+        "format": "html", "language": "en",
+        "url": "https://www.nobelprize.org/prizes/physics/1915/summary/",
+        "path": "sources/nobel-prize-physics-1915-summary-official-indexed-browser-text_2026-07-28.html"
+      }]
+    },
+    {
+      "id": "william-bragg-facts", "kind": "laureate-facts", "priority": "P0",
+      "laureate_ids": ["sir-william-henry-bragg"],
+      "representations": [{
+        "format": "html", "language": "en",
+        "url": "https://www.nobelprize.org/prizes/physics/1915/wh-bragg/facts/",
+        "path": "sources/william-bragg-facts-official-indexed-browser-text_2026-07-28.html"
+      }]
+    },
+    {
+      "id": "lawrence-bragg-facts", "kind": "laureate-facts", "priority": "P0",
+      "laureate_ids": ["william-lawrence-bragg"],
+      "representations": [{
+        "format": "html", "language": "en",
+        "url": "https://www.nobelprize.org/prizes/physics/1915/wl-bragg/facts/",
+        "path": "sources/lawrence-bragg-facts-official-indexed-browser-text_2026-07-28.html"
+      }]
+    },
+    {
+      "id": "ceremony-speech", "title": "Award ceremony speech", "kind": "ceremony-speech", "priority": "P1",
+      "representations": [{
+        "format": "html", "language": "en",
+        "url": "https://www.nobelprize.org/prizes/physics/1915/ceremony-speech/",
+        "path": "sources/ceremony-speech-official-indexed-browser-text_2026-07-28.html"
+      }]
+    },
+    {
+      "id": "william-bragg-nobel-lecture", "title": "No Lecture was delivered by Professor W.H. Bragg.", "kind": "nobel-lecture", "priority": "P1",
+      "laureate_ids": ["sir-william-henry-bragg"],
+      "representations": [{
+        "format": "html", "language": "en",
+        "url": "https://www.nobelprize.org/prizes/physics/1915/wh-bragg/lecture/",
+        "path": "sources/william-bragg-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html"
+      }]
+    },
+    {
+      "id": "lawrence-bragg-nobel-lecture", "title": "The Diffraction of X-Rays by Crystals", "kind": "nobel-lecture", "priority": "P1",
+      "laureate_ids": ["william-lawrence-bragg"],
+      "representations": [{
+        "format": "html", "language": "en",
+        "url": "https://www.nobelprize.org/prizes/physics/1915/wl-bragg/lecture/",
+        "path": "sources/lawrence-bragg-nobel-lecture-page-official-indexed-browser-text_2026-07-28.html"
+      }]
+    },
+    {
+      "id": "lawrence-bragg-lecture-document", "title": "The Diffraction of X-Rays by Crystals", "kind": "lecture-document", "priority": "P1",
+      "laureate_ids": ["william-lawrence-bragg"],
+      "representations": [{
+        "format": "pdf", "language": "en",
+        "url": "https://www.nobelprize.org/uploads/2018/06/wl-bragg-lecture.pdf"
+      }]
+    }
+  ],
+  "display": {
+    "label": "X-ray diffraction reveals crystal structure",
+    "one_liner": "The Braggs made X-ray diffraction a practical way to determine how atoms are arranged in crystals.",
+    "tags": ["x-ray-diffraction", "crystal-structure", "crystallography"],
+    "sources": ["ceremony-speech", "william-bragg-facts", "lawrence-bragg-facts"]
+  },
+  "contributions": [{
+    "title": "Methods for analysing crystal structure with X-rays",
+    "laureate_ids": ["sir-william-henry-bragg", "william-lawrence-bragg"],
+    "tags": ["x-ray-diffraction", "crystal-structure", "crystallography"],
+    "story": {
+      "question": {
+        "text": "How can X-ray diffraction in a crystal be converted into a workable method for calculating crystal structure?",
+        "sources": ["ceremony-speech"]
+      },
+      "advance": {
+        "text": "Lawrence Bragg treated diffraction as reflection by successive crystal planes, while William Bragg constructed the X-ray spectrometer used for reflection-based investigations.",
+        "sources": ["ceremony-speech"]
+      },
+      "significance": {
+        "text": "The official presentation says their methods opened a new world for investigating crystal structures and made it possible to determine atomic positions in crystalline structures.",
+        "sources": ["ceremony-speech", "william-bragg-facts", "lawrence-bragg-facts"]
+      }
+    }
+  }]
+}

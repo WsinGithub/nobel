@@ -1,0 +1,163 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1915",
+  "category": "chemistry",
+  "year": 1915,
+  "title": "The Nobel Prize in Chemistry 1915",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1915 was awarded to Richard Martin Willstätter \"for his researches on plant pigments, especially chlorophyll\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "richard-martin-willstatter",
+      "name": "Richard Martin Willstätter",
+      "share": "1/1",
+      "motivation": "for his researches on plant pigments, especially chlorophyll",
+      "born": {
+        "date": "1872-08-13",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1942-08-03",
+        "country": "CH"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Kaiser-Wilhelm-Institut (now Max-Planck Institut) für Chemie",
+          "country": "DE"
+        },
+        {
+          "organization": "Friedrich-Wilhelms-Universität",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "The leaves of green plants derive their color from chlorophyll, which plays a key role in enabling plants to transform water and carbon dioxide into carbohydrates and oxygen with the help of sunlight. From 1906 to 1914 Richard Willstätter researched the chemical composition of chlorophyll. He discovered that the chlorophyll of different plant species is the same, but it is a mixture of two different types, which he produced in pure form. He showed that magnesium is an essential part of chlorophyll’s structure and pointed out chlorophyll’s relationship with the hemoglobin in red blood cells."
+      },
+      "facts_source_id": "willstatter-facts",
+      "role": {
+        "summary": "Established chlorophyll's shared composition across plant species, separated its two forms, and showed that magnesium is essential to its structure.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "willstatter-facts"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1915/summary/",
+          "path": "sources/summary-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "willstatter-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "richard-martin-willstatter"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1915/willstatter/facts/",
+          "path": "sources/willstatter-facts_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "richard-willstatter-nobel-lecture",
+      "title": "On Plant Pigments",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-martin-willstatter"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1915/willstatter/lecture/",
+          "path": "sources/willstatter-nobel-lecture-page-browser-text_2026-07-28.html"
+        }
+      ]
+    },
+    {
+      "id": "richard-willstatter-lecture-document",
+      "title": "On Plant Pigments",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "richard-martin-willstatter"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/willstatter-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Chlorophyll's molecular composition",
+    "one_liner": "Richard Willstätter showed that chlorophyll is a mixture of two forms and that magnesium is essential to its structure.",
+    "tags": [
+      "plant-pigments",
+      "chlorophyll",
+      "photosynthesis",
+      "molecular-structure"
+    ],
+    "sources": [
+      "summary",
+      "willstatter-facts"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "chlorophyll-composition",
+      "title": "Chemical composition of chlorophyll",
+      "laureate_ids": [
+        "richard-martin-willstatter"
+      ],
+      "tags": [
+        "plant-pigments",
+        "chlorophyll",
+        "molecular-structure"
+      ],
+      "story": {
+        "question": {
+          "text": "What is the chemical composition of chlorophyll, the pigment that enables plants to use sunlight in transforming water and carbon dioxide?",
+          "sources": [
+            "willstatter-facts"
+          ]
+        },
+        "advance": {
+          "text": "Willstätter found that chlorophyll is the same across plant species but is a mixture of two types, which he produced in pure form, and that magnesium is essential to its structure.",
+          "sources": [
+            "willstatter-facts"
+          ]
+        },
+        "significance": {
+          "text": "The official Facts account places this research on chlorophyll among the plant-pigment studies recognised by the prize motivation.",
+          "sources": [
+            "summary",
+            "willstatter-facts"
+          ]
+        }
+      }
+    }
+  ]
+}
