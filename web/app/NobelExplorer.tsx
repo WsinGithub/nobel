@@ -196,9 +196,8 @@ const atlasHistoryKey = "nobelAtlas";
 const viewLabels: { id: View; label: string; index: string }[] = [
   { id: "browse", label: "浏览奖项", index: "01" },
   { id: "articles", label: "专题文章", index: "02" },
-  { id: "insights", label: "统计洞察", index: "03" },
-  { id: "clusters", label: "主题索引", index: "04" },
-  { id: "methods", label: "方法迁移", index: "05" },
+  { id: "clusters", label: "主题索引", index: "03" },
+  { id: "methods", label: "方法迁移", index: "04" },
 ];
 
 function isView(value: string | null): value is View {
