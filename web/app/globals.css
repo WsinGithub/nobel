@@ -688,13 +688,18 @@ summary:focus-visible {
   display: grid;
   align-self: start;
   margin: 0;
-  background: var(--paper-strong);
+  background: #fff;
 }
 
 .overview-media {
   position: relative;
   aspect-ratio: 4 / 3;
   overflow: hidden;
+  background: #fff;
+}
+
+.overview-media[data-state="loading"],
+.overview-media[data-state="error"] {
   background: #f8f5ed;
 }
 
@@ -773,7 +778,7 @@ summary:focus-visible {
 
 .overview-figure figcaption {
   padding: 10px 13px;
-  background: var(--paper-strong);
+  background: transparent;
   color: var(--ink-soft);
   font-size: 9px;
   line-height: 1.45;
