@@ -1,0 +1,194 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1907",
+  "category": "chemistry",
+  "year": 1907,
+  "title": "The Nobel Prize in Chemistry 1907",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1907 was awarded to Eduard Buchner \"for his biochemical researches and his discovery of cell-free fermentation\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "eduard-buchner",
+      "name": "Eduard Buchner",
+      "share": "1/1",
+      "motivation": "for his biochemical researches and his discovery of cell-free fermentation",
+      "born": {
+        "date": "1860-05-20",
+        "country": "DE"
+      },
+      "died": {
+        "date": "1917-08-13",
+        "country": "RO"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Landwirtschaftliche Hochschule (Agricultural College)",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "During the 19th century it was discovered that microorganisms were behind biochemical processes, such as fermentation, which is caused by microscopic fungi. This raised questions about whether such processes were a manifestation of a special life force that existed only with living matter. In 1897 Eduard Buchner discovered that yeast extract with no living yeast fungi can form alcohol from a sugar solution. The conclusion was that biochemical processes do not necessarily require living cells, but are driven by special substances, enzymes, formed in cells."
+      },
+      "facts_source_id": "eduard-buchner-facts",
+      "role": {
+        "summary": "Demonstrated experimentally that a cell-free yeast extract can ferment sugar to alcohol, making fermentation accessible to chemical investigation.",
+        "tags": [
+          "empirical"
+        ],
+        "sources": [
+          "eduard-buchner-facts",
+          "ceremony-speech",
+          "eduard-buchner-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1907/summary/",
+          "path": "sources/nobel-prize-chemistry-1907-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "eduard-buchner-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "eduard-buchner"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1907/buchner/facts/",
+          "path": "sources/eduard-buchner-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1907/ceremony-speech/",
+          "path": "sources/chemistry-1907-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "eduard-buchner-nobel-lecture",
+      "title": "Cell-Free Fermentation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "eduard-buchner"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1907/buchner/lecture/",
+          "path": "sources/eduard-buchner-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "eduard-buchner-lecture-document",
+      "title": "Cell-Free Fermentation",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "eduard-buchner"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/buchner-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "eduard-buchner-biographical",
+      "title": "Eduard Buchner – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "eduard-buchner"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1907/buchner/biographical/",
+          "path": "sources/eduard-buchner-biographical-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Cell-free fermentation",
+    "one_liner": "Eduard Buchner showed that yeast extract without living cells can ferment sugar to alcohol, revealing that enzymes drive the process.",
+    "tags": [
+      "biochemistry",
+      "fermentation",
+      "enzymes",
+      "cell-free-extracts"
+    ],
+    "sources": [
+      "eduard-buchner-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "cell-free-fermentation",
+      "title": "Cell-free fermentation",
+      "laureate_ids": [
+        "eduard-buchner"
+      ],
+      "tags": [
+        "fermentation",
+        "yeast-extract",
+        "enzymes",
+        "biochemistry"
+      ],
+      "story": {
+        "question": {
+          "text": "Do fermentation and related biochemical processes require living cells or a special life force?",
+          "sources": [
+            "eduard-buchner-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Buchner found that yeast extract with no living yeast fungi can form alcohol from a sugar solution, showing that fermentation can proceed in cell-free material.",
+          "sources": [
+            "eduard-buchner-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The ceremony speech says that cell-free active material brought previously inaccessible processes into chemical research and opened new prospects for chemical science.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

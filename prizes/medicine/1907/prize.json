@@ -1,0 +1,171 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1907",
+  "category": "medicine",
+  "year": 1907,
+  "title": "The Nobel Prize in Physiology or Medicine 1907",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1907 was awarded to Charles Louis Alphonse Laveran \"in recognition of his work on the role played by protozoa in causing diseases\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "charles-louis-alphonse-laveran",
+      "name": "Charles Louis Alphonse Laveran",
+      "share": "1/1",
+      "motivation": "in recognition of his work on the role played by protozoa in causing diseases",
+      "born": {
+        "date": "1845-06-18",
+        "country": "FR"
+      },
+      "died": {
+        "date": "1922-05-18",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Institut Pasteur",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "In the tropics malaria is a common disease that causes high fever and other symptoms. By the middle of the 19th century, it was clear that many diseases are caused by microorganisms, and a great many people suspected that malaria was caused by a bacterium. After examining blood from people infected with malaria, Alphonse Laveran in 1889 was able to definitively show that malaria is caused by another type of single-celled organism, a protozoan of the Plasmodium family, which attacks red blood cells. Laveran also identified other single-celled parasites that cause other diseases."
+      },
+      "facts_source_id": "laveran-facts",
+      "role": {
+        "summary": "Established through blood observations that malaria is caused by a protozoan parasite, and extended the study to other pathogenic protozoa.",
+        "tags": [
+          "empirical",
+          "conceptual"
+        ],
+        "sources": [
+          "laveran-facts",
+          "laveran-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1907/summary/",
+          "path": "sources/nobel-prize-medicine-1907-summary_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "laveran-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "charles-louis-alphonse-laveran"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1907/laveran/facts/",
+          "path": "sources/laveran-facts_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "laveran-nobel-lecture",
+      "title": "Protozoa as Causes of Diseases",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-louis-alphonse-laveran"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1907/laveran/lecture/"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1907/ceremony-speech/"
+        }
+      ]
+    },
+    {
+      "id": "laveran-biographical",
+      "title": "Alphonse Laveran – Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "charles-louis-alphonse-laveran"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1907/laveran/biographical/"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Protozoa as causes of disease",
+    "one_liner": "Laveran showed that malaria is caused by a protozoan parasite in red blood cells, opening the study of pathogenic protozoa.",
+    "tags": [
+      "malaria",
+      "protozoa",
+      "pathology"
+    ],
+    "sources": [
+      "laveran-facts",
+      "laveran-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "pathogenic-protozoa",
+      "title": "Protozoa as causes of disease",
+      "laureate_ids": [
+        "charles-louis-alphonse-laveran"
+      ],
+      "tags": [
+        "malaria",
+        "protozoa",
+        "pathology"
+      ],
+      "story": {
+        "question": {
+          "text": "What causes malaria and related diseases in which microorganisms were suspected?",
+          "sources": [
+            "laveran-facts"
+          ]
+        },
+        "advance": {
+          "text": "Laveran showed that malaria is caused by a Plasmodium protozoan that attacks red blood cells, and identified other disease-causing single-celled parasites.",
+          "sources": [
+            "laveran-facts"
+          ]
+        },
+        "significance": {
+          "text": "His Nobel Lecture describes how the discovery directed attention to pathogenic protozoa in human and veterinary pathology.",
+          "sources": [
+            "laveran-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}

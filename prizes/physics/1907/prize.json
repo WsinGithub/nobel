@@ -1,0 +1,190 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1907",
+  "category": "physics",
+  "year": 1907,
+  "title": "The Nobel Prize in Physics 1907",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1907 was awarded to Albert Abraham Michelson \"for his optical precision instruments and the spectroscopic and metrological investigations carried out with their aid\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "albert-a-michelson",
+      "name": "Albert Abraham Michelson",
+      "share": "1/1",
+      "motivation": "for his optical precision instruments and the spectroscopic and metrological investigations carried out with their aid",
+      "born": {
+        "date": "1852-12-19",
+        "country": "PL"
+      },
+      "died": {
+        "date": "1931-05-09",
+        "country": "US"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "University of Chicago",
+          "country": "US"
+        }
+      ],
+      "work": {
+        "official_text": "Interference means that several light waves with the same wavelength can strengthen or cancel out one another, depending on whether they are in phase with one another. In the mid-1880s Albert Michelson developed an interferometer, which uses a semi-transparent mirror to divide up a beam of uniform light waves. After routing the different waves through different channels, the light waves are recombined, and the difference in the distances covered leads to phase displacement, which generates patterns. The instrument is used to measure lengths as well as velocities of light with great precision."
+      },
+      "facts_source_id": "albert-a-michelson-facts",
+      "role": {
+        "summary": "Developed interferometric instruments and applied them to high-precision measurements and spectroscopy.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "albert-a-michelson-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1907/summary/",
+          "path": "sources/nobel-prize-physics-1907-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "albert-a-michelson-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "albert-a-michelson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1907/michelson/facts/",
+          "path": "sources/albert-a-michelson-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1907/ceremony-speech/",
+          "path": "sources/physics-1907-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "albert-a-michelson-biographical",
+      "title": "Biographical",
+      "kind": "biographical",
+      "priority": "P1",
+      "laureate_ids": [
+        "albert-a-michelson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1907/michelson/biographical/",
+          "path": "sources/albert-a-michelson-biographical-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "albert-a-michelson-nobel-lecture",
+      "title": "Recent Advances in Spectroscopy",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "albert-a-michelson"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1907/michelson/lecture/",
+          "path": "sources/albert-a-michelson-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "albert-a-michelson-lecture-document",
+      "title": "Recent Advances in Spectroscopy",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "albert-a-michelson"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/michelson-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Interferometric precision measurement",
+    "one_liner": "Albert A. Michelson used light-wave interference to make exceptionally precise measurements and reveal fine spectral structure.",
+    "tags": [
+      "interferometry",
+      "precision-measurement",
+      "spectroscopy"
+    ],
+    "sources": [
+      "albert-a-michelson-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Interferometry for precision metrology and spectroscopy",
+      "laureate_ids": [
+        "albert-a-michelson"
+      ],
+      "tags": [
+        "interferometry",
+        "metrology",
+        "spectroscopy"
+      ],
+      "story": {
+        "question": {
+          "text": "How could measurements of length and light be made with substantially greater precision, and fine spectral features be resolved?",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "Michelson developed an interferometer that divides and recombines uniform light waves; their path difference produces interference patterns that support very precise measurements.",
+          "sources": [
+            "albert-a-michelson-facts",
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech describes how his methods enabled a wavelength-based standard of length and revealed the complex structure of spectral lines.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
