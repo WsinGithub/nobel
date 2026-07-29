@@ -1,0 +1,178 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1911",
+  "category": "chemistry",
+  "year": 1911,
+  "title": "The Nobel Prize in Chemistry 1911",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1911 was awarded to Marie Curie, née Skłodowska \"in recognition of her services to the advancement of chemistry by the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "marie-curie",
+      "name": "Marie Curie, née Skłodowska",
+      "share": "1/1",
+      "motivation": "in recognition of her services to the advancement of chemistry by the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element",
+      "born": {
+        "date": "1867-11-07",
+        "country": "PL"
+      },
+      "died": {
+        "date": "1934-07-04",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Sorbonne University",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "After Marie Skłodowska Curie and Pierre Curie first discovered the radioactive elements polonium and radium, Marie continued to investigate their properties. In 1910 she successfully produced radium as a pure metal, which proved the new element's existence beyond a doubt. She also documented the properties of the radioactive elements and their compounds. Radioactive compounds became important as sources of radiation in both scientific experiments and in the field of medicine, where they are used to treat tumors."
+      },
+      "facts_source_id": "marie-curie-facts",
+      "role": {
+        "summary": "Developed the chemical evidence for radium as a distinct element by isolating it as a pure metal and documenting its properties and compounds.",
+        "tags": [
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "marie-curie-facts",
+          "presentation",
+          "marie-curie-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1911/summary/",
+          "path": "sources/summary-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "marie-curie-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "marie-curie"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/",
+          "path": "sources/marie-curie-facts-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1911/ceremony-speech/",
+          "path": "sources/presentation-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "marie-curie-nobel-lecture",
+      "title": "Radium and the New Concepts in Chemistry",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "marie-curie"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+          "path": "sources/marie-curie-nobel-lecture-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "marie-curie-banquet-speech",
+      "title": "Marie Curie – Banquet speech",
+      "kind": "banquet-speech",
+      "priority": "P1",
+      "laureate_ids": [
+        "marie-curie"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "fr",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/speech/",
+          "path": "sources/marie-curie-banquet-speech-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Radium and polonium",
+    "one_liner": "Marie Curie established radium as a chemical element while advancing the study of radioactivity.",
+    "tags": [
+      "radioactivity",
+      "chemical-elements",
+      "radium"
+    ],
+    "sources": [
+      "marie-curie-facts",
+      "presentation",
+      "marie-curie-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "radioactive-elements-and-radium-isolation",
+      "title": "Radioactive elements and the isolation of radium",
+      "laureate_ids": [
+        "marie-curie"
+      ],
+      "tags": [
+        "radioactivity",
+        "chemical-elements",
+        "radium"
+      ],
+      "story": {
+        "question": {
+          "text": "Why was pitchblende more radioactive than could be explained by its uranium content?",
+          "sources": [
+            "presentation"
+          ]
+        },
+        "advance": {
+          "text": "Systematic chemical procedures separated salts of two new highly radioactive elements, polonium and radium; Curie subsequently produced radium as a pure metal and documented the properties of radioactive elements and their compounds.",
+          "sources": [
+            "marie-curie-facts",
+            "presentation"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech describes the discovery of radium as revolutionary for chemistry and as marking a new epoch, while the lecture connects its isolation to the science of radioactivity.",
+          "sources": [
+            "presentation",
+            "marie-curie-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}

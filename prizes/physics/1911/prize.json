@@ -1,0 +1,156 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1911",
+  "category": "physics",
+  "year": 1911,
+  "title": "The Nobel Prize in Physics 1911",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1911 was awarded to Wilhelm Wien \"for his discoveries regarding the laws governing the radiation of heat\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "wilhelm-wien",
+      "name": "Wilhelm Wien",
+      "share": "1/1",
+      "motivation": "for his discoveries regarding the laws governing the radiation of heat",
+      "born": {
+        "date": "1864-01-13",
+        "country": "RU"
+      },
+      "died": {
+        "date": "1928-08-30",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Würzburg University",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "When a completely dark body is heated, it emits visible light and other electromagnetic radiation. The spectrum of the radiation is entirely dependent on the temperature of the body and not its composition. In 1893 Wilhelm Wien formulated his displacement law, which indicates at which wavelength the radiation is most intense at a certain temperature. He subsequently also formulated a law indicating how the radiation spectrum varies as temperature changes. However, this does not apply to long wavelengths, and in 1900 Max Planck formulated a law that conforms better."
+      },
+      "facts_source_id": "wilhelm-wien-facts",
+      "role": {
+        "summary": "Formulated laws of thermal radiation, including the displacement law that locates the intensity maximum at a given temperature.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "wilhelm-wien-facts",
+          "wilhelm-wien-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1911/summary/",
+          "path": "sources/nobel-prize-physics-1911-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "wilhelm-wien-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "wilhelm-wien"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1911/wien/facts/",
+          "path": "sources/wilhelm-wien-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "presentation-speech",
+      "title": "Award ceremony speech",
+      "kind": "presentation-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1911/ceremony-speech/",
+          "path": "sources/physics-1911-presentation-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "wilhelm-wien-nobel-lecture",
+      "title": "On the Laws of Thermal Radiation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "wilhelm-wien"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1911/wien/lecture/",
+          "path": "sources/wilhelm-wien-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Laws of thermal radiation",
+    "one_liner": "Wilhelm Wien established laws relating a black body’s temperature to its radiation spectrum, including the displacement law for its intensity maximum.",
+    "tags": [
+      "thermal-radiation",
+      "black-body-radiation",
+      "displacement-law"
+    ],
+    "sources": [
+      "wilhelm-wien-facts",
+      "presentation-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Laws of thermal radiation",
+      "laureate_ids": [
+        "wilhelm-wien"
+      ],
+      "tags": [
+        "thermal-radiation",
+        "black-body-radiation",
+        "displacement-law"
+      ],
+      "story": {
+        "question": {
+          "text": "What laws can account for heat radiation across a wide diversity of radiating bodies?",
+          "sources": [
+            "presentation-speech"
+          ]
+        },
+        "advance": {
+          "text": "Wien formulated the displacement law, identifying the wavelength of greatest intensity at a given temperature, and a further law for how the radiation spectrum changes with temperature.",
+          "sources": [
+            "wilhelm-wien-facts",
+            "wilhelm-wien-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The Academy described Wien’s work as the greatest and most significant contribution by a living researcher to solving the problem of heat radiation.",
+          "sources": [
+            "presentation-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

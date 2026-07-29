@@ -1,0 +1,221 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1911",
+  "category": "medicine",
+  "year": 1911,
+  "title": "The Nobel Prize in Physiology or Medicine 1911",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1911 was awarded to Allvar Gullstrand \"for his work on the dioptrics of the eye\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "allvar-gullstrand",
+      "name": "Allvar Gullstrand",
+      "share": "1/1",
+      "motivation": "for his work on the dioptrics of the eye",
+      "born": {
+        "date": "1862-06-05",
+        "country": "SE"
+      },
+      "died": {
+        "date": "1930-07-28",
+        "country": "SE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Uppsala University",
+          "country": "SE"
+        }
+      ],
+      "work": {
+        "official_text": "Our vision is based on the eye’s lens breaking up light from the outside world and converting it into an image at the back of the eye. From here, photosensitive retinal cells convert the light into nerve impulses that eventually become visual images. Calculating the path rays of light take through the eye and how an image is created is very complicated because the eye’s lens consists of different layers that refract light to different degrees. Moreover, the lens also changes shape. However, Allvar Gullstrand succeeded in doing just that in the 1890s using advanced mathematics."
+      },
+      "facts_source_id": "gullstrand-facts",
+      "role": {
+        "summary": "Established a mathematical account of optical image formation and applied it to refraction and image formation in the eye.",
+        "tags": [
+          "conceptual"
+        ],
+        "sources": [
+          "gullstrand-facts",
+          "ceremony-speech"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1911/summary/",
+          "path": "sources/nobel-prize-medicine-1911-summary_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "gullstrand-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "allvar-gullstrand"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1911/gullstrand/facts/",
+          "path": "sources/gullstrand-facts_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "summary-browser-dom",
+      "title": "Official browser-rendered Summary fallback capture",
+      "kind": "official-browser-dom",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1911/summary/",
+          "path": "sources/medicine-1911-browser-dom_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "facts-browser-dom",
+      "title": "Official browser-rendered Facts fallback capture",
+      "kind": "official-browser-dom",
+      "priority": "P1",
+      "laureate_ids": [
+        "allvar-gullstrand"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1911/gullstrand/facts/",
+          "path": "sources/gullstrand-browser-dom_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1911/ceremony-speech/",
+          "path": "sources/medicine-1911-presentation-speech_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "gullstrand-nobel-lecture",
+      "title": "How I Found the Mechanism of Intracapsular Accomodation",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "allvar-gullstrand"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1911/gullstrand/lecture/",
+          "path": "sources/gullstrand-nobel-lecture-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "gullstrand-nobel-lecture-document",
+      "title": "How I Found the Mechanism of Intracapsular Accomodation",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "allvar-gullstrand"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/gullstrand-lecture.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gullstrand-nobel-lecture-browser-dom",
+      "title": "Official browser-rendered Nobel Lecture fallback capture",
+      "kind": "official-browser-dom",
+      "priority": "P1",
+      "laureate_ids": [
+        "allvar-gullstrand"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1911/gullstrand/lecture/",
+          "path": "sources/gullstrand-nobel-lecture-page_2026-07-29.html"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "The optics of the eye",
+    "one_liner": "Gullstrand used advanced mathematics to account for refraction and image formation in the eye’s changing, layered lens.",
+    "tags": [
+      "physiological-optics",
+      "ocular-optics",
+      "vision"
+    ],
+    "sources": [
+      "gullstrand-facts",
+      "ceremony-speech"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "dioptrics-of-the-eye",
+      "title": "Dioptrics of the eye",
+      "laureate_ids": [
+        "allvar-gullstrand"
+      ],
+      "tags": [
+        "physiological-optics",
+        "ocular-optics",
+        "vision"
+      ],
+      "story": {
+        "question": {
+          "text": "How do light refraction and optical image formation work in the eye, whose lens has layers with different refractive powers and changes shape?",
+          "sources": [
+            "gullstrand-facts",
+            "ceremony-speech"
+          ]
+        },
+        "advance": {
+          "text": "The presentation speech says Gullstrand transformed the theory of optical image formation, formulated a fundamental equation, and used that starting point to elucidate image formation in the eye.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        },
+        "significance": {
+          "text": "The ceremony speech explains that understanding refraction and visual image formation in the eye is important to the theory of normal and abnormal conditions of the eye, physiological optics, and ophthalmology.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
