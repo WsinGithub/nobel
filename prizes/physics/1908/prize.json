@@ -1,0 +1,177 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "physics/1908",
+  "category": "physics",
+  "year": 1908,
+  "title": "The Nobel Prize in Physics 1908",
+  "summary": {
+    "statement": "The Nobel Prize in Physics 1908 was awarded to Gabriel Lippmann \"for his method of reproducing colours photographically based on the phenomenon of interference\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "gabriel-lippmann",
+      "name": "Gabriel Lippmann",
+      "share": "1/1",
+      "motivation": "for his method of reproducing colours photographically based on the phenomenon of interference",
+      "born": {
+        "date": "1845-08-16",
+        "country": "LU"
+      },
+      "died": {
+        "date": "1921-07-13"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Sorbonne University",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "During the 19th century methods were developed for producing black-and-white photographs with the help of light-sensitive silver halides. In the 1890s Gabriel Lippmann discovered a method for color photography based on interference—interaction between light waves. Using a mirror, light was reflected through a photographic emulsion in which the interference phenomenon produces a number of blackened layers. The distance between the layers corresponds to certain wavelengths and can be transmuted into a color image. The method never came into widespread usage, but lived on as a physics experiment."
+      },
+      "facts_source_id": "gabriel-lippmann-facts-official-indexed-browser-text-facts",
+      "role": {
+        "summary": "Developed and demonstrated an interference-based method for producing and fixing colour photographs.",
+        "tags": [
+          "conceptual",
+          "empirical",
+          "engineering"
+        ],
+        "sources": [
+          "gabriel-lippmann-facts-official-indexed-browser-text-facts",
+          "ceremony-speech",
+          "gabriel-lippmann-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1908/summary/",
+          "path": "sources/nobel-prize-physics-1908-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "gabriel-lippmann-facts-official-indexed-browser-text-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "gabriel-lippmann"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1908/lippmann/facts/",
+          "path": "sources/gabriel-lippmann-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1908/ceremony-speech/",
+          "path": "sources/physics-1908-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "gabriel-lippmann-nobel-lecture",
+      "title": "Colour Photography",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "gabriel-lippmann"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/physics/1908/lippmann/lecture/",
+          "path": "sources/gabriel-lippmann-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "gabriel-lippmann-lecture-document",
+      "title": "Colour Photography",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "gabriel-lippmann"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/lippmann-lecture.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Interference colour photography",
+    "one_liner": "Gabriel Lippmann developed a method that recorded colour through light-wave interference in a photographic emulsion.",
+    "tags": [
+      "colour-photography",
+      "interference",
+      "optics"
+    ],
+    "sources": [
+      "gabriel-lippmann-facts-official-indexed-browser-text-facts",
+      "ceremony-speech",
+      "gabriel-lippmann-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "title": "Interference method for colour photography",
+      "laureate_ids": [
+        "gabriel-lippmann"
+      ],
+      "tags": [
+        "colour-photography",
+        "interference",
+        "optics"
+      ],
+      "story": {
+        "question": {
+          "text": "How could the colours of objects be reproduced and fixed photographically?",
+          "sources": [
+            "ceremony-speech",
+            "gabriel-lippmann-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Lippmann used a mirror behind a light-sensitive photographic emulsion so that incident and reflected light formed interference fringes whose recorded spacing reproduced colour by selective reflection.",
+          "sources": [
+            "gabriel-lippmann-facts-official-indexed-browser-text-facts",
+            "ceremony-speech",
+            "gabriel-lippmann-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The presentation speech describes the method as the first means of preserving not only an object's form and light and shade, but also its colours, in an unalterable photographic image.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}

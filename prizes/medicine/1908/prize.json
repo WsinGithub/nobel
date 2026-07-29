@@ -1,0 +1,236 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "medicine/1908",
+  "category": "medicine",
+  "year": 1908,
+  "title": "The Nobel Prize in Physiology or Medicine 1908",
+  "summary": {
+    "statement": "The Nobel Prize in Physiology or Medicine 1908 was awarded jointly to Ilya Ilyich Mechnikov and Paul Ehrlich \"in recognition of their work on immunity\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ilya-ilyich-mechnikov",
+      "name": "Ilya Ilyich Mechnikov",
+      "share": "1/2",
+      "motivation": "in recognition of their work on immunity",
+      "born": {
+        "date": "1845-05-15",
+        "country": "UA"
+      },
+      "died": {
+        "date": "1916-07-15",
+        "country": "FR"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Institut Pasteur",
+          "country": "FR"
+        }
+      ],
+      "work": {
+        "official_text": "During the second half of the 19th century, it was clear that many diseases are caused by attacks of microorganisms. It was also determined that our immune system protects us against these attacks. Ilya Mechnikov contributed in several ways to our understanding of how this happens. After studies of starfish larvae, in 1882 he pointed to phagocytosis as one of the immune system’s ways of operating. By this he meant that certain cells in the blood, white blood cells, work by encapsulating and destroying harmful bacteria and other microorganisms."
+      },
+      "facts_source_id": "mechnikov-facts",
+      "role": {
+        "summary": "Developed and defended the phagocytic account of immunity through observations and experiments on living organisms.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "mechnikov-facts",
+          "mechnikov-nobel-lecture"
+        ]
+      }
+    },
+    {
+      "id": "paul-ehrlich",
+      "name": "Paul Ehrlich",
+      "share": "1/2",
+      "motivation": "in recognition of their work on immunity",
+      "born": {
+        "date": "1854-03-14",
+        "country": "PL"
+      },
+      "died": {
+        "date": "1915-08-20",
+        "country": "DE"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Goettingen University",
+          "country": "DE"
+        },
+        {
+          "organization": "Königliches Institut für experimentelle Therapie (Royal Institute for Experimental Therapy)",
+          "country": "DE"
+        }
+      ],
+      "work": {
+        "official_text": "Our immune system protects us from attacks by microorganisms. As part of its defenses, the immune system forms antibodies in the blood that neutralize poisons, or toxins, that are formed by bacteria. One of Paul Ehrlich’s contributions to immunology was the transfer of blood serum with antibodies to treat and counteract diphtheria, which he carried out with Emil von Behring. Ehrlich speculated that cells have a kind of receptor that binds to the harmful substances. The receiving elements are knocked off of the cell and become antibodies."
+      },
+      "facts_source_id": "ehrlich-facts",
+      "role": {
+        "summary": "Connected receptors, antibodies, and serum therapy in an account of immune defence against bacterial toxins.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "ehrlich-facts",
+          "ehrlich-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1908/summary/",
+          "path": "sources/nobel-prize-medicine-1908-summary_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "mechnikov-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ilya-ilyich-mechnikov"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1908/mechnikov/facts/",
+          "path": "sources/mechnikov-facts_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ehrlich-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "paul-ehrlich"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1908/ehrlich/facts/",
+          "path": "sources/ehrlich-facts_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "mechnikov-nobel-lecture",
+      "title": "On the Present State of the Question of Immunity in Infectious Diseases",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ilya-ilyich-mechnikov"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1908/mechnikov/lecture/",
+          "path": "sources/mechnikov-nobel-lecture_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ehrlich-nobel-lecture",
+      "title": "Partial Cell Functions",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-ehrlich"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/1908/ehrlich/lecture/",
+          "path": "sources/ehrlich-nobel-lecture_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ehrlich-lecture-document",
+      "title": "Partial Cell Functions",
+      "kind": "lecture-document",
+      "priority": "P1",
+      "laureate_ids": [
+        "paul-ehrlich"
+      ],
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "en",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ehrlich-lecture.pdf",
+          "path": "sources/ehrlich-nobel-lecture_2026-07-29.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Two routes to immunity",
+    "one_liner": "Mechnikov described phagocytes that engulf microbes, while Ehrlich explained antibodies and receptors that counter bacterial toxins.",
+    "tags": [
+      "immunity",
+      "phagocytosis",
+      "antibodies"
+    ],
+    "sources": [
+      "mechnikov-facts",
+      "ehrlich-facts"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "cellular-and-humoral-immunity",
+      "title": "Cellular and humoral accounts of immunity",
+      "laureate_ids": [
+        "ilya-ilyich-mechnikov",
+        "paul-ehrlich"
+      ],
+      "tags": [
+        "immunity",
+        "phagocytosis",
+        "antibodies"
+      ],
+      "story": {
+        "question": {
+          "text": "How does the body resist infectious microorganisms and the toxins they produce?",
+          "sources": [
+            "mechnikov-facts",
+            "ehrlich-facts"
+          ]
+        },
+        "advance": {
+          "text": "Mechnikov identified phagocytosis as a way white blood cells encapsulate and destroy harmful microorganisms; Ehrlich described antibodies that neutralise bacterial toxins and proposed receptors as their origin.",
+          "sources": [
+            "mechnikov-facts",
+            "ehrlich-facts"
+          ]
+        },
+        "significance": {
+          "text": "Their official Nobel lectures present complementary cellular and humoral approaches to explaining immunity.",
+          "sources": [
+            "mechnikov-nobel-lecture",
+            "ehrlich-nobel-lecture"
+          ]
+        }
+      }
+    }
+  ]
+}

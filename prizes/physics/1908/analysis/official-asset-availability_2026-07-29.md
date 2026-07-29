@@ -1,0 +1,6 @@
+# Official asset availability — Physics 1908
+
+- NobelPrize.org's official indexed result identifies Gabriel Lippmann's Nobel Lecture, *Colour Photography*, delivered 14 December 1908. The official lecture page is saved as a P1 browser-text snapshot; it gives the complete lecture text, including the recorded slide demonstration. This is a lecture page/text source, not a slide deck.
+- The official PDF is indexed at `https://www.nobelprize.org/uploads/2018/06/lippmann-lecture.pdf` and is classified as a link-only `lecture-document`. The direct NobelPrize.org retrieval path was unavailable and the in-app browser timed out, so no local PDF was saved. It must not be represented as `lecture-slides`.
+- No official slides, PPT, PPTX, or video were exposed in the inspected official indexed material. No `lecture-slides`, video, or unavailable-asset placeholder was created.
+- `overview-images` found no reviewable candidate in the saved P1 HTML. The official Summary identifies its sole image only as an archive photo, and the Facts-page result identifies its image as Gabriel Lippmann; the person image is rejected as a portrait rather than a prize-wide explanatory figure. No `display.figure` is added.

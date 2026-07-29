@@ -1,0 +1,175 @@
+{
+  "schema": "nobel-prize/0.4.1",
+  "id": "chemistry/1908",
+  "category": "chemistry",
+  "year": 1908,
+  "title": "The Nobel Prize in Chemistry 1908",
+  "summary": {
+    "statement": "The Nobel Prize in Chemistry 1908 was awarded to Ernest Rutherford \"for his investigations into the disintegration of the elements, and the chemistry of radioactive substances\"",
+    "source_id": "summary"
+  },
+  "laureates": [
+    {
+      "id": "ernest-rutherford",
+      "name": "Ernest Rutherford",
+      "share": "1/1",
+      "motivation": "for his investigations into the disintegration of the elements, and the chemistry of radioactive substances",
+      "born": {
+        "date": "1871-08-30",
+        "country": "NZ"
+      },
+      "died": {
+        "date": "1937-10-19",
+        "country": "GB"
+      },
+      "affiliations_at_award": [
+        {
+          "organization": "Victoria University",
+          "country": "GB"
+        }
+      ],
+      "work": {
+        "official_text": "The discovery of radioactivity in 1896 led to a series of more in-depth investigations. In 1899 Ernest Rutherford demonstrated that there were at least two distinct types of radiation: alpha radiation and beta radiation. He discovered that radioactive preparations gave rise to the formation of gases. Working with Frederick Soddy, Rutherford advanced the hypothesis that helium gas could be formed from radioactive substances. In 1902 they formulated a revolutionary theory: that elements could disintegrate and be transformed into other elements."
+      },
+      "facts_source_id": "ernest-rutherford-facts",
+      "role": {
+        "summary": "Combined radiation measurements with the transformation theory of radioactivity and experimental evidence that alpha particles are helium atoms.",
+        "tags": [
+          "conceptual",
+          "empirical"
+        ],
+        "sources": [
+          "ernest-rutherford-facts",
+          "ceremony-speech",
+          "ernest-rutherford-nobel-lecture"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "summary",
+      "kind": "summary",
+      "priority": "P0",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1908/summary/",
+          "path": "sources/nobel-prize-chemistry-1908-summary-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ernest-rutherford-facts",
+      "kind": "laureate-facts",
+      "priority": "P0",
+      "laureate_ids": [
+        "ernest-rutherford"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1908/rutherford/facts/",
+          "path": "sources/ernest-rutherford-facts-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ceremony-speech",
+      "title": "Award ceremony speech",
+      "kind": "ceremony-speech",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1908/ceremony-speech/",
+          "path": "sources/chemistry-1908-ceremony-speech-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "ernest-rutherford-nobel-lecture",
+      "title": "The Chemical Nature of the Alpha Particles from Radioactive Substances",
+      "kind": "nobel-lecture",
+      "priority": "P1",
+      "laureate_ids": [
+        "ernest-rutherford"
+      ],
+      "representations": [
+        {
+          "format": "html",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1908/rutherford/lecture/",
+          "path": "sources/ernest-rutherford-nobel-lecture-page-official-indexed-browser-text_2026-07-29.html"
+        }
+      ]
+    },
+    {
+      "id": "rutherford-1908-atomkarnan",
+      "title": "Nobelpriset i kemi 1908: Ernest Rutherford",
+      "kind": "popular-information",
+      "priority": "P1",
+      "representations": [
+        {
+          "format": "pdf",
+          "language": "sv",
+          "url": "https://www.nobelprize.org/uploads/sites/2/2025/05/Rutherford-1908-Atomkarnan.pdf"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "label": "Radioactive transformation",
+    "one_liner": "Ernest Rutherford showed that radioactive elements transform and established that alpha particles are helium atoms.",
+    "tags": [
+      "radioactivity",
+      "atomic-transformation",
+      "alpha-particles",
+      "physical-chemistry"
+    ],
+    "sources": [
+      "ernest-rutherford-facts",
+      "ceremony-speech",
+      "ernest-rutherford-nobel-lecture"
+    ]
+  },
+  "contributions": [
+    {
+      "id": "radioactive-transformation-and-alpha-particles",
+      "title": "Radioactive transformation and alpha particles",
+      "laureate_ids": [
+        "ernest-rutherford"
+      ],
+      "tags": [
+        "radioactivity",
+        "atomic-transformation",
+        "alpha-particles",
+        "helium"
+      ],
+      "story": {
+        "question": {
+          "text": "What happens to radioactive elements, and what is the chemical nature of the radiation they emit?",
+          "sources": [
+            "ernest-rutherford-nobel-lecture"
+          ]
+        },
+        "advance": {
+          "text": "Rutherford distinguished alpha and beta radiation, developed with Frederick Soddy the theory that elements disintegrate into other elements, and showed that alpha particles give rise to helium.",
+          "sources": [
+            "ernest-rutherford-facts",
+            "ernest-rutherford-nobel-lecture"
+          ]
+        },
+        "significance": {
+          "text": "The award speech describes the disintegration theory and its experimental basis as a new departure in chemistry that extended what chemists could investigate about atoms and elements.",
+          "sources": [
+            "ceremony-speech"
+          ]
+        }
+      }
+    }
+  ]
+}
