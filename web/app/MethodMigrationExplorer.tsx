@@ -6,6 +6,7 @@ import {
   useRef,
   useState,
   type CSSProperties,
+  type PointerEvent as ReactPointerEvent,
 } from "react";
 
 type PilotEvidence = {
@@ -22,6 +23,7 @@ type PilotNode = {
   category?: string;
   year?: number;
   laureates?: string[];
+  official_motivations?: string[];
   contribution_zh?: string;
   canonical_record?: string;
   evidence?: PilotEvidence[];
@@ -101,7 +103,39 @@ type EdgeGeometry = {
   label: string;
 };
 
-const NODE_BUDGET = 8;
+type LayoutPosition = {
+  x: number;
+  y: number;
+};
+
+type DragState = {
+  id: string;
+  moved: boolean;
+  offsetX: number;
+  offsetY: number;
+  pointerId: number;
+  startX: number;
+  startY: number;
+};
+
+type RouterPoint = {
+  x: number;
+  y: number;
+};
+
+type RouterRect = {
+  bottom: number;
+  left: number;
+  right: number;
+  top: number;
+};
+
+const CURVE_CLEARANCE = 12;
+const CURVE_SAMPLE_COUNT = 28;
+const CONCEPT_NODE_HEIGHT = 142;
+const CONCEPT_NODE_WIDTH = 148;
+const PRIZE_NODE_HEIGHT = 132;
+const PRIZE_NODE_WIDTH = 184;
 
 const edgePresentationById: Record<string, EdgePresentation> = {
   "r1-e1": "curated-association",
@@ -297,30 +331,31 @@ const nodeCopy: Record<
 const routeLayout: Record<string, Record<string, [number, number, number]>> = {
   "resonance-nmr-mri": {
     "topic:spectroscopy-resonance": [1, 2, 1],
-    "physics-1944": [2, 2, 2],
+    "physics-1944": [2, 1, 2],
     "physics-1952": [3, 2, 3],
-    "chemistry-1991": [4, 1, 4],
-    "chemistry-2002": [5, 1, 5],
-    "medicine-2003": [4, 3, 6],
+    "physics-1966": [3, 3, 4],
+    "chemistry-1991": [4, 1, 5],
+    "chemistry-2002": [5, 2, 6],
+    "medicine-2003": [4.2, 3, 7],
   },
   "diffraction-to-structure-function": {
     "topic:diffraction-structural-analysis": [1, 2, 1],
-    "physics-1914": [2, 1, 2],
-    "physics-1915": [3, 1, 3],
-    "chemistry-1936": [2, 2, 4],
-    "chemistry-1962": [3, 2, 5],
-    "medicine-1962": [4, 1, 6],
-    "chemistry-1964": [4, 3, 7],
-    "chemistry-2009": [4, 2, 8],
+    "physics-1914": [3.55, 1, 2],
+    "physics-1915": [4.85, 1, 3],
+    "chemistry-1936": [2.25, 2, 4],
+    "chemistry-1962": [2.25, 1, 5],
+    "medicine-1962": [3.55, 2, 6],
+    "chemistry-1964": [2.25, 3, 7],
+    "chemistry-2009": [3.55, 3, 8],
   },
   "microscopy-three-objects": {
     "topic:microscopy": [1, 2, 1],
-    "chemistry-1925": [2, 1, 2],
-    "physics-1986": [2, 2, 3],
-    "chemistry-1982": [2, 3, 4],
-    "medicine-1974": [3, 1, 5],
-    "chemistry-2014": [4, 1, 6],
-    "chemistry-2017": [3, 3, 7],
+    "chemistry-1925": [1, 1, 2],
+    "physics-1986": [3, 1, 3],
+    "medicine-1974": [5, 1, 4],
+    "chemistry-2014": [5, 2, 5],
+    "chemistry-1982": [2, 3, 6],
+    "chemistry-2017": [5, 3, 7],
   },
 };
 
@@ -345,6 +380,18 @@ function presentationFor(edge: PilotEdge) {
   return id ? { id, ...edgePresentationMeta[id] } : null;
 }
 
+function graphPresentationFor(edge: PilotEdge) {
+  if (edge.kind === "statistical-co-occurrence") {
+    return {
+      arrow: false,
+      className: "statistical",
+      label: "统计关联 · 非因果",
+      note: edge.causal_warning_zh ?? "仅表示记录字段共现，不主张因果关系。",
+    };
+  }
+  return presentationFor(edge);
+}
+
 function nodeMeta(node: PilotNode) {
   if (node.type === "method-concept") return "方法概念";
   return `${node.year} · ${categoryLabels[node.category ?? ""] ?? node.category}`;
@@ -366,6 +413,195 @@ function fallbackNodeCopy(node: PilotNode) {
   };
 }
 
+function pointInsideRect(point: RouterPoint, rect: RouterRect) {
+  return (
+    point.x > rect.left &&
+    point.x < rect.right &&
+    point.y > rect.top &&
+    point.y < rect.bottom
+  );
+}
+
+function rectCenter(rect: RouterRect): RouterPoint {
+  return {
+    x: (rect.left + rect.right) / 2,
+    y: (rect.top + rect.bottom) / 2,
+  };
+}
+
+function perimeterPort(
+  rect: RouterRect,
+  toward: RouterPoint,
+  offset: number,
+) {
+  const center = rectCenter(rect);
+  const dx = toward.x - center.x;
+  const dy = toward.y - center.y;
+  if (dx === 0 && dy === 0) return center;
+  const halfWidth = (rect.right - rect.left) / 2;
+  const halfHeight = (rect.bottom - rect.top) / 2;
+  const scale = 1 / Math.max(Math.abs(dx) / halfWidth, Math.abs(dy) / halfHeight);
+  const port = {
+    x: center.x + dx * scale,
+    y: center.y + dy * scale,
+  };
+
+  if (Math.abs(port.x - rect.left) < 0.5 || Math.abs(port.x - rect.right) < 0.5) {
+    port.y = Math.max(rect.top + 14, Math.min(rect.bottom - 14, port.y + offset));
+  } else {
+    port.x = Math.max(rect.left + 14, Math.min(rect.right - 14, port.x + offset));
+  }
+  return port;
+}
+
+function sampleQuadratic(
+  start: RouterPoint,
+  control: RouterPoint,
+  end: RouterPoint,
+) {
+  return Array.from({ length: CURVE_SAMPLE_COUNT + 1 }, (_, index) => {
+    const t = index / CURVE_SAMPLE_COUNT;
+    const inverse = 1 - t;
+    return {
+      x:
+        inverse * inverse * start.x +
+        2 * inverse * t * control.x +
+        t * t * end.x,
+      y:
+        inverse * inverse * start.y +
+        2 * inverse * t * control.y +
+        t * t * end.y,
+    };
+  });
+}
+
+function relaxedCurveRoute({
+  bounds,
+  edgeIndex,
+  endOffset,
+  obstacles,
+  previousRoutes,
+  source,
+  startOffset,
+  target,
+}: {
+  bounds: { height: number; width: number };
+  edgeIndex: number;
+  endOffset: number;
+  obstacles: RouterRect[];
+  previousRoutes: RouterPoint[][];
+  source: RouterRect;
+  startOffset: number;
+  target: RouterRect;
+}) {
+  const sourceCenter = rectCenter(source);
+  const targetCenter = rectCenter(target);
+  const dx = targetCenter.x - sourceCenter.x;
+  const dy = targetCenter.y - sourceCenter.y;
+  const length = Math.max(1, Math.hypot(dx, dy));
+  const normal = { x: -dy / length, y: dx / length };
+  const preferred = (edgeIndex % 2 === 0 ? 1 : -1) * 14;
+  const bends = [
+    preferred,
+    0,
+    preferred + 42,
+    preferred - 42,
+    preferred + 84,
+    preferred - 84,
+    preferred + 132,
+    preferred - 132,
+    preferred + 190,
+    preferred - 190,
+    preferred + 250,
+    preferred - 250,
+  ];
+  let best:
+    | { control: RouterPoint; end: RouterPoint; samples: RouterPoint[]; score: number; start: RouterPoint }
+    | undefined;
+
+  for (const bend of bends) {
+    const control = {
+      x: Math.max(
+        CURVE_CLEARANCE,
+        Math.min(
+          bounds.width - CURVE_CLEARANCE,
+          (sourceCenter.x + targetCenter.x) / 2 + normal.x * bend,
+        ),
+      ),
+      y: Math.max(
+        CURVE_CLEARANCE,
+        Math.min(
+          bounds.height - CURVE_CLEARANCE,
+          (sourceCenter.y + targetCenter.y) / 2 + normal.y * bend,
+        ),
+      ),
+    };
+    const start = perimeterPort(source, control, startOffset);
+    const end = perimeterPort(target, control, endOffset);
+    const samples = sampleQuadratic(start, control, end);
+    const obstacleHits = samples.reduce(
+      (total, point) =>
+        total +
+        obstacles.filter((obstacle) => pointInsideRect(point, obstacle)).length,
+      0,
+    );
+    const overlapHits = samples.reduce(
+      (total, point) =>
+        total +
+        previousRoutes.filter((route) =>
+          route.some(
+            (other) => Math.hypot(point.x - other.x, point.y - other.y) < 10,
+          ),
+        ).length,
+      0,
+    );
+    const score =
+      obstacleHits * 100_000 +
+      overlapHits * 140 +
+      Math.abs(bend - preferred) * 0.2;
+
+    if (!best || score < best.score) {
+      best = { control, end, samples, score, start };
+    }
+  }
+
+  return {
+    d: `M ${best!.start.x} ${best!.start.y} Q ${best!.control.x} ${best!.control.y} ${best!.end.x} ${best!.end.y}`,
+    samples: best!.samples,
+  };
+}
+
+function initialLayout(
+  routeId: string,
+  nodeIds: string[],
+  bounds: { height: number; width: number },
+) {
+  const horizontalPadding = Math.min(
+    Math.max(PRIZE_NODE_WIDTH / 2 + 18, bounds.width * 0.09),
+    bounds.width / 3,
+  );
+  const verticalPadding =
+    Math.max(CONCEPT_NODE_HEIGHT, PRIZE_NODE_HEIGHT) / 2 + 26;
+  const usableWidth = Math.max(1, bounds.width - horizontalPadding * 2);
+  const usableHeight = Math.max(1, bounds.height - verticalPadding * 2);
+
+  return Object.fromEntries(
+    nodeIds.map((id, index) => {
+      const [column, row] = routeLayout[routeId]?.[id] ?? [
+        (index % 5) + 1,
+        Math.floor(index / 5) + 1,
+      ];
+      return [
+        id,
+        {
+          x: horizontalPadding + ((column - 1) / 4) * usableWidth,
+          y: verticalPadding + ((row - 1) / 2) * usableHeight,
+        },
+      ];
+    }),
+  ) satisfies Record<string, LayoutPosition>;
+}
+
 export function MethodMigrationExplorer({
   data,
   onOpenPrize,
@@ -377,8 +613,16 @@ export function MethodMigrationExplorer({
   selectedRouteId,
 }: MethodMigrationExplorerProps) {
   const canvasRef = useRef<HTMLDivElement>(null);
+  const dragRef = useRef<DragState | null>(null);
+  const suppressClickRef = useRef<string | null>(null);
   const [edgeGeometry, setEdgeGeometry] = useState<EdgeGeometry[]>([]);
-  const [canvasSize, setCanvasSize] = useState({ height: 610, width: 900 });
+  const [canvasSize, setCanvasSize] = useState({ height: 680, width: 900 });
+  const [draggingNodeId, setDraggingNodeId] = useState<string | null>(null);
+  const [layoutState, setLayoutState] = useState<{
+    key: string;
+    positions: Record<string, LayoutPosition>;
+  }>({ key: "", positions: {} });
+  const [layoutVersion, setLayoutVersion] = useState(0);
 
   const model = useMemo(() => {
     const routeById = new Map(data.routes.map((route) => [route.id, route]));
@@ -408,16 +652,30 @@ export function MethodMigrationExplorer({
         .filter((edge): edge is PilotEdge => Boolean(edge)),
     [model.edgeById, route.edge_ids],
   );
+  const publicRouteEdges = useMemo(
+    () =>
+      routeEdges.filter((edge) => edge.kind !== "editorial-hypothesis"),
+    [routeEdges],
+  );
+  const publicNodeSet = useMemo(
+    () =>
+      new Set(
+        publicRouteEdges.flatMap((edge) => [edge.source, edge.target]),
+      ),
+    [publicRouteEdges],
+  );
+  const requestedNode = model.nodeById.get(selectedNodeId);
   const selectedNode =
-    model.nodeById.get(selectedNodeId) ??
-    model.nodeById.get(`topic:${route.canonical_topic.id}`)!;
+    (requestedNode && publicNodeSet.has(requestedNode.id)
+      ? requestedNode
+      : model.nodeById.get(`topic:${route.canonical_topic.id}`))!;
   const oneHopEdges = useMemo(
     () =>
-      routeEdges.filter(
+      publicRouteEdges.filter(
         (edge) =>
           edge.source === selectedNode.id || edge.target === selectedNode.id,
       ),
-    [routeEdges, selectedNode.id],
+    [publicRouteEdges, selectedNode.id],
   );
   const curatedOneHop = useMemo(
     () => oneHopEdges.filter((edge) => edge.kind === "curated-semantic"),
@@ -432,29 +690,8 @@ export function MethodMigrationExplorer({
   );
 
   const visibleNodeIds = useMemo(() => {
-    const ids = new Set(route.default_visible_node_ids);
-    ids.add(selectedNode.id);
-    for (const edge of curatedOneHop) {
-      ids.add(otherEndpoint(edge, selectedNode.id));
-    }
-    const routeOrder = new Map(route.node_ids.map((id, index) => [id, index]));
-    return [...ids]
-      .sort((a, b) => {
-        const defaultDifference =
-          Number(!route.default_visible_node_ids.includes(a)) -
-          Number(!route.default_visible_node_ids.includes(b));
-        return (
-          defaultDifference ||
-          (routeOrder.get(a) ?? 99) - (routeOrder.get(b) ?? 99)
-        );
-      })
-      .slice(0, NODE_BUDGET);
-  }, [
-    curatedOneHop,
-    route.default_visible_node_ids,
-    route.node_ids,
-    selectedNode.id,
-  ]);
+    return route.node_ids.filter((id) => publicNodeSet.has(id));
+  }, [publicNodeSet, route.node_ids]);
 
   const visibleNodeSet = useMemo(
     () => new Set(visibleNodeIds),
@@ -462,96 +699,129 @@ export function MethodMigrationExplorer({
   );
   const graphEdges = useMemo(
     () =>
-      routeEdges.filter(
+      publicRouteEdges.filter(
         (edge) =>
-          edge.kind === "curated-semantic" &&
           visibleNodeSet.has(edge.source) &&
-          visibleNodeSet.has(edge.target) &&
-          (edge.default_visible ||
-            edge.source === selectedNode.id ||
-            edge.target === selectedNode.id),
+          visibleNodeSet.has(edge.target),
       ),
-    [routeEdges, selectedNode.id, visibleNodeSet],
+    [publicRouteEdges, visibleNodeSet],
   );
+  const layoutKey = `${route.id}:${Math.round(canvasSize.width)}:${Math.round(
+    canvasSize.height,
+  )}:${layoutVersion}`;
+  const basePositions = useMemo(
+    () => initialLayout(route.id, visibleNodeIds, canvasSize),
+    [canvasSize, route.id, visibleNodeIds],
+  );
+  const layoutPositions =
+    layoutState.key === layoutKey ? layoutState.positions : basePositions;
 
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
-    let frame = 0;
-
-    const draw = () => {
+    const measure = () => {
       const surface = canvas.getBoundingClientRect();
       setCanvasSize((current) =>
         current.width === surface.width && current.height === surface.height
           ? current
           : { height: surface.height, width: surface.width },
       );
-      const mobile = window.matchMedia("(max-width: 720px)").matches;
+    };
+    const observer = new ResizeObserver(measure);
+    observer.observe(canvas);
+    measure();
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const frame = window.requestAnimationFrame(() => {
+      const surface = canvas.getBoundingClientRect();
+      const nodeBoxes = new Map<string, RouterRect>();
+
+      for (const id of visibleNodeIds) {
+        const element = canvas.querySelector<HTMLElement>(
+          `[data-mm-node="${id}"]`,
+        );
+        if (!element) continue;
+        const box = element.getBoundingClientRect();
+        nodeBoxes.set(id, {
+          bottom: box.bottom - surface.top,
+          left: box.left - surface.left,
+          right: box.right - surface.left,
+          top: box.top - surface.top,
+        });
+      }
+
+      const incidentEdges = new Map<string, string[]>();
+      for (const edge of graphEdges) {
+        incidentEdges.set(edge.source, [
+          ...(incidentEdges.get(edge.source) ?? []),
+          edge.id,
+        ]);
+        incidentEdges.set(edge.target, [
+          ...(incidentEdges.get(edge.target) ?? []),
+          edge.id,
+        ]);
+      }
+      const portOffset = (nodeId: string, edgeId: string) => {
+        const edges = incidentEdges.get(nodeId) ?? [];
+        return (edges.indexOf(edgeId) - (edges.length - 1) / 2) * 9;
+      };
+      const previousRoutes: RouterPoint[][] = [];
       const next = graphEdges
         .map((edge, index) => {
-          const source = canvas.querySelector<HTMLElement>(
-            `[data-mm-node="${edge.source}"]`,
-          );
-          const target = canvas.querySelector<HTMLElement>(
-            `[data-mm-node="${edge.target}"]`,
-          );
-          const presentation = presentationFor(edge);
+          const source = nodeBoxes.get(edge.source);
+          const target = nodeBoxes.get(edge.target);
+          const presentation = graphPresentationFor(edge);
           if (!source || !target || !presentation) return null;
-
-          const sourceBox = source.getBoundingClientRect();
-          const targetBox = target.getBoundingClientRect();
-          const bend = (index - (graphEdges.length - 1) / 2) * 8;
-          let x1: number;
-          let y1: number;
-          let x2: number;
-          let y2: number;
-          let d: string;
-
-          if (mobile) {
-            x1 = sourceBox.left + sourceBox.width / 2 - surface.left;
-            y1 = sourceBox.bottom - surface.top;
-            x2 = targetBox.left + targetBox.width / 2 - surface.left;
-            y2 = targetBox.top - surface.top;
-            const midY = (y1 + y2) / 2 + bend;
-            d = `M ${x1} ${y1} C ${x1} ${midY}, ${x2} ${midY}, ${x2} ${y2}`;
-          } else {
-            const leftToRight =
-              sourceBox.left + sourceBox.width / 2 <=
-              targetBox.left + targetBox.width / 2;
-            x1 = (leftToRight ? sourceBox.right : sourceBox.left) - surface.left;
-            y1 = sourceBox.top + sourceBox.height / 2 - surface.top;
-            x2 = (leftToRight ? targetBox.left : targetBox.right) - surface.left;
-            y2 = targetBox.top + targetBox.height / 2 - surface.top;
-            const midX = (x1 + x2) / 2;
-            d = `M ${x1} ${y1} C ${midX} ${y1 + bend}, ${midX} ${y2 + bend}, ${x2} ${y2}`;
-          }
+          const obstacles = [...nodeBoxes.entries()]
+            .filter(
+              ([nodeId]) => nodeId !== edge.source && nodeId !== edge.target,
+            )
+            .map(([, rect]) => ({
+              bottom: Math.min(
+                surface.height,
+                rect.bottom + CURVE_CLEARANCE,
+              ),
+              left: Math.max(0, rect.left - CURVE_CLEARANCE),
+              right: Math.min(
+                surface.width,
+                rect.right + CURVE_CLEARANCE,
+              ),
+              top: Math.max(0, rect.top - CURVE_CLEARANCE),
+            }));
+          const route = relaxedCurveRoute({
+            bounds: { height: surface.height, width: surface.width },
+            edgeIndex: index,
+            endOffset: portOffset(edge.target, edge.id),
+            obstacles,
+            previousRoutes,
+            source,
+            startOffset: portOffset(edge.source, edge.id),
+            target,
+          });
+          previousRoutes.push(route.samples);
 
           return {
             arrow: presentation.arrow,
             className: presentation.className,
-            d,
+            d: route.d,
             id: edge.id,
             label: presentation.label,
           };
         })
         .filter((item): item is EdgeGeometry => Boolean(item));
       setEdgeGeometry(next);
-    };
-
-    const requestDraw = () => {
-      window.cancelAnimationFrame(frame);
-      frame = window.requestAnimationFrame(draw);
-    };
-    const observer = new ResizeObserver(requestDraw);
-    observer.observe(canvas);
-    requestDraw();
-    window.addEventListener("resize", requestDraw);
-    return () => {
-      observer.disconnect();
-      window.cancelAnimationFrame(frame);
-      window.removeEventListener("resize", requestDraw);
-    };
-  }, [graphEdges]);
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [
+    canvasSize,
+    graphEdges,
+    layoutPositions,
+    visibleNodeIds,
+  ]);
 
   const selectedEdge = selectedEdgeId
     ? model.edgeById.get(selectedEdgeId)
@@ -568,18 +838,122 @@ export function MethodMigrationExplorer({
       ),
     })) ?? [];
   const selectedCopy = fallbackNodeCopy(selectedNode);
-  const overflowCount = Math.max(
-    0,
-    new Set([
-      ...route.default_visible_node_ids,
-      selectedNode.id,
-      ...curatedOneHop.map((edge) => otherEndpoint(edge, selectedNode.id)),
-    ]).size - NODE_BUDGET,
-  );
+  const selectedPrizeId = prizeId(selectedNode);
 
   const focusNode = (id: string) => {
     onSelectEdge(null);
     onSelectNode(id);
+  };
+
+  const handleNodeClick = (id: string) => {
+    if (suppressClickRef.current === id) {
+      suppressClickRef.current = null;
+      return;
+    }
+    suppressClickRef.current = null;
+    focusNode(id);
+  };
+
+  const handlePointerDown = (
+    event: ReactPointerEvent<HTMLElement>,
+    id: string,
+  ) => {
+    if (event.pointerType !== "mouse" || event.button !== 0) return;
+    suppressClickRef.current = null;
+    const position = layoutPositions[id];
+    const canvas = canvasRef.current;
+    if (!position || !canvas) return;
+    const surface = canvas.getBoundingClientRect();
+    dragRef.current = {
+      id,
+      moved: false,
+      offsetX: event.clientX - surface.left - position.x,
+      offsetY: event.clientY - surface.top - position.y,
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startY: event.clientY,
+    };
+  };
+
+  const handlePointerMove = (event: ReactPointerEvent<HTMLElement>) => {
+    const drag = dragRef.current;
+    const canvas = canvasRef.current;
+    if (!drag || drag.pointerId !== event.pointerId || !canvas) return;
+
+    if (
+      !drag.moved &&
+      Math.hypot(event.clientX - drag.startX, event.clientY - drag.startY) < 5
+    ) {
+      return;
+    }
+
+    const draggedNode = model.nodeById.get(drag.id);
+    if (!draggedNode) return;
+
+    if (!drag.moved) {
+      drag.moved = true;
+      event.currentTarget.setPointerCapture(event.pointerId);
+      setDraggingNodeId(drag.id);
+    }
+
+    event.preventDefault();
+    const surface = canvas.getBoundingClientRect();
+    const concept = draggedNode.type === "method-concept";
+    const halfWidth =
+      (concept ? CONCEPT_NODE_WIDTH : PRIZE_NODE_WIDTH) / 2 + 16;
+    const halfHeight =
+      (concept ? CONCEPT_NODE_HEIGHT : PRIZE_NODE_HEIGHT) / 2 + 16;
+    const x = Math.max(
+      halfWidth,
+      Math.min(
+        surface.width - halfWidth,
+        event.clientX - surface.left - drag.offsetX,
+      ),
+    );
+    const y = Math.max(
+      halfHeight,
+      Math.min(
+        surface.height - halfHeight,
+        event.clientY - surface.top - drag.offsetY,
+      ),
+    );
+    setLayoutState((current) => ({
+      key: layoutKey,
+      positions: {
+        ...(current.key === layoutKey ? current.positions : basePositions),
+        [drag.id]: { x, y },
+      },
+    }));
+  };
+
+  const finishPointerInteraction = (
+    event: ReactPointerEvent<HTMLElement>,
+    suppressClick: boolean,
+  ) => {
+    const drag = dragRef.current;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    if (event.currentTarget.hasPointerCapture(event.pointerId)) {
+      event.currentTarget.releasePointerCapture(event.pointerId);
+    }
+    dragRef.current = null;
+    if (!drag.moved) return;
+
+    if (suppressClick) {
+      suppressClickRef.current = drag.id;
+    }
+    setDraggingNodeId(null);
+  };
+
+  const resetLayout = () => {
+    dragRef.current = null;
+    setDraggingNodeId(null);
+    setLayoutVersion((version) => version + 1);
+  };
+
+  const selectRoute = (id: string) => {
+    dragRef.current = null;
+    setDraggingNodeId(null);
+    onSelectRoute(id);
   };
 
   return (
@@ -590,7 +964,7 @@ export function MethodMigrationExplorer({
           <h2 id="method-migration-title">方法如何迁移，问题如何改变</h2>
         </div>
         <p>
-          主图显示结构，关系列表负责操作与证据。统计共现不进入主图，待验证假设不公开。
+          主图显示全部公开结构；统计关联以非因果线型区分，待验证假设不公开。
         </p>
       </div>
 
@@ -603,7 +977,7 @@ export function MethodMigrationExplorer({
               aria-current={active ? "page" : undefined}
               className={active ? "active" : ""}
               key={item.id}
-              onClick={() => onSelectRoute(item.id)}
+              onClick={() => selectRoute(item.id)}
               type="button"
             >
               <small>{copy.index}</small>
@@ -651,10 +1025,10 @@ export function MethodMigrationExplorer({
               <span><i className="direct" />官方直接桥接</span>
               <span><i className="synthesis" />方向性综合</span>
               <span><i className="association" />应用 / 归属</span>
+              <span><i className="statistical" />统计关联 · 非因果</span>
             </div>
             <span>
-              {visibleNodeIds.length}/{NODE_BUDGET}
-              {overflowCount > 0 ? ` · 还有 ${overflowCount} 个连接` : ""}
+              {visibleNodeIds.length} 个公开节点 · {graphEdges.length} 条公开关系
             </span>
           </div>
 
@@ -708,56 +1082,66 @@ export function MethodMigrationExplorer({
                 const copy = fallbackNodeCopy(node);
                 const [column, row, mobileOrder] =
                   routeLayout[route.id]?.[node.id] ?? [1, 1, 1];
+                const position =
+                  layoutPositions[node.id] ?? basePositions[node.id];
                 const style = {
                   "--method-column": column,
                   "--method-row": row,
                   "--method-mobile-order": mobileOrder,
+                  "--method-x": `${position.x}px`,
+                  "--method-y": `${position.y}px`,
                 } as CSSProperties;
-                const targetPrizeId = prizeId(node);
-
                 return (
                   <article
                     className={`method-node-card${
                       node.id === selectedNode.id ? " selected" : ""
-                    }${node.type === "method-concept" ? " concept" : ""}`}
+                    }${node.type === "method-concept" ? " concept" : " prize"}${
+                      node.id === draggingNodeId ? " dragging" : ""
+                    }`}
                     data-mm-node={node.id}
                     key={node.id}
+                    onPointerCancel={(event) =>
+                      finishPointerInteraction(event, false)
+                    }
+                    onPointerDown={(event) => handlePointerDown(event, node.id)}
+                    onPointerMove={handlePointerMove}
+                    onPointerUp={(event) =>
+                      finishPointerInteraction(event, true)
+                    }
                     style={style}
                   >
                     <button
-                      aria-label={
-                        targetPrizeId
-                          ? `${copy.primary}：打开诺奖卡片`
-                          : `${copy.primary}：展开关系`
-                      }
+                      aria-label={`${copy.primary}：查看节点信息`}
                       className="method-node-open"
-                      onClick={() =>
-                        targetPrizeId
-                          ? onOpenPrize(targetPrizeId)
-                          : focusNode(node.id)
-                      }
+                      draggable={false}
+                      onClick={() => handleNodeClick(node.id)}
                       type="button"
                     >
-                      <span className="method-node-role">{copy.role}</span>
-                      <strong>{copy.primary}</strong>
-                      <span className="method-node-secondary">{copy.secondary}</span>
-                      <small>{nodeMeta(node)}</small>
-                      <span className="method-node-destination">
-                        {targetPrizeId ? "打开奖项卡片 →" : "展开方法关系"}
-                      </span>
+                      {node.type === "method-concept" ? (
+                        <>
+                          <span className="method-node-role">{copy.role}</span>
+                          <strong>{copy.primary}</strong>
+                          <span className="method-node-secondary">
+                            {copy.secondary}
+                          </span>
+                          <small>{nodeMeta(node)}</small>
+                          <span className="method-node-destination">
+                            查看节点与关系 →
+                          </span>
+                        </>
+                      ) : (
+                        <>
+                          <span className="method-node-topline">
+                            <span className="method-node-role">{copy.role}</span>
+                            <small>{nodeMeta(node)}</small>
+                          </span>
+                          <strong>{copy.primary}</strong>
+                          <span className="method-node-secondary">
+                            {copy.secondary}
+                          </span>
+                        </>
+                      )}
                     </button>
-                    {targetPrizeId && (
-                      <button
-                        aria-label={`展开 ${copy.primary} 的双向一跳关系`}
-                        aria-pressed={node.id === selectedNode.id}
-                        className="method-node-focus"
-                        onClick={() => focusNode(node.id)}
-                        title="展开双向一跳关系"
-                        type="button"
-                      >
-                        关系 +
-                      </button>
-                    )}
                   </article>
                 );
               })}
@@ -766,14 +1150,19 @@ export function MethodMigrationExplorer({
 
           <footer className="method-graph-caption">
             <p>
-              点击卡片进入现有诺奖 dossier；“关系 +”只展开当前路径的一跳，切换焦点不累积。
+              点击查看节点；拖动只移动当前卡片，松手停在原位，连接点沿卡片边缘实时重排。
             </p>
-            <button
-              onClick={() => focusNode(`topic:${route.canonical_topic.id}`)}
-              type="button"
-            >
-              回到方法概念
-            </button>
+            <div>
+              <button onClick={resetLayout} type="button">
+                重置布局
+              </button>
+              <button
+                onClick={() => focusNode(`topic:${route.canonical_topic.id}`)}
+                type="button"
+              >
+                回到方法概念
+              </button>
+            </div>
           </footer>
         </article>
 
@@ -783,18 +1172,55 @@ export function MethodMigrationExplorer({
             <h3 id="method-focus-title">{selectedCopy.primary}</h3>
             <p>{selectedCopy.secondary}</p>
             <small>{nodeMeta(selectedNode)}</small>
+            {selectedNode.laureates?.length ? (
+              <p className="method-focus-laureates">
+                {selectedNode.laureates.join(" · ")}
+              </p>
+            ) : null}
+            <div className="method-focus-actions">
+              {selectedPrizeId && (
+                <button
+                  onClick={() => onOpenPrize(selectedPrizeId)}
+                  type="button"
+                >
+                  打开诺奖卡片 →
+                </button>
+              )}
+              {selectedNode.evidence?.[0]?.url && (
+                <a
+                  href={selectedNode.evidence[0].url}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  官方来源 ↗
+                </a>
+              )}
+            </div>
           </header>
 
           <div className="method-focus-note">
-            <strong>此处回答什么？</strong>
-            <p>{routeCopy[route.id].summary}</p>
+            <strong>
+              {selectedNode.type === "prize" ? "代表性贡献" : "这条路径在追问什么？"}
+            </strong>
+            <p>
+              {selectedNode.contribution_zh ?? routeCopy[route.id].summary}
+            </p>
           </div>
+
+          {selectedNode.official_motivations?.length ? (
+            <details className="method-official-motivation">
+              <summary>查看官方获奖理由</summary>
+              {selectedNode.official_motivations.map((motivation) => (
+                <p key={motivation}>{motivation}</p>
+              ))}
+            </details>
+          ) : null}
 
           <section className="method-relation-section">
             <div className="method-panel-heading">
               <div>
-                <span className="section-kicker">One-hop relations</span>
-                <h4>双向一跳关系</h4>
+                <span className="section-kicker">Direct connections</span>
+                <h4>与当前节点直接相连</h4>
               </div>
               <strong>{curatedOneHop.length}</strong>
             </div>
@@ -803,10 +1229,17 @@ export function MethodMigrationExplorer({
               {curatedOneHop.length > 0 ? (
                 curatedOneHop.map((edge) => {
                   const presentation = presentationFor(edge)!;
-                  const sourceCopy = fallbackNodeCopy(model.nodeById.get(edge.source)!);
-                  const targetCopy = fallbackNodeCopy(model.nodeById.get(edge.target)!);
                   const peerId = otherEndpoint(edge, selectedNode.id);
+                  const peer = model.nodeById.get(peerId)!;
+                  const peerCopy = fallbackNodeCopy(peer);
                   const expanded = selectedEdgeId === edge.id;
+                  const selectedIsSource = edge.source === selectedNode.id;
+                  const context =
+                    presentation.id === "curated-association"
+                      ? "同属一个方法应用或归属关系；不主张直接传承。"
+                      : selectedIsSource
+                        ? "证据阅读方向：从当前节点到这一节点。"
+                        : "证据阅读方向：从这一节点到当前节点。";
                   return (
                     <article
                       className={`method-relation ${presentation.className}${
@@ -816,26 +1249,28 @@ export function MethodMigrationExplorer({
                     >
                       <div className="method-relation-kind">
                         <span>{presentation.label}</span>
-                        <small>
-                          {edge.source === selectedNode.id ? "出边" : "入边"}
-                        </small>
+                        <small>{selectedIsSource ? "向后阅读" : "向前追溯"}</small>
                       </div>
-                      <p className="method-relation-direction">
-                        <strong>{sourceCopy.primary}</strong>
-                        <span>→</span>
-                        <strong>{targetCopy.primary}</strong>
-                      </p>
-                      <p>{edge.claim_zh}</p>
+                      <button
+                        className="method-relation-peer"
+                        onClick={() => focusNode(peerId)}
+                        type="button"
+                      >
+                        <strong>{peerCopy.primary}</strong>
+                        <span>{peerCopy.secondary}</span>
+                        <small>{nodeMeta(peer)}</small>
+                      </button>
+                      <p>{context}</p>
                       <div className="method-relation-actions">
                         <button
                           aria-expanded={expanded}
                           onClick={() => onSelectEdge(expanded ? null : edge.id)}
                           type="button"
                         >
-                          {expanded ? "收起证据" : "查看证据"}
+                          {expanded ? "收起关系依据" : "查看关系依据"}
                         </button>
                         <button onClick={() => focusNode(peerId)} type="button">
-                          聚焦另一端
+                          查看这一节点
                         </button>
                       </div>
                     </article>

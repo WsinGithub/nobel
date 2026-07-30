@@ -1723,9 +1723,25 @@ summary:focus-visible {
   display: none;
 }
 
+.method-legend i.statistical {
+  color: #7e6076;
+}
+
+.method-legend i.statistical::before {
+  background: repeating-linear-gradient(
+    90deg,
+    currentColor 0 2px,
+    transparent 2px 6px
+  );
+}
+
+.method-legend i.statistical::after {
+  display: none;
+}
+
 .method-graph-surface {
   position: relative;
-  min-height: 610px;
+  min-height: 680px;
   overflow: hidden;
   background:
     linear-gradient(rgba(36, 95, 115, 0.045) 1px, transparent 1px),
@@ -1737,34 +1753,46 @@ summary:focus-visible {
 .method-node-layer {
   position: relative;
   z-index: 2;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(112px, 1fr));
-  grid-template-rows: repeat(3, minmax(160px, auto));
-  gap: 22px 18px;
-  min-height: 610px;
-  padding: 38px 28px;
+  height: 680px;
+  min-height: 680px;
 }
 
 .method-node-card {
-  position: relative;
-  grid-column: var(--method-column);
-  grid-row: var(--method-row);
-  align-self: center;
+  position: absolute;
+  top: var(--method-y);
+  left: var(--method-x);
+  width: clamp(118px, 15.5%, 164px);
   min-width: 0;
   border: 1px solid var(--line-strong);
   background: var(--paper-strong);
   box-shadow: 0 8px 18px rgba(24, 33, 30, 0.08);
+  cursor: grab;
+  transform: translate(-50%, -50%);
   transition:
     border-color 160ms ease,
     box-shadow 160ms ease,
     transform 160ms ease;
+  will-change: top, left;
+}
+
+.method-node-card.prize {
+  width: 184px;
+  height: 132px;
 }
 
 .method-node-card:hover {
   z-index: 3;
   border-color: var(--blue);
   box-shadow: 0 12px 26px rgba(24, 33, 30, 0.13);
-  transform: translateY(-2px);
+  transform: translate(-50%, -50%);
+}
+
+.method-node-card.dragging {
+  z-index: 4;
+  cursor: grabbing;
+  user-select: none;
+  box-shadow: 0 16px 32px rgba(24, 33, 30, 0.18);
+  transform: translate(-50%, -50%) scale(1.015);
 }
 
 .method-node-card.selected {
@@ -1789,9 +1817,15 @@ summary:focus-visible {
   border: 0;
   background: transparent;
   color: inherit;
-  cursor: pointer;
+  cursor: inherit;
   padding: 15px 13px 12px;
   text-align: left;
+}
+
+.prize .method-node-open {
+  height: 100%;
+  min-height: 0;
+  padding: 12px 13px;
 }
 
 .method-node-role {
@@ -1801,6 +1835,35 @@ summary:focus-visible {
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.method-node-topline {
+  display: flex;
+  min-width: 0;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.prize .method-node-role {
+  overflow: hidden;
+  margin-bottom: 0;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-overflow: clip;
+  white-space: nowrap;
+}
+
+.prize .method-node-topline small {
+  flex: none;
+  margin-top: 0;
+  padding-top: 0;
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  white-space: nowrap;
 }
 
 .concept .method-node-role {
@@ -1815,12 +1878,31 @@ summary:focus-visible {
   line-height: 1.05;
 }
 
+.prize .method-node-open strong {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 25px;
+  line-height: 1.04;
+  text-wrap: balance;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
 .method-node-secondary {
   display: block;
   margin-top: 6px;
   color: var(--ink-soft);
   font-size: 10px;
   line-height: 1.35;
+}
+
+.prize .method-node-secondary {
+  overflow: hidden;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.2;
+  text-overflow: clip;
+  white-space: nowrap;
 }
 
 .concept .method-node-secondary {
@@ -1850,26 +1932,6 @@ summary:focus-visible {
   color: #d9e7e9;
 }
 
-.method-node-focus {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  border: 1px solid var(--line);
-  background: rgba(255, 253, 248, 0.94);
-  color: var(--ink-soft);
-  cursor: pointer;
-  padding: 4px 6px;
-  font-size: 8px;
-  font-weight: 800;
-}
-
-.method-node-focus:hover,
-.method-node-focus[aria-pressed="true"] {
-  border-color: var(--oxide);
-  background: var(--oxide);
-  color: var(--paper-strong);
-}
-
 .method-edge-layer {
   position: absolute;
   z-index: 1;
@@ -1883,6 +1945,8 @@ summary:focus-visible {
 .method-edge > path {
   fill: none;
   stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
 }
 
@@ -1897,6 +1961,12 @@ summary:focus-visible {
 
 .method-edge.association > path {
   stroke: var(--blue);
+}
+
+.method-edge.statistical > path {
+  stroke: #7e6076;
+  stroke-dasharray: 2 7;
+  stroke-width: 1.6;
 }
 
 #method-arrow-direct path {
@@ -1930,6 +2000,12 @@ summary:focus-visible {
   margin: 0;
   color: var(--ink-soft);
   font-size: 10px;
+}
+
+.method-graph-caption > div {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 14px;
 }
 
 .method-graph-caption button {
@@ -1984,6 +2060,39 @@ summary:focus-visible {
   font-size: 9px;
 }
 
+.method-focus-header .method-focus-laureates {
+  margin-top: 8px;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 10px;
+}
+
+.method-focus-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.method-focus-actions button,
+.method-focus-actions a {
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--paper-strong);
+  cursor: pointer;
+  padding: 8px 10px;
+  font-size: 9px;
+  font-weight: 750;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.method-focus-actions a {
+  border-color: var(--line-strong);
+  background: transparent;
+  color: var(--blue);
+}
+
 .method-focus-note {
   margin: 18px 0 0;
   border-left: 3px solid var(--blue);
@@ -2001,6 +2110,27 @@ summary:focus-visible {
   font-family: var(--serif);
   font-size: 11px;
   line-height: 1.55;
+}
+
+.method-official-motivation {
+  margin-top: 10px;
+  border: 1px solid var(--line);
+  padding: 10px 12px;
+}
+
+.method-official-motivation summary {
+  color: var(--blue);
+  cursor: pointer;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.method-official-motivation p {
+  margin: 9px 0 0;
+  color: var(--ink-soft);
+  font-family: var(--serif);
+  font-size: 10px;
+  line-height: 1.5;
 }
 
 .method-relation-section {
@@ -2094,6 +2224,39 @@ summary:focus-visible {
 
 .method-relation-direction strong:last-child {
   text-align: right;
+}
+
+.method-relation-peer {
+  display: grid;
+  width: 100%;
+  gap: 3px;
+  margin: 9px 0 8px;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  padding: 10px 0;
+  text-align: left;
+}
+
+.method-relation-peer strong {
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 550;
+  line-height: 1.1;
+}
+
+.method-relation-peer span,
+.method-relation-peer small {
+  color: var(--ink-soft);
+  font-size: 9px;
+  line-height: 1.35;
+}
+
+.method-relation-peer:hover strong {
+  color: var(--blue);
 }
 
 .method-relation > p:not(.method-relation-direction) {
@@ -3493,6 +3656,8 @@ summary:focus-visible {
   }
 
   .method-node-layer {
+    display: grid;
+    height: auto;
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: none;
     grid-auto-rows: minmax(118px, auto);
@@ -3502,10 +3667,21 @@ summary:focus-visible {
   }
 
   .method-node-card {
+    position: relative;
+    top: auto;
+    left: auto;
     grid-column: 1;
     grid-row: var(--method-mobile-order);
     width: min(100%, 360px);
     justify-self: center;
+    cursor: pointer;
+    transform: none;
+    will-change: auto;
+  }
+
+  .method-node-card:hover,
+  .method-node-card.dragging {
+    transform: translateY(-2px);
   }
 
   .method-node-open {
