@@ -157,6 +157,123 @@ const edgePresentationById: Record<string, EdgePresentation> = {
   "r3-e5": "curated-association",
   "r3-e6": "curated-association",
   "r3-e7": "curated-direction",
+  "r3-e8": "direct-official-bridge",
+  "r4-e1": "curated-association",
+  "r4-e2": "direct-official-bridge",
+  "r4-e3": "direct-official-bridge",
+  "r4-e4": "curated-association",
+  "r4-e5": "curated-association",
+  "r5-e1": "curated-association",
+  "r5-e2": "curated-direction",
+  "r5-e3": "direct-official-bridge",
+  "r5-e4": "curated-association",
+  "r5-e5": "curated-association",
+  "r6-e1": "curated-association",
+  "r6-e2": "direct-official-bridge",
+  "r6-e3": "direct-official-bridge",
+  "r7-e1": "curated-association",
+  "r7-e2": "curated-association",
+  "r7-e3": "curated-association",
+  "r7-e4": "direct-official-bridge",
+  "r8-e1": "curated-association",
+  "r8-e2": "curated-association",
+  "r8-e3": "direct-official-bridge",
+  "r9-e1": "curated-association",
+  "r9-e2": "curated-association",
+  "r9-e3": "curated-association",
+  "r9-e4": "curated-association",
+  "r9-e5": "curated-direction",
+  "r10-e1": "curated-association",
+  "r10-e2": "curated-direction",
+  "r10-e3": "curated-association",
+  "r10-e4": "curated-association",
+  "r10-e5": "curated-association",
+  "r11-e1": "curated-association",
+  "r11-e2": "direct-official-bridge",
+  "r11-e3": "direct-official-bridge",
+  "r11-e4": "direct-official-bridge",
+  "r12-e1": "curated-association",
+  "r12-e2": "curated-association",
+  "r12-e3": "curated-association",
+  "r12-e4": "curated-direction",
+  "r12-e5": "curated-association",
+  "r12-e6": "curated-association",
+  "r13-e1": "curated-association",
+  "r13-e2": "curated-association",
+  "r13-e3": "curated-association",
+  "r13-e4": "curated-association",
+  "r13-e5": "curated-association",
+  "r13-e6": "direct-official-bridge",
+  "r13-e7": "direct-official-bridge",
+  "r13-e8": "direct-official-bridge",
+  "r13-e9": "curated-direction",
+  "r14-e1": "curated-association",
+  "r14-e2": "curated-association",
+  "r14-e3": "direct-official-bridge",
+  "r14-e4": "curated-association",
+  "r15-e1": "curated-association",
+  "r15-e2": "curated-association",
+  "r15-e3": "curated-association",
+  "r15-e4": "curated-direction",
+  "r15-e5": "direct-official-bridge",
+  "r15-e6": "direct-official-bridge",
+  "r16-e1": "curated-association",
+  "r16-e2": "curated-association",
+  "r16-e3": "direct-official-bridge",
+  "r16-e4": "direct-official-bridge",
+  "r16-e5": "curated-association",
+  "r16-e6": "curated-association",
+  "r16-e7": "curated-association",
+  "r17-e1": "curated-association",
+  "r17-e2": "curated-association",
+  "r17-e3": "curated-association",
+  "r17-e4": "curated-association",
+  "r17-e5": "direct-official-bridge",
+  "r17-e6": "direct-official-bridge",
+  "r17-e7": "curated-association",
+  "r18-e1": "curated-association",
+  "r18-e2": "curated-association",
+  "r18-e3": "curated-association",
+  "r18-e4": "curated-association",
+  "r18-e5": "direct-official-bridge",
+  "r18-e6": "curated-direction",
+  "r18-e7": "curated-association",
+  "r18-e8": "curated-association",
+  "r19-e1": "curated-association",
+  "r19-e2": "curated-association",
+  "r19-e3": "curated-association",
+  "r19-e4": "direct-official-bridge",
+  "r19-e5": "direct-official-bridge",
+  "r19-e6": "direct-official-bridge",
+  "r19-e7": "direct-official-bridge",
+  "r20-e1": "curated-association",
+  "r20-e2": "curated-association",
+  "r20-e3": "curated-association",
+  "r20-e4": "curated-association",
+  "r20-e5": "curated-association",
+  "r20-e6": "direct-official-bridge",
+  "r20-e7": "curated-association",
+  "r20-e8": "curated-association",
+  "r20-e9": "direct-official-bridge",
+  "r20-e10": "direct-official-bridge",
+  "r21-e1": "curated-association",
+  "r21-e2": "curated-association",
+  "r21-e3": "curated-association",
+  "r21-e4": "direct-official-bridge",
+  "r21-e5": "curated-association",
+  "r21-e6": "curated-association",
+  "r22-e1": "curated-association",
+  "r22-e2": "curated-association",
+  "r22-e3": "curated-association",
+  "r22-e4": "direct-official-bridge",
+  "r22-e5": "direct-official-bridge",
+  "r22-e6": "direct-official-bridge",
+  "r23-e1": "curated-association",
+  "r23-e2": "curated-association",
+  "r23-e3": "curated-association",
+  "r23-e4": "curated-association",
+  "r23-e5": "curated-association",
+  "r23-e6": "curated-association",
 };
 
 const edgePresentationMeta = {
@@ -204,6 +321,127 @@ const routeCopy: Record<
     question: "同叫“显微”，面对表面、细胞和分子时还是同一种方法吗？",
     summary:
       "样品条件、信号机制和观察对象共同决定“显微”的含义，获奖年份尤其不能代替发明顺序。",
+  },
+  "laser-measure-control": {
+    index: "04",
+    question: "同一束相干光，如何从可用光源变成测量尺，再变成操控原子与活细胞的工具？",
+    summary:
+      "1964 → 1981 → 2005 有连续的官方回溯；1997 原子冷却与 2018 光镊是从读出走向操控的应用分支，不画成单一师承。",
+  },
+  "dna-tools-to-ancient-genomes": {
+    index: "05",
+    question: "当 DNA 从可读、可扩增变成可从古样本恢复、甚至可定点改写时，真正改变的瓶颈是什么？",
+    summary:
+      "2022 官方材料明确连接 1993 PCR 与古 DNA，同时提醒读者：信号被放大以后，污染也会被放大；CRISPR 是改写分支，而非古基因组的下游。",
+  },
+  "photoelectric-ccd-cosmology": {
+    index: "06",
+    question: "一个基础光电规律，怎样变成能从微弱像素中发现宇宙加速的观测器官？",
+    summary:
+      "这条路线的主角不是年份，而是信号链：光子释放电子，CCD 把电子累积为像素，超新星巡天再从像素变化中测量宇宙尺度。",
+  },
+  "interferometry-to-gravitational-waves": {
+    index: "07",
+    question: "当间接证据已经很强，什么样的仪器与噪声控制才足以把理论对象直接变成信号？",
+    summary:
+      "1993 与 2017 有官方直接回溯；1907 只提示干涉精密测量这一共享原理。LIGO 的关键跃迁来自尺度、稳定性、隔振、材料和协作工程，而非一条简单的奖项传承。",
+  },
+  "haber-to-surface-chemistry": {
+    index: "08",
+    question: "一个工业过程已经能工作之后，怎样把“能合成”推进成“知道每一步为什么发生”？",
+    summary:
+      "1918 给出可用的合成氨工艺，2007 则以洁净表面、真空和多种测量拆解反应步骤。它展示工程成功如何生成更细的机制问题。",
+  },
+  "mass-spectrometry-fanout": {
+    index: "09",
+    question: "当一种分析仪器既支撑别人的发现，又因扩大可测对象而成为获奖方法，应该怎样画它的历史？",
+    summary:
+      "1934 与 1996 是质谱支撑的发现，2002 则奖励把质谱扩展到生物大分子的软解吸方法。Thomson 节点提醒读者：人物被方法史引用，不等于 1906 的获奖贡献就是质谱。",
+  },
+  "carbon-bond-toolbox": {
+    index: "10",
+    question: "构建碳骨架没有单一升级线：不同反应分别解决成环、双键定位、重组与选择性问题。",
+    summary:
+      "2010 官方材料把四项此前 Nobel 方法放进同一个碳—碳键工具箱；只有 Grignard 与钯交叉偶联被进一步比较了反应性、副产物和精度权衡。",
+  },
+  "superconducting-circuit-quantum": {
+    index: "11",
+    question: "怎样把只在微观世界显眼的量子规律，装进一个可接线、可调控、可反复测量的芯片电路？",
+    summary:
+      "BCS 给出集体量子态，Josephson 结提供可工程化的隧穿元件，Leggett 处理宏观自由度的量子动力学；2025 实验把三层基础汇入一个可读出的电路系统。",
+  },
+  "catalyst-choice-triangle": {
+    index: "12",
+    question: "面对同一个选择性合成问题，应该设计金属配体、进化一枚酶，还是换成小有机分子？",
+    summary:
+      "这不是升级线，而是方案空间：金属催化擅长可设计反应性，酶以复杂结构换取环境适应与选择性，有机催化则争取稳定、廉价和易规模化。",
+  },
+  "neutrino-deficit-to-oscillation": {
+    index: "13",
+    question: "当探测器长期少数到三分之二，是太阳模型错了、仪器漏了，还是粒子在途中变了身份？",
+    summary:
+      "关键迁移不是“探测器更大”，而是可区分量改变：从是否出现信号，到来向与行程，再到电子味通量和总通量的差分；异常因此变成中微子有质量的新物理。",
+  },
+  "click-to-bioorthogonal": {
+    index: "14",
+    question: "一条反应进入活细胞后，怎样同时足够快、足够选择性，又不扰动细胞自己的化学？",
+    summary:
+      "铜催化 click 在试管中可靠高效，但铜对生物有毒。Bertozzi 保留叠氮把手与快速选择性，改用环张力驱动无铜反应，把合成方法迁移成活细胞观察工具。",
+  },
+  "ion-channel-signal-to-structure": {
+    index: "15",
+    question: "已经知道神经膜上有钠、钾电流后，怎样缩小到一个通道的开关，再解释它为何只放行特定离子？",
+    summary:
+      "1963 解释整体膜电流，1991 测到一个通道的皮安级开关，2003 以原子结构显示选择性滤器。主线不是奖项接力，而是观察尺度从整体功能推进到单分子动力学与原子机制。",
+  },
+  "protein-structure-predict-design": {
+    index: "16",
+    question: "如果序列已经包含折叠信息，为什么结构预测仍难了五十年；反过来能否先指定结构，再找出会折成它的序列？",
+    summary:
+      "X 射线结构提供真实答案，Anfinsen 定义 sequence → structure 问题，AlphaFold2 解正向预测；Baker 的 Rosetta 则做 structure → sequence 的反向设计并用实验验收。正反问题互补，不是一条人名接力线。",
+  },
+  "membrane-gradient-energy-conversion": {
+    index: "17",
+    question: "同一个跨膜离子差，为什么既能携带神经信号，又能作为要花 ATP 维护或反过来制造 ATP 的能量库？",
+    summary:
+      "Hodgkin 看见兴奋时的离子通量，Skou 找到花 ATP 恢复梯度的泵；Mitchell 说明质子梯度储能，Boyer–Walker 展示分子转子怎样把回流转换成 ATP。同一变量连接信号与能量，但方向相反。",
+  },
+  "cold-atoms-ensemble-single-control": {
+    index: "18",
+    question: "把原子冷下来并困住之后，应该让许多原子共同显现量子态，还是隔离一个粒子进行可寻址控制？",
+    summary:
+      "1997 建立冷却与俘获平台，2001 叠加蒸发冷却得到宏观相干的 BEC；2012 则把控制对象缩到单离子或单光子。集合态与单粒子控制解决不同问题，不是一条精度排行榜。",
+  },
+  "genetic-information-structure-readout": {
+    index: "19",
+    question: "双螺旋说明信息怎样保存后，还必须看见哪些分子机器，才能解释 DNA 如何真正变成蛋白质？",
+    summary:
+      "1962 给出信息载体结构，2006 看见 RNA polymerase 把 DNA 转成 mRNA，2009 看见 ribosome 把 mRNA 翻成蛋白质。CCD 是结构测量的工具支撑，不是中心法则中的第四步。",
+  },
+  "cellular-logistics-address-dock-release": {
+    index: "20",
+    question: "知道蛋白会沿细胞内通路运输之后，怎样回答货物去哪、运输囊泡认哪一站，以及何时卸货？",
+    summary:
+      "Palade 画出分泌路径，Blobel 找到蛋白自身的地址标签；2013 再把囊泡运输拆成路线基因、目的膜对接与 Ca²⁺ 定时触发。地址、载具、站点和时钟是四种不同约束。",
+  },
+  "cellular-clearance-lysosome-proteasome-autophagy": {
+    index: "21",
+    question: "同样是清除废物，细胞何时标记一个蛋白，何时包裹一批货物，又把它们送到哪种降解机器？",
+    summary:
+      "lysosome 提供隔离的降解区室，泛素—proteasome 用分子标签选择单个蛋白，autophagy 用双膜包裹更大的货物并送入 lysosome。它们不是三代垃圾桶，而是不同选择尺度。",
+  },
+  "oxygen-use-reflex-cellular-switch": {
+    index: "22",
+    question: "氧既是代谢底物又是环境变量：细胞怎样使用它、机体怎样快速察觉它、基因又怎样按浓度切换？",
+    summary:
+      "Warburg 解释氧的酶学用途，Heymans 解释 carotid-body 呼吸反射，HIF–VHL 把氧依赖羟化和蛋白降解变成细胞级基因开关。2004 proteasome 是执行工具，不是第四种氧传感器。",
+  },
+  "small-rna-worm-rnai-microrna": {
+    index: "23",
+    question:
+      "同样让基因沉默，外加双链 RNA 的强触发与内源 microRNA 的细调，为什么是两类实验问题？",
+    summary:
+      "C. elegans 提供可追踪的发育表型；RNAi 用双链 RNA 强制关闭匹配 mRNA，microRNA 则以内源短 RNA 微调多个目标。官方材料双向关联 2006 与 2024，但发现和获奖年份交错，因此跨奖项关系全部保持无箭头。",
   },
 };
 
@@ -326,6 +564,411 @@ const nodeCopy: Record<
     role: "分子结构",
     secondary: "Cryo-EM",
   },
+  "chemistry-2008": {
+    primary: "GFP 荧光标记",
+    role: "活细胞标记",
+    secondary: "让细胞内蛋白可见",
+  },
+  "topic:precision-measurement": {
+    primary: "精密测量",
+    role: "方法概念",
+    secondary: "Precision Measurement",
+  },
+  "physics-1964": {
+    primary: "Maser / Laser",
+    role: "可控光源",
+    secondary: "相干微波与光",
+  },
+  "physics-1981": {
+    primary: "激光光谱",
+    role: "精密读出",
+    secondary: "去多普勒与非线性光学",
+  },
+  "physics-1997": {
+    primary: "激光冷却",
+    role: "原子操控",
+    secondary: "减速并囚禁原子",
+  },
+  "physics-2005": {
+    primary: "光学频率梳",
+    role: "精密标尺",
+    secondary: "把光频率变成可数刻度",
+  },
+  "physics-2018": {
+    primary: "光镊 / CPA",
+    role: "操控与强场",
+    secondary: "生命材料与超短脉冲",
+  },
+  "topic:molecular-genetic-tools": {
+    primary: "分子与遗传工具",
+    role: "方法概念",
+    secondary: "Molecular & Genetic Tools",
+  },
+  "chemistry-1980": {
+    primary: "DNA 测序",
+    role: "读写基础",
+    secondary: "碱基序列与重组 DNA",
+  },
+  "chemistry-1993": {
+    primary: "PCR / 定点突变",
+    role: "分子工具",
+    secondary: "痕量扩增与定点改写",
+  },
+  "medicine-2022": {
+    primary: "古基因组",
+    role: "痕量样本",
+    secondary: "污染控制与高通量测序",
+  },
+  "chemistry-2020": {
+    primary: "CRISPR–Cas9",
+    role: "基因编辑",
+    secondary: "可编程遗传剪刀",
+  },
+  "topic:imaging": {
+    primary: "成像技术",
+    role: "方法概念",
+    secondary: "Imaging",
+  },
+  "physics-1921": {
+    primary: "光电效应",
+    role: "物理机制",
+    secondary: "光子能量转为电子信号",
+  },
+  "physics-2009": {
+    primary: "CCD",
+    role: "数字传感",
+    secondary: "光学图像转为像素",
+  },
+  "physics-2011": {
+    primary: "加速宇宙",
+    role: "微弱观测",
+    secondary: "远方 Ia 型超新星",
+  },
+  "topic:instrumentation-detection": {
+    primary: "仪器与探测",
+    role: "方法概念",
+    secondary: "Instrumentation & Detection",
+  },
+  "physics-1907": {
+    primary: "光学干涉仪",
+    role: "精密测量",
+    secondary: "把光程差变成条纹",
+  },
+  "physics-1993": {
+    primary: "双脉冲星",
+    role: "间接证据",
+    secondary: "轨道衰减检验引力波",
+  },
+  "physics-2017": {
+    primary: "LIGO",
+    role: "直接探测",
+    secondary: "激光干涉测量时空伸缩",
+  },
+  "topic:catalysis": {
+    primary: "催化",
+    role: "方法概念",
+    secondary: "Catalysis",
+  },
+  "chemistry-1918": {
+    primary: "合成氨",
+    role: "工业工艺",
+    secondary: "氮与氢在铁表面反应",
+  },
+  "chemistry-2007": {
+    primary: "表面反应机理",
+    role: "机制解析",
+    secondary: "逐步解释催化过程",
+  },
+  "physics-1906": {
+    primary: "J. J. Thomson",
+    role: "历史边界",
+    secondary: "1912 小分子分析；获奖非质谱",
+  },
+  "chemistry-1934": {
+    primary: "氘",
+    role: "质谱支撑的发现",
+    secondary: "以质量差识别同位素",
+  },
+  "chemistry-1996": {
+    primary: "富勒烯 C60",
+    role: "质谱支撑的发现",
+    secondary: "从碳簇信号发现碳笼",
+  },
+  "chemistry-2002-ms": {
+    primary: "大分子质谱",
+    role: "对象扩展",
+    secondary: "ESI / 软激光解吸",
+  },
+  "topic:synthesis": {
+    primary: "合成方法",
+    role: "方法概念",
+    secondary: "Synthesis",
+  },
+  "chemistry-1912": {
+    primary: "Grignard",
+    role: "高反应性偶联",
+    secondary: "镁活化碳原子",
+  },
+  "chemistry-1950": {
+    primary: "Diels–Alder",
+    role: "六元环构建",
+    secondary: "二烯与亲二烯体成环",
+  },
+  "chemistry-1979": {
+    primary: "Wittig",
+    role: "双键定位",
+    secondary: "羰基转为碳—碳双键",
+  },
+  "chemistry-2005": {
+    primary: "Metathesis",
+    role: "双键重组",
+    secondary: "交换烯烃配对",
+  },
+  "chemistry-2010": {
+    primary: "钯交叉偶联",
+    role: "温和精确",
+    secondary: "Heck / Negishi / Suzuki",
+  },
+  "topic:quantum-physics": {
+    primary: "超导量子电路",
+    role: "方法概念",
+    secondary: "Quantum circuits",
+  },
+  "physics-1972": {
+    primary: "BCS / Cooper 对",
+    role: "集体量子态",
+    secondary: "超导的微观机制",
+  },
+  "physics-1973-josephson": {
+    primary: "Josephson 结",
+    role: "可工程元件",
+    secondary: "隧穿超电流",
+  },
+  "physics-2003-leggett": {
+    primary: "宏观量子理论",
+    role: "理论桥梁",
+    secondary: "Leggett / MQT",
+  },
+  "physics-2025": {
+    primary: "量子电路实验",
+    role: "芯片验证",
+    secondary: "隧穿与离散能级",
+  },
+  "chemistry-2001": {
+    primary: "手性金属催化",
+    role: "金属 / 配体",
+    secondary: "氢化与氧化",
+  },
+  "chemistry-2018-enzymes": {
+    primary: "定向进化酶",
+    role: "变异 / 筛选",
+    secondary: "目标条件下优化",
+  },
+  "chemistry-2021": {
+    primary: "有机催化",
+    role: "小分子平台",
+    secondary: "稳定、廉价、少重金属",
+  },
+  "physics-1958": {
+    primary: "Cherenkov 光",
+    role: "读出效应",
+    secondary: "用光斑反推事件",
+  },
+  "physics-1995-reines": {
+    primary: "首次探测",
+    role: "存在性验证",
+    secondary: "Reines / 反应堆",
+  },
+  "physics-2002-davis": {
+    primary: "太阳少了",
+    role: "放射化学计数",
+    secondary: "Homestake / 长期亏缺",
+  },
+  "physics-2002-koshiba": {
+    primary: "看见来向",
+    role: "水 Cherenkov",
+    secondary: "Kamiokande → Super-K",
+  },
+  "physics-2015": {
+    primary: "振荡 / 质量",
+    role: "异常解释",
+    secondary: "Super-K + SNO",
+  },
+  "chemistry-2022-click": {
+    primary: "Click chemistry",
+    role: "模块拼接",
+    secondary: "快、可靠、少副产物",
+  },
+  "chemistry-2022-bioorthogonal": {
+    primary: "生物正交",
+    role: "活细胞反应",
+    secondary: "无铜、不扰动细胞",
+  },
+  "topic:cell-biology": {
+    primary: "离子通道",
+    role: "方法概念",
+    secondary: "Ion channels",
+  },
+  "medicine-1963-hodgkin-huxley": {
+    primary: "Na⁺ / K⁺ 膜电流",
+    role: "整体功能",
+    secondary: "动作电位",
+  },
+  "medicine-1991": {
+    primary: "单通道记录",
+    role: "Patch clamp",
+    secondary: "pA 电流 / 开关",
+  },
+  "chemistry-2003-mackinnon": {
+    primary: "选择性滤器",
+    role: "原子结构",
+    secondary: "K⁺ 通过，Na⁺ 被拒",
+  },
+  "topic:computation-ai": {
+    primary: "蛋白质计算",
+    role: "方法概念",
+    secondary: "Computation & AI",
+  },
+  "chemistry-1972-anfinsen": {
+    primary: "序列决定折叠",
+    role: "问题定义",
+    secondary: "sequence → structure",
+  },
+  "chemistry-2024-prediction": {
+    primary: "AlphaFold2",
+    role: "结构预测",
+    secondary: "sequence → structure",
+  },
+  "chemistry-2024-design": {
+    primary: "Rosetta / de novo",
+    role: "反向设计",
+    secondary: "structure → sequence",
+  },
+  "topic:biochemistry-molecular-biology": {
+    primary: "膜能量转换",
+    role: "方法概念",
+    secondary: "Ion gradients & ATP",
+  },
+  "medicine-1963-hodgkin": {
+    primary: "Na⁺ / K⁺ 通量",
+    role: "神经信号",
+    secondary: "兴奋后梯度待恢复",
+  },
+  "chemistry-1978": {
+    primary: "化学渗透势",
+    role: "能量理论",
+    secondary: "H⁺ gradient → ATP",
+  },
+  "chemistry-1997-skou": {
+    primary: "Na⁺/K⁺-ATPase",
+    role: "主动泵",
+    secondary: "ATP → gradient",
+  },
+  "chemistry-1997-atp-synthase": {
+    primary: "F₀F₁-ATP synthase",
+    role: "旋转合成",
+    secondary: "gradient → ATP",
+  },
+  "physics-2001": {
+    primary: "BEC / 原子激光",
+    role: "集体现象",
+    secondary: "many atoms / one wave",
+  },
+  "physics-2012-wineland": {
+    primary: "单离子控制",
+    role: "物质量子比特",
+    secondary: "trap ion / laser pulses",
+  },
+  "physics-2012-haroche": {
+    primary: "单光子控制",
+    role: "腔量子电动力学",
+    secondary: "trap photon / probe atoms",
+  },
+  "chemistry-2006": {
+    primary: "RNA polymerase II",
+    role: "转录机器",
+    secondary: "DNA → mRNA",
+  },
+  "medicine-1974-palade": {
+    primary: "分泌通路",
+    role: "结构地图",
+    secondary: "ER → Golgi → vesicle",
+  },
+  "medicine-1999": {
+    primary: "蛋白地址标签",
+    role: "货物定位",
+    secondary: "signal sequence",
+  },
+  "medicine-2013-schekman": {
+    primary: "运输基因",
+    role: "路线控制",
+    secondary: "SEC genes",
+  },
+  "medicine-2013-rothman": {
+    primary: "对接与融合",
+    role: "目的地匹配",
+    secondary: "zipper-like pairing",
+  },
+  "medicine-2013-sudhof": {
+    primary: "Ca²⁺ 定时释放",
+    role: "触发控制",
+    secondary: "release on command",
+  },
+  "medicine-1974-duve": {
+    primary: "溶酶体",
+    role: "降解区室",
+    secondary: "acid hydrolases",
+  },
+  "chemistry-2004": {
+    primary: "泛素标签",
+    role: "选择性清除",
+    secondary: "E1 / E2 / E3 → proteasome",
+  },
+  "medicine-2016": {
+    primary: "自噬",
+    role: "批量回收",
+    secondary: "autophagosome → lysosome",
+  },
+  "topic:physiology-metabolism": {
+    primary: "生理与代谢",
+    role: "方法概念",
+    secondary: "Physiology & Metabolism",
+  },
+  "medicine-1931": {
+    primary: "呼吸酶",
+    role: "氧的利用",
+    secondary: "O₂ consumption",
+  },
+  "medicine-1938": {
+    primary: "颈动脉体",
+    role: "全身反射",
+    secondary: "blood O₂ → breathing",
+  },
+  "medicine-2019": {
+    primary: "HIF–VHL",
+    role: "细胞氧开关",
+    secondary: "hydroxylation → degradation",
+  },
+  "topic:genetics-genomics": {
+    primary: "遗传学与基因组学",
+    role: "方法概念",
+    secondary: "Genetics & Genomics",
+  },
+  "medicine-2002": {
+    primary: "C. elegans 发育",
+    role: "模型系统",
+    secondary: "cell lineage / timing",
+  },
+  "medicine-2006": {
+    primary: "RNAi",
+    role: "触发式沉默",
+    secondary: "dsRNA → mRNA loss",
+  },
+  "medicine-2024": {
+    primary: "microRNA",
+    role: "内源网络微调",
+    secondary: "one-to-many regulation",
+  },
 };
 
 const routeLayout: Record<string, Record<string, [number, number, number]>> = {
@@ -353,9 +996,145 @@ const routeLayout: Record<string, Record<string, [number, number, number]>> = {
     "chemistry-1925": [1, 1, 2],
     "physics-1986": [3, 1, 3],
     "medicine-1974": [5, 1, 4],
-    "chemistry-2014": [5, 2, 5],
-    "chemistry-1982": [2, 3, 6],
-    "chemistry-2017": [5, 3, 7],
+    "chemistry-2008": [3, 2, 5],
+    "chemistry-2014": [5, 2, 6],
+    "chemistry-1982": [2, 3, 7],
+    "chemistry-2017": [5, 3, 8],
+  },
+  "laser-measure-control": {
+    "topic:precision-measurement": [1, 2, 1],
+    "physics-1964": [1, 1, 2],
+    "physics-1981": [3, 1, 3],
+    "physics-2005": [5, 1, 4],
+    "physics-1997": [3, 3, 5],
+    "physics-2018": [5, 3, 6],
+  },
+  "dna-tools-to-ancient-genomes": {
+    "topic:molecular-genetic-tools": [1, 2, 1],
+    "chemistry-1980": [2.2, 1, 2],
+    "chemistry-1993": [3.55, 1, 3],
+    "medicine-2022": [4.9, 1, 4],
+    "chemistry-2020": [3.55, 3, 5],
+  },
+  "photoelectric-ccd-cosmology": {
+    "topic:imaging": [1, 2, 1],
+    "physics-1921": [1.6, 1, 2],
+    "physics-2009": [3.2, 1, 3],
+    "physics-2011": [4.8, 1, 4],
+  },
+  "interferometry-to-gravitational-waves": {
+    "topic:instrumentation-detection": [1, 2, 1],
+    "physics-1907": [1.6, 1, 2],
+    "physics-1993": [3.2, 2.7, 3],
+    "physics-2017": [4.8, 1, 4],
+  },
+  "haber-to-surface-chemistry": {
+    "topic:catalysis": [1, 2, 1],
+    "chemistry-1918": [2.4, 1, 2],
+    "chemistry-2007": [4.6, 1, 3],
+  },
+  "mass-spectrometry-fanout": {
+    "topic:instrumentation-detection": [1, 2, 1],
+    "physics-1906": [1.5, 1, 2],
+    "chemistry-1934": [3.5, 1, 3],
+    "chemistry-1996": [2.2, 3, 4],
+    "chemistry-2002-ms": [4.4, 3, 5],
+  },
+  "carbon-bond-toolbox": {
+    "topic:synthesis": [1, 2, 1],
+    "chemistry-1912": [1.6, 1, 2],
+    "chemistry-1950": [3.8, 1, 3],
+    "chemistry-1979": [1.6, 3, 4],
+    "chemistry-2005": [3.8, 3, 5],
+    "chemistry-2010": [3.2, 2, 6],
+  },
+  "superconducting-circuit-quantum": {
+    "topic:quantum-physics": [1, 2, 1],
+    "physics-1972": [1.5, 1, 2],
+    "physics-1973-josephson": [3.3, 1, 3],
+    "physics-2003-leggett": [3.3, 3, 4],
+    "physics-2025": [4.8, 2, 5],
+  },
+  "catalyst-choice-triangle": {
+    "topic:catalysis": [1, 2, 1],
+    "chemistry-2001": [1.7, 1, 2],
+    "chemistry-2018-enzymes": [3.3, 3, 3],
+    "chemistry-2021": [4.8, 1.5, 4],
+  },
+  "neutrino-deficit-to-oscillation": {
+    "topic:instrumentation-detection": [1, 2, 1],
+    "physics-1958": [1.4, 1, 2],
+    "physics-1995-reines": [2.8, 1, 3],
+    "physics-2002-davis": [2.2, 3, 4],
+    "physics-2002-koshiba": [3.8, 3, 5],
+    "physics-2015": [4.8, 1.8, 6],
+  },
+  "click-to-bioorthogonal": {
+    "topic:synthesis": [1, 2, 1],
+    "chemistry-2001": [1.6, 1, 2],
+    "chemistry-2022-click": [3.2, 1, 3],
+    "chemistry-2022-bioorthogonal": [4.8, 2.5, 4],
+  },
+  "ion-channel-signal-to-structure": {
+    "topic:cell-biology": [1, 2, 1],
+    "medicine-1963-hodgkin-huxley": [1.6, 1, 2],
+    "medicine-1991": [3.2, 1, 3],
+    "chemistry-2003-mackinnon": [4.8, 2, 4],
+  },
+  "protein-structure-predict-design": {
+    "topic:computation-ai": [1, 2, 1],
+    "chemistry-1962": [1.5, 1, 2],
+    "chemistry-1972-anfinsen": [1.7, 3, 3],
+    "chemistry-2024-prediction": [3.4, 1, 4],
+    "chemistry-2024-design": [4.8, 2.5, 5],
+  },
+  "membrane-gradient-energy-conversion": {
+    "topic:biochemistry-molecular-biology": [1, 2, 1],
+    "medicine-1963-hodgkin": [1.5, 1, 2],
+    "chemistry-1978": [1.7, 3, 3],
+    "chemistry-1997-skou": [3.5, 1, 4],
+    "chemistry-1997-atp-synthase": [4.8, 2.5, 5],
+  },
+  "cold-atoms-ensemble-single-control": {
+    "topic:quantum-physics": [1, 2, 1],
+    "physics-1997": [1.5, 1, 2],
+    "physics-2001": [3.2, 1, 3],
+    "physics-2012-wineland": [4.8, 1.2, 4],
+    "physics-2012-haroche": [4.8, 3, 5],
+  },
+  "genetic-information-structure-readout": {
+    "topic:biochemistry-molecular-biology": [1, 2, 1],
+    "medicine-1962": [1.5, 1, 2],
+    "chemistry-2006": [3.2, 1, 3],
+    "chemistry-2009": [4.8, 2, 4],
+    "physics-2009": [3.2, 3, 5],
+  },
+  "cellular-logistics-address-dock-release": {
+    "topic:cell-biology": [1, 2, 1],
+    "medicine-1974-palade": [1.4, 1, 2],
+    "medicine-1999": [2.8, 1, 3],
+    "medicine-2013-schekman": [4.5, 0.8, 4],
+    "medicine-2013-rothman": [4.8, 2, 5],
+    "medicine-2013-sudhof": [4.5, 3.2, 6],
+  },
+  "cellular-clearance-lysosome-proteasome-autophagy": {
+    "topic:cell-biology": [1, 2, 1],
+    "medicine-1974-duve": [1.6, 1, 2],
+    "chemistry-2004": [3.2, 1, 3],
+    "medicine-2016": [4.8, 2.2, 4],
+  },
+  "oxygen-use-reflex-cellular-switch": {
+    "topic:physiology-metabolism": [1, 2, 1],
+    "medicine-1931": [1.5, 1, 2],
+    "medicine-1938": [3.2, 1, 3],
+    "chemistry-2004": [3.2, 3, 4],
+    "medicine-2019": [4.8, 2, 5],
+  },
+  "small-rna-worm-rnai-microrna": {
+    "topic:genetics-genomics": [1, 2, 1],
+    "medicine-2002": [1.6, 1, 2],
+    "medicine-2006": [3.2, 3, 3],
+    "medicine-2024": [4.8, 1.5, 4],
   },
 };
 
@@ -1131,14 +1910,12 @@ export function MethodMigrationExplorer({
                         </>
                       ) : (
                         <>
-                          <span className="method-node-topline">
-                            <span className="method-node-role">{copy.role}</span>
-                            <small>{nodeMeta(node)}</small>
-                          </span>
+                          <span className="method-node-role">{copy.role}</span>
                           <strong>{copy.primary}</strong>
                           <span className="method-node-secondary">
                             {copy.secondary}
                           </span>
+                          <small>{nodeMeta(node)}</small>
                         </>
                       )}
                     </button>

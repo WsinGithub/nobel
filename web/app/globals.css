@@ -1837,18 +1837,9 @@ summary:focus-visible {
   text-transform: uppercase;
 }
 
-.method-node-topline {
-  display: flex;
-  min-width: 0;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 8px;
-}
-
 .prize .method-node-role {
   overflow: hidden;
-  margin-bottom: 0;
+  margin-bottom: 8px;
   font-size: 11px;
   letter-spacing: 0.06em;
   line-height: 1;
@@ -1856,13 +1847,14 @@ summary:focus-visible {
   white-space: nowrap;
 }
 
-.prize .method-node-topline small {
-  flex: none;
-  margin-top: 0;
-  padding-top: 0;
+.prize .method-node-open > small {
+  overflow: hidden;
+  margin-top: auto;
+  padding-top: 8px;
   font-size: 10px;
   font-variant-numeric: tabular-nums;
   line-height: 1;
+  text-overflow: ellipsis;
   white-space: nowrap;
 }
 
