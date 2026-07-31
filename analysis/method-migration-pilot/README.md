@@ -342,6 +342,424 @@ UI 判断：**以模型系统、强制扰动和内源网络调控的三角进入
 第十七批的模型共享、人员环境与机制关联边界见
 [`expansion-review-2026-07-30-batch-17.md`](expansion-review-2026-07-30-batch-17.md)。
 
+### 24. Toll 发育突变体 → 免疫传感 → 修饰 mRNA
+
+2011 官方科学背景直接回溯 1995 Nobel：用于胚胎发育筛选的 Toll 突变体被
+重新用于追问感染如何启动先天免疫。2023 官方科学背景又直接点名 Steinman
+的 2011 树突细胞奖，并说明 Karikó / Weissman 利用树突细胞研究 mRNA 疫苗，
+同时用核苷修饰避开 TLR3/7/8 引发的无谓炎症。`2011 TLR → 2023` 只使用
+跨来源虚线，因为 2023 材料没有直接回溯 Beutler / Hoffmann Nobel。
+
+UI 判断：**以发育材料迁移、先天传感、抗原呈递和工程解耦进入，优先级 24；
+两条直接跨奖项实线、一条同奖机制实线、一条跨来源虚线**。
+
+第十八批的双目标优化、TLR 侧面与非 Nobel 技术栈边界见
+[`expansion-review-2026-07-30-batch-18.md`](expansion-review-2026-07-30-batch-18.md)。
+
+### 25. 单克隆抗体：可重复探针 → 免疫检查点治疗
+
+2018 官方科学背景直接回溯 1984 monoclonal-antibody Nobel，并明确称该技术
+既为识别 T-cell 表面分子铺路，也对 2018 获奖的新治疗至关重要。图谱把 1984
+Köhler / Milstein 侧面扇出到 anti-CTLA-4 与 anti-PD-1：抗体从标准化探针
+迁移成占据 receptor、解除免疫刹车的药物。两个 checkpoint 是互补通路，不画
+成升级线。
+
+UI 判断：**以“探针 → blocker”的方法扇出进入，优先级 25；两条官方直接跨奖项
+实线，CTLA-4 与 PD-1 无箭头并列**。
+
+第十九批的 1984 侧面、治疗载体与免疫毒性边界见
+[`expansion-review-2026-07-30-batch-19.md`](expansion-review-2026-07-30-batch-19.md)。
+
+### 26. 感觉编码：神经纤维 → 单通道 → 温度 / 触觉受体
+
+2021 官方科学背景直接回溯 1944 单根感觉神经纤维奖，并把其后仍未解决的
+问题表述为温度与触觉受体的分子身份。它还明确说明：TRPV1 的热诱导电流由
+patch-clamp 直接测量，PIEZO 筛选也以机械刺激后的 patch-clamp 电流为读出。
+但材料没有点名 Neher、Sakmann 或 1991 Nobel，因此 `1991 → 2021` 只使用
+跨来源虚线，不能冒充官方奖项回溯。
+
+UI 判断：**以“模态 → 单通道读出 → 分子转导器”的尺度迁移进入，优先级 26；
+两条 1944 跨奖项实线、两条 1991 方法综合虚线，TRPV1 与 PIEZO 无箭头并列**。
+
+第二十批的感觉模态、patch-clamp 证据边界与功能筛选对照见
+[`expansion-review-2026-07-30-batch-20.md`](expansion-review-2026-07-30-batch-20.md)。
+
+### 27. 荧光标签：可见 → 可开关 → 稀疏定位
+
+2014 官方通俗材料明确称 Moerner 的单分子显微建立在此前获得 Nobel 的 GFP
+发现之上，并直接回指 2008 获奖者 Tsien。2014 官方颁奖词进一步说明：可开关
+GFP 给了 Betzig 实现稀疏定位的分子开关——每次只点亮少数分子，逐个定位后
+叠加成 PALM 图像。Hell 的 STED 是并行策略：它在空间上关闭焦点周围荧光，
+而不是在时间上分批点亮。
+
+UI 判断：**以标签状态和分离策略进入，优先级 27；两条 2008 跨奖项实线、
+一条 2014 同奖组件实线，PALM 与 STED 无箭头对照**。
+
+第二十一批的 GFP 直接回溯、时空分离策略与活细胞标签边界见
+[`expansion-review-2026-07-30-batch-21.md`](expansion-review-2026-07-30-batch-21.md)。
+
+### 28. 输血肝炎：已知抗原 → 剩余病例 → 病毒序列 → 因果证明
+
+2020 官方科学背景直接回溯 Blumberg 因 HBV 与首代疫苗获得 1976 Nobel，
+并说明 HBV 筛查只能消除约 20% 的输血后肝炎；剩余病例由此成为 non-A,
+non-B hepatitis。Alter 把它定义为可传染的临床实体，Houghton 从约百万个
+克隆中找到 HCV 序列，Rice 再以工程化完整 RNA 单独重建持续感染和肝炎。
+
+UI 判断：**以残差生成新问题、分子身份与因果充分性进入，优先级 28；一条
+1976 跨奖项实线，两条 2020 同奖问题推进实线**。
+
+第二十二批的排除法、培养缺口、序列相关与因果证明边界见
+[`expansion-review-2026-07-30-batch-22.md`](expansion-review-2026-07-30-batch-22.md)。
+
+### 29. 病原因果：组织观察 → 延长培养 → 自体感染
+
+2005 官方资料把 Warren 的组织观察、Marshall 的延长培养与感染病因连接起来；
+Marshall 的 Nobel Lecture 还明确以 Koch's postulates 组织自体感染实验。
+但材料没有直接回溯 1905 Nobel，因此 Koch 的纯培养与因果判据只以跨来源
+虚线接入，2005 内部两步使用同奖实线。
+
+UI 判断：**以“相关形态 → 可操纵对象 → 宿主挑战”进入，优先级 29；两条
+Koch 虚线、两条 2005 同奖实线，直接跨奖项桥为 0**。
+
+第二十三批的 PDF lecture 证据、培养时间与因果判据边界见
+[`expansion-review-2026-07-30-batch-23.md`](expansion-review-2026-07-30-batch-23.md)。
+
+### 30. 细胞信号：第二信使 → G 蛋白中继 → GPCR 激活结构
+
+1994 新闻稿直接从 Sutherland 的 1971 first/second messenger 框架出发，把
+尚未解释的膜内转换拆成 receptor、GTP transducer 与 amplifier；2012 科学
+背景又同时直接点名 1971 cAMP 和 1994 G proteins，并把此前隐藏的受体家族
+与激动剂–GPCR–G protein 激活结构接入同一链条。
+
+UI 判断：**以“输出先可见、中继后分离、输入最后结构化”进入，优先级 30；
+四条跨奖项官方直接桥接，一条 2012 同奖结构推进实线**。
+
+第二十四批的输入、中继、输出分层及 GPCR 泛化边界见
+[`expansion-review-2026-07-30-batch-24.md`](expansion-review-2026-07-30-batch-24.md)。
+
+### 31. 细胞命运：核移植 → ES 参照态 → 四因子重编程
+
+2012 新闻稿先把 Gurdon 的核移植结果转成后续问题：能否不依赖卵细胞、在
+完整成熟细胞中逆转命运；随后又直接点名 Evans 的 2007 Nobel，说明小鼠
+ES cells 提供了 pluripotent 参照态和候选基因来源。Yamanaka 将候选压缩为
+四因子，把 fibroblasts 直接转成 iPS cells。
+
+UI 判断：**以“复杂环境重置 → 可维持参照态 → 定义因子配方”进入，优先级
+31；一条 2007 跨奖实线、一条 2012 同奖问题推进实线，并保留 2007 基因靶向
+奖的完整边界**。
+
+第二十五批的 ES-cell 组件边界、pluripotency 与 delivery 风险见
+[`expansion-review-2026-07-30-batch-25.md`](expansion-review-2026-07-30-batch-25.md)。
+
+### 32. 免疫耐受：胚胎期获得 → Treg 巡逻 → FOXP3 身份开关
+
+2025 科学背景明确回溯 Burnet 与 Medawar 因 acquired immunological
+tolerance 获得 1960 Nobel；新问题是 central tolerance 之后为何仍会有自体
+反应。Sakaguchi 找到主动抑制的 Treg，Brunkow–Ramsdell 从 scurfy / IPEX
+找到 Foxp3，随后 Foxp3 与 Treg 身份合流成 peripheral tolerance 机制。
+
+UI 判断：**以“发育期设定 → 外周主动抑制 → 遗传身份”进入，优先级 32；
+一条 1960 跨奖实线、两条 2025 同奖机制合流实线，Treg 与 Foxp3 的独立发现
+先保持无箭头**。
+
+第二十六批的 central / peripheral tolerance 分层及治疗方向风险见
+[`expansion-review-2026-07-30-batch-26.md`](expansion-review-2026-07-30-batch-26.md)。
+
+### 33. 计算化学：量子精度 → 经典尺度 → QM/MM 多尺度边界
+
+2013 科学背景直接回溯 Kohn 与 Pople 因 quantum chemistry 获得 1998 Nobel，
+并把计算瓶颈说清：量子模型能处理电子与反应，却难以覆盖整个蛋白质；经典
+molecular mechanics 能扩展到大系统，却不能单独描述断键成键。Karplus、
+Levitt 与 Warshel 的多尺度模型不是挑一个平均精度，而是把反应核心与环境
+放进不同的计算表示。
+
+UI 判断：**以“电子精度 → 系统尺度 → 空间分区”进入，优先级 33；一条
+1998→2013 跨奖实线、一条 2013 同奖方法合流实线，量子与经典模型本身保持
+无箭头互补关系**。
+
+第二十七批的模型边界、计算预算与验证风险见
+[`expansion-review-2026-07-30-batch-27.md`](expansion-review-2026-07-30-batch-27.md)。
+
+### 34. 基因组稳定：诱变现象 → 损伤分类 → 三条 DNA 修复路径
+
+2015 科学背景直接点名 Muller 因 X-ray mutagenesis 获得 1946 Nobel，并从
+辐射可造成 mutation / cell death 推进到 UV lesions 与 repair。主图只把这条
+官方历史接到 nucleotide excision repair；Lindahl、Sancar、Modrich 的三条
+机制则按错误来源并列：内源化学衰变、外源 bulky lesions、复制 mismatch。
+
+UI 判断：**以“先观察诱变 → 再分类故障 → 最后匹配修复机器”进入，优先级
+34；一条 1946→2015 跨奖实线，三条 2015 机制之间保持无箭头互补关系**。
+
+第二十八批的辐射类型、故障分类与修复边界见
+[`expansion-review-2026-07-30-batch-28.md`](expansion-review-2026-07-30-batch-28.md)。
+
+### 35. 半导体限域：二维 quantum wells → 0D quantum dots → 可重复合成
+
+2023 科学背景明确把 high-quality semiconductor heterostructures 与 2000
+Physics Nobel 连接，再说明 Yekimov 和 Brus 分别以二维 quantum wells 为
+参照，在 glass nanocrystals 与 colloids 中识别 0D quantum size effects。
+Bawendi 进一步把成核与生长分开，解决尺寸分布、晶体与表面质量造成的实验
+噪声，使指定尺寸对应指定光学性质。
+
+UI 判断：**以“二维限域参照 → 两条独立 0D 发现 → 单分散合成”进入，优先级
+35；两条 2000→2023 跨奖实线，Yekimov 与 Brus 保持无箭头独立，Brus→
+Bawendi 使用同奖方法成熟实线**。
+
+第二十九批的维度、样品异质性与可制造性边界见
+[`expansion-review-2026-07-30-batch-29.md`](expansion-review-2026-07-30-batch-29.md)。
+
+### 36. 宇宙微波背景：意外噪声 → 黑体谱 / 微弱斑点 → 物理宇宙学
+
+2006 科学背景直接回溯 Penzias 与 Wilson 的 1978 Nobel，并把 CMB 从单波段
+excess signal 推进为两个互补量：FIRAS 的 2.725 K blackbody spectrum 检验
+热历史，DMR 的 10^-5 anisotropy 检验结构种子。2019 科学背景再次直接回溯
+1978 discovery 与 2006 anisotropy Nobel，说明 Peebles 的理论框架怎样把
+CMB traces 转成宇宙组成、几何和结构形成的约束。
+
+UI 判断：**以“存在性 → 谱形 / 空间统计 → 模型推断”进入，优先级 36；四条
+跨奖项官方直接桥，blackbody 与 anisotropy 保持同层、无箭头互补**。
+
+第三十批的前景扣除、可观测量分解与模型依赖风险见
+[`expansion-review-2026-07-30-batch-30.md`](expansion-review-2026-07-30-batch-30.md)。
+
+### 37. 疟疾因果图：寄生虫身份 → 蚊媒生命周期 → 载体控制 / 血期治疗
+
+Ross 官方 facts 直接回溯 Laveran 在 blood 中识别 Plasmodium，再把问题推进到
+mosquito 内 parasite life cycle。2015 科学背景把 1902、1907、1948 Nobel
+与 artemisinin 放在同一 malaria history：DDT 针对 vector，artemisinin 针对
+red-blood-cell stage；前者的 insect resistance 与生态风险又说明单层控制
+不能封闭疾病问题。
+
+UI 判断：**以“pathogen identity → transmission cycle → intervention layer”
+进入，优先级 37；三条跨奖项官方实线，一条 DDT→artemisinin 方向性综合
+虚线，并明确奖项年份不等于发现顺序**。
+
+第三十一批的发现顺序、传播层与治疗层边界见
+[`expansion-review-2026-07-30-batch-31.md`](expansion-review-2026-07-30-batch-31.md)。
+
+### 38. 天然产物发现：土壤菌搜索 → 培养物库 → 感染动物筛选 → Ivermectin
+
+2015 科学背景直接回溯 Waksman 的 1952 Nobel 与 soil Streptomyces search。
+Ōmura 用 cultivation and characterization 把数千 strains 压缩到约 50 个
+cultures；Campbell 则把这些 bacterial broths 转入 parasite-infected mice，
+以 whole-animal phenotype 重新排序。Positive-but-toxic hit 再反馈到 culture
+detoxification、active component、semisynthesis、safety 与 human trial。
+
+UI 判断：**以“search space → library → disease assay → clinicalization”进入，
+优先级 38；一条 1952→2015 跨奖实线，三条 2015 pipeline handoff 实线**。
+
+第三十二批的筛选器迁移、毒性反馈与角色分工边界见
+[`expansion-review-2026-07-30-batch-32.md`](expansion-review-2026-07-30-batch-32.md)。
+
+### 39. 量子纠缠：可检验不等式 → loophole 攻击 → 信息资源
+
+这条路线刻意不构造跨届 Nobel 桥。2022 科学背景展示的是问题形式迁移：
+Clauser 把 local realism 与 quantum mechanics 的差异压缩成 CHSH correlation
+test；Aspect 让 locality objection 对应 settings switching 与 separation 的
+apparatus constraint；Zeilinger 再用 teleportation、swapping 与 multi-photon
+states 把 Bell pairs 从检验对象改成操作资源。
+
+UI 判断：**以“解释争议 → 可失败实验 → 反驳条件 → 可组合协议”进入，优先级
+39；两条同奖实线，一条 foundational-test / protocol-resource 无箭头对照，
+直接跨奖项桥为 0**。
+
+第三十三批的 Bell-test 解释边界、loophole 与 teleportation 误读见
+[`expansion-review-2026-07-30-batch-33.md`](expansion-review-2026-07-30-batch-33.md)。
+
+### 40. 黑洞证据：collapse theorem / stellar orbits → 紧致质量推断
+
+2020 同奖并置两类不等价证据。Penrose 以 trapped surfaces 与 global
+geometry 证明 black-hole formation 是 general relativity 的 robust prediction；
+Genzel/Ghez 团队以长期 infrared stellar orbits 测 enclosed mass 与 volume，
+再用 density、orbit shape 与 cluster lifetime 排除 extended dark cluster。
+
+UI 判断：**以“theorem robustness / invisible-mass measurement → alternative
+exclusion”进入，优先级 40；stellar orbits→compact mass 使用同奖实线，
+Penrose→compact mass 只用解释方向虚线，直接跨奖项桥为 0**。
+
+第三十四批的理论假设、间接观测与 event-horizon 边界见
+[`expansion-review-2026-07-30-batch-34.md`](expansion-review-2026-07-30-batch-34.md)。
+
+### 41. 系外行星：ELODIE 管线 → 周期信号 → 活动性排除 → 51 Peg b
+
+2019 官方背景与 Queloz lecture 可以重建一条完整的 indirect-object
+discovery chain。ELODIE 先把 fibre-fed echelle、CCD 和 online
+cross-correlation 组合成 13 m/s 量级的稳定 survey pipeline；51 Peg 的
+4.23-day、59 m/s periodic variation 随后跨多个 cycles 被复测。团队再以
+photometry 与 line-profile checks 检查 photospheric activity，最后才把信号
+约束为 hot Jupiter。
+
+UI 判断：**以“instrument → repeatable signal → competing explanation →
+object inference”进入，优先级 41；四条同奖证据链使用实线，直接跨奖项桥为
+0**。
+
+第三十五批的 instrument floor、stellar activity 与 indirect-detection 边界见
+[`expansion-review-2026-07-30-batch-35.md`](expansion-review-2026-07-30-batch-35.md)。
+
+### 42. 蓝光 LED：异质结原理 → GaN 晶体 → p 型激活 → InGaN 限域
+
+2014 科学背景把器件失败拆成三个材料层问题：low-temperature buffer layer
+先解决 sapphire/GaN mismatch 与 surface quality；electron irradiation 或
+annealing 再解离 hydrogen-passivated acceptors，激活 p-GaN；最后以
+InGaN/AlGaN heterojunctions 与 quantum wells 限域 carriers、提高 radiative
+recombination。该材料还直接点名 2000 heterostructure Nobel，因而保留一条
+跨奖项官方桥。
+
+UI 判断：**以“crystal / dopant / interface / confinement → device output”
+进入，优先级 42；crystal 与 p-type 是并行约束、无箭头，2000→2014
+heterostructure 使用跨奖项实线**。
+
+第三十六批的材料前置条件、并行 failure modes 与白光应用边界见
+[`expansion-review-2026-07-30-batch-36.md`](expansion-review-2026-07-30-batch-36.md)。
+
+### 43. 生物钟：period 基因 → 相位差 → PER/TIM 反馈 → DBT 延迟
+
+2017 科学背景明确区分 gene identity 与 dynamic mechanism。period cloning
+提供了 molecular entry point，却没有解释 clock；可靠 PER antibodies 随后
+显示 period mRNA 与 PER protein 的 24h oscillation 和数小时 phase lag。
+Mutant/rescue、nuclear localization 与 timeless binding 把这些相位关系变成
+TTFL；doubletime-mediated PER degradation 再提供接近 24h 所需的 delay。
+
+UI 判断：**以“gene → time-series / phase → perturbation-supported feedback →
+post-translational delay”进入，优先级 43；四条同奖实线，直接跨奖项桥为
+0**。
+
+第三十七批的 gene-identity 限制、相位证据与 oscillator delay 边界见
+[`expansion-review-2026-07-30-batch-37.md`](expansion-review-2026-07-30-batch-37.md)。
+
+### 44. 染色体末端：重复序列 → 跨物种保护 → telomerase → RNA 模板
+
+2009 科学背景展示了 model choice 如何决定问题可解。Tetrahymena 的 amplified
+linear rDNA 天然富集 chromosome ends，支持 early sequencing；把 end repeats
+接到 yeast minichromosome 后，stable maintenance 又把 sequence 相关变成
+跨物种 functional transfer。Cell extract + synthetic primer assay 随后捕获
+repeat-addition activity，RNA guide-sequence mutation 最终让新生 DNA 按预测
+改变。
+
+UI 判断：**以“enriched object → sequence-to-function transfer → biochemical
+reconstitution → template mutation”进入，优先级 44；四条同奖实线，直接跨奖项
+桥为 0**。
+
+第三十八批的 model-organism 选择、功能转移与 template-mechanism 边界见
+[`expansion-review-2026-07-30-batch-38.md`](expansion-review-2026-07-30-batch-38.md)。
+
+### 45. 准晶体：十重衍射 → 取向几何 → twinning 排除 → 非周期有序
+
+2011 科学背景完整保留了 anomaly validation chain：exposure 1725 的 10-fold
+pattern 先违反 periodic crystallography；旋转同一 sample 后出现相关 5/3/2-fold
+axes，建立 icosahedral geometry；Shechtman 再用熟悉的 twin signatures 与
+多取向 pattern 排除 twinning。Discrete diffraction 与 absent translational
+periodicity 最终共同支持 quasicrystal，并推动 crystal definition 改为可观测
+判据。
+
+UI 判断：**以“anomaly → 3D consistency → competing explanation →
+operational definition”进入，优先级 45；四条同奖实线，直接跨奖项桥为 0**。
+
+第三十九批的 anomaly、twinning 与 definition-revision 边界见
+[`expansion-review-2026-07-30-batch-39.md`](expansion-review-2026-07-30-batch-39.md)。
+
+### 46. 光电效应：电子能量 → HHG → 阿秒脉冲 → emission delay
+
+2023 科学背景把方法链拆成 bandwidth、pulse generation 与 metrology：
+L’Huillier 的 HHG plateau 提供 broad coherent XUV frequencies；Agostini 以
+RABBIT 测 250-as pulse train；Krausz 以 few-cycle gating、spectral filtering
+和 streaking 得到 isolated pulse。两种 temporal structure 互补。该材料又
+明确点名 Einstein 1921 Nobel，并把 photoelectric effect 从 energetics 改写为
+emission timing。
+
+UI 判断：**以“frequency bandwidth → measurable waveform → electron clock →
+old question reopened”进入，优先级 46；pulse train 与 isolated pulse 无箭头，
+1921→2023 question transformation 使用跨奖项实线**。
+
+第四十批的 bandwidth、metrology、pulse-structure 与 photoemission 边界见
+[`expansion-review-2026-07-30-batch-40.md`](expansion-review-2026-07-30-batch-40.md)。
+
+### 47. 锂离子电池：intercalation / dendrite / 双电极储锂 / full cell
+
+2019 科学背景把电池突破拆成相互制约的 component / system chain：
+Whittingham 的 layered TiS₂ cathode 证明 Li⁺ 可 reversible intercalate，但
+metallic-lithium anode 在 cycling 中形成 dendrites、刺穿 separator。Goodenough
+以 analogous layered LiCoO₂ 把 cathode potential 提到约 4–5 V；Yoshino 再用
+petroleum coke 取代 Li metal，并把 cathode、anode、separator 与 electrolyte
+组合和测试为 rocking-chair full cell。
+
+UI 判断：**以“reversible material → cell-level failure → complementary
+electrodes → shared operating window”进入，优先级 47；六条同奖方向边均有
+2019 官方材料直接支持，直接跨奖项桥为 0**。
+
+第四十一批的 component metric、failure mode、electrochemical window 与
+full-cell safety 边界见
+[`expansion-review-2026-07-30-batch-41.md`](expansion-review-2026-07-30-batch-41.md)。
+
+### 48. 气候模型：column / vertical signature / GCM / stochastic climate / attribution
+
+2021 官方材料呈现了一条模型层级与归因链。Manabe 先以一维 column 隔离
+radiation、convective adjustment、relative humidity 与 CO₂ sensitivity，
+并得到 lower-atmosphere warming / upper-atmosphere cooling 的 vertical
+signature；随后扩展到求解 global heat、mass、momentum 与 radiation 的
+三维 GCM，核心 sensitivity 仍保持接近。Hasselmann 再把 chaotic weather
+视为 fast noise、climate 视为 slow response，并用 model-derived patterns、
+observations 与 natural variability 做 optimal fingerprint attribution。
+
+UI 判断：**以“controlled simplification → falsifiable pattern → model
+hierarchy → time-scale separation → attribution”进入，优先级 48；两条同奖
+阅读关系使用经审校虚线，避免把互补贡献误写成个人传承，直接跨奖项桥为 0**。
+
+第四十二批的模型简化、替代解释、timescale 与 attribution 边界见
+[`expansion-review-2026-07-30-batch-42.md`](expansion-review-2026-07-30-batch-42.md)。
+
+### 49. Graphene：exfoliation / optical contrast / AFM / Hall bar / quantum transport
+
+2010 官方背景明确把 bottleneck 从“fabricate”改写成 isolate、identify、
+characterize 与 verify。Repeated Scotch-tape exfoliation 产生大量 thin flakes；
+oxidized-silicon optical contrast 才在标准 microscope 下筛出 few-layer /
+monolayer candidates；AFM 提供独立结构确认。随后 Hall-bar patterning、contacts
+与 gate 把 flake 变成 device，ambipolar field effect 与 unusual quantum Hall
+effect 才验证独特二维电子性质。
+
+UI 判断：**以“sample generation → rare-candidate selection → orthogonal
+confirmation → device integration → property validation”进入，优先级 49；
+五条同奖步骤边全部由 2010 官方材料直接支持，直接跨奖项桥为 0**。
+
+第四十三批的 bottleneck redefinition、selection / confirmation 与
+microscopy-object-to-device 边界见
+[`expansion-review-2026-07-30-batch-43.md`](expansion-review-2026-07-30-batch-43.md)。
+
+### 50. Neutrino：solar deficit / zenith baseline / CC–NC split / flux recovery / mass
+
+2015 科学背景直接回溯 Davis 的 2002 Nobel 与持续数十年的 solar-neutrino
+deficit。Super-Kamiokande 以 up-going / down-going atmospheric neutrinos
+构造几乎同源、不同 travel distance 的 natural baseline，发现 long-path νμ
+disappearance。SNO 以 heavy-water charged-current / neutral-current channels
+分别测 νe 与 all flavours；νe 偏低而 total flux 与 solar model 相符，缺失量
+以 νμ / ντ 恢复。Oscillation 的 L/E dependence 最终要求 non-zero Δm²。
+
+UI 判断：**以“persistent anomaly → natural baseline → channel decomposition →
+conserved total → new-physics inference”进入，优先级 50；2002 deficit → SNO
+channel design 使用官方跨奖项实线，Super-K / SNO 两类证据之间保持无箭头互补**。
+
+第四十四批的 source-vs-propagation、baseline control、channel sensitivity 与
+mass inference 边界见
+[`expansion-review-2026-07-30-batch-44.md`](expansion-review-2026-07-30-batch-44.md)。
+
+### 51. Cell cycle：CDC screen / checkpoint / cdc2–CDK1 / cyclin pulse / engine
+
+2001 官方材料把三种模型系统的优势组织成同一机制拼图。Hartwell 在
+budding yeast 中筛选 cell-division-cycle arrest mutants，识别超过 100 个
+CDC genes，并由 irradiation response 提出 damage checkpoint；Nurse 在远缘
+fission yeast 中找到同时控制 G1/S 与 G2/M 的 cdc2，随后确认其在人类中的
+对应物 CDK1。Hunt 则在 sea-urchin system 中发现 cyclin 会周期性形成并降解。
+相对恒定的 CDK 与周期变化的 cyclin 结合，形成切换 cell-cycle phase 的
+engine / gearbox。
+
+UI 判断：**以“可评分的 arrest phenotype → 条件暂停 → 跨物种保守驱动器 /
+周期调节器 → 机制闭环”进入，优先级 51；同一奖项内部的直接步骤由官方材料
+支持，但不把三位获奖者画成单线个人传承，直接跨奖项桥为 0**。
+
+第四十五批的 model-system choice、perturbation、conservation 与 dynamic
+regulation 边界见
+[`expansion-review-2026-07-30-batch-45.md`](expansion-review-2026-07-30-batch-45.md)。
+
 ## 证据覆盖
 
 | 路线 | 已核验代表奖项 | 本地官方证据引用 | curated 边 | 直接跨奖项回溯 |
@@ -369,6 +787,34 @@ UI 判断：**以模型系统、强制扰动和内源网络调控的三角进入
 | 细胞清理：lysosome / proteasome / autophagy | 3/3 | 9 | 6/6 | 1 |
 | 氧利用 / 反射感知 / HIF–VHL 开关 | 4/4 | 11 | 6/6 | 3 |
 | C. elegans / RNAi / microRNA | 3/3 | 9 | 6/6 | 0 |
+| Toll 发育突变体 / 树突细胞 / 修饰 mRNA | 3/3 | 12 | 8/8 | 2 |
+| 单克隆抗体 → CTLA-4 / PD-1 治疗 | 2/2 | 9 | 6/6 | 2 |
+| 单根感觉纤维 / patch clamp / TRPV1–PIEZO | 3/3 | 12 | 9/9 | 2 |
+| GFP 标签 / 单分子开关 / PALM–STED | 2/2 | 12 | 8/8 | 2 |
+| HBV 筛查 / non-A non-B / HCV 序列与因果证明 | 2/2 | 12 | 7/7 | 1 |
+| Koch 判据 / H. pylori 观察、培养与自体感染 | 2/2 | 12 | 8/8 | 0 |
+| cAMP / G protein / GPCR 激活结构 | 3/3 | 13 | 9/9 | 4 |
+| 核移植 / ES 参照态 / 四因子 iPS | 2/2 | 9 | 6/6 | 1 |
+| acquired tolerance / Treg / FOXP3 | 2/2 | 14 | 8/8 | 1 |
+| quantum chemistry / molecular mechanics / QM/MM | 2/2 | 10 | 6/6 | 1 |
+| radiation mutagenesis / BER / NER / MMR | 2/2 | 12 | 8/8 | 1 |
+| heterostructure wells / glass and colloidal dots / controlled synthesis | 2/2 | 12 | 9/9 | 2 |
+| CMB discovery / blackbody / anisotropy / physical cosmology | 3/3 | 12 | 9/9 | 4 |
+| Plasmodium / mosquito cycle / DDT / artemisinin | 4/4 | 12 | 8/8 | 3 |
+| soil Streptomyces / culture library / animal screen / ivermectin | 2/2 | 12 | 8/8 | 1 |
+| Bell–CHSH / fast-setting test / entanglement protocols | 1/1 | 9 | 6/6 | 0 |
+| collapse theorem / stellar orbits / compact mass | 1/1 | 9 | 6/6 | 0 |
+| ELODIE / periodic Doppler / activity checks / 51 Peg b | 1/1 | 12 | 8/8 | 0 |
+| heterostructure wells / GaN crystal / p-GaN / InGaN blue LED | 2/2 | 15 | 11/11 | 1 |
+| period cloning / phase lag / PER–TIM feedback / DBT delay | 1/1 | 12 | 8/8 | 0 |
+| Tetrahymena repeats / cross-species protection / telomerase / RNA template | 1/1 | 12 | 8/8 | 0 |
+| tenfold diffraction / icosahedral tilt / twin check / aperiodic order | 1/1 | 12 | 8/8 | 0 |
+| photoelectric law / HHG / RABBIT / streaking / emission delay | 2/2 | 15 | 11/11 | 1 |
+| TiS₂ intercalation / dendrite / LiCoO₂ / coke anode / full cell | 1/1 | 15 | 11/11 | 0 |
+| column model / vertical signature / GCM / slow–fast climate / fingerprint | 1/1 | 15 | 10/10 | 0 |
+| tape exfoliation / optical contrast / AFM / Hall bar / ambipolar QHE | 1/1 | 15 | 10/10 | 0 |
+| solar ν deficit / zenith baseline / CC–NC split / total flux / oscillation | 2/2 | 15 | 10/10 | 1 |
+| CDC screen / checkpoint / cdc2–CDK1 / cyclin pulse / cell-cycle engine | 1/1 | 15 | 10/10 | 0 |
 
 “curated 边有来源”不等于“跨奖项因果已证明”。衍射和显微路线的大多数
 curated 边只是官方材料明确支持“该方法被用于该奖项问题”；直接历史连接数
