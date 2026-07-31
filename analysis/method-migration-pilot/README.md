@@ -820,6 +820,48 @@ lifecycle → intracellular transduction → persistent change”进入，优先
 lifecycle、perturbation–rescue 与 synaptic-memory 边界见
 [`expansion-review-2026-07-31-batch-48.md`](expansion-review-2026-07-31-batch-48.md)。
 
+### 55. X 射线成像：shadowgraph / projections / reconstruction / clinical CT
+
+1901 官方材料说明 penetrating X-rays 会被不同材料以不同程度吸收，并可在
+photographic plate 上形成 body interior 的 shadowgraph。1979 官方 Facts 直接
+从 X-ray discovery 与 interior imaging 写到 CT；press release 则明确指出普通
+projection 的 overlapping elements 问题。Cormack 把多方向 measurement 写成
+attenuation line integrals，求解 two-dimensional function；Hounsfield 独立设计
+multi-angle source–detector apparatus，以 crystal detectors 储存 signals，再由
+computer 解 equation system 得到 local attenuation matrix。1972 head scanner
+能区分 grey matter、white matter 与 fluid cavities，成为系统级临床验收。
+
+UI 判断：**以“physical contrast → projection limit → sampling geometry /
+inverse model → reconstruction matrix → clinical discrimination”进入，优先级
+55；1979 官方 Facts 对 X-ray discovery 的回溯构成 1 条直接跨奖方法桥，Cormack
+与 Hounsfield 之间保持无箭头 theory / engineering 互补**。
+
+第四十九批的 projection semantics、line-integral inverse problem、acquisition–
+reconstruction coupling 与 clinical validation 边界见
+[`expansion-review-2026-07-31-batch-49.md`](expansion-review-2026-07-31-batch-49.md)。
+
+### 56. 神经网络：spin energy / associative recall / Boltzmann learning
+
+2024 物理学奖官方材料先把 atomic-spin interaction 映射为 weighted node
+network：Hopfield 用 node values 与 connection strengths 定义 equivalent energy，
+把 stored patterns 编码成 low-energy basins；distorted / incomplete input 通过逐步
+降低 energy 落入最近 basin，成为 associative memory 的行为验收。官方 Press
+Release 又明确说明 Hinton used the Hopfield network as the foundation for the
+Boltzmann machine；statistical physics 把 energy 改写为 joint-state probability，
+visible / hidden nodes 共同参与 network state，training 则调整 connections，使
+examples 成为高概率 states，最终以 unseen recognition 与 new-pattern generation
+验收学到的结构。
+
+UI 判断：**以“physical analogy → objective landscape → robust recall →
+probabilistic sampling → latent state → example-based learning → behavioural
+validation”进入，优先级 56；Hopfield → Hinton 有同奖官方直接方法桥，energy
+landscape 与 Boltzmann probability 另以无箭头关系提示共享数学语言而非相同
+dynamics，直接跨奖项桥为 0**。
+
+第五十批同时记录 radioactive tracer → radioimmunoassay 因 1977 competitive-
+binding mechanism 缺本地官方快照而暂缓，详见
+[`expansion-review-2026-07-31-batch-50.md`](expansion-review-2026-07-31-batch-50.md)。
+
 ## 证据覆盖
 
 | 路线 | 已核验代表奖项 | 本地官方证据引用 | curated 边 | 直接跨奖项回溯 |
@@ -878,6 +920,8 @@ lifecycle、perturbation–rescue 与 synaptic-memory 边界见
 | rational-design limit / enzyme variant–selection loop / phage linkage / antibody evolution | 1/1 | 24 | 15/15 | 0 |
 | precise question / field randomisation / natural assignment / IV / LATE | 2/2 | 24 | 15/15 | 0 |
 | silver stain / neuron boundary / chemical transfer / transmitter cycle / synaptic memory | 4/4 | 24 | 15/15 | 0 |
+| X-ray penetration / shadowgraph / projections / attenuation matrix / clinical CT | 2/2 | 21 | 15/15 | 1 |
+| spin interaction / energy landscape / associative recall / Boltzmann learning | 1/1 | 18 | 14/14 | 0 |
 
 “curated 边有来源”不等于“跨奖项因果已证明”。衍射和显微路线的大多数
 curated 边只是官方材料明确支持“该方法被用于该奖项问题”；直接历史连接数

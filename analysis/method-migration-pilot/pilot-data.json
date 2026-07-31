@@ -2802,6 +2802,129 @@
         "curated_edges_total": 15,
         "direct_cross_prize_bridges": 0
       }
+    },
+    {
+      "id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "title_zh": "X 射线成像：penetration / shadowgraph → overlap problem → multi-angle projections → reconstruction matrix → clinical CT",
+      "canonical_topic": {
+        "id": "instrumentation-detection",
+        "label": "Instrumentation & Detection",
+        "label_zh": "仪器与探测",
+        "axis": "method",
+        "canonical_ref": "config/topic-taxonomy.json#concepts[id=instrumentation-detection]"
+      },
+      "default_visible_node_ids": [
+        "topic:instrumentation-detection",
+        "physics-1901-penetrating-xray",
+        "physics-1901-shadowgraph",
+        "medicine-1979-overlap-problem",
+        "medicine-1979-line-integral-reconstruction",
+        "medicine-1979-scanner-detectors",
+        "medicine-1979-attenuation-matrix",
+        "medicine-1979-brain-to-whole-body"
+      ],
+      "node_ids": [
+        "topic:instrumentation-detection",
+        "physics-1901-penetrating-xray",
+        "physics-1901-shadowgraph",
+        "medicine-1979-overlap-problem",
+        "medicine-1979-line-integral-reconstruction",
+        "medicine-1979-scanner-detectors",
+        "medicine-1979-attenuation-matrix",
+        "medicine-1979-brain-to-whole-body"
+      ],
+      "edge_ids": [
+        "r55-e1",
+        "r55-e2",
+        "r55-e3",
+        "r55-e4",
+        "r55-e5",
+        "r55-e6",
+        "r55-e7",
+        "r55-e8",
+        "r55-e9",
+        "r55-e10",
+        "r55-e11",
+        "r55-e12",
+        "r55-e13",
+        "r55-e14",
+        "r55-e15"
+      ],
+      "expand_on_select": {},
+      "ui_verdict": {
+        "decision": "enter-as-projection-limit-sampling-geometry-inverse-reconstruction-and-clinical-translation",
+        "priority": 55,
+        "reason_zh": "1901 官方材料说明 X-rays 对材料的穿透取决于对象，可在 photographic plate 上形成揭示体内异物的 shadowgraph。1979 官方 Facts 直接从 X-ray discovery 写到 CT，构成跨奖方法桥；press release 又明确区分 conventional projection 的 overlapping elements 与 CT 的多方向扫描、sensitive crystal detectors、line-integral equations 和 attenuation matrix。Cormack 解决二维重建条件，Hounsfield 独立把 source–detector acquisition、computer reconstruction 与 clinical scanner 结合，先使脑部 grey matter、white matter 与 cavities 非侵入可见，再扩展到全身器官。"
+      },
+      "evidence_coverage": {
+        "representative_prizes_verified": 2,
+        "representative_prizes_total": 2,
+        "official_source_references": 21,
+        "curated_edges_sourced": 15,
+        "curated_edges_total": 15,
+        "direct_cross_prize_bridges": 1
+      }
+    },
+    {
+      "id": "spin-energy-associative-memory-boltzmann-learning",
+      "title_zh": "神经网络：spin coupling → energy landscape → associative recall → Boltzmann probability → hidden features",
+      "canonical_topic": {
+        "id": "computation-ai",
+        "label": "Computation & AI",
+        "label_zh": "计算与人工智能",
+        "axis": "method",
+        "canonical_ref": "config/topic-taxonomy.json#concepts[id=computation-ai]"
+      },
+      "default_visible_node_ids": [
+        "topic:computation-ai",
+        "physics-2024-spin-coupled-network",
+        "physics-2024-energy-landscape-memory",
+        "physics-2024-noisy-pattern-reconstruction",
+        "physics-2024-boltzmann-probability-network",
+        "physics-2024-visible-hidden-nodes",
+        "physics-2024-example-probability-training",
+        "physics-2024-recognise-generate"
+      ],
+      "node_ids": [
+        "topic:computation-ai",
+        "physics-2024-spin-coupled-network",
+        "physics-2024-energy-landscape-memory",
+        "physics-2024-noisy-pattern-reconstruction",
+        "physics-2024-boltzmann-probability-network",
+        "physics-2024-visible-hidden-nodes",
+        "physics-2024-example-probability-training",
+        "physics-2024-recognise-generate"
+      ],
+      "edge_ids": [
+        "r56-e1",
+        "r56-e2",
+        "r56-e3",
+        "r56-e4",
+        "r56-e5",
+        "r56-e6",
+        "r56-e7",
+        "r56-e8",
+        "r56-e9",
+        "r56-e10",
+        "r56-e11",
+        "r56-e12",
+        "r56-e13",
+        "r56-e14"
+      ],
+      "expand_on_select": {},
+      "ui_verdict": {
+        "decision": "enter-as-objective-landscape-associative-retrieval-probabilistic-learning-and-behavioural-validation",
+        "priority": 56,
+        "reason_zh": "2024 物理学奖官方材料完整给出两次方法迁移。Hopfield 把 magnetic spin system 映射为具有 weighted connections 的 network，用 equivalent energy function 把 stored patterns 变成 low-energy states，并以 noisy / incomplete pattern 能否落入最近 basin 验收 associative memory。官方 press release 与 popular information 又明确说 Hinton 从 Hopfield network 出发，引入 statistical-physics probability，建立 Boltzmann machine；visible / hidden nodes 共同决定 network energy，training 调整 connections，使 examples 成为高概率 states，最后以识别新样本特征与生成相似 pattern 验收。两位工作属于同一奖项，公开图不把共享获奖年误画成发现顺序，也不把 artificial nodes 当作 biological neurons。"
+      },
+      "evidence_coverage": {
+        "representative_prizes_verified": 1,
+        "representative_prizes_total": 1,
+        "official_source_references": 18,
+        "curated_edges_sourced": 14,
+        "curated_edges_total": 14,
+        "direct_cross_prize_bridges": 0
+      }
     }
   ],
   "nodes": [
@@ -10404,6 +10527,422 @@
           "supports": "learning changes synaptic efficiency and structure"
         }
       ]
+    },
+    {
+      "id": "physics-1901-penetrating-xray",
+      "type": "prize",
+      "category": "physics",
+      "year": 1901,
+      "laureates": ["Wilhelm Conrad Röntgen"],
+      "official_motivations": ["in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him"],
+      "contribution_zh": "Röntgen 在 screened cathode-ray experiment 旁发现远处 fluorescent screen 发光，继而确认一种可穿透 cardboard、wood、skin 等材料、但被其他材料不同程度吸收的新 radiation。方法价值来自 differential penetration，而不只是“发现一种射线”。",
+      "branch": "penetrating-radiation-creates-interior-contrast",
+      "canonical_record": "prizes/physics/1901/prize.json",
+      "evidence": [
+        {
+          "source_id": "wilhelm-conrad-rontgen-facts",
+          "local_path": "prizes/physics/1901/sources/wilhelm-conrad-rontgen-facts-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/",
+          "supports": "penetrating unknown radiation and examination of the body's interior"
+        },
+        {
+          "source_id": "perspectives",
+          "local_path": "prizes/physics/1901/sources/physics-1901-perspectives-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/perspectives/",
+          "supports": "materials differ in penetration and rays register on photographic plates"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/physics/1901/sources/physics-1901-ceremony-speech-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/ceremony-speech/",
+          "supports": "straight-line propagation and differential material penetration"
+        }
+      ]
+    },
+    {
+      "id": "physics-1901-shadowgraph",
+      "type": "prize",
+      "category": "physics",
+      "year": 1901,
+      "laureates": ["Wilhelm Conrad Röntgen"],
+      "official_motivations": ["in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him"],
+      "contribution_zh": "把 body part 置于 X-ray source 与 photographic plate 之间，可得到一张 attenuation shadowgraph：肌肉较可穿透，金属、骨与异物更强阻挡。它快速回答“里面有没有高对比对象”，但把沿射线路径的所有结构压叠到二维。",
+      "branch": "photographic-shadowgraph-collapses-depth",
+      "canonical_record": "prizes/physics/1901/prize.json",
+      "evidence": [
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/physics/1901/sources/physics-1901-ceremony-speech-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/ceremony-speech/",
+          "supports": "medical shadowgraph on a photographic plate reveals hidden foreign bodies"
+        },
+        {
+          "source_id": "wilhelm-conrad-rontgen-facts",
+          "local_path": "prizes/physics/1901/sources/wilhelm-conrad-rontgen-facts-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/",
+          "supports": "X-rays as a tool for examining the body's interior"
+        },
+        {
+          "source_id": "perspectives",
+          "local_path": "prizes/physics/1901/sources/physics-1901-perspectives-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/perspectives/",
+          "supports": "penetration through skin and recording on photographic plates"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1979-overlap-problem",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1979,
+      "laureates": ["Allan M. Cormack", "Godfrey N. Hounsfield"],
+      "official_motivations": ["for the development of computer assisted tomography"],
+      "contribution_zh": "Conventional radiograph 把 beam path 上的 structures 叠在同一平面，无法隔离一个 thin cross-section。CT 的问题重写不是“怎样拍得更锐”，而是“怎样从许多路径总吸收中恢复每个位置的 tissue density”。",
+      "branch": "superposition-reframed-as-inverse-problem",
+      "canonical_record": "prizes/medicine/1979/prize.json",
+      "evidence": [
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/press-release/",
+          "supports": "reconstructed organ matrix without overlapping elements"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/1979/sources/ceremony-speech_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/ceremony-speech/",
+          "supports": "precise tissue-density distribution treated as a mathematical problem"
+        },
+        {
+          "source_id": "cormack-facts",
+          "local_path": "prizes/medicine/1979/sources/cormack-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/cormack/facts/",
+          "supports": "cross-sections created from X-rays sent through the body at different angles"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1979-line-integral-reconstruction",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1979,
+      "laureates": ["Allan M. Cormack"],
+      "official_motivations": ["for the development of computer assisted tomography"],
+      "contribution_zh": "Cormack 把每条 X-ray measurement 表述为 attenuation 的 line integral，并求解由不同方向 projections 恢复 two-dimensional function 的条件；irregular model object 的 reconstructed cross-section 与实验相符。",
+      "branch": "line-integrals-to-two-dimensional-density",
+      "canonical_record": "prizes/medicine/1979/prize.json",
+      "evidence": [
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/press-release/",
+          "supports": "two-dimensional attenuation function reconstructed from line integrals"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/1979/sources/ceremony-speech_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/ceremony-speech/",
+          "supports": "model reconstruction and first computerized tomograms"
+        },
+        {
+          "source_id": "cormack-facts",
+          "local_path": "prizes/medicine/1979/sources/cormack-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/cormack/facts/",
+          "supports": "calculation methods for multi-angle cross-sectional imaging"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1979-scanner-detectors",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1979,
+      "laureates": ["Godfrey N. Hounsfield"],
+      "official_motivations": ["for the development of computer assisted tomography"],
+      "contribution_zh": "Hounsfield 建造 clinically usable apparatus：让 clusters of X-ray beams 从多方向扫过目标，以 sensitive crystal detectors 替代 film，把每条 transmission signal 存入计算机。这里 acquisition geometry 与 reconstruction algorithm 必须共同设计。",
+      "branch": "multi-angle-source-detector-acquisition",
+      "canonical_record": "prizes/medicine/1979/prize.json",
+      "evidence": [
+        {
+          "source_id": "hounsfield-facts",
+          "local_path": "prizes/medicine/1979/sources/hounsfield-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/hounsfield/facts/",
+          "supports": "multi-angle X-ray apparatus and registered transmitted beams"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/press-release/",
+          "supports": "sweeping X-ray tube, crystal detectors and stored signals"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/1979/sources/ceremony-speech_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/ceremony-speech/",
+          "supports": "first clinically usable computerized tomograph"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1979-attenuation-matrix",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1979,
+      "laureates": ["Allan M. Cormack", "Godfrey N. Hounsfield"],
+      "official_motivations": ["for the development of computer assisted tomography"],
+      "contribution_zh": "Computer 解 large system of equations，把 detector signals 变成 matrix；每个 matrix element 表示对应位置的 X-ray permeability / attenuation。结果不再是沿一条视线的影子，而是可定位的 cross-sectional tissue distribution。",
+      "branch": "equations-reconstruct-local-attenuation-matrix",
+      "canonical_record": "prizes/medicine/1979/prize.json",
+      "evidence": [
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/press-release/",
+          "supports": "computer solves equations to reconstruct permeability matrix without overlap"
+        },
+        {
+          "source_id": "cormack-facts",
+          "local_path": "prizes/medicine/1979/sources/cormack-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/cormack/facts/",
+          "supports": "advanced calculations create cross-sectional and three-dimensional images"
+        },
+        {
+          "source_id": "hounsfield-facts",
+          "local_path": "prizes/medicine/1979/sources/hounsfield-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/hounsfield/facts/",
+          "supports": "measurement data converted to cross sections by computer calculations"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1979-brain-to-whole-body",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1979,
+      "laureates": ["Godfrey N. Hounsfield"],
+      "official_motivations": ["for the development of computer assisted tomography"],
+      "contribution_zh": "1972 clinical head-scanner results 使 grey matter、white matter 与 fluid-filled cavities 无需原有 invasive examinations 即可区分；随后 CT 扩展到 all organ systems，并成为 neurological diagnosis 的重要工具。",
+      "branch": "clinical-contrast-validates-and-expands-ct",
+      "canonical_record": "prizes/medicine/1979/prize.json",
+      "evidence": [
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/1979/sources/ceremony-speech_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/ceremony-speech/",
+          "supports": "brain tissue contrast, non-invasive examination and expansion to all organ systems"
+        },
+        {
+          "source_id": "hounsfield-facts",
+          "local_path": "prizes/medicine/1979/sources/hounsfield-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/hounsfield/facts/",
+          "supports": "clinically usable multi-angle CT apparatus and cross sections"
+        },
+        {
+          "source_id": "cormack-facts",
+          "local_path": "prizes/medicine/1979/sources/cormack-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1979/cormack/facts/",
+          "supports": "cross sections provide basis for three-dimensional images"
+        }
+      ]
+    },
+    {
+      "id": "physics-2024-spin-coupled-network",
+      "type": "prize",
+      "category": "physics",
+      "year": 2024,
+      "laureates": ["John J. Hopfield"],
+      "official_motivations": ["for foundational discoveries and inventions that enable machine learning with artificial neural networks"],
+      "contribution_zh": "Hopfield 把 artificial nodes 与 weighted connections 对应到 many-body magnetic system 中相互影响的 atomic spins。关键不是宣称 node 等同生物 neuron，而是借用“许多简单部分怎样形成整体状态”的物理语言，构造可计算的 network dynamics。",
+      "branch": "spin-system-maps-network-interactions",
+      "canonical_record": "prizes/physics/2024/prize.json",
+      "evidence": [
+        {
+          "source_id": "john-j-hopfield-facts",
+          "local_path": "prizes/physics/2024/sources/hopfield-facts_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/hopfield/facts/",
+          "supports": "physics models of interacting small parts inspire a pattern-storing network"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+          "supports": "nodes and adjustable connections are modelled using interacting atomic spins"
+        }
+      ]
+    },
+    {
+      "id": "physics-2024-energy-landscape-memory",
+      "type": "prize",
+      "category": "physics",
+      "year": 2024,
+      "laureates": ["John J. Hopfield"],
+      "official_motivations": ["for foundational discoveries and inventions that enable machine learning with artificial neural networks"],
+      "contribution_zh": "Hopfield 用所有 node values 与 connection strengths 定义等价于 spin-system energy 的整体量，并调整 connections，使待保存 pattern 成为 low-energy state。记忆因此不再是一个地址，而是 network state space 中的稳定 basin。",
+      "branch": "stored-patterns-become-low-energy-basins",
+      "canonical_record": "prizes/physics/2024/prize.json",
+      "evidence": [
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/physics/2024/sources/press-release_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+          "supports": "connection values are trained so saved images have low network energy"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+          "supports": "energy landscape valleys represent stored network states"
+        }
+      ]
+    },
+    {
+      "id": "physics-2024-noisy-pattern-reconstruction",
+      "type": "prize",
+      "category": "physics",
+      "year": 2024,
+      "laureates": ["John J. Hopfield"],
+      "official_motivations": ["for foundational discoveries and inventions that enable machine learning with artificial neural networks"],
+      "contribution_zh": "输入 distorted、incomplete、noisy 或 partially erased pattern 后，network 逐个更新 node，只接受降低 energy 的变化，直到停在最近的 saved state。真正的验收不是复述训练样本，而是从不完整 cue 恢复最相似的记忆。",
+      "branch": "energy-descent-enables-associative-recall",
+      "canonical_record": "prizes/physics/2024/prize.json",
+      "evidence": [
+        {
+          "source_id": "john-j-hopfield-facts",
+          "local_path": "prizes/physics/2024/sources/hopfield-facts_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/hopfield/facts/",
+          "supports": "network saves and recreates patterns"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/physics/2024/sources/press-release_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+          "supports": "distorted input is updated stepwise as energy falls toward the closest saved image"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+          "supports": "associative memory recreates noisy or partially erased data"
+        }
+      ]
+    },
+    {
+      "id": "physics-2024-boltzmann-probability-network",
+      "type": "prize",
+      "category": "physics",
+      "year": 2024,
+      "laureates": ["Geoffrey Hinton"],
+      "official_motivations": ["for foundational discoveries and inventions that enable machine learning with artificial neural networks"],
+      "contribution_zh": "Hinton 与 Terrence Sejnowski 从 Hopfield network 出发，改用 statistical physics：network energy 不只决定向哪个 minimum 下落，也通过 Boltzmann equation 决定各个 joint state 出现的 probability。随机变化由此成为 sampling 与 learning 的组成部分，而非单纯噪声。",
+      "branch": "energy-determines-state-probabilities",
+      "canonical_record": "prizes/physics/2024/prize.json",
+      "evidence": [
+        {
+          "source_id": "geoffrey-hinton-facts",
+          "local_path": "prizes/physics/2024/sources/hinton-facts_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/",
+          "supports": "statistical-physics tools create the Boltzmann machine"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/physics/2024/sources/press-release_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+          "supports": "Hinton used the Hopfield network as the foundation for the Boltzmann machine"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+          "supports": "Boltzmann equation connects network energy to joint-state probability"
+        }
+      ]
+    },
+    {
+      "id": "physics-2024-visible-hidden-nodes",
+      "type": "prize",
+      "category": "physics",
+      "year": 2024,
+      "laureates": ["Geoffrey Hinton"],
+      "official_motivations": ["for foundational discoveries and inventions that enable machine learning with artificial neural networks"],
+      "contribution_zh": "Boltzmann machine 常把输入交给 visible nodes，并加入不直接承载 observed data 的 hidden layer；hidden values 与 connections 同样贡献整体 energy。模型因而可以用未直接观测的内部状态解释 data 中反复出现的结构。",
+      "branch": "hidden-nodes-model-latent-structure",
+      "canonical_record": "prizes/physics/2024/prize.json",
+      "evidence": [
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+          "supports": "visible nodes receive information while hidden nodes also contribute to network energy"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/physics/2024/sources/scientific-background_2026-07-24.pdf",
+          "url": "https://www.nobelprize.org/uploads/2024/11/advanced-physicsprize2024-3.pdf",
+          "supports": "technical account of visible and hidden units in Boltzmann-machine learning"
+        }
+      ]
+    },
+    {
+      "id": "physics-2024-example-probability-training",
+      "type": "prize",
+      "category": "physics",
+      "year": 2024,
+      "laureates": ["Geoffrey Hinton"],
+      "official_motivations": ["for foundational discoveries and inventions that enable machine learning with artificial neural networks"],
+      "contribution_zh": "Training 不依赖逐条 symbolic instructions，而是用 examples 调整 connection values，使训练 pattern 在 machine 运行时具有更高 probability。研究问题从“如何写出分类规则”迁移为“如何让 data distribution 本身塑造 network”。",
+      "branch": "examples-shape-the-model-distribution",
+      "canonical_record": "prizes/physics/2024/prize.json",
+      "evidence": [
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/physics/2024/sources/press-release_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+          "supports": "training feeds the machine examples that should be likely when it runs"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+          "supports": "connections are updated so example patterns have high occurrence probability"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/physics/2024/sources/scientific-background_2026-07-24.pdf",
+          "url": "https://www.nobelprize.org/uploads/2024/11/advanced-physicsprize2024-3.pdf",
+          "supports": "technical account of learning statistical properties from data"
+        }
+      ]
+    },
+    {
+      "id": "physics-2024-recognise-generate",
+      "type": "prize",
+      "category": "physics",
+      "year": 2024,
+      "laureates": ["Geoffrey Hinton"],
+      "official_motivations": ["for foundational discoveries and inventions that enable machine learning with artificial neural networks"],
+      "contribution_zh": "训练后的 Boltzmann machine 可在未见样本中识别 familiar traits、区分不相似材料，也能产生与训练 examples 相似的新 pattern。官方材料同时指出 original form 低效、求解慢；行为成功不应掩盖训练与计算边界。",
+      "branch": "recognition-and-generation-validate-learned-features",
+      "canonical_record": "prizes/physics/2024/prize.json",
+      "evidence": [
+        {
+          "source_id": "geoffrey-hinton-facts",
+          "local_path": "prizes/physics/2024/sources/hinton-facts_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/",
+          "supports": "learned characteristic elements support classification and image creation"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/physics/2024/sources/press-release_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+          "supports": "Boltzmann machine classifies images and creates new examples"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html",
+          "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+          "supports": "recognition of unseen familiar traits, generative patterns and original efficiency limit"
+        }
+      ]
     }
   ],
   "edges": [
@@ -17511,6 +18050,389 @@
       "asserts_direct_inheritance": false,
       "default_visible": true,
       "evidence": [{"record": "prizes/medicine/2000/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/2000/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e1",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "topic:instrumentation-detection",
+      "target": "physics-1901-penetrating-xray",
+      "relation": "differential-penetration-creates-interior-contrast",
+      "claim_zh": "X-rays pass through materials to different degrees，creating a physical contrast mechanism for examining hidden interiors。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/1901/prize.json", "source_id": "ceremony-speech", "local_path": "prizes/physics/1901/sources/physics-1901-ceremony-speech-official-indexed-browser-text_2026-07-29.html"}]
+    },
+    {
+      "id": "r55-e2",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "topic:instrumentation-detection",
+      "target": "physics-1901-shadowgraph",
+      "relation": "photographic-plate-records-an-attenuation-shadow",
+      "claim_zh": "A photographic plate records the integrated X-ray shadow of tissues and strongly absorbing objects along each ray path。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/1901/prize.json", "source_id": "ceremony-speech", "local_path": "prizes/physics/1901/sources/physics-1901-ceremony-speech-official-indexed-browser-text_2026-07-29.html"}]
+    },
+    {
+      "id": "r55-e3",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "topic:instrumentation-detection",
+      "target": "medicine-1979-overlap-problem",
+      "relation": "projection-superposition-defines-the-reconstruction-problem",
+      "claim_zh": "Conventional projection imaging superimposes structures，so isolating a cross-section requires a different measurement and inference design。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e4",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "topic:instrumentation-detection",
+      "target": "medicine-1979-line-integral-reconstruction",
+      "relation": "line-integrals-form-the-inverse-model",
+      "claim_zh": "Cormack represented projection measurements as line integrals and derived conditions for recovering a two-dimensional attenuation function。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e5",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "topic:instrumentation-detection",
+      "target": "medicine-1979-scanner-detectors",
+      "relation": "source-detector-geometry-generates-many-projections",
+      "claim_zh": "Hounsfield's apparatus sweeps X-ray beams through many directions and stores transmitted signals from sensitive detectors。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "hounsfield-facts", "local_path": "prizes/medicine/1979/sources/hounsfield-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e6",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "topic:instrumentation-detection",
+      "target": "medicine-1979-attenuation-matrix",
+      "relation": "computer-reconstruction-localises-attenuation",
+      "claim_zh": "Solving a large equation system converts path measurements into a matrix whose elements represent local X-ray permeability。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e7",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "topic:instrumentation-detection",
+      "target": "medicine-1979-brain-to-whole-body",
+      "relation": "clinical-contrast-validates-the-complete-system",
+      "claim_zh": "Non-invasive separation of brain tissues provided a clinically discriminating test before CT expanded to other organ systems。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "ceremony-speech", "local_path": "prizes/medicine/1979/sources/ceremony-speech_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e8",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "physics-1901-penetrating-xray",
+      "target": "physics-1901-shadowgraph",
+      "relation": "differential-penetration-is-recorded-as-a-shadowgraph",
+      "claim_zh": "The 1901 ceremony speech directly connects differential material penetration to locating hidden objects on a photographic X-ray shadowgraph。",
+      "support_mode": "direct-official-same-prize-property-to-image",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/1901/prize.json", "source_id": "ceremony-speech", "local_path": "prizes/physics/1901/sources/physics-1901-ceremony-speech-official-indexed-browser-text_2026-07-29.html"}]
+    },
+    {
+      "id": "r55-e9",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "physics-1901-shadowgraph",
+      "target": "medicine-1979-overlap-problem",
+      "relation": "xray-interior-imaging-is-explicitly-extended-by-ct",
+      "claim_zh": "The 1979 official Facts pages explicitly begin with the discovery of X-rays and interior imaging，then describe CT as extending X-ray technology to cross-sections；the press release identifies removal of overlapping elements as the new target。",
+      "support_mode": "direct-official-cross-prize-method-foundation",
+      "asserts_direct_inheritance": true,
+      "default_visible": true,
+      "evidence": [
+        {"record": "prizes/medicine/1979/prize.json", "source_id": "cormack-facts", "local_path": "prizes/medicine/1979/sources/cormack-facts_2026-07-27.html"},
+        {"record": "prizes/medicine/1979/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html"}
+      ]
+    },
+    {
+      "id": "r55-e10",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "medicine-1979-overlap-problem",
+      "target": "medicine-1979-line-integral-reconstruction",
+      "relation": "superposition-problem-is-formalised-as-line-integral-inversion",
+      "claim_zh": "Cormack's official account moves from the need for a correct biological cross-section to recovering a two-dimensional attenuation function from line integrals。",
+      "support_mode": "direct-official-same-prize-problem-to-model",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e11",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "medicine-1979-overlap-problem",
+      "target": "medicine-1979-scanner-detectors",
+      "relation": "cross-section-requires-new-acquisition-geometry",
+      "claim_zh": "The official press release directly answers the overlap problem with many-direction beam sweeps，crystal detectors and stored transmission signals。",
+      "support_mode": "direct-official-same-prize-problem-to-acquisition",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e12",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "medicine-1979-line-integral-reconstruction",
+      "target": "medicine-1979-scanner-detectors",
+      "relation": "reconstruction-theory-and-scanner-engineering-are-complementary",
+      "claim_zh": "Cormack's reconstruction principles and Hounsfield's independently developed clinical apparatus are complementary parts of CT；this edge has no arrow because neither contribution is presented as causing the other。",
+      "support_mode": "direct-official-same-prize-nondirectional-comparison",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "ceremony-speech", "local_path": "prizes/medicine/1979/sources/ceremony-speech_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e13",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "medicine-1979-line-integral-reconstruction",
+      "target": "medicine-1979-attenuation-matrix",
+      "relation": "inverse-model-produces-local-attenuation-values",
+      "claim_zh": "The line-integral reconstruction principle specifies how a computer can recover the local attenuation values represented in the cross-sectional matrix。",
+      "support_mode": "direct-official-same-prize-model-to-reconstruction",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e14",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "medicine-1979-scanner-detectors",
+      "target": "medicine-1979-attenuation-matrix",
+      "relation": "stored-detector-signals-feed-computer-reconstruction",
+      "claim_zh": "The official system description directly connects crystal-detector signals to mathematical analysis and a reconstructed permeability matrix。",
+      "support_mode": "direct-official-same-prize-acquisition-to-reconstruction",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/1979/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r55-e15",
+      "route_id": "xray-shadowgraph-projection-reconstruction-clinical-ct",
+      "kind": "curated-semantic",
+      "source": "medicine-1979-attenuation-matrix",
+      "target": "medicine-1979-brain-to-whole-body",
+      "relation": "reconstructed-cross-section-enables-clinical-discrimination",
+      "claim_zh": "The clinically usable reconstructed slice made grey matter，white matter and fluid cavities visible without former invasive examinations，then expanded to all organ systems。",
+      "support_mode": "direct-official-same-prize-reconstruction-to-clinical-validation",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1979/prize.json", "source_id": "ceremony-speech", "local_path": "prizes/medicine/1979/sources/ceremony-speech_2026-07-27.html"}]
+    },
+    {
+      "id": "r56-e1",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "topic:computation-ai",
+      "target": "physics-2024-spin-coupled-network",
+      "relation": "interacting-physical-components-provide-network-language",
+      "claim_zh": "A many-body spin analogy supplies a compact model for how weighted interactions among simple nodes create a collective network state。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "popular-information", "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e2",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "topic:computation-ai",
+      "target": "physics-2024-energy-landscape-memory",
+      "relation": "objective-landscape-encodes-stable-patterns",
+      "claim_zh": "An energy function turns desired memories into low-energy states and makes the objective of network dynamics inspectable。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "press-release", "local_path": "prizes/physics/2024/sources/press-release_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e3",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "topic:computation-ai",
+      "target": "physics-2024-noisy-pattern-reconstruction",
+      "relation": "robust-retrieval-tests-the-memory-basin",
+      "claim_zh": "Reconstructing a stored pattern from an incomplete or noisy cue tests basin structure rather than exact-address lookup。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "john-j-hopfield-facts", "local_path": "prizes/physics/2024/sources/hopfield-facts_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e4",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "topic:computation-ai",
+      "target": "physics-2024-boltzmann-probability-network",
+      "relation": "statistical-physics-turns-energy-into-state-probability",
+      "claim_zh": "Boltzmann statistics changes energy from a deterministic descent score into a probability distribution over joint network states。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "popular-information", "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e5",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "topic:computation-ai",
+      "target": "physics-2024-visible-hidden-nodes",
+      "relation": "hidden-state-represents-unobserved-structure",
+      "claim_zh": "Separating visible inputs from hidden nodes lets latent network states participate in explaining observed regularities。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "popular-information", "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e6",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "topic:computation-ai",
+      "target": "physics-2024-example-probability-training",
+      "relation": "examples-replace-hand-written-feature-rules",
+      "claim_zh": "Training changes connections so observed examples become probable states，shifting the task from writing category rules to fitting data structure。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "popular-information", "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e7",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "topic:computation-ai",
+      "target": "physics-2024-recognise-generate",
+      "relation": "unseen-recognition-and-generation-test-learned-structure",
+      "claim_zh": "Recognition on unseen data and generation of new similar patterns provide behavioural tests that the network learned characteristic structure。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "geoffrey-hinton-facts", "local_path": "prizes/physics/2024/sources/hinton-facts_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e8",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "physics-2024-spin-coupled-network",
+      "target": "physics-2024-energy-landscape-memory",
+      "relation": "spin-interactions-define-a-network-energy",
+      "claim_zh": "The official account directly maps node values and connection strengths to a spin-system-like energy function。",
+      "support_mode": "direct-official-same-prize-model-to-objective",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "popular-information", "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e9",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "physics-2024-energy-landscape-memory",
+      "target": "physics-2024-noisy-pattern-reconstruction",
+      "relation": "energy-descent-recovers-the-nearest-stored-pattern",
+      "claim_zh": "The official landscape analogy directly connects downhill node updates to settling in the nearest stored-memory basin。",
+      "support_mode": "direct-official-same-prize-objective-to-behaviour",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "press-release", "local_path": "prizes/physics/2024/sources/press-release_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e10",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "physics-2024-noisy-pattern-reconstruction",
+      "target": "physics-2024-boltzmann-probability-network",
+      "relation": "hinton-expands-hopfield-foundation-with-statistical-physics",
+      "claim_zh": "The official press release explicitly says Hinton used the Hopfield network as the foundation for the Boltzmann machine，while popular information says he and Sejnowski started from and expanded it。",
+      "support_mode": "direct-official-same-prize-method-foundation",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {"record": "prizes/physics/2024/prize.json", "source_id": "press-release", "local_path": "prizes/physics/2024/sources/press-release_2026-07-24.html"},
+        {"record": "prizes/physics/2024/prize.json", "source_id": "popular-information", "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html"}
+      ]
+    },
+    {
+      "id": "r56-e11",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "physics-2024-boltzmann-probability-network",
+      "target": "physics-2024-visible-hidden-nodes",
+      "relation": "probabilistic-network-adds-visible-and-hidden-state",
+      "claim_zh": "The official explanation directly introduces visible input nodes and a hidden layer whose states also contribute to Boltzmann-machine energy。",
+      "support_mode": "direct-official-same-prize-architecture",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "popular-information", "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e12",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "physics-2024-visible-hidden-nodes",
+      "target": "physics-2024-example-probability-training",
+      "relation": "connection-updates-make-visible-examples-probable",
+      "claim_zh": "Training directly adjusts the connections involving the network state so examples presented to visible nodes become high-probability outcomes。",
+      "support_mode": "direct-official-same-prize-architecture-to-learning",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "popular-information", "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e13",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "physics-2024-example-probability-training",
+      "target": "physics-2024-recognise-generate",
+      "relation": "learned-distribution-supports-recognition-and-generation",
+      "claim_zh": "The official account directly connects example-based training to recognising familiar traits in new data and producing new patterns that resemble the examples。",
+      "support_mode": "direct-official-same-prize-learning-to-behaviour",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "popular-information", "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html"}]
+    },
+    {
+      "id": "r56-e14",
+      "route_id": "spin-energy-associative-memory-boltzmann-learning",
+      "kind": "curated-semantic",
+      "source": "physics-2024-energy-landscape-memory",
+      "target": "physics-2024-boltzmann-probability-network",
+      "relation": "deterministic-and-probabilistic-energy-models-are-related-but-distinct",
+      "claim_zh": "Both methods use an energy description，but Hopfield retrieval descends toward a stored minimum while the Boltzmann machine assigns probabilities and samples changing states；this edge has no arrow because shared mathematical language is not itself a causal claim。",
+      "support_mode": "direct-official-same-prize-nondirectional-comparison",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/physics/2024/prize.json", "source_id": "popular-information", "local_path": "prizes/physics/2024/sources/popular-information_2026-07-24.html"}]
     }
   ],
   "interaction_contract": {

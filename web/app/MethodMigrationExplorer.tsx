@@ -553,6 +553,35 @@ const edgePresentationById: Record<string, EdgePresentation> = {
   "r54-e13": "curated-association",
   "r54-e14": "direct-official-bridge",
   "r54-e15": "direct-official-bridge",
+  "r55-e1": "curated-association",
+  "r55-e2": "curated-association",
+  "r55-e3": "curated-association",
+  "r55-e4": "curated-association",
+  "r55-e5": "curated-association",
+  "r55-e6": "curated-association",
+  "r55-e7": "curated-association",
+  "r55-e8": "direct-official-bridge",
+  "r55-e9": "direct-official-bridge",
+  "r55-e10": "direct-official-bridge",
+  "r55-e11": "direct-official-bridge",
+  "r55-e12": "curated-association",
+  "r55-e13": "direct-official-bridge",
+  "r55-e14": "direct-official-bridge",
+  "r55-e15": "direct-official-bridge",
+  "r56-e1": "curated-association",
+  "r56-e2": "curated-association",
+  "r56-e3": "curated-association",
+  "r56-e4": "curated-association",
+  "r56-e5": "curated-association",
+  "r56-e6": "curated-association",
+  "r56-e7": "curated-association",
+  "r56-e8": "direct-official-bridge",
+  "r56-e9": "direct-official-bridge",
+  "r56-e10": "direct-official-bridge",
+  "r56-e11": "direct-official-bridge",
+  "r56-e12": "direct-official-bridge",
+  "r56-e13": "direct-official-bridge",
+  "r56-e14": "curated-association",
 };
 
 const edgePresentationMeta = {
@@ -938,6 +967,20 @@ const routeCopy: Record<
       "看见神经元彼此分离之后，怎样证明信号跨过细胞边界、追踪 transmitter 的生命周期，再解释一次信号为何能留下记忆？",
     summary:
       "1906 的染色法把 nerve-cell boundary 变成可见结构，1936 用可转移 fluid 证明 chemical messenger，1970 拆解 quantal release、vesicle storage 与 reuptake，2000 再把 transmitter availability、receptor-triggered phosphorylation 与 synaptic plasticity连接起来。跨奖项箭头只表示问题尺度的经审校推进，不主张个人传承。",
+  },
+  "xray-shadowgraph-projection-reconstruction-clinical-ct": {
+    index: "55",
+    question:
+      "当单张 X-ray shadowgraph 把所有深度压在一起，怎样重新设计采样与计算，恢复一个真正可定位的组织截面？",
+    summary:
+      "1901 建立 differential penetration 与 photographic shadowgraph；1979 官方材料直接把 X-ray discovery 接到 CT。关键迁移是把“拍一张更清晰的影子”改写为 inverse problem：多角度线积分、source–detector geometry 与 equation solving 共同恢复 local attenuation matrix，再由可区分 brain tissues 的临床结果验收整个系统。",
+  },
+  "spin-energy-associative-memory-boltzmann-learning": {
+    index: "56",
+    question:
+      "怎样把“记住一个模式”写成可检查的 landscape，再让 network 不靠手写规则、只凭 examples 学到 data 中反复出现的结构？",
+    summary:
+      "Hopfield 借用 interacting spins，把 stored patterns 变成 low-energy basins，并用 noisy cue 能否回到最近 basin 验收 associative recall。Hinton 从这一 foundation 出发，用 Boltzmann probability、visible / hidden nodes 与 example-based training 学习 state distribution，再以 unseen recognition 和 new-pattern generation 验收；两种 energy 用法相关但 dynamics 不同。",
   },
 };
 
@@ -2180,6 +2223,76 @@ const nodeCopy: Record<
     role: "持久变化",
     secondary: "Aplysia / short ↔ long",
   },
+  "physics-1901-penetrating-xray": {
+    primary: "Penetrating X-rays",
+    role: "物理对比",
+    secondary: "material-dependent attenuation",
+  },
+  "physics-1901-shadowgraph": {
+    primary: "Shadowgraph",
+    role: "二维投影",
+    secondary: "body → photographic plate",
+  },
+  "medicine-1979-overlap-problem": {
+    primary: "Overlapping anatomy",
+    role: "问题重写",
+    secondary: "projection collapses depth",
+  },
+  "medicine-1979-line-integral-reconstruction": {
+    primary: "Line-integral model",
+    role: "逆问题",
+    secondary: "many paths → 2D function",
+  },
+  "medicine-1979-scanner-detectors": {
+    primary: "Source–detector scan",
+    role: "采样几何",
+    secondary: "angles / crystal detectors",
+  },
+  "medicine-1979-attenuation-matrix": {
+    primary: "Attenuation matrix",
+    role: "计算重建",
+    secondary: "equations → local values",
+  },
+  "medicine-1979-brain-to-whole-body": {
+    primary: "Brain cross-section",
+    role: "临床验收",
+    secondary: "grey / white / fluid",
+  },
+  "physics-2024-spin-coupled-network": {
+    primary: "Spin-coupled nodes",
+    role: "物理映射",
+    secondary: "nodes / weighted connections",
+  },
+  "physics-2024-energy-landscape-memory": {
+    primary: "Energy landscape",
+    role: "记忆编码",
+    secondary: "stored patterns = low-energy states",
+  },
+  "physics-2024-noisy-pattern-reconstruction": {
+    primary: "Associative recall",
+    role: "稳态检索",
+    secondary: "noisy cue → nearest basin",
+  },
+  "physics-2024-boltzmann-probability-network": {
+    primary: "Boltzmann machine",
+    role: "概率网络",
+    secondary: "energy → state probability",
+  },
+  "physics-2024-visible-hidden-nodes": {
+    primary: "Visible / hidden nodes",
+    role: "潜变量",
+    secondary: "observed data / latent state",
+  },
+  "physics-2024-example-probability-training": {
+    primary: "Example-probability training",
+    role: "学习规则",
+    secondary: "examples become likely states",
+  },
+  "physics-2024-recognise-generate": {
+    primary: "Recognise / generate",
+    role: "行为验收",
+    secondary: "unseen traits / new patterns",
+  },
 };
 
 const routeLayout: Record<string, Record<string, [number, number, number]>> = {
@@ -2577,6 +2690,26 @@ const routeLayout: Record<string, Record<string, [number, number, number]>> = {
     "medicine-2000-dopamine-rescue": [4.8, 3.3, 7],
     "medicine-2000-phosphorylation-cascade": [3.6, 2, 8],
     "medicine-2000-synaptic-memory": [4.9, 2, 9],
+  },
+  "xray-shadowgraph-projection-reconstruction-clinical-ct": {
+    "topic:instrumentation-detection": [1, 2, 1],
+    "physics-1901-penetrating-xray": [1.8, 0.7, 2],
+    "physics-1901-shadowgraph": [3.1, 0.7, 3],
+    "medicine-1979-overlap-problem": [4.8, 0.7, 4],
+    "medicine-1979-line-integral-reconstruction": [2.1, 3.3, 5],
+    "medicine-1979-scanner-detectors": [3.4, 3.3, 6],
+    "medicine-1979-attenuation-matrix": [4.8, 3.3, 7],
+    "medicine-1979-brain-to-whole-body": [4.8, 2, 8],
+  },
+  "spin-energy-associative-memory-boltzmann-learning": {
+    "topic:computation-ai": [1, 2, 1],
+    "physics-2024-spin-coupled-network": [1.8, 0.7, 2],
+    "physics-2024-energy-landscape-memory": [3.2, 0.7, 3],
+    "physics-2024-noisy-pattern-reconstruction": [4.8, 0.7, 4],
+    "physics-2024-boltzmann-probability-network": [2, 3.3, 5],
+    "physics-2024-visible-hidden-nodes": [3.4, 3.3, 6],
+    "physics-2024-example-probability-training": [4.8, 3.3, 7],
+    "physics-2024-recognise-generate": [4.8, 2, 8],
   },
 };
 
