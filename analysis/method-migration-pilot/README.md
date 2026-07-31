@@ -780,6 +780,46 @@ recoverable genotype → iterative improvement → application validation”进�
 iteration 与 translation 边界见
 [`expansion-review-2026-07-31-batch-46.md`](expansion-review-2026-07-31-batch-46.md)。
 
+### 53. 因果识别：field randomisation / natural experiment / IV / LATE
+
+2019 官方材料先把 global poverty 拆成 smaller, precise questions，再让 chance
+把 schools / communities 分入 intervention 与 comparison groups，使起点平均
+可比。它同时强调：一个 internally valid result 仍要追问 behavioural mechanism、
+external validity、scale 与 spillovers。2021 官方材料从 unobserved counterfactual
+与 correlation confounding 出发，展示 chance event、institutional rule 或 policy
+change 如何形成 natural experiment；Card 的 minimum-wage 研究用 neighbouring
+labour market 替代单纯 before–after，Angrist / Imbens 则在 assignment 与 actual
+participation 不一致时，用 IV 明确识别 behaviour changers 的 LATE。
+
+UI 判断：**以“question decomposition → assignment mechanism → credible
+comparison → noncompliance → explicit estimand → transport boundary”进入，
+优先级 53；2019 field RCT 与 2021 natural experiment 只画无箭头方法对照，
+不虚构跨奖项传承，直接跨奖项桥为 0**。
+
+第四十七批的 counterfactual、comparison group、noncompliance、estimand 与
+external-validity 边界见
+[`expansion-review-2026-07-31-batch-47.md`](expansion-review-2026-07-31-batch-47.md)。
+
+### 54. 神经信号：cell boundary / chemical transfer / transmitter cycle / memory
+
+1906 官方材料给出一条非常清楚的 method-to-inference bridge：Golgi 的
+silver-nitrate stain 使 nerve cells 可见，Cajal 从 1887 年使用该方法并证明
+神经元是 independent entities、synapse 是细胞间 impulse transfer 的边界。
+1936 的 two-heart fluid transfer 再把“信号怎样跨越边界”变成 chemical
+messenger 的可转移实验；1970 将 transmitter 拆成 quantal release、vesicle
+storage、reuptake / inactivation。2000 则用 dopamine depletion–rescue 连接
+transmitter 与 function，以 receptor-triggered phosphorylation 解释胞内响应，
+再由 Aplysia 把 short- / long-term memory 定位到不同层级的 synaptic change。
+
+UI 判断：**以“observation → structural unit → transfer test → release /
+lifecycle → intracellular transduction → persistent change”进入，优先级 54；
+1906 与 2000 内部有官方直接桥，1906 → 1936 → 1970 只画虚线问题推进，
+直接跨奖项桥为 0**。
+
+第四十八批的 observation–interpretation、transfer experiment、transmitter
+lifecycle、perturbation–rescue 与 synaptic-memory 边界见
+[`expansion-review-2026-07-31-batch-48.md`](expansion-review-2026-07-31-batch-48.md)。
+
 ## 证据覆盖
 
 | 路线 | 已核验代表奖项 | 本地官方证据引用 | curated 边 | 直接跨奖项回溯 |
@@ -836,6 +876,8 @@ iteration 与 translation 边界见
 | solar ν deficit / zenith baseline / CC–NC split / total flux / oscillation | 2/2 | 15 | 10/10 | 1 |
 | CDC screen / checkpoint / cdc2–CDK1 / cyclin pulse / cell-cycle engine | 1/1 | 15 | 10/10 | 0 |
 | rational-design limit / enzyme variant–selection loop / phage linkage / antibody evolution | 1/1 | 24 | 15/15 | 0 |
+| precise question / field randomisation / natural assignment / IV / LATE | 2/2 | 24 | 15/15 | 0 |
+| silver stain / neuron boundary / chemical transfer / transmitter cycle / synaptic memory | 4/4 | 24 | 15/15 | 0 |
 
 “curated 边有来源”不等于“跨奖项因果已证明”。衍射和显微路线的大多数
 curated 边只是官方材料明确支持“该方法被用于该奖项问题”；直接历史连接数

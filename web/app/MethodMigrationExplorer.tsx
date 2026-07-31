@@ -523,6 +523,36 @@ const edgePresentationById: Record<string, EdgePresentation> = {
   "r52-e13": "direct-official-bridge",
   "r52-e14": "direct-official-bridge",
   "r52-e15": "curated-association",
+  "r53-e1": "curated-association",
+  "r53-e2": "curated-association",
+  "r53-e3": "curated-association",
+  "r53-e4": "curated-association",
+  "r53-e5": "curated-association",
+  "r53-e6": "curated-association",
+  "r53-e7": "curated-association",
+  "r53-e8": "curated-association",
+  "r53-e9": "direct-official-bridge",
+  "r53-e10": "direct-official-bridge",
+  "r53-e11": "direct-official-bridge",
+  "r53-e12": "direct-official-bridge",
+  "r53-e13": "direct-official-bridge",
+  "r53-e14": "direct-official-bridge",
+  "r53-e15": "curated-association",
+  "r54-e1": "curated-association",
+  "r54-e2": "curated-association",
+  "r54-e3": "curated-association",
+  "r54-e4": "curated-association",
+  "r54-e5": "curated-association",
+  "r54-e6": "curated-association",
+  "r54-e7": "curated-association",
+  "r54-e8": "curated-association",
+  "r54-e9": "direct-official-bridge",
+  "r54-e10": "curated-direction",
+  "r54-e11": "curated-direction",
+  "r54-e12": "curated-association",
+  "r54-e13": "curated-association",
+  "r54-e14": "direct-official-bridge",
+  "r54-e15": "direct-official-bridge",
 };
 
 const edgePresentationMeta = {
@@ -894,6 +924,20 @@ const routeCopy: Record<
       "当 protein design space 大到无法逐项推导时，怎样设计一个能产生候选、可靠选中、取回编码并累积改进的实验搜索系统？",
     summary:
       "Arnold 把 enzyme engineering 拆成 random variant generation、application-specific selection 与 repeated rounds；Smith 让 displayed protein 与 encoding gene 保持绑定，Winter 再把这种 linkage 用于 human-antibody libraries、affinity maturation 与药物。共同原则是 variation + selection，但 selector、retrievability 与 downstream constraints 决定搜索真正优化了什么。",
+  },
+  "field-randomization-natural-experiment-iv-late": {
+    index: "53",
+    question:
+      "当社会问题不能总由研究者随机分配时，怎样构造可信 counterfactual；assignment 与实际参与不一致后，结果究竟只对谁成立？",
+    summary:
+      "2019 field experiments 先把 broad problem 拆成 precise intervention questions，再用 random assignment 建立平均可比 groups；2021 natural experiments 借 chance、rules 或 policy changes 形成 exposure difference，并以 comparison design、IV 与 LATE 限定 causal interpretation。真正的方法品味不在“用了实验”，而在 assignment mechanism、estimand 与 transport boundary 是否写清。",
+  },
+  "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory": {
+    index: "54",
+    question:
+      "看见神经元彼此分离之后，怎样证明信号跨过细胞边界、追踪 transmitter 的生命周期，再解释一次信号为何能留下记忆？",
+    summary:
+      "1906 的染色法把 nerve-cell boundary 变成可见结构，1936 用可转移 fluid 证明 chemical messenger，1970 拆解 quantal release、vesicle storage 与 reuptake，2000 再把 transmitter availability、receptor-triggered phosphorylation 与 synaptic plasticity连接起来。跨奖项箭头只表示问题尺度的经审校推进，不主张个人传承。",
   },
 };
 
@@ -2051,6 +2095,91 @@ const nodeCopy: Record<
     role: "应用兑现",
     secondary: "adalimumab / TNF-α / 2002",
   },
+  "topic:experiments-causal-methods": {
+    primary: "实验与因果方法",
+    role: "方法概念",
+    secondary: "Experiments & Causal Methods",
+  },
+  "economic-sciences-2019-precise-question": {
+    primary: "Precise causal question",
+    role: "问题分解",
+    secondary: "intervention / outcome / unit",
+  },
+  "economic-sciences-2019-random-field-assignment": {
+    primary: "Field randomisation",
+    role: "主动分组",
+    secondary: "chance → balanced groups",
+  },
+  "economic-sciences-2019-mechanism-external-validity": {
+    primary: "Will it travel?",
+    role: "外推审查",
+    secondary: "mechanism / scale / spillover",
+  },
+  "economic-sciences-2021-correlation-counterfactual": {
+    primary: "Correlation ≠ cause",
+    role: "识别缺口",
+    secondary: "missing counterfactual",
+  },
+  "economic-sciences-2021-natural-assignment": {
+    primary: "Natural assignment",
+    role: "外生变化",
+    secondary: "chance / rule / policy",
+  },
+  "economic-sciences-2021-comparison-group": {
+    primary: "Credible comparison",
+    role: "对照设计",
+    secondary: "NJ ↔ eastern PA",
+  },
+  "economic-sciences-2021-noncompliance-iv": {
+    primary: "Offer ≠ uptake",
+    role: "IV 识别",
+    secondary: "first stage → outcome",
+  },
+  "economic-sciences-2021-late-estimand": {
+    primary: "LATE",
+    role: "人群边界",
+    secondary: "effect for behaviour changers",
+  },
+  "medicine-1906-silver-stain": {
+    primary: "Silver stain",
+    role: "观察工具",
+    secondary: "sparse neurons / morphology",
+  },
+  "medicine-1906-independent-neuron-synapse": {
+    primary: "Neuron doctrine",
+    role: "结构边界",
+    secondary: "independent cell / synapse",
+  },
+  "medicine-1936-frog-heart-transfer": {
+    primary: "Two-heart transfer",
+    role: "机制判别",
+    secondary: "vagusstoff / second heart",
+  },
+  "medicine-1970-quantal-release": {
+    primary: "Quantal release",
+    role: "释放单位",
+    secondary: "electrical fluctuation / vesicle",
+  },
+  "medicine-1970-storage-reuptake": {
+    primary: "Store → release → return",
+    role: "生命周期",
+    secondary: "noradrenaline / reuptake",
+  },
+  "medicine-2000-dopamine-rescue": {
+    primary: "Deplete → rescue",
+    role: "功能干预",
+    secondary: "reserpine / L-DOPA / movement",
+  },
+  "medicine-2000-phosphorylation-cascade": {
+    primary: "Receptor → phosphate",
+    role: "胞内转导",
+    secondary: "cAMP / kinase / ion channel",
+  },
+  "medicine-2000-synaptic-memory": {
+    primary: "Synaptic memory",
+    role: "持久变化",
+    secondary: "Aplysia / short ↔ long",
+  },
 };
 
 const routeLayout: Record<string, Record<string, [number, number, number]>> = {
@@ -2427,10 +2556,33 @@ const routeLayout: Record<string, Record<string, [number, number, number]>> = {
     "chemistry-2018-affinity-maturation": [4.1, 3.3, 8],
     "chemistry-2018-human-antibody-drug": [4.9, 2.45, 9],
   },
+  "field-randomization-natural-experiment-iv-late": {
+    "topic:experiments-causal-methods": [1, 2, 1],
+    "economic-sciences-2019-precise-question": [2, 0.7, 2],
+    "economic-sciences-2019-random-field-assignment": [3.4, 0.7, 3],
+    "economic-sciences-2019-mechanism-external-validity": [4.8, 0.7, 4],
+    "economic-sciences-2021-correlation-counterfactual": [1.8, 3.3, 5],
+    "economic-sciences-2021-natural-assignment": [2.8, 3.3, 6],
+    "economic-sciences-2021-comparison-group": [3.8, 3.3, 7],
+    "economic-sciences-2021-noncompliance-iv": [4.8, 3.3, 8],
+    "economic-sciences-2021-late-estimand": [4.8, 2, 9],
+  },
+  "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory": {
+    "topic:neuroscience": [1, 2, 1],
+    "medicine-1906-silver-stain": [1.8, 0.7, 2],
+    "medicine-1906-independent-neuron-synapse": [3.1, 0.7, 3],
+    "medicine-1936-frog-heart-transfer": [4.8, 0.8, 4],
+    "medicine-1970-quantal-release": [1.8, 3.3, 5],
+    "medicine-1970-storage-reuptake": [3.1, 3.3, 6],
+    "medicine-2000-dopamine-rescue": [4.8, 3.3, 7],
+    "medicine-2000-phosphorylation-cascade": [3.6, 2, 8],
+    "medicine-2000-synaptic-memory": [4.9, 2, 9],
+  },
 };
 
 const categoryLabels: Record<string, string> = {
   chemistry: "化学奖",
+  "economic-sciences": "经济学奖",
   medicine: "生理学或医学奖",
   physics: "物理学奖",
 };

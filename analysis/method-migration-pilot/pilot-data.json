@@ -2674,6 +2674,134 @@
         "curated_edges_total": 15,
         "direct_cross_prize_bridges": 0
       }
+    },
+    {
+      "id": "field-randomization-natural-experiment-iv-late",
+      "title_zh": "因果识别：precise question → field randomisation / natural experiment → comparison group → IV / LATE → generalisation",
+      "canonical_topic": {
+        "id": "experiments-causal-methods",
+        "label": "Experiments & Causal Methods",
+        "label_zh": "实验与因果方法",
+        "axis": "method",
+        "canonical_ref": "config/topic-taxonomy.json#concepts[id=experiments-causal-methods]"
+      },
+      "default_visible_node_ids": [
+        "topic:experiments-causal-methods",
+        "economic-sciences-2019-precise-question",
+        "economic-sciences-2019-random-field-assignment",
+        "economic-sciences-2019-mechanism-external-validity",
+        "economic-sciences-2021-correlation-counterfactual",
+        "economic-sciences-2021-natural-assignment",
+        "economic-sciences-2021-comparison-group",
+        "economic-sciences-2021-noncompliance-iv",
+        "economic-sciences-2021-late-estimand"
+      ],
+      "node_ids": [
+        "topic:experiments-causal-methods",
+        "economic-sciences-2019-precise-question",
+        "economic-sciences-2019-random-field-assignment",
+        "economic-sciences-2019-mechanism-external-validity",
+        "economic-sciences-2021-correlation-counterfactual",
+        "economic-sciences-2021-natural-assignment",
+        "economic-sciences-2021-comparison-group",
+        "economic-sciences-2021-noncompliance-iv",
+        "economic-sciences-2021-late-estimand"
+      ],
+      "edge_ids": [
+        "r53-e1",
+        "r53-e2",
+        "r53-e3",
+        "r53-e4",
+        "r53-e5",
+        "r53-e6",
+        "r53-e7",
+        "r53-e8",
+        "r53-e9",
+        "r53-e10",
+        "r53-e11",
+        "r53-e12",
+        "r53-e13",
+        "r53-e14",
+        "r53-e15"
+      ],
+      "expand_on_select": {},
+      "ui_verdict": {
+        "decision": "enter-as-question-decomposition-assignment-comparison-estimand-and-generalisation",
+        "priority": 53,
+        "reason_zh": "2019 官方材料把 global poverty 拆成 smaller, precise questions，再以 random field assignment 让比较组在起点平均可比；它同时强调 mechanism、internal validity、external validity、scale 与 spillovers。2021 官方材料从 counterfactual 不可见与 correlation confounding 出发，展示 policy / institutional variation 如何形成 natural experiment、为什么 before-after 不够而需要 credible comparison group，并在 participation 不完全服从 assignment 时用 two-step IV 识别只对 behaviour changers 成立的 LATE。两项奖共享随机化与比较逻辑，但官方材料没有把 2019 Nobel 画成 2021 Nobel 的线性下游。"
+      },
+      "evidence_coverage": {
+        "representative_prizes_verified": 2,
+        "representative_prizes_total": 2,
+        "official_source_references": 24,
+        "curated_edges_sourced": 15,
+        "curated_edges_total": 15,
+        "direct_cross_prize_bridges": 0
+      }
+    },
+    {
+      "id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "title_zh": "神经信号：silver stain → independent neuron / synapse → chemical transfer → transmitter cycle → phosphorylation → memory",
+      "canonical_topic": {
+        "id": "neuroscience",
+        "label": "Neuroscience",
+        "label_zh": "神经科学",
+        "axis": "domain",
+        "canonical_ref": "config/topic-taxonomy.json#concepts[id=neuroscience]"
+      },
+      "default_visible_node_ids": [
+        "topic:neuroscience",
+        "medicine-1906-silver-stain",
+        "medicine-1906-independent-neuron-synapse",
+        "medicine-1936-frog-heart-transfer",
+        "medicine-1970-quantal-release",
+        "medicine-1970-storage-reuptake",
+        "medicine-2000-dopamine-rescue",
+        "medicine-2000-phosphorylation-cascade",
+        "medicine-2000-synaptic-memory"
+      ],
+      "node_ids": [
+        "topic:neuroscience",
+        "medicine-1906-silver-stain",
+        "medicine-1906-independent-neuron-synapse",
+        "medicine-1936-frog-heart-transfer",
+        "medicine-1970-quantal-release",
+        "medicine-1970-storage-reuptake",
+        "medicine-2000-dopamine-rescue",
+        "medicine-2000-phosphorylation-cascade",
+        "medicine-2000-synaptic-memory"
+      ],
+      "edge_ids": [
+        "r54-e1",
+        "r54-e2",
+        "r54-e3",
+        "r54-e4",
+        "r54-e5",
+        "r54-e6",
+        "r54-e7",
+        "r54-e8",
+        "r54-e9",
+        "r54-e10",
+        "r54-e11",
+        "r54-e12",
+        "r54-e13",
+        "r54-e14",
+        "r54-e15"
+      ],
+      "expand_on_select": {},
+      "ui_verdict": {
+        "decision": "enter-as-observation-boundary-transfer-lifecycle-transduction-and-memory",
+        "priority": 54,
+        "reason_zh": "1906 官方材料给出罕见的明确 method-to-inference 桥：Golgi 的 silver-nitrate stain 使细胞结构可见，Cajal 从 1887 年使用该方法并证明神经元是独立实体、synapse 在细胞间传递 impulse。1936 的 two-heart fluid-transfer experiment 把“跨越间隙”变成 chemical messenger 问题；1970 再把 transmitter 拆成 quantal release、vesicle storage 与 reuptake / inactivation。2000 官方材料把 dopamine depletion–rescue、receptor-triggered phosphorylation 和 Aplysia synaptic plasticity连接起来，并明确说明 Kandel 的 short-term memory 使用 Greengard 所阐明的 phosphorylation mechanism。跨奖项节点之间只作概念综合，不把 Nobel 年份画成个人传承。"
+      },
+      "evidence_coverage": {
+        "representative_prizes_verified": 4,
+        "representative_prizes_total": 4,
+        "official_source_references": 24,
+        "curated_edges_sourced": 15,
+        "curated_edges_total": 15,
+        "direct_cross_prize_bridges": 0
+      }
     }
   ],
   "nodes": [
@@ -9773,6 +9901,509 @@
           "supports": "phage display of antibodies leading to pharmaceuticals"
         }
       ]
+    },
+    {
+      "id": "topic:experiments-causal-methods",
+      "type": "method-concept",
+      "label_zh": "实验与因果方法",
+      "label": "Experiments & Causal Methods",
+      "canonical_ref": "config/topic-taxonomy.json#concepts[id=experiments-causal-methods]"
+    },
+    {
+      "id": "economic-sciences-2019-precise-question",
+      "type": "prize",
+      "category": "economic-sciences",
+      "year": 2019,
+      "laureates": ["Abhijit Banerjee", "Esther Duflo", "Michael Kremer"],
+      "official_motivations": ["for their experimental approach to alleviating global poverty"],
+      "contribution_zh": "把“如何减少 global poverty”拆成 individual / group level 的 smaller, precise questions，再为每个问题设计可操作的 field experiment；问题分解不是降格，而是先确定可改变的 intervention、observable outcome 与比较单位。",
+      "branch": "broad-policy-problem-to-precise-testable-question",
+      "canonical_record": "prizes/economic-sciences/2019/prize.json",
+      "evidence": [
+        {
+          "source_id": "banerjee-facts",
+          "local_path": "prizes/economic-sciences/2019/sources/banerjee-facts_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/banerjee/facts/",
+          "supports": "broad poverty problem divided into smaller manageable questions"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/economic-sciences/2019/sources/popular-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/popular-information/",
+          "supports": "smaller precise questions answered with specially designed field experiments"
+        },
+        {
+          "source_id": "advanced-information",
+          "local_path": "prizes/economic-sciences/2019/sources/advanced-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/advanced-information/",
+          "supports": "experimental approach to tractable development questions"
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences-2019-random-field-assignment",
+      "type": "prize",
+      "category": "economic-sciences",
+      "year": 2019,
+      "laureates": ["Abhijit Banerjee", "Esther Duflo", "Michael Kremer"],
+      "official_motivations": ["for their experimental approach to alleviating global poverty"],
+      "contribution_zh": "让 chance 决定 schools 或 communities 进入哪一种 intervention / control group，使各组起点的 average characteristics 可比；随后 outcome difference 才能较可信地归因于 textbooks、meals、tutoring、vaccination access 等 treatment，而不是原有财富与选择差异。",
+      "branch": "random-assignment-creates-comparable-field-groups",
+      "canonical_record": "prizes/economic-sciences/2019/prize.json",
+      "evidence": [
+        {
+          "source_id": "duflo-facts",
+          "local_path": "prizes/economic-sciences/2019/sources/duflo-facts_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/duflo/facts/",
+          "supports": "field experiments used to test education and health interventions"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/economic-sciences/2019/sources/popular-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/popular-information/",
+          "supports": "schools randomly divided so groups had no average baseline differences"
+        },
+        {
+          "source_id": "advanced-information",
+          "local_path": "prizes/economic-sciences/2019/sources/advanced-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/advanced-information/",
+          "supports": "randomised field experiments and credible causal comparison"
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences-2019-mechanism-external-validity",
+      "type": "prize",
+      "category": "economic-sciences",
+      "year": 2019,
+      "laureates": ["Abhijit Banerjee", "Esther Duflo", "Michael Kremer"],
+      "official_motivations": ["for their experimental approach to alleviating global poverty"],
+      "contribution_zh": "官方材料把“works here”与“why it works / will it travel”分开：field experiment 提供较强 internal validity，但跨地区、执行者与 scale 的 external validity 仍受 behavioural mechanism、crowding-out、price spillover 与 implementation constraints 限制。",
+      "branch": "mechanism-and-external-validity-bound-policy-transport",
+      "canonical_record": "prizes/economic-sciences/2019/prize.json",
+      "evidence": [
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/economic-sciences/2019/sources/popular-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/popular-information/",
+          "supports": "internal validity, mechanism, external validity, scaling and spillovers"
+        },
+        {
+          "source_id": "advanced-information",
+          "local_path": "prizes/economic-sciences/2019/sources/advanced-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/advanced-information/",
+          "supports": "theory-guided mechanisms and generalisability"
+        },
+        {
+          "source_id": "duflo-nobel-lecture",
+          "local_path": "prizes/economic-sciences/2019/sources/duflo-nobel-lecture-page_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/duflo/lecture/",
+          "supports": "field experiments in policy practice and context"
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences-2021-correlation-counterfactual",
+      "type": "prize",
+      "category": "economic-sciences",
+      "year": 2021,
+      "laureates": ["David Card", "Joshua D. Angrist", "Guido W. Imbens"],
+      "official_motivations": ["for his empirical contributions to labour economics", "for their methodological contributions to the analysis of causal relationships"],
+      "contribution_zh": "同一个人不可能同时呈现“接受 intervention”与“未接受 intervention”的结果，因此 causal question 缺少直接可见的 counterfactual。Education–income association 还混入 ability 与 self-selection；minimum wage–employment correlation 也可能含 reverse causation。",
+      "branch": "correlation-fails-because-counterfactual-is-unobserved",
+      "canonical_record": "prizes/economic-sciences/2021/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/economic-sciences/2021/sources/summary_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/",
+          "supports": "empirical and methodological contributions to causal relationships"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/popular-information/",
+          "supports": "unobserved counterfactual, selection and reverse-causation problems"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/economic-sciences/2021/sources/advanced-information-page_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/advanced-information/",
+          "supports": "causal questions from observational data"
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences-2021-natural-assignment",
+      "type": "prize",
+      "category": "economic-sciences",
+      "year": 2021,
+      "laureates": ["David Card"],
+      "official_motivations": ["for his empirical contributions to labour economics"],
+      "contribution_zh": "寻找由 chance event、institutional rule 或 policy change 产生的 unintended assignment，使相似 individuals / regions 在 exposure 上不同。Natural experiment 的价值不来自“自然”一词，而来自 assignment mechanism 是否近似随机且可辩护。",
+      "branch": "policy-or-institution-creates-as-if-random-exposure",
+      "canonical_record": "prizes/economic-sciences/2021/prize.json",
+      "evidence": [
+        {
+          "source_id": "card-facts",
+          "local_path": "prizes/economic-sciences/2021/sources/card-facts_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/card/facts/",
+          "supports": "chance events or policy changes treat groups differently"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/popular-information/",
+          "supports": "natural variation, institutional rules and policy changes as unintended randomisation"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/economic-sciences/2021/sources/advanced-information-page_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/advanced-information/",
+          "supports": "design-based use of natural experiments"
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences-2021-comparison-group",
+      "type": "prize",
+      "category": "economic-sciences",
+      "year": 2021,
+      "laureates": ["David Card"],
+      "official_motivations": ["for his empirical contributions to labour economics"],
+      "contribution_zh": "政策改变后的 before–after difference 仍混入 simultaneous trends；Card / Krueger 因而把 New Jersey 与邻近 eastern Pennsylvania 的相似 labour market 配成 treatment / comparison regions，审查差异变化是否可归因于 minimum-wage increase。",
+      "branch": "credible-comparison-group-replaces-before-after-story",
+      "canonical_record": "prizes/economic-sciences/2021/prize.json",
+      "evidence": [
+        {
+          "source_id": "card-facts",
+          "local_path": "prizes/economic-sciences/2021/sources/card-facts_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/card/facts/",
+          "supports": "natural experiments in minimum wages and labour markets"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/popular-information/",
+          "supports": "New Jersey and eastern Pennsylvania comparison design"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/economic-sciences/2021/sources/advanced-information-page_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/advanced-information/",
+          "supports": "credible control groups and labour-market causal designs"
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences-2021-noncompliance-iv",
+      "type": "prize",
+      "category": "economic-sciences",
+      "year": 2021,
+      "laureates": ["Joshua D. Angrist", "Guido W. Imbens"],
+      "official_motivations": ["for their methodological contributions to the analysis of causal relationships"],
+      "contribution_zh": "Assignment / eligibility 并不等于 actual participation。Angrist 与 Imbens 的 two-step instrumental-variables logic 先估计 natural experiment 对 participation probability 的影响，再用该 first stage 解释 programme outcome；识别依赖明确 assumptions，而不是只运行一个回归。",
+      "branch": "instrument-shifts-participation-under-noncompliance",
+      "canonical_record": "prizes/economic-sciences/2021/prize.json",
+      "evidence": [
+        {
+          "source_id": "angrist-facts",
+          "local_path": "prizes/economic-sciences/2021/sources/angrist-facts_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/angrist/facts/",
+          "supports": "causal conclusions when participation cannot be forced or forbidden"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/popular-information/",
+          "supports": "two-step instrumental variables process under imperfect participation"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/economic-sciences/2021/sources/advanced-information-page_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/advanced-information/",
+          "supports": "instrumental variables assumptions and heterogeneous treatment response"
+        }
+      ]
+    },
+    {
+      "id": "economic-sciences-2021-late-estimand",
+      "type": "prize",
+      "category": "economic-sciences",
+      "year": 2021,
+      "laureates": ["Joshua D. Angrist", "Guido W. Imbens"],
+      "official_motivations": ["for their methodological contributions to the analysis of causal relationships"],
+      "contribution_zh": "当 intervention effects heterogeneous 且 uptake 不完全服从 assignment 时，可识别的是被 assignment 改变行为者的 local average treatment effect（LATE），不是全体 population average。研究品味体现在先声明 estimand 的人群边界，再讨论 policy transport。",
+      "branch": "late-bounds-causal-claim-to-behaviour-changers",
+      "canonical_record": "prizes/economic-sciences/2021/prize.json",
+      "evidence": [
+        {
+          "source_id": "imbens-facts",
+          "local_path": "prizes/economic-sciences/2021/sources/imbens-facts_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/imbens/facts/",
+          "supports": "causal interpretation under incomplete participation"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/popular-information/",
+          "supports": "LATE applies only to people whose behaviour changes because of assignment"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/economic-sciences/2021/sources/advanced-information-page_2026-07-25.html",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/advanced-information/",
+          "supports": "local average treatment effect and interpretation boundary"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1906-silver-stain",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1906,
+      "laureates": ["Camillo Golgi"],
+      "official_motivations": ["in recognition of their work on the structure of the nervous system"],
+      "contribution_zh": "Golgi 在 1870s 发现 silver nitrate 可选择性染出 nerve cells，使此前难以分辨的细胞形态与延伸第一次成为可观察对象。关键方法价值不是“看得更漂亮”，而是改变了可判别的结构单位。",
+      "branch": "silver-stain-makes-neural-architecture-observable",
+      "canonical_record": "prizes/medicine/1906/prize.json",
+      "evidence": [
+        {
+          "source_id": "summary",
+          "local_path": "prizes/medicine/1906/sources/nobel-prize-medicine-1906-summary-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/summary/",
+          "supports": "award and official motivation"
+        },
+        {
+          "source_id": "camillo-golgi-facts",
+          "local_path": "prizes/medicine/1906/sources/camillo-golgi-facts-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/golgi/facts/",
+          "supports": "silver-nitrate staining opened structural study of nerve cells"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/1906/sources/medicine-1906-ceremony-speech-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/ceremony-speech/",
+          "supports": "structural observations enabled by Golgi method"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1906-independent-neuron-synapse",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1906,
+      "laureates": ["Santiago Ramón y Cajal"],
+      "official_motivations": ["in recognition of their work on the structure of the nervous system"],
+      "contribution_zh": "Cajal 从 1887 年使用 Golgi 方法，证明每个 nerve cell 是 independent entity，并把 synapse 识别为 impulse 从一个细胞转移到另一个细胞的边界。这里从图像直接跃迁到的是“结构单位与接口”问题。",
+      "branch": "stain-supports-independent-neuron-and-synapse-inference",
+      "canonical_record": "prizes/medicine/1906/prize.json",
+      "evidence": [
+        {
+          "source_id": "santiago-ramon-y-cajal-facts",
+          "local_path": "prizes/medicine/1906/sources/santiago-ramon-y-cajal-facts-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/cajal/facts/",
+          "supports": "used Golgi method and proved independent neurons and synaptic transfer"
+        },
+        {
+          "source_id": "speed-read",
+          "local_path": "prizes/medicine/1906/sources/medicine-1906-speed-read-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/speedread/",
+          "supports": "neuron doctrine and Golgi–Cajal structural disagreement"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/1906/sources/medicine-1906-ceremony-speech-official-indexed-browser-text_2026-07-29.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1906/ceremony-speech/",
+          "supports": "independent nerve-cell architecture"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1936-frog-heart-transfer",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1936,
+      "laureates": ["Sir Henry Hallett Dale", "Otto Loewi"],
+      "official_motivations": ["for their discoveries relating to chemical transmission of nerve impulses"],
+      "contribution_zh": "Loewi 电刺激第一只 frog heart 的 vagus nerve，再把释放的 fluid 转移到第二只未受刺激的心脏；相同反应把“synapse 间可能有 chemical messenger”变成可转移、可重复的证据。Dale 随后将该作用与 acetylcholine 联系并扩展。",
+      "branch": "fluid-transfer-tests-chemical-signal",
+      "canonical_record": "prizes/medicine/1936/prize.json",
+      "evidence": [
+        {
+          "source_id": "loewi-facts",
+          "local_path": "prizes/medicine/1936/sources/loewi-facts_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1936/loewi/facts/",
+          "supports": "nutrient-solution transfer between frog hearts proved chemical transmission"
+        },
+        {
+          "source_id": "speed-read",
+          "local_path": "prizes/medicine/1936/sources/medicine-1936-speed-read_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1936/speedread/",
+          "supports": "two-heart fluid-transfer experiment and acetylcholine interpretation"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/1936/sources/medicine-1936-ceremony-speech_2026-07-28.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1936/ceremony-speech/",
+          "supports": "chemical means shown by released transferable substance"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1970-quantal-release",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1970,
+      "laureates": ["Sir Bernard Katz"],
+      "official_motivations": ["for their discoveries concerning the humoral transmitters in the nerve terminals and the mechanism for their storage, release and inactivation"],
+      "contribution_zh": "Katz 在 nerve–muscle junction 测量微小 electrical changes，推断 acetylcholine 不是连续渗出，而是以 discrete amounts / quanta 从 synaptic vesicles 释放。把“有化学信号”推进成可计数的 release mechanism。",
+      "branch": "electrical-fluctuations-reveal-quantal-release",
+      "canonical_record": "prizes/medicine/1970/prize.json",
+      "evidence": [
+        {
+          "source_id": "katz-facts",
+          "local_path": "prizes/medicine/1970/sources/katz-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1970/katz/facts/",
+          "supports": "electrical measurement showed acetylcholine released in defined amounts"
+        },
+        {
+          "source_id": "speed-read",
+          "local_path": "prizes/medicine/1970/sources/speed-read_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1970/speedread/",
+          "supports": "quantal release and vesicle storage"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/1970/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1970/press-release/",
+          "supports": "acetylcholine release from nerve terminals under nerve impulses"
+        }
+      ]
+    },
+    {
+      "id": "medicine-1970-storage-reuptake",
+      "type": "prize",
+      "category": "medicine",
+      "year": 1970,
+      "laureates": ["Ulf von Euler", "Julius Axelrod"],
+      "official_motivations": ["for their discoveries concerning the humoral transmitters in the nerve terminals and the mechanism for their storage, release and inactivation"],
+      "contribution_zh": "von Euler 识别 noradrenaline 并证明其在 nerve fibres 的 vesicles 中形成与储存；Axelrod 则显示信号后大量 noradrenaline 返回 storage sites，并找到抑制 reuptake 的药物。研究对象由一次释放扩展为完整 transmitter lifecycle。",
+      "branch": "vesicle-storage-release-reuptake-cycle",
+      "canonical_record": "prizes/medicine/1970/prize.json",
+      "evidence": [
+        {
+          "source_id": "euler-facts",
+          "local_path": "prizes/medicine/1970/sources/euler-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1970/euler/facts/",
+          "supports": "noradrenaline identification and vesicle storage"
+        },
+        {
+          "source_id": "axelrod-facts",
+          "local_path": "prizes/medicine/1970/sources/axelrod-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1970/axelrod/facts/",
+          "supports": "noradrenaline returns to storage after the signal"
+        },
+        {
+          "source_id": "speed-read",
+          "local_path": "prizes/medicine/1970/sources/speed-read_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/1970/speedread/",
+          "supports": "storage, release, inactivation and drug-inhibited reuptake"
+        }
+      ]
+    },
+    {
+      "id": "medicine-2000-dopamine-rescue",
+      "type": "prize",
+      "category": "medicine",
+      "year": 2000,
+      "laureates": ["Arvid Carlsson"],
+      "official_motivations": ["for their discoveries concerning signal transduction in the nervous system"],
+      "contribution_zh": "Carlsson 用 reserpine 清空 nerve dopamine，观察到动物失去运动能力，再用 precursor L-DOPA 恢复 dopamine 与运动。Depletion–rescue 把 transmitter identity、brain location 与 function 连接成可干预的因果链。",
+      "branch": "dopamine-depletion-and-precursor-rescue",
+      "canonical_record": "prizes/medicine/2000/prize.json",
+      "evidence": [
+        {
+          "source_id": "carlsson-facts",
+          "local_path": "prizes/medicine/2000/sources/carlsson-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2000/carlsson/facts/",
+          "supports": "dopamine as transmitter and L-DOPA treatment logic"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/2000/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2000/press-release/",
+          "supports": "reserpine depletion and L-DOPA restoration experiment"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/2000/sources/ceremony-speech_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2000/ceremony-speech/",
+          "supports": "dopamine depletion caused immobility and L-DOPA restored movement"
+        }
+      ]
+    },
+    {
+      "id": "medicine-2000-phosphorylation-cascade",
+      "type": "prize",
+      "category": "medicine",
+      "year": 2000,
+      "laureates": ["Paul Greengard"],
+      "official_motivations": ["for their discoveries concerning signal transduction in the nervous system"],
+      "contribution_zh": "Greengard 说明 dopamine 等 transmitter 与 surface receptor 结合后，经 second messenger、protein kinase 与 reversible phosphorylation 改变 ion channels 和 cell excitability。问题从“信号到达”转为“细胞内部如何解释信号”。",
+      "branch": "receptor-to-phosphorylation-signal-cascade",
+      "canonical_record": "prizes/medicine/2000/prize.json",
+      "evidence": [
+        {
+          "source_id": "greengard-facts",
+          "local_path": "prizes/medicine/2000/sources/greengard-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2000/greengard/facts/",
+          "supports": "receptors regulate proteins through phosphate-group addition or removal"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/2000/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2000/press-release/",
+          "supports": "receptor, cAMP, protein kinase and phosphorylation cascade"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/2000/sources/ceremony-speech_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2000/ceremony-speech/",
+          "supports": "slow synaptic transmission through protein phosphorylation"
+        }
+      ]
+    },
+    {
+      "id": "medicine-2000-synaptic-memory",
+      "type": "prize",
+      "category": "medicine",
+      "year": 2000,
+      "laureates": ["Eric R. Kandel"],
+      "official_motivations": ["for their discoveries concerning signal transduction in the nervous system"],
+      "contribution_zh": "Kandel 选择神经系统简单的 Aplysia，把 learning 定位到 specific synapse：short-term memory 通过 phosphorylation 增加 transmitter release，long-term memory 则进一步进入 nucleus、启动 protein synthesis 并改变 synapse structure。",
+      "branch": "synaptic-plasticity-separates-short-and-long-memory",
+      "canonical_record": "prizes/medicine/2000/prize.json",
+      "evidence": [
+        {
+          "source_id": "kandel-facts",
+          "local_path": "prizes/medicine/2000/sources/kandel-facts_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2000/kandel/facts/",
+          "supports": "Aplysia synapses and distinct short- and long-term memory signals"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/medicine/2000/sources/press-release_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2000/press-release/",
+          "supports": "short-term phosphorylation and long-term protein-synthesis mechanisms"
+        },
+        {
+          "source_id": "ceremony-speech",
+          "local_path": "prizes/medicine/2000/sources/ceremony-speech_2026-07-27.html",
+          "url": "https://www.nobelprize.org/prizes/medicine/2000/ceremony-speech/",
+          "supports": "learning changes synaptic efficiency and structure"
+        }
+      ]
     }
   ],
   "edges": [
@@ -16481,6 +17112,405 @@
       "asserts_direct_inheritance": false,
       "default_visible": true,
       "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "summary", "local_path": "prizes/chemistry/2018/sources/summary_2026-07-26.html"}]
+    },
+    {
+      "id": "r53-e1",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "topic:experiments-causal-methods",
+      "target": "economic-sciences-2019-precise-question",
+      "relation": "broad-problem-is-decomposed-into-testable-causal-questions",
+      "claim_zh": "A broad policy goal becomes researchable only after specifying a smaller intervention，comparison unit and observable outcome。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2019/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2019/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e2",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "topic:experiments-causal-methods",
+      "target": "economic-sciences-2019-random-field-assignment",
+      "relation": "random-assignment-creates-comparable-field-groups",
+      "claim_zh": "Chance assignment balances average baseline characteristics so later group differences can support a causal interpretation。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2019/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2019/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e3",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "topic:experiments-causal-methods",
+      "target": "economic-sciences-2019-mechanism-external-validity",
+      "relation": "causal-result-requires-mechanism-and-transport-audit",
+      "claim_zh": "Internal validity does not settle why an intervention works or whether it survives a new context，implementer，scale or spillover structure。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2019/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2019/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e4",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "topic:experiments-causal-methods",
+      "target": "economic-sciences-2021-correlation-counterfactual",
+      "relation": "causal-question-starts-from-an-unobserved-counterfactual",
+      "claim_zh": "Observed correlation cannot reveal the missing outcome under the choice or policy that the same unit did not experience。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2021/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e5",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "topic:experiments-causal-methods",
+      "target": "economic-sciences-2021-natural-assignment",
+      "relation": "institutional-variation-can-create-as-if-random-exposure",
+      "claim_zh": "Chance events，rules or policy changes can divide similar units into different exposure groups without researcher assignment。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2021/prize.json", "source_id": "card-facts", "local_path": "prizes/economic-sciences/2021/sources/card-facts_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e6",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "topic:experiments-causal-methods",
+      "target": "economic-sciences-2021-comparison-group",
+      "relation": "comparison-design-approximates-the-missing-counterfactual",
+      "claim_zh": "A credible treatment-comparison pairing is required because a before-after story cannot isolate a policy from simultaneous trends。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2021/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e7",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "topic:experiments-causal-methods",
+      "target": "economic-sciences-2021-noncompliance-iv",
+      "relation": "instrument-separates-assignment-from-actual-participation",
+      "claim_zh": "When eligibility changes participation probability rather than forcing treatment，instrumental-variable logic separates the offer from uptake。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2021/prize.json", "source_id": "angrist-facts", "local_path": "prizes/economic-sciences/2021/sources/angrist-facts_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e8",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "topic:experiments-causal-methods",
+      "target": "economic-sciences-2021-late-estimand",
+      "relation": "estimand-declares-whose-causal-effect-is-identified",
+      "claim_zh": "LATE restricts the causal statement to units whose behaviour changes because of assignment，not the whole population。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2021/prize.json", "source_id": "imbens-facts", "local_path": "prizes/economic-sciences/2021/sources/imbens-facts_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e9",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "economic-sciences-2019-precise-question",
+      "target": "economic-sciences-2019-random-field-assignment",
+      "relation": "precise-intervention-question-enables-random-field-test",
+      "claim_zh": "The official account directly connects smaller precise questions to specially designed field experiments with random group assignment。",
+      "support_mode": "direct-official-same-prize-question-to-design",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2019/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2019/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e10",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "economic-sciences-2019-random-field-assignment",
+      "target": "economic-sciences-2019-mechanism-external-validity",
+      "relation": "internally-valid-result-opens-mechanism-and-generalisability-tests",
+      "claim_zh": "The official material moves from randomised field evidence to why participants decide as they do and whether results transport across context，scale and spillovers。",
+      "support_mode": "direct-official-same-prize-design-to-transport",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2019/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2019/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e11",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "economic-sciences-2021-correlation-counterfactual",
+      "target": "economic-sciences-2021-natural-assignment",
+      "relation": "confounding-problem-motivates-search-for-exogenous-assignment",
+      "claim_zh": "The official education and wage examples move from self-selection or reverse-causation concerns to chance，rule or policy variation that approximates random assignment。",
+      "support_mode": "direct-official-same-prize-problem-to-design",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2021/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e12",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "economic-sciences-2021-natural-assignment",
+      "target": "economic-sciences-2021-comparison-group",
+      "relation": "natural-shock-needs-a-credible-unexposed-comparison",
+      "claim_zh": "A policy change does not identify its own effect；the official minimum-wage example adds a neighbouring comparison labour market to approximate the counterfactual trend。",
+      "support_mode": "direct-official-same-prize-assignment-to-comparison",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2021/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e13",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "economic-sciences-2021-comparison-group",
+      "target": "economic-sciences-2021-noncompliance-iv",
+      "relation": "treatment-control-assignment-does-not-guarantee-treatment-uptake",
+      "claim_zh": "The official narrative distinguishes access to treatment from actual participation，creating the interpretation problem addressed by Angrist and Imbens。",
+      "support_mode": "direct-official-same-prize-design-to-noncompliance",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2021/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e14",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "economic-sciences-2021-noncompliance-iv",
+      "target": "economic-sciences-2021-late-estimand",
+      "relation": "iv-identifies-local-effect-for-behaviour-changers",
+      "claim_zh": "Under explicit assumptions，the two-step IV analysis identifies the average effect only for people whose participation changed because of assignment；this is LATE。",
+      "support_mode": "direct-official-same-prize-method-to-estimand",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2021/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r53-e15",
+      "route_id": "field-randomization-natural-experiment-iv-late",
+      "kind": "curated-semantic",
+      "source": "economic-sciences-2019-random-field-assignment",
+      "target": "economic-sciences-2021-natural-assignment",
+      "relation": "researcher-randomisation-and-natural-assignment-share-comparison-logic",
+      "claim_zh": "The 2021 official material explicitly compares randomised field experiments with natural experiments；this edge has no arrow because it does not claim that the 2019 Nobel caused the 2021 work or vice versa。",
+      "support_mode": "cross-prize-curated-method-comparison",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/economic-sciences/2021/prize.json", "source_id": "popular-information", "local_path": "prizes/economic-sciences/2021/sources/popular-information_2026-07-25.html"}]
+    },
+    {
+      "id": "r54-e1",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "topic:neuroscience",
+      "target": "medicine-1906-silver-stain",
+      "relation": "staining-makes-neural-architecture-observable",
+      "claim_zh": "Silver-nitrate staining makes sparse nerve-cell morphology available for structural inference。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1906/prize.json", "source_id": "camillo-golgi-facts", "local_path": "prizes/medicine/1906/sources/camillo-golgi-facts-official-indexed-browser-text_2026-07-29.html"}]
+    },
+    {
+      "id": "r54-e2",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "topic:neuroscience",
+      "target": "medicine-1906-independent-neuron-synapse",
+      "relation": "cell-boundary-and-synapse-define-neural-units",
+      "claim_zh": "The neuron doctrine treats each nerve cell as an independent entity and the synapse as its signalling boundary。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1906/prize.json", "source_id": "santiago-ramon-y-cajal-facts", "local_path": "prizes/medicine/1906/sources/santiago-ramon-y-cajal-facts-official-indexed-browser-text_2026-07-29.html"}]
+    },
+    {
+      "id": "r54-e3",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "topic:neuroscience",
+      "target": "medicine-1936-frog-heart-transfer",
+      "relation": "transfer-experiment-tests-chemical-messenger",
+      "claim_zh": "Moving released fluid from one frog heart to another turns chemical transmission into a transferable experimental test。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1936/prize.json", "source_id": "speed-read", "local_path": "prizes/medicine/1936/sources/medicine-1936-speed-read_2026-07-28.html"}]
+    },
+    {
+      "id": "r54-e4",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "topic:neuroscience",
+      "target": "medicine-1970-quantal-release",
+      "relation": "electrical-fluctuations-reveal-release-units",
+      "claim_zh": "Tiny electrical changes at the nerve–muscle junction reveal that acetylcholine is released in discrete amounts。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1970/prize.json", "source_id": "katz-facts", "local_path": "prizes/medicine/1970/sources/katz-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "r54-e5",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "topic:neuroscience",
+      "target": "medicine-1970-storage-reuptake",
+      "relation": "transmitter-lifecycle-includes-storage-and-return",
+      "claim_zh": "Noradrenaline is stored in vesicles and much of it returns to storage sites after transmission。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1970/prize.json", "source_id": "speed-read", "local_path": "prizes/medicine/1970/sources/speed-read_2026-07-27.html"}]
+    },
+    {
+      "id": "r54-e6",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "topic:neuroscience",
+      "target": "medicine-2000-dopamine-rescue",
+      "relation": "depletion-and-rescue-connect-transmitter-to-function",
+      "claim_zh": "Reserpine depletion followed by L-DOPA rescue tests whether dopamine level controls movement。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/2000/prize.json", "source_id": "ceremony-speech", "local_path": "prizes/medicine/2000/sources/ceremony-speech_2026-07-27.html"}]
+    },
+    {
+      "id": "r54-e7",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "topic:neuroscience",
+      "target": "medicine-2000-phosphorylation-cascade",
+      "relation": "receptor-signals-enter-a-phosphorylation-cascade",
+      "claim_zh": "A surface receptor can relay a transmitter signal through second messengers，protein kinase and reversible phosphorylation。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/2000/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/2000/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r54-e8",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "topic:neuroscience",
+      "target": "medicine-2000-synaptic-memory",
+      "relation": "learning-is-localised-to-changing-synapses",
+      "claim_zh": "Aplysia makes it possible to localise learning to changes in specific synaptic connections and separate short- from long-term memory。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/2000/prize.json", "source_id": "kandel-facts", "local_path": "prizes/medicine/2000/sources/kandel-facts_2026-07-27.html"}]
+    },
+    {
+      "id": "r54-e9",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "medicine-1906-silver-stain",
+      "target": "medicine-1906-independent-neuron-synapse",
+      "relation": "golgi-stain-supports-cajal-neuron-doctrine",
+      "claim_zh": "The official Facts page directly states that Cajal began using Golgi's staining method in 1887 and used it to establish independent nerve cells and synaptic transfer。",
+      "support_mode": "direct-official-same-prize-method-to-inference",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1906/prize.json", "source_id": "santiago-ramon-y-cajal-facts", "local_path": "prizes/medicine/1906/sources/santiago-ramon-y-cajal-facts-official-indexed-browser-text_2026-07-29.html"}]
+    },
+    {
+      "id": "r54-e10",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "medicine-1906-independent-neuron-synapse",
+      "target": "medicine-1936-frog-heart-transfer",
+      "relation": "cell-boundary-question-is-read-forward-as-transfer-mechanism",
+      "claim_zh": "Once synapses are treated as boundaries between independent cells，the next reading question is how a signal crosses the gap；this dashed arrow is a curated question progression，not an official cross-prize history。",
+      "support_mode": "cross-prize-curated-question-progression",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {"record": "prizes/medicine/1906/prize.json", "source_id": "santiago-ramon-y-cajal-facts", "local_path": "prizes/medicine/1906/sources/santiago-ramon-y-cajal-facts-official-indexed-browser-text_2026-07-29.html"},
+        {"record": "prizes/medicine/1936/prize.json", "source_id": "speed-read", "local_path": "prizes/medicine/1936/sources/medicine-1936-speed-read_2026-07-28.html"}
+      ]
+    },
+    {
+      "id": "r54-e11",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "medicine-1936-frog-heart-transfer",
+      "target": "medicine-1970-quantal-release",
+      "relation": "chemical-existence-question-is-read-forward-as-release-mechanism",
+      "claim_zh": "The route moves from proving a transferable chemical messenger to measuring how transmitter is released；the official sources support both endpoints but do not document a direct Nobel-to-Nobel bridge。",
+      "support_mode": "cross-prize-curated-question-progression",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {"record": "prizes/medicine/1936/prize.json", "source_id": "speed-read", "local_path": "prizes/medicine/1936/sources/medicine-1936-speed-read_2026-07-28.html"},
+        {"record": "prizes/medicine/1970/prize.json", "source_id": "speed-read", "local_path": "prizes/medicine/1970/sources/speed-read_2026-07-27.html"}
+      ]
+    },
+    {
+      "id": "r54-e12",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "medicine-1970-quantal-release",
+      "target": "medicine-1970-storage-reuptake",
+      "relation": "release-and-lifecycle-are-complementary-transmitter-mechanisms",
+      "claim_zh": "Quantal release，vesicle storage and reuptake are complementary parts of the 1970 transmitter account；this edge has no arrow because the independent discoveries are not presented as causing one another。",
+      "support_mode": "direct-official-same-prize-nondirectional-comparison",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/1970/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/1970/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r54-e13",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "medicine-1970-storage-reuptake",
+      "target": "medicine-2000-dopamine-rescue",
+      "relation": "transmitter-control-and-depletion-rescue-share-a-regulation-layer",
+      "claim_zh": "Storage / reuptake and depletion / precursor rescue both manipulate transmitter availability；this no-arrow edge compares control logic and does not claim a direct historical bridge。",
+      "support_mode": "cross-prize-curated-method-comparison",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [
+        {"record": "prizes/medicine/1970/prize.json", "source_id": "speed-read", "local_path": "prizes/medicine/1970/sources/speed-read_2026-07-27.html"},
+        {"record": "prizes/medicine/2000/prize.json", "source_id": "ceremony-speech", "local_path": "prizes/medicine/2000/sources/ceremony-speech_2026-07-27.html"}
+      ]
+    },
+    {
+      "id": "r54-e14",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "medicine-2000-dopamine-rescue",
+      "target": "medicine-2000-phosphorylation-cascade",
+      "relation": "dopamine-signal-is-connected-to-intracellular-transduction",
+      "claim_zh": "The 2000 official account moves from dopamine's transmitter function to Greengard's explanation of how dopamine and other transmitters act through receptor-triggered phosphorylation。",
+      "support_mode": "direct-official-same-prize-signal-to-transduction",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/2000/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/2000/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r54-e15",
+      "route_id": "neuron-boundary-chemical-transmission-transmitter-cycle-synaptic-memory",
+      "kind": "curated-semantic",
+      "source": "medicine-2000-phosphorylation-cascade",
+      "target": "medicine-2000-synaptic-memory",
+      "relation": "phosphorylation-mechanism-is-used-to-explain-short-term-memory",
+      "claim_zh": "The official press release explicitly states that Kandel's short-term-memory mechanism uses the phosphorylation pathway described by Greengard，while long-term memory adds nuclear signalling and new protein synthesis。",
+      "support_mode": "direct-official-same-prize-mechanism-to-memory",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/medicine/2000/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/2000/sources/press-release_2026-07-27.html"}]
     }
   ],
   "interaction_contract": {
