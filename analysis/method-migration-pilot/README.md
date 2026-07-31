@@ -760,6 +760,26 @@ UI 判断：**以“可评分的 arrest phenotype → 条件暂停 → 跨物种
 regulation 边界见
 [`expansion-review-2026-07-30-batch-45.md`](expansion-review-2026-07-30-batch-45.md)。
 
+### 52. Directed evolution：variant generation / selection / linkage / iteration
+
+2018 官方材料把 enzyme evolution 与 phage display 放在共同的 variation +
+selection 框架下。Arnold 先承认 enzyme 的有益 mutation combinations 难以
+完全预测，再制造 thousands of random variants，以 35% DMF 中的 casein
+cleavage 定义 functional objective，逐轮 remutate / select，第三代 subtilisin
+达到原酶 256 倍。Smith 的 phage display 则解决另一种 bottleneck：被选中的
+protein phenotype 如何带回其 encoding gene。Winter 把这种 linkage 迁移到
+human-antibody libraries，选择 target binders、再变异并重选更高 affinity，
+最终导向 adalimumab。
+
+UI 判断：**以“prediction limit → candidate generator → explicit selector →
+recoverable genotype → iterative improvement → application validation”进入，
+优先级 52；Smith → Winter 有官方直接方法桥，Arnold 与 phage-display 分支
+只以无箭头关系表示共享搜索逻辑，直接跨奖项桥为 0**。
+
+第四十六批的 generator / selector、fitness proxy、genotype–phenotype linkage、
+iteration 与 translation 边界见
+[`expansion-review-2026-07-31-batch-46.md`](expansion-review-2026-07-31-batch-46.md)。
+
 ## 证据覆盖
 
 | 路线 | 已核验代表奖项 | 本地官方证据引用 | curated 边 | 直接跨奖项回溯 |
@@ -815,6 +835,7 @@ regulation 边界见
 | tape exfoliation / optical contrast / AFM / Hall bar / ambipolar QHE | 1/1 | 15 | 10/10 | 0 |
 | solar ν deficit / zenith baseline / CC–NC split / total flux / oscillation | 2/2 | 15 | 10/10 | 1 |
 | CDC screen / checkpoint / cdc2–CDK1 / cyclin pulse / cell-cycle engine | 1/1 | 15 | 10/10 | 0 |
+| rational-design limit / enzyme variant–selection loop / phage linkage / antibody evolution | 1/1 | 24 | 15/15 | 0 |
 
 “curated 边有来源”不等于“跨奖项因果已证明”。衍射和显微路线的大多数
 curated 边只是官方材料明确支持“该方法被用于该奖项问题”；直接历史连接数

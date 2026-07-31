@@ -508,6 +508,21 @@ const edgePresentationById: Record<string, EdgePresentation> = {
   "r51-e8": "direct-official-bridge",
   "r51-e9": "direct-official-bridge",
   "r51-e10": "curated-association",
+  "r52-e1": "curated-association",
+  "r52-e2": "curated-association",
+  "r52-e3": "curated-association",
+  "r52-e4": "curated-association",
+  "r52-e5": "curated-association",
+  "r52-e6": "curated-association",
+  "r52-e7": "curated-association",
+  "r52-e8": "curated-association",
+  "r52-e9": "direct-official-bridge",
+  "r52-e10": "direct-official-bridge",
+  "r52-e11": "direct-official-bridge",
+  "r52-e12": "direct-official-bridge",
+  "r52-e13": "direct-official-bridge",
+  "r52-e14": "direct-official-bridge",
+  "r52-e15": "curated-association",
 };
 
 const edgePresentationMeta = {
@@ -872,6 +887,13 @@ const routeCopy: Record<
       "为什么研究同一个 cell cycle 要在 budding yeast、fission yeast 与 sea urchin 之间切换；每个模型究竟让哪一种控制逻辑变得可见？",
     summary:
       "Hartwell 以 budding-yeast arrest mutants 找到 100+ CDC genes，并从 irradiation response 提出 checkpoint；Nurse 在远缘 fission yeast 中找到 cdc2，证明它跨 G1/S、G2/M 工作并保守到 human CDK1；Hunt 在 sea urchin 中发现周期性降解的 cyclin。CDK amount 相对恒定，cyclin level 周期变化，两者结合形成可切换 phase 的 engine / gearbox。",
+  },
+  "variation-selection-linkage-directed-evolution": {
+    index: "52",
+    question:
+      "当 protein design space 大到无法逐项推导时，怎样设计一个能产生候选、可靠选中、取回编码并累积改进的实验搜索系统？",
+    summary:
+      "Arnold 把 enzyme engineering 拆成 random variant generation、application-specific selection 与 repeated rounds；Smith 让 displayed protein 与 encoding gene 保持绑定，Winter 再把这种 linkage 用于 human-antibody libraries、affinity maturation 与药物。共同原则是 variation + selection，但 selector、retrievability 与 downstream constraints 决定搜索真正优化了什么。",
   },
 };
 
@@ -1989,6 +2011,46 @@ const nodeCopy: Record<
     role: "机制闭环",
     secondary: "constant kinase / oscillating gear",
   },
+  "chemistry-2018-rational-enzyme-design-limit": {
+    primary: "Rational design stalls",
+    role: "问题重写",
+    secondary: "10 mutations / not predictable",
+  },
+  "chemistry-2018-random-enzyme-library": {
+    primary: "Random enzyme library",
+    role: "候选生成",
+    secondary: "gene variants / 1,000s",
+  },
+  "chemistry-2018-dmf-functional-selection": {
+    primary: "DMF activity selection",
+    role: "目标函数",
+    secondary: "casein / 35% DMF",
+  },
+  "chemistry-2018-iterated-enzyme-evolution": {
+    primary: "Mutation–selection loop",
+    role: "迭代增益",
+    secondary: "3 generations / 256×",
+  },
+  "chemistry-2018-phage-genotype-phenotype-link": {
+    primary: "Protein ↔ gene link",
+    role: "可追溯载体",
+    secondary: "displayed peptide / encoded DNA",
+  },
+  "chemistry-2018-antibody-library-panning": {
+    primary: "Antibody panning",
+    role: "大库选择",
+    secondary: "millions → billions / target",
+  },
+  "chemistry-2018-affinity-maturation": {
+    primary: "Affinity maturation",
+    role: "递归选择",
+    secondary: "mutate hit → stronger binder",
+  },
+  "chemistry-2018-human-antibody-drug": {
+    primary: "Human antibody drug",
+    role: "应用兑现",
+    secondary: "adalimumab / TNF-α / 2002",
+  },
 };
 
 const routeLayout: Record<string, Record<string, [number, number, number]>> = {
@@ -2353,6 +2415,17 @@ const routeLayout: Record<string, Record<string, [number, number, number]>> = {
     "medicine-2001-cdc2-cdk1": [3.5, 0.8, 4],
     "medicine-2001-cyclin-degradation": [3.8, 3.2, 5],
     "medicine-2001-cyclin-cdk-engine": [4.9, 1.8, 6],
+  },
+  "variation-selection-linkage-directed-evolution": {
+    "topic:molecular-genetic-tools": [1, 2, 1],
+    "chemistry-2018-rational-enzyme-design-limit": [1.7, 0.7, 2],
+    "chemistry-2018-random-enzyme-library": [2.8, 0.7, 3],
+    "chemistry-2018-dmf-functional-selection": [3.9, 0.7, 4],
+    "chemistry-2018-iterated-enzyme-evolution": [4.9, 1.45, 5],
+    "chemistry-2018-phage-genotype-phenotype-link": [1.8, 3.3, 6],
+    "chemistry-2018-antibody-library-panning": [3, 3.3, 7],
+    "chemistry-2018-affinity-maturation": [4.1, 3.3, 8],
+    "chemistry-2018-human-antibody-drug": [4.9, 2.45, 9],
   },
 };
 

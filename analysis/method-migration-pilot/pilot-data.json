@@ -2610,6 +2610,70 @@
         "curated_edges_total": 10,
         "direct_cross_prize_bridges": 0
       }
+    },
+    {
+      "id": "variation-selection-linkage-directed-evolution",
+      "title_zh": "Directed evolution：design limit → variant library → selection loop / genotype–phenotype link → antibody medicine",
+      "canonical_topic": {
+        "id": "molecular-genetic-tools",
+        "label": "Molecular & Genetic Tools",
+        "label_zh": "分子与遗传工具",
+        "axis": "method",
+        "canonical_ref": "config/topic-taxonomy.json#concepts[id=molecular-genetic-tools]"
+      },
+      "default_visible_node_ids": [
+        "topic:molecular-genetic-tools",
+        "chemistry-2018-rational-enzyme-design-limit",
+        "chemistry-2018-random-enzyme-library",
+        "chemistry-2018-dmf-functional-selection",
+        "chemistry-2018-iterated-enzyme-evolution",
+        "chemistry-2018-phage-genotype-phenotype-link",
+        "chemistry-2018-antibody-library-panning",
+        "chemistry-2018-affinity-maturation",
+        "chemistry-2018-human-antibody-drug"
+      ],
+      "node_ids": [
+        "topic:molecular-genetic-tools",
+        "chemistry-2018-rational-enzyme-design-limit",
+        "chemistry-2018-random-enzyme-library",
+        "chemistry-2018-dmf-functional-selection",
+        "chemistry-2018-iterated-enzyme-evolution",
+        "chemistry-2018-phage-genotype-phenotype-link",
+        "chemistry-2018-antibody-library-panning",
+        "chemistry-2018-affinity-maturation",
+        "chemistry-2018-human-antibody-drug"
+      ],
+      "edge_ids": [
+        "r52-e1",
+        "r52-e2",
+        "r52-e3",
+        "r52-e4",
+        "r52-e5",
+        "r52-e6",
+        "r52-e7",
+        "r52-e8",
+        "r52-e9",
+        "r52-e10",
+        "r52-e11",
+        "r52-e12",
+        "r52-e13",
+        "r52-e14",
+        "r52-e15"
+      ],
+      "expand_on_select": {},
+      "ui_verdict": {
+        "decision": "enter-as-search-space-generator-selector-linkage-iteration-and-translation",
+        "priority": 52,
+        "reason_zh": "2018 官方材料把两类蛋白工程问题放在共同的 variation + selection 框架下。Arnold 因 enzyme structure 过于复杂、十个有益 mutations 无法预先推导，转而制造 thousands of random variants，以 35% DMF 中的 casein cleavage 定义 selection，再逐轮 remutate，第三代达到原酶 256 倍。Smith 的 phage display 让 displayed protein 与 encoding gene 保持物理绑定，解决命中 phenotype 如何追溯 genotype；Winter 将其迁移到 billions-scale human-antibody libraries，选择 target binders、再变异并重选以增强 affinity，最终导向 adalimumab。两分支共享搜索逻辑，但官方材料没有把 Arnold 与 Smith 画成线性传承。"
+      },
+      "evidence_coverage": {
+        "representative_prizes_verified": 1,
+        "representative_prizes_total": 1,
+        "official_source_references": 24,
+        "curated_edges_sourced": 15,
+        "curated_edges_total": 15,
+        "direct_cross_prize_bridges": 0
+      }
     }
   ],
   "nodes": [
@@ -9461,6 +9525,254 @@
           "supports": "integrated importance of CDC genes, CDKs and cyclins"
         }
       ]
+    },
+    {
+      "id": "chemistry-2018-rational-enzyme-design-limit",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2018,
+      "laureates": ["Frances H. Arnold"],
+      "official_motivations": ["for the directed evolution of enzymes"],
+      "contribution_zh": "面对由数千 amino acids 折叠成的复杂 enzyme，逐个推导哪些 mutations 会在新环境中协同工作并不现实；官方材料以第三代 subtilisin 的十个有益 mutations 无法预先算出，解释 Arnold 为什么把问题从 fully rational design 改写成可实验搜索。",
+      "branch": "rational-design-limit-reframes-enzyme-engineering-as-search",
+      "canonical_record": "prizes/chemistry/2018/prize.json",
+      "evidence": [
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/popular-information/",
+          "supports": "enzyme complexity, limitations of rational redesign and ten-mutation combination not predictable in advance"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/chemistry/2018/sources/scientific-background_2026-07-26.pdf",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-chemistryprize-2018.pdf",
+          "supports": "directed evolution as an alternative to detailed structure-based prediction"
+        },
+        {
+          "source_id": "arnold-nobel-lecture-transcript",
+          "local_path": "prizes/chemistry/2018/sources/arnold-lecture_2026-07-26.pdf",
+          "url": "https://www.nobelprize.org/uploads/2018/10/arnold-lecture.pdf",
+          "supports": "innovation by evolution and limits of purely rational protein design"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2018-random-enzyme-library",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2018,
+      "laureates": ["Frances H. Arnold"],
+      "official_motivations": ["for the directed evolution of enzymes"],
+      "contribution_zh": "对 subtilisin gene 制造 random mutations，再把 mutated genes 导入 bacteria，生成 thousands of enzyme variants；这一步只扩展候选空间，不自动保证性能提高。",
+      "branch": "random-mutation-generates-enzyme-variant-library",
+      "canonical_record": "prizes/chemistry/2018/prize.json",
+      "evidence": [
+        {
+          "source_id": "arnold-facts",
+          "local_path": "prizes/chemistry/2018/sources/arnold-facts_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/arnold/facts/",
+          "supports": "genetic change and selection used to develop proteins"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/popular-information/",
+          "supports": "random mutations introduced into subtilisin genes and thousands of bacterial variants"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/chemistry/2018/sources/scientific-background_2026-07-26.pdf",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-chemistryprize-2018.pdf",
+          "supports": "library generation in directed enzyme evolution"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2018-dmf-functional-selection",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2018,
+      "laureates": ["Frances H. Arnold"],
+      "official_motivations": ["for the directed evolution of enzymes"],
+      "contribution_zh": "用 subtilisin 分解 casein 的能力作为 functional readout，并把 35% DMF 写进 assay environment；被保留的不是“最像天然酶”的 variant，而是在目标溶剂约束下表现最好的 variant。",
+      "branch": "target-environment-defines-functional-selection",
+      "canonical_record": "prizes/chemistry/2018/prize.json",
+      "evidence": [
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/popular-information/",
+          "supports": "casein cleavage in 35 percent DMF used to select the best subtilisin variant"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/chemistry/2018/sources/scientific-background_2026-07-26.pdf",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-chemistryprize-2018.pdf",
+          "supports": "functional selection pressure and assay design"
+        },
+        {
+          "source_id": "arnold-nobel-lecture-transcript",
+          "local_path": "prizes/chemistry/2018/sources/arnold-lecture_2026-07-26.pdf",
+          "url": "https://www.nobelprize.org/uploads/2018/10/arnold-lecture.pdf",
+          "supports": "selection under application-relevant chemical conditions"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2018-iterated-enzyme-evolution",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2018,
+      "laureates": ["Frances H. Arnold"],
+      "official_motivations": ["for the directed evolution of enzymes"],
+      "contribution_zh": "把本轮最佳 subtilisin 作为下一轮 parent，再次 randomize 与 select；第三代 variant 在 DMF 中比 original enzyme 高效 256 倍，说明增益来自循环累积而非一次幸运 mutation。",
+      "branch": "iterated-mutation-selection-accumulates-enzyme-performance",
+      "canonical_record": "prizes/chemistry/2018/prize.json",
+      "evidence": [
+        {
+          "source_id": "arnold-facts",
+          "local_path": "prizes/chemistry/2018/sources/arnold-facts_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/arnold/facts/",
+          "supports": "first directed evolution of enzymes"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/popular-information/",
+          "supports": "repeated mutation and selection, third generation and 256-fold activity improvement"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/2018/sources/press-release_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/press-release/",
+          "supports": "cycles of genetic change and selection used for enzyme engineering"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2018-phage-genotype-phenotype-link",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2018,
+      "laureates": ["George P. Smith"],
+      "official_motivations": ["for the phage display of peptides and antibodies"],
+      "contribution_zh": "让 peptide / protein 显示在 bacteriophage capsule surface，同时让同一 phage 携带其 encoding DNA；因此一旦按 binding phenotype 捕获 phage，就同步取回可复制、可再变异的 genotype。",
+      "branch": "phage-physically-links-displayed-protein-and-encoding-gene",
+      "canonical_record": "prizes/chemistry/2018/prize.json",
+      "evidence": [
+        {
+          "source_id": "smith-facts",
+          "local_path": "prizes/chemistry/2018/sources/smith-facts_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/smith/facts/",
+          "supports": "phage display developed to evolve new proteins"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/popular-information/",
+          "supports": "phage functions as a link between a displayed protein and its gene"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/chemistry/2018/sources/scientific-background_2026-07-26.pdf",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-chemistryprize-2018.pdf",
+          "supports": "genotype-phenotype linkage in phage display"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2018-antibody-library-panning",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2018,
+      "laureates": ["Sir Gregory P. Winter"],
+      "official_motivations": ["for the phage display of peptides and antibodies"],
+      "contribution_zh": "把 human antibody binding sites 展示在 phage surface，建立从 millions 到 billions variants 的 library，再用 target 作为 molecular hook 捕获 binders；selection 同时保留其 antibody genes。",
+      "branch": "antibody-phage-library-and-target-panning",
+      "canonical_record": "prizes/chemistry/2018/prize.json",
+      "evidence": [
+        {
+          "source_id": "winter-facts",
+          "local_path": "prizes/chemistry/2018/sources/winter-facts_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/winter/facts/",
+          "supports": "phage display used for directed evolution of antibodies"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/popular-information/",
+          "supports": "four-million-phage demonstration and later billion-variant antibody libraries selected by target binding"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/chemistry/2018/sources/scientific-background_2026-07-26.pdf",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-chemistryprize-2018.pdf",
+          "supports": "antibody phage libraries and panning"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2018-affinity-maturation",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2018,
+      "laureates": ["Sir Gregory P. Winter"],
+      "official_motivations": ["for the phage display of peptides and antibodies"],
+      "contribution_zh": "对第一代 target-binding antibodies 再做 random changes，建立新 library 并重新选择 stronger binders；这把一次命中变成可递归的 affinity-maturation loop。",
+      "branch": "remutate-selected-antibodies-and-reselect-stronger-binders",
+      "canonical_record": "prizes/chemistry/2018/prize.json",
+      "evidence": [
+        {
+          "source_id": "winter-facts",
+          "local_path": "prizes/chemistry/2018/sources/winter-facts_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/winter/facts/",
+          "supports": "directed evolution of antibodies"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/popular-information/",
+          "supports": "random change of first-generation binders followed by a new library and selection for stronger attachment"
+        },
+        {
+          "source_id": "scientific-background",
+          "local_path": "prizes/chemistry/2018/sources/scientific-background_2026-07-26.pdf",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-chemistryprize-2018.pdf",
+          "supports": "affinity maturation through iterative phage selection"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-2018-human-antibody-drug",
+      "type": "prize",
+      "category": "chemistry",
+      "year": 2018,
+      "laureates": ["Sir Gregory P. Winter"],
+      "official_motivations": ["for the phage display of peptides and antibodies"],
+      "contribution_zh": "以 phage-display antibody platform 发展 fully human adalimumab，neutralize TNF-α，并于 2002 年获批用于 rheumatoid arthritis；该节点表示 laboratory selection 到 tolerated therapeutic molecule 的应用兑现，不把临床转化压缩为单一步骤。",
+      "branch": "phage-evolved-human-antibody-to-adalimumab",
+      "canonical_record": "prizes/chemistry/2018/prize.json",
+      "evidence": [
+        {
+          "source_id": "winter-facts",
+          "local_path": "prizes/chemistry/2018/sources/winter-facts_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/winter/facts/",
+          "supports": "phage-display antibodies led to medicines for autoimmune disease"
+        },
+        {
+          "source_id": "popular-information",
+          "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/popular-information/",
+          "supports": "fully human adalimumab, TNF-alpha neutralisation and 2002 rheumatoid-arthritis approval"
+        },
+        {
+          "source_id": "press-release",
+          "local_path": "prizes/chemistry/2018/sources/press-release_2026-07-26.html",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2018/press-release/",
+          "supports": "phage display of antibodies leading to pharmaceuticals"
+        }
+      ]
     }
   ],
   "edges": [
@@ -15974,6 +16286,201 @@
       "asserts_direct_inheritance": false,
       "default_visible": true,
       "evidence": [{"record": "prizes/medicine/2001/prize.json", "source_id": "press-release", "local_path": "prizes/medicine/2001/sources/press-release_2026-07-27.html"}]
+    },
+    {
+      "id": "r52-e1",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "topic:molecular-genetic-tools",
+      "target": "chemistry-2018-rational-enzyme-design-limit",
+      "relation": "protein-complexity-reframes-design-as-experimental-search",
+      "claim_zh": "Enzyme architecture makes beneficial mutation combinations difficult to predict，turning protein engineering into a search problem with an explicit experimental objective。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e2",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "topic:molecular-genetic-tools",
+      "target": "chemistry-2018-random-enzyme-library",
+      "relation": "genetic-variation-generates-search-candidates",
+      "claim_zh": "Random gene mutations and bacterial expression generate thousands of enzyme variants as an experimental search space。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e3",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "topic:molecular-genetic-tools",
+      "target": "chemistry-2018-dmf-functional-selection",
+      "relation": "assay-environment-defines-the-fitness-objective",
+      "claim_zh": "Casein cleavage in 35% DMF operationalizes the desired property，so the assay environment defines what counts as fit。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e4",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "topic:molecular-genetic-tools",
+      "target": "chemistry-2018-iterated-enzyme-evolution",
+      "relation": "repeated-rounds-accumulate-performance",
+      "claim_zh": "Reusing the best variant as the next parent lets small gains accumulate across mutation-selection rounds。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e5",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "topic:molecular-genetic-tools",
+      "target": "chemistry-2018-phage-genotype-phenotype-link",
+      "relation": "carrier-keeps-selected-phenotype-linked-to-its-gene",
+      "claim_zh": "Phage display makes a selected protein phenotype recoverable because the same particle carries its encoding gene。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e6",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "topic:molecular-genetic-tools",
+      "target": "chemistry-2018-antibody-library-panning",
+      "relation": "large-linked-libraries-support-target-binding-selection",
+      "claim_zh": "Displaying antibody variants on phages allows target binding to select rare candidates from millions or billions of alternatives。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e7",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "topic:molecular-genetic-tools",
+      "target": "chemistry-2018-affinity-maturation",
+      "relation": "selected-hits-seed-a-new-search-round",
+      "claim_zh": "A first-generation binder becomes the parent of a new mutated library，so selection can optimize affinity recursively。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e8",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "topic:molecular-genetic-tools",
+      "target": "chemistry-2018-human-antibody-drug",
+      "relation": "evolved-human-antibodies-enter-therapeutic-development",
+      "claim_zh": "Phage-evolved human antibodies can become tolerated therapeutic molecules，but the public node does not compress manufacturing and clinical validation into the selection step。",
+      "support_mode": "single-prize-official",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e9",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "chemistry-2018-rational-enzyme-design-limit",
+      "target": "chemistry-2018-random-enzyme-library",
+      "relation": "prediction-limit-motivates-variation-generation",
+      "claim_zh": "The official account directly contrasts the limits of rational enzyme redesign with Arnold's decision to create random genetic variants。",
+      "support_mode": "direct-official-same-prize-problem-reframing",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e10",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "chemistry-2018-random-enzyme-library",
+      "target": "chemistry-2018-dmf-functional-selection",
+      "relation": "variant-generation-feeds-target-condition-selection",
+      "claim_zh": "Thousands of subtilisin variants were followed by selection for casein breakdown in 35% DMF；generation and evaluation are distinct steps。",
+      "support_mode": "direct-official-same-prize-generate-and-select",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e11",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "chemistry-2018-dmf-functional-selection",
+      "target": "chemistry-2018-iterated-enzyme-evolution",
+      "relation": "selected-variant-becomes-parent-for-next-round",
+      "claim_zh": "Arnold remutated the selected subtilisin，repeated the assay and reached a third-generation variant with 256-fold activity in DMF。",
+      "support_mode": "direct-official-same-prize-iteration",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e12",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "chemistry-2018-phage-genotype-phenotype-link",
+      "target": "chemistry-2018-antibody-library-panning",
+      "relation": "winter-adopts-smith-linkage-for-antibody-selection",
+      "claim_zh": "The official material explicitly says Winter adopted Smith's phage-display technique，displayed antibody binding sites and selected them from large libraries。",
+      "support_mode": "direct-official-same-prize-method-transfer",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e13",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "chemistry-2018-antibody-library-panning",
+      "target": "chemistry-2018-affinity-maturation",
+      "relation": "selected-antibody-is-remutated-and-reselected",
+      "claim_zh": "Winter randomly changed first-generation binders，built a new library and selected antibodies with stronger target attachment。",
+      "support_mode": "direct-official-same-prize-selection-and-remutation",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e14",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "chemistry-2018-affinity-maturation",
+      "target": "chemistry-2018-human-antibody-drug",
+      "relation": "evolved-human-antibody-platform-leads-to-adalimumab",
+      "claim_zh": "The official account follows the antibody platform to fully human adalimumab，TNF-α neutralisation and 2002 approval for rheumatoid arthritis。",
+      "support_mode": "direct-official-same-prize-translation",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "popular-information", "local_path": "prizes/chemistry/2018/sources/popular-information_2026-07-26.html"}]
+    },
+    {
+      "id": "r52-e15",
+      "route_id": "variation-selection-linkage-directed-evolution",
+      "kind": "curated-semantic",
+      "source": "chemistry-2018-iterated-enzyme-evolution",
+      "target": "chemistry-2018-phage-genotype-phenotype-link",
+      "relation": "enzyme-loop-and-phage-link-share-evolutionary-search-logic",
+      "claim_zh": "The 2018 official narrative groups enzyme directed evolution and phage display under genetic variation and selection；this edge has no arrow because it does not claim Arnold caused Smith's method or vice versa。",
+      "support_mode": "direct-official-same-prize-nondirectional-comparison",
+      "asserts_direct_inheritance": false,
+      "default_visible": true,
+      "evidence": [{"record": "prizes/chemistry/2018/prize.json", "source_id": "summary", "local_path": "prizes/chemistry/2018/sources/summary_2026-07-26.html"}]
     }
   ],
   "interaction_contract": {
