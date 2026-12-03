@@ -71,3 +71,11 @@ $nobel-curate-prize → curate-report → edit → audit
   canonical 历史，Sites 源码分支只接收经过校验的 `web/` 子树历史。
 
 这些 skill 位于 `.agents/skills/`，只服务本仓库，不安装为全局 skill。
+
+## 许可
+
+- 代码（脚本、schema、配置、skills、Web app）：MIT，见 [`LICENSE`](LICENSE)。
+- 整理的数据和文字（`prize.json` 的编辑字段、`analysis/`、`docs/`、`wiki/`）：CC BY 4.0。
+- 官网快照、幻灯片、图片和逐字引用的官方文本：版权属于原权利方，不在上述许可范围内。
+
+完整说明见 [`LICENSING.md`](LICENSING.md)。本仓库与诺贝尔基金会无隶属关系。
